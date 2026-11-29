@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.29.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.30.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.29.0 — La app se adapta a tu dispositivo
+### 🆕 Novedades de la 1.30.0 — Nuevos osciladores (1ª parte)
+
+- 📉 Nuevos: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic y Relative Vigor Index.
+- ⚙️ Ajustes de TradingView más líneas de señal, niveles editables, otra temporalidad y alertas.
+- 🧮 Comprobados con un cálculo independiente en cada vela.
+
+### Anteriormente, en la 1.29.0 — La app se adapta a tu dispositivo
 
 - 📱 NexusCharts reconoce iPhone, iPad, Android, Mac y Windows y el navegador que usas, y adapta los textos: Face ID, Touch ID, huella o rostro, Windows Hello.
 - 🔔 Cuando las notificaciones están bloqueadas, los pasos para activarlas son los de tu dispositivo y tu navegador.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔔 Página Notificaciones rehecha: dos filas con los interruptores de la app, para todas las notificaciones y para las de las alertas.
 - ✨ Campana dorada con las notificaciones activas; explicación clara cuando el iPhone las bloquea.
 
-### Anteriormente, en la 1.28.0 — Eliminar scripts desde Mis scripts
+<details>
+<summary>Anteriormente, en la 1.28.0 — Eliminar scripts desde Mis scripts</summary>
 
 - 🗑️ Mantén pulsado un script en Mis scripts (también en Favoritos y en la búsqueda) para eliminarlo, con confirmación previa.
 - 🛡️ Dos pasos voluntarios: nada se elimina con un toque por error; un script ya en el gráfico se queda ahí hasta que lo quites.
 - 🎨 Mismo menú y misma confirmación que la watchlist, en tema claro y oscuro.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.27.0 — Nuevos indicadores de tendencia</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔢 Los números exactamente en la mitad se redondean hacia arriba (3971,165 → 3971,17) en math.round, str.tostring, math.round_to_mintick y en los precios mostrados en el gráfico.
 - 🧮 Se acabaron los errores causados por cómo el ordenador guarda los decimales (3971,16499…).
 - ✅ Mismos resultados que antes en todos los scripts de prueba y en el control independiente de cálculos.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.25.0 — Funciones Pine con varias formas</summary>
-
-- 🧩 Cada función de Pine v6 con más de una forma se ha comprobado con el manual oficial, cada forma contra la otra.
-- 🎚️ input.int e input.float con las opciones escritas en orden ahora muestran el menú desplegable; input(close) muestra el menú Fuente.
-- 🕒 time y time_close aceptan bars_back y timeframe_bars_back en las dos formas de la v6.
 
 </details>
 

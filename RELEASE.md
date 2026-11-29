@@ -1,11 +1,15 @@
-# v1.29.0 — The app adapts to your device
+# v1.30.0 — New oscillators (part 1)
 ### Added
-- Device and browser detection (iPhone, iPad, Android, Mac, Windows, other; Safari, Chrome, Edge, Samsung Internet, Firefox).
-- Install guide: new Computer tab with steps for Chrome and Edge (install icon or menu) and Safari on Mac (File › Add to Dock); Firefox users are pointed to a supported browser. The guide opens on the tab of the current device.
-
-### Changed
-- Sign-in texts name the unlock method of the device: Face ID, Touch ID (iPhone with Home button, Mac), Face ID or Touch ID (iPad), fingerprint or face unlock (Android), Windows Hello (Windows), passkey (other). Hints for passkeys point to the right settings for each device; on computers the hint refers to the email field instead of the on-screen keyboard.
-- Notification messages: the steps to unblock notifications match the device and browser; the iOS version note is shown only on iPhone and iPad.
+- TRIX (length, source) with optional signal line.
+- True Strength Index (long, short, signal) with optional levels.
+- Fisher Transform (length) with Fisher, Trigger and editable levels.
+- Chande Momentum Oscillator (length, source) with overbought/oversold levels.
+- Coppock Curve (WMA, long and short RoC) with optional colour by direction.
+- Know Sure Thing (four RoC and SMA lengths, signal).
+- Price Oscillator (PPO) with moving-average type, signal line and four-colour histogram.
+- SMI Ergodic Indicator/Oscillator (short, long, signal) showing the indicator, the oscillator or both.
+- Relative Vigor Index (length) with signal line.
+- All can be calculated on another timeframe and include alerts.
 
 ### Documentation
-- README updated in 5 languages: new in 1.29.0.
+- README updated in 5 languages: new in 1.30.0.

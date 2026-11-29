@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.29.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.30.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.29.0 — Die App passt sich deinem Gerät an
+### 🆕 Neu in 1.30.0 — Neue Oszillatoren (Teil 1)
+
+- 📉 Neu: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic und Relative Vigor Index.
+- ⚙️ Einstellungen von TradingView plus Signallinien, änderbare Niveaus, andere Zeiteinheit und Alarme.
+- 🧮 Mit einer unabhängigen Berechnung auf jeder Kerze geprüft.
+
+### Vorher in 1.29.0 — Die App passt sich deinem Gerät an
 
 - 📱 NexusCharts erkennt iPhone, iPad, Android, Mac und Windows sowie den Browser und passt die Texte an: Face ID, Touch ID, Fingerabdruck oder Gesicht, Windows Hello.
 - 🔔 Sind Mitteilungen blockiert, zeigt die App die Schritte für dein Gerät und deinen Browser.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔔 Seite Mitteilungen neu gestaltet: zwei Zeilen mit den Schaltern der App, für alle Mitteilungen und für Alarm-Mitteilungen.
 - ✨ Goldene Glocke bei aktiven Mitteilungen; klarer Hinweis, wenn das iPhone sie blockiert.
 
-### Vorher in 1.28.0 — Skripte aus Meine Skripte löschen
+<details>
+<summary>Vorher in 1.28.0 — Skripte aus Meine Skripte löschen</summary>
 
 - 🗑️ Halte ein Skript in Meine Skripte (auch in Favoriten und in der Suche) gedrückt, um es zu löschen, mit Bestätigung vorher.
 - 🛡️ Zwei bewusste Schritte: Nichts wird durch versehentliches Tippen gelöscht; ein Skript im Chart bleibt dort, bis du es entfernst.
 - 🎨 Gleiches Menü und gleiche Bestätigung wie in der Watchlist, im hellen und dunklen Design.
+
+</details>
 
 <details>
 <summary>Vorher in 1.27.0 — Neue Trendindikatoren</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔢 Zahlen genau in der Mitte werden aufgerundet (3971,165 → 3971,17) in math.round, str.tostring, math.round_to_mintick und bei den Preisen im Chart.
 - 🧮 Keine Fehler mehr durch die Art, wie Computer Dezimalzahlen speichern (3971,16499…).
 - ✅ Gleiche Ergebnisse wie zuvor bei allen Testskripten und bei der unabhängigen Rechenprüfung.
-
-</details>
-
-<details>
-<summary>Vorher in 1.25.0 — Pine-Funktionen mit mehreren Formen</summary>
-
-- 🧩 Jede Pine-v6-Funktion mit mehr als einer Form wurde mit der offiziellen Referenz geprüft, jede Form gegen die andere.
-- 🎚️ input.int und input.float mit positional geschriebenen Optionen zeigen jetzt ein Auswahlmenü; input(close) zeigt das Quelle-Menü.
-- 🕒 time und time_close akzeptieren bars_back und timeframe_bars_back in beiden v6-Formen.
 
 </details>
 
