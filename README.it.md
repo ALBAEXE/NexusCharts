@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.31.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.32.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.31.0 — Nuovi oscillatori (2ª parte)
+### 🆕 Novità della 1.32.0 — Nuovi indicatori di volume
+
+- 📊 Nuovi: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator ed Ease of Movement.
+- ⚙️ Impostazioni di TradingView più linee di segnale, medie mobili, livelli, altro timeframe e avvisi.
+- 🧮 Controllati con un calcolo indipendente su ogni candela.
+
+### In precedenza, nella 1.31.0 — Nuovi oscillatori (2ª parte)
 
 - 📉 Nuovi: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index e Correlation Coefficient.
 - 🔗 Gli script ora leggono i prezzi di un altro strumento (per esempio EURUSD mentre sei sull'oro), anche con i nomi dei simboli più usati su TradingView.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚙️ Impostazioni di TradingView più linee di segnale, livelli modificabili, altro timeframe e avvisi.
 - 🧮 Controllati con un calcolo indipendente su ogni candela.
 
-### In precedenza, nella 1.29.0 — L'app si adatta al tuo dispositivo
+<details>
+<summary>In precedenza, nella 1.29.0 — L'app si adatta al tuo dispositivo</summary>
 
 - 📱 NexusCharts riconosce iPhone, iPad, Android, Mac e Windows e il browser che usi, e adatta i testi: Face ID, Touch ID, impronta o volto, Windows Hello.
 - 🔔 Quando le notifiche sono bloccate, i passaggi per riattivarle sono quelli del tuo dispositivo e del tuo browser.
 - 💻 Guida Installa con la nuova scheda Computer (Chrome, Edge, Safari sul Mac); si apre sulla scheda del tuo dispositivo.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.28.1 — Titoli nella legenda e pagina Notifiche</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🗑️ Tieni premuto uno script in I miei script (anche nei Preferiti e nella ricerca) per eliminarlo, con la conferma prima.
 - 🛡️ Due passaggi voluti: niente si elimina con un tocco per sbaglio; uno script già sul grafico resta lì finché non lo togli.
 - 🎨 Stesso menu e stessa conferma della watchlist, in tema chiaro e scuro.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.27.0 — Nuovi indicatori di trend</summary>
-
-- 📈 Nuovi: Parabolic SAR, Williams Alligator, Williams Fractals, Guppy Multiple Moving Average (GMMA) e Vortex Indicator, con le impostazioni di TradingView più colori, altro timeframe, segnali e avvisi.
-- ⏩ Le linee spostate in avanti (offset) ora continuano oltre l'ultima candela, come su TradingView: per esempio la nuvola dell'Ichimoku 26 candele avanti.
-- 🎨 I riempimenti tra linee spostate seguono le linee; la vista resta sull'ultima candela vera.
 
 </details>
 

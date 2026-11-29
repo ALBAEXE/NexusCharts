@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.31.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.32.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.31.0 — Nouveaux oscillateurs (2e partie)
+### 🆕 Nouveautés de la 1.32.0 — Nouveaux indicateurs de volume
+
+- 📊 Nouveaux : Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator et Ease of Movement.
+- ⚙️ Réglages de TradingView plus lignes de signal, moyennes mobiles, niveaux, autre unité de temps et alertes.
+- 🧮 Vérifiés avec un calcul indépendant sur chaque bougie.
+
+### Auparavant, dans la 1.31.0 — Nouveaux oscillateurs (2e partie)
 
 - 📉 Nouveaux : Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index et Correlation Coefficient.
 - 🔗 Les scripts lisent désormais les prix d'un autre instrument (par exemple EURUSD sur le graphique de l'or), aussi avec les noms de symboles les plus utilisés sur TradingView.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⚙️ Réglages de TradingView plus lignes de signal, niveaux modifiables, autre unité de temps et alertes.
 - 🧮 Vérifiés avec un calcul indépendant sur chaque bougie.
 
-### Auparavant, dans la 1.29.0 — L'app s'adapte à ton appareil
+<details>
+<summary>Auparavant, dans la 1.29.0 — L'app s'adapte à ton appareil</summary>
 
 - 📱 NexusCharts reconnaît iPhone, iPad, Android, Mac et Windows ainsi que le navigateur utilisé, et adapte ses textes : Face ID, Touch ID, empreinte ou visage, Windows Hello.
 - 🔔 Quand les notifications sont bloquées, les étapes pour les réactiver sont celles de ton appareil et de ton navigateur.
 - 💻 Guide Installer avec le nouvel onglet Ordinateur (Chrome, Edge, Safari sur Mac) ; il s'ouvre sur l'onglet de ton appareil.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.28.1 — Titres dans la légende et page Notifications</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🗑️ Appuie longuement sur un script dans Mes scripts (aussi dans les Favoris et la recherche) pour le supprimer, avec une confirmation avant.
 - 🛡️ Deux étapes volontaires : rien n'est supprimé par un toucher accidentel ; un script déjà sur le graphique y reste jusqu'à ce que tu le retires.
 - 🎨 Même menu et même confirmation que la watchlist, en thème clair et sombre.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.27.0 — Nouveaux indicateurs de tendance</summary>
-
-- 📈 Nouveaux : Parabolic SAR, Williams Alligator, Williams Fractals, Guppy Multiple Moving Average (GMMA) et Vortex Indicator, avec les réglages de TradingView plus couleurs, autre unité de temps, signaux et alertes.
-- ⏩ Les lignes décalées vers l'avant (offset) continuent maintenant après la dernière bougie, comme sur TradingView : par exemple le nuage Ichimoku 26 bougies en avant.
-- 🎨 Les remplissages entre lignes décalées suivent les lignes ; la vue reste sur la dernière bougie réelle.
 
 </details>
 

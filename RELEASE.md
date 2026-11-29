@@ -1,18 +1,14 @@
-# v1.31.0 — New oscillators (part 2)
+# v1.32.0 — New volume indicators
 ### Added
-- Connors RSI (RSI, up/down streak and ROC lengths) with overbought/oversold band.
-- Detrended Price Oscillator (length, optional centered line).
-- Elder Force Index (length).
-- Balance of Power with optional smoothing.
-- Choppiness Index (length, offset) with 61.8 / 38.2 band.
-- Chop Zone with nine editable colours.
-- Mass Index (length, EMA length) with optional reversal levels.
-- Relative Volatility Index (length, EMA length, offset) with upper/lower band.
-- Correlation Coefficient against another instrument (default EURUSD).
-- Most can be calculated on another timeframe and include alerts.
-
-### Changed
-- `request.security` now loads the requested symbol instead of the chart's own prices, and understands common exchange prefixes and symbol names. A message appears if the symbol is not available.
+- Chaikin Money Flow (length) with optional levels and colour by zero line.
+- Chaikin Oscillator (fast and slow length).
+- Accumulation/Distribution with optional moving average (SMA, EMA, WMA, RMA).
+- Klinger Oscillator (fast, slow, signal) with optional histogram.
+- Price Volume Trend with optional signal line.
+- Net Volume as coloured columns or a line.
+- Volume Oscillator (short and long length).
+- Ease of Movement (length, divisor).
+- All except Net Volume can be calculated on another timeframe and include alerts.
 
 ### Documentation
-- README updated in 5 languages: new in 1.31.0.
+- README updated in 5 languages: new in 1.32.0.
