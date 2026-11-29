@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.28.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.29.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.28.1 — Titres dans la légende et page Notifications
+### 🆕 Nouveautés de la 1.29.0 — L'app s'adapte à ton appareil
+
+- 📱 NexusCharts reconnaît iPhone, iPad, Android, Mac et Windows ainsi que le navigateur utilisé, et adapte ses textes : Face ID, Touch ID, empreinte ou visage, Windows Hello.
+- 🔔 Quand les notifications sont bloquées, les étapes pour les réactiver sont celles de ton appareil et de ton navigateur.
+- 💻 Guide Installer avec le nouvel onglet Ordinateur (Chrome, Edge, Safari sur Mac) ; il s'ouvre sur l'onglet de ton appareil.
+
+### Auparavant, dans la 1.28.1 — Titres dans la légende et page Notifications
 
 - 🏷️ Les titres des indicateurs dans la légende s'affichent en entier même quand les paramètres et les valeurs sont masqués.
 - 🔔 Page Notifications refaite : deux lignes avec les interrupteurs de l'app, pour toutes les notifications et pour celles des alertes.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🛡️ Deux étapes volontaires : rien n'est supprimé par un toucher accidentel ; un script déjà sur le graphique y reste jusqu'à ce que tu le retires.
 - 🎨 Même menu et même confirmation que la watchlist, en thème clair et sombre.
 
-### Auparavant, dans la 1.27.0 — Nouveaux indicateurs de tendance
+<details>
+<summary>Auparavant, dans la 1.27.0 — Nouveaux indicateurs de tendance</summary>
 
 - 📈 Nouveaux : Parabolic SAR, Williams Alligator, Williams Fractals, Guppy Multiple Moving Average (GMMA) et Vortex Indicator, avec les réglages de TradingView plus couleurs, autre unité de temps, signaux et alertes.
 - ⏩ Les lignes décalées vers l'avant (offset) continuent maintenant après la dernière bougie, comme sur TradingView : par exemple le nuage Ichimoku 26 bougies en avant.
 - 🎨 Les remplissages entre lignes décalées suivent les lignes ; la vue reste sur la dernière bougie réelle.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.26.0 — Arrondi de la moitié vers le haut</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧩 Chaque fonction Pine v6 ayant plusieurs formes a été vérifiée avec le manuel officiel, chaque forme contre l'autre.
 - 🎚️ input.int et input.float avec les options écrites à la suite affichent maintenant un menu déroulant ; input(close) affiche le menu Source.
 - 🕒 time et time_close acceptent bars_back et timeframe_bars_back dans les deux formes de la v6.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.24.0 — Remplissages en dégradé et scripts plus compatibles</summary>
-
-- 🌈 Les remplissages en dégradé (valeur et couleur du haut et du bas) sont dessinés comme sur TradingView, avec les couleurs du haut et du bas dans Style ; le RSI les utilise pour le surachat et la survente.
-- 🧓 Anciens scripts Pine v3/v4 : la transparence transp, la transparence par défaut des arrière-plans et remplissages et la condition when des ordres de stratégie sont maintenant appliquées.
-- 🧩 line.new, box.new et label.new avec chart.point, les noms alternatifs officiels des paramètres et l'avis automatique des paramètres non pris en charge.
 
 </details>
 

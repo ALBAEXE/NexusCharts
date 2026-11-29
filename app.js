@@ -1,4 +1,4 @@
-const VERSION='1.28.1';
+const VERSION='1.29.0';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -14684,4 +14684,166 @@ function nt3(k){const L=NT3_T[lang]||NT3_T.it;return L[k]!=null?L[k]:NT3_T.it[k]
       });
     }).catch(()=>{});
   };
+})();
+/* =====================================================================
+   1.29.0: l'app riconosce il dispositivo e il browser (iPhone, iPad, Android, Mac, Windows, altro)
+   e adatta i testi: accesso con Face ID / Touch ID / impronta / Windows Hello, messaggi delle notifiche,
+   guida «Installa» (nuova scheda Computer). Su iPhone con Face ID i testi restano quelli di prima.
+   ===================================================================== */
+var NXDEV=(function(){
+  const u=navigator.userAgent||'',tp=navigator.maxTouchPoints||0;
+  const ipad=/iPad/.test(u)||(/Macintosh/.test(u)&&tp>1),iphone=/iPhone|iPod/.test(u);
+  const os=iphone?'iphone':ipad?'ipad':/Android/.test(u)?'android':/Macintosh|Mac OS X/.test(u)?'mac':/Windows/.test(u)?'windows':/CrOS/.test(u)?'chromeos':/Linux/.test(u)?'linux':'other';
+  const br=/EdgA?\//.test(u)?'edge':/SamsungBrowser/.test(u)?'samsung':/Firefox|FxiOS/.test(u)?'firefox':/OPR\//.test(u)?'opera':/CriOS|Chrome\//.test(u)?'chrome':/Safari\//.test(u)?'safari':'other';
+  /* iPhone con il tasto Home (SE): schermo 375×667 o più piccolo → Touch ID */
+  const se=iphone&&Math.max(screen.width,screen.height)<=667;
+  const bio=iphone?(se?'touchid':'faceid'):ipad?'ipad':os==='android'?'android':os==='mac'?'touchid':os==='windows'?'hello':'generic';
+  return{os,br,bio,ios:iphone||ipad,mobile:iphone||ipad||os==='android',standalone:isStandalone()};
+})();
+(function(){
+  const D=NXDEV;
+  const BIO={
+    touchid:{it:'Touch ID',en:'Touch ID',es:'Touch ID',fr:'Touch ID',de:'Touch ID'},
+    ipad:{it:'Face ID o Touch ID',en:'Face ID or Touch ID',es:'Face ID o Touch ID',fr:'Face ID ou Touch ID',de:'Face ID oder Touch ID'},
+    android:{it:'impronta o volto',en:'fingerprint or face unlock',es:'huella o rostro',fr:'empreinte ou visage',de:'Fingerabdruck oder Gesicht'},
+    hello:{it:'Windows Hello',en:'Windows Hello',es:'Windows Hello',fr:'Windows Hello',de:'Windows Hello'},
+    generic:{it:'passkey',en:'passkey',es:'llave de acceso',fr:'clé d’accès',de:'Passkey'}
+  };
+  const DEVW={/* il dispositivo, come soggetto della frase */
+    android:{it:'il telefono',en:'your phone',es:'el teléfono',fr:'le téléphone',de:'das Telefon'},
+    mac:{it:'il Mac',en:'your Mac',es:'el Mac',fr:'le Mac',de:'der Mac'},
+    windows:{it:'il computer',en:'your computer',es:'el ordenador',fr:'l’ordinateur',de:'der Computer'},
+    other:{it:'il dispositivo',en:'your device',es:'el dispositivo',fr:'l’appareil',de:'das Gerät'}
+  };
+  const PW={/* dove si controllano password e passkey */
+    android:{it:'Impostazioni › Google › Gestore delle password (o il gestore di password che usi)',en:'Settings › Google › Password Manager (or the password manager you use)',es:'Ajustes › Google › Gestor de contraseñas (o el gestor que uses)',fr:'Paramètres › Google › Gestionnaire de mots de passe (ou celui que tu utilises)',de:'Einstellungen › Google › Passwortmanager (oder der Passwortmanager, den du nutzt)'},
+    mac:{it:'Impostazioni di Sistema › Generali › Compilazione automatica e password',en:'System Settings › General › AutoFill & Passwords',es:'Ajustes del Sistema › General › Autorrelleno y contraseñas',fr:'Réglages Système › Général › Remplissage automatique et mots de passe',de:'Systemeinstellungen › Allgemein › Automatisch ausfüllen & Passwörter'},
+    windows:{it:'Impostazioni › Account › Passkey',en:'Settings › Accounts › Passkeys',es:'Configuración › Cuentas › Claves de acceso',fr:'Paramètres › Comptes › Clés d’accès',de:'Einstellungen › Konten › Passkeys'},
+    other:{it:'impostazioni del browser › Password',en:'browser settings › Passwords',es:'ajustes del navegador › Contraseñas',fr:'réglages du navigateur › Mots de passe',de:'Browser-Einstellungen › Passwörter'}
+  };
+  const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+  /* sul computer non c'è la tastiera dello schermo: il suggerimento parla del campo email */
+  const AFPC={it:'Clicca nel campo email e scegli il tuo account tra i suggerimenti: {D} ti chiede {B} e l’app entra da sola. La prima volta scrivi email e password e, quando il browser lo chiede, salva la password.',
+    en:'Click the email field and pick your account from the suggestions: {D} asks for {B} and the app signs in by itself. The first time, type email and password and, when the browser asks, save the password.',
+    es:'Haz clic en el campo del correo y elige tu cuenta entre las sugerencias: {D} te pide {B} y la app entra sola. La primera vez escribe correo y contraseña y, cuando el navegador lo pida, guarda la contraseña.',
+    fr:'Clique dans le champ e-mail et choisis ton compte parmi les suggestions : {D} demande {B} et l’app se connecte toute seule. La première fois, saisis e-mail et mot de passe et, quand le navigateur le demande, enregistre le mot de passe.',
+    de:'Klicke in das E-Mail-Feld und wähle dein Konto aus den Vorschlägen: {D} fragt nach {B} und die App meldet sich selbst an. Beim ersten Mal E-Mail und Passwort eingeben und, wenn der Browser fragt, das Passwort speichern.'};
+  const TPL={
+    it:{faceid:'Entra con {B}',save:'Salvare l’accesso con {B}?',savedkey:'Chiave protetta da {B}.',savedgate:'Controllo con {B}.',fidfail:'Accesso con {B} non riuscito. Usa email e password.',nofid:'Non riesco a usare {B} qui.',
+      afhint:'Tocca il tuo account sopra la tastiera: {D} ti chiede {B} e l’app entra da sola. La prima volta scrivi email e password e, quando {D} lo chiede, salva la password.',
+      resetq:'Cancellare tutti i dati salvati dall’app su questo dispositivo (accesso con {B}, tema, lingua, server) e ripartire da zero?',resave:'Accesso salvato da rifare: entra con email e password e salva di nuovo con {B}.',waitfid:'Conferma con {B}…',
+      nofidresp:'{Dc} non ha chiesto {B}. Controlla che password e passkey siano attive: {P}.',fidsave:'Accesso con {B}',fidhint:'Se {D} dice che non c’è nessuna passkey, tocca «Cancella accesso salvato», entra con email e password e salva di nuovo.'},
+    en:{faceid:'Sign in with {B}',save:'Save sign-in with {B}?',savedkey:'Key protected by {B}.',savedgate:'{B} check.',fidfail:'{B} sign-in failed. Use email and password.',nofid:'{B} is not available here.',
+      afhint:'Tap your account above the keyboard: {D} asks for {B} and the app signs in by itself. The first time, type email and password and, when {D} asks, save the password.',
+      resetq:'Delete all data the app saved on this device ({B} sign-in, theme, language, server) and start from scratch?',resave:'Saved sign-in must be redone: sign in with email and password and save again with {B}.',waitfid:'Confirm with {B}…',
+      nofidresp:'{Dc} did not ask for {B}. Check that passwords and passkeys are on: {P}.',fidsave:'Sign in with {B}',fidhint:'If {D} says there is no passkey, tap “Delete saved sign-in”, sign in with email and password and save again.'},
+    es:{faceid:'Entrar con {B}',save:'¿Guardar el acceso con {B}?',savedkey:'Clave protegida por {B}.',savedgate:'Control con {B}.',fidfail:'El acceso con {B} no funcionó. Usa correo y contraseña.',nofid:'No puedo usar {B} aquí.',
+      afhint:'Toca tu cuenta encima del teclado: {D} te pide {B} y la app entra sola. La primera vez escribe correo y contraseña y, cuando {D} lo pida, guarda la contraseña.',
+      resetq:'¿Borrar todos los datos guardados por la app en este dispositivo (acceso con {B}, tema, idioma, servidor) y empezar de cero?',resave:'Hay que rehacer el acceso guardado: entra con correo y contraseña y guarda de nuevo con {B}.',waitfid:'Confirma con {B}…',
+      nofidresp:'{Dc} no pidió {B}. Revisa que las contraseñas y llaves de acceso estén activas: {P}.',fidsave:'Acceso con {B}',fidhint:'Si {D} dice que no hay ninguna llave de acceso, toca «Borrar acceso guardado», entra con correo y contraseña y guarda de nuevo.'},
+    fr:{faceid:'Se connecter avec {B}',save:'Enregistrer l’accès avec {B} ?',savedkey:'Clé protégée par {B}.',savedgate:'Contrôle par {B}.',fidfail:'L’accès avec {B} a échoué. Utilise e-mail et mot de passe.',nofid:'{B} n’est pas disponible ici.',
+      afhint:'Touche ton compte au-dessus du clavier : {D} demande {B} et l’app se connecte toute seule. La première fois, saisis e-mail et mot de passe et, quand {D} le demande, enregistre le mot de passe.',
+      resetq:'Effacer toutes les données enregistrées par l’app sur cet appareil (accès {B}, thème, langue, serveur) et repartir de zéro ?',resave:'L’accès enregistré est à refaire : connecte-toi avec e-mail et mot de passe et enregistre à nouveau avec {B}.',waitfid:'Confirme avec {B}…',
+      nofidresp:'{Dc} n’a pas demandé {B}. Vérifie que mots de passe et clés d’accès sont activés : {P}.',fidsave:'Accès avec {B}',fidhint:'Si {D} indique qu’il n’y a aucune clé d’accès, touche « Supprimer l’accès enregistré », connecte-toi avec e-mail et mot de passe et enregistre à nouveau.'},
+    de:{faceid:'Mit {B} anmelden',save:'Anmeldung mit {B} speichern?',savedkey:'Schlüssel geschützt durch {B}.',savedgate:'Prüfung mit {B}.',fidfail:'Anmeldung mit {B} fehlgeschlagen. Nutze E-Mail und Passwort.',nofid:'{B} ist hier nicht verfügbar.',
+      afhint:'Tippe über der Tastatur auf dein Konto: {D} fragt nach {B} und die App meldet sich selbst an. Beim ersten Mal E-Mail und Passwort eingeben und, wenn {D} fragt, das Passwort speichern.',
+      resetq:'Alle von der App auf diesem Gerät gespeicherten Daten (Anmeldung mit {B}, Design, Sprache, Server) löschen und neu beginnen?',resave:'Gespeicherte Anmeldung neu einrichten: mit E-Mail und Passwort anmelden und erneut mit {B} speichern.',waitfid:'Mit {B} bestätigen…',
+      nofidresp:'{Dc} hat nicht nach {B} gefragt. Prüfe, ob Passwörter und Passkeys aktiv sind: {P}.',fidsave:'Anmeldung mit {B}',fidhint:'Wenn {D} meldet, dass kein Passkey da ist, tippe auf „Gespeicherte Anmeldung löschen“, melde dich mit E-Mail und Passwort an und speichere erneut.'}
+  };
+  /* 1) accesso: iPhone con Face ID resta com'era; iPhone SE e iPad cambiano solo il nome; gli altri hanno i testi propri */
+  try{
+    const LS=['it','en','es','fr','de'],keys=Object.keys(TPL.it);
+    LS.forEach(l=>{const t=T[l];if(!t)return;
+      if(D.bio==='faceid')return;
+      if(D.ios){const nm=BIO[D.bio][l];keys.forEach(k=>{if(typeof t[k]==='string')t[k]=t[k].split('Face ID').join(nm).split('iPhone').join(D.os==='ipad'?'iPad':'iPhone')});return}
+      const dk=DEVW[D.os]?D.os:'other',pk=PW[D.os]?D.os:'other',B=BIO[D.bio][l],DW=DEVW[dk][l];
+      keys.forEach(k=>{t[k]=(k==='afhint'&&!D.mobile?AFPC[l]:TPL[l][k]).split('{B}').join(B).split('{Dc}').join(cap(DW)).split('{D}').join(DW).split('{P}').join(PW[pk][l])});
+    });
+  }catch(e){}
+  /* 2) notifiche */
+  const NB={
+    it:{old:'Questo browser non supporta le notifiche delle web app. Prova con Chrome, Edge o Safari aggiornati.',
+      and:'Le notifiche sono bloccate. Riattivale in Impostazioni del telefono › App › {A} › Notifiche, oppure tocca il lucchetto accanto all’indirizzo › Autorizzazioni › Notifiche.',
+      chr:'Le notifiche sono bloccate. Clicca il lucchetto accanto all’indirizzo › Impostazioni sito › Notifiche › Consenti, poi ricarica la pagina.',
+      saf:'Le notifiche sono bloccate. Su Safari apri Safari › Impostazioni › Siti web › Notifiche e scegli «Consenti» per nexuscharts.app.',
+      ff:'Le notifiche sono bloccate. Clicca il lucchetto accanto all’indirizzo › Autorizzazioni › Notifiche e togli il blocco.'},
+    en:{old:'This browser doesn’t support web app notifications. Try an up-to-date Chrome, Edge or Safari.',
+      and:'Notifications are blocked. Turn them on in phone Settings › Apps › {A} › Notifications, or tap the lock next to the address › Permissions › Notifications.',
+      chr:'Notifications are blocked. Click the lock next to the address › Site settings › Notifications › Allow, then reload the page.',
+      saf:'Notifications are blocked. In Safari open Safari › Settings › Websites › Notifications and choose “Allow” for nexuscharts.app.',
+      ff:'Notifications are blocked. Click the lock next to the address › Permissions › Notifications and remove the block.'},
+    es:{old:'Este navegador no admite notificaciones de web apps. Prueba con Chrome, Edge o Safari actualizados.',
+      and:'Las notificaciones están bloqueadas. Actívalas en Ajustes del teléfono › Aplicaciones › {A} › Notificaciones, o toca el candado junto a la dirección › Permisos › Notificaciones.',
+      chr:'Las notificaciones están bloqueadas. Haz clic en el candado junto a la dirección › Configuración del sitio › Notificaciones › Permitir y recarga la página.',
+      saf:'Las notificaciones están bloqueadas. En Safari abre Safari › Ajustes › Sitios web › Notificaciones y elige «Permitir» para nexuscharts.app.',
+      ff:'Las notificaciones están bloqueadas. Haz clic en el candado junto a la dirección › Permisos › Notificaciones y quita el bloqueo.'},
+    fr:{old:'Ce navigateur ne prend pas en charge les notifications des web apps. Essaie Chrome, Edge ou Safari à jour.',
+      and:'Les notifications sont bloquées. Active-les dans Paramètres du téléphone › Applications › {A} › Notifications, ou touche le cadenas à côté de l’adresse › Autorisations › Notifications.',
+      chr:'Les notifications sont bloquées. Clique sur le cadenas à côté de l’adresse › Paramètres du site › Notifications › Autoriser, puis recharge la page.',
+      saf:'Les notifications sont bloquées. Dans Safari ouvre Safari › Réglages › Sites web › Notifications et choisis « Autoriser » pour nexuscharts.app.',
+      ff:'Les notifications sont bloquées. Clique sur le cadenas à côté de l’adresse › Permissions › Notifications et retire le blocage.'},
+    de:{old:'Dieser Browser unterstützt keine Web-App-Mitteilungen. Versuche ein aktuelles Chrome, Edge oder Safari.',
+      and:'Mitteilungen sind blockiert. Aktiviere sie unter Telefon-Einstellungen › Apps › {A} › Benachrichtigungen oder tippe auf das Schloss neben der Adresse › Berechtigungen › Benachrichtigungen.',
+      chr:'Mitteilungen sind blockiert. Klicke auf das Schloss neben der Adresse › Website-Einstellungen › Benachrichtigungen › Zulassen und lade die Seite neu.',
+      saf:'Mitteilungen sind blockiert. Öffne in Safari Safari › Einstellungen › Websites › Mitteilungen und wähle „Erlauben“ für nexuscharts.app.',
+      ff:'Mitteilungen sind blockiert. Klicke auf das Schloss neben der Adresse › Berechtigungen › Benachrichtigungen und hebe die Sperre auf.'}
+  };
+  try{if(D.os==='ipad')['it','en','es','fr','de'].forEach(l=>{const t=NT[l];if(!t)return;['home','old','denied'].forEach(k=>{if(typeof t[k]==='string')t[k]=t[k].split('iOS 16.4').join('iPadOS 16.4').split('iPhone').join('iPad')})})}catch(e){}
+  try{if(!D.ios)['it','en','es','fr','de'].forEach(l=>{const t=NT[l],b=NB[l];if(!t||!b)return;
+    t.old=b.old;
+    const app=D.standalone?'NexusCharts':(D.br==='samsung'?'Samsung Internet':D.br==='edge'?'Edge':D.br==='firefox'?'Firefox':'Chrome');
+    t.denied=D.os==='android'?b.and.split('{A}').join(app):D.br==='safari'?b.saf:D.br==='firefox'?b.ff:b.chr;
+  })}catch(e){}
+  /* 3) guida «Installa»: schede iPhone/iPad, Android, Computer; parte da quella del dispositivo */
+  const GC={
+    it:{ios:'iPhone e iPad',pc:'Computer',introc:'Installa NexusCharts sul computer: si apre nella sua finestra come una vera app, con la sua icona, sempre aggiornata.',tipc:'Da quel momento aprila dalla sua icona: si apre nella sua finestra, ricorda il tuo accesso e si aggiorna da sola.',
+      chr:['Apri questa pagina con <b>Chrome</b> o <b>Edge</b>.','Clicca l’icona <b>Installa</b> {inst} a destra nella barra dell’indirizzo. Se non la vedi: in Chrome menu {vdots} › <b>Trasmetti, salva e condividi</b> › <b>Installa pagina come app</b>; in Edge menu {dots} › <b>App</b> › <b>Installa questo sito come app</b>.','Conferma con <b>Installa</b>: il nome è già <b>NexusCharts</b>.','Apri <b>NexusCharts</b> dal Dock, dal menu Start o dal desktop.'],
+      saf:['Apri questa pagina con <b>Safari</b> sul Mac (macOS Sonoma o successivo).','Nella barra dei menu scegli <b>File</b> › <b>Aggiungi al Dock</b>.','Controlla che il nome sia <b>NexusCharts</b> e clicca <b>Aggiungi</b>.','Apri <b>NexusCharts</b> dal Dock o da Launchpad.'],
+      ff:'Firefox non installa le web app: usa <b>Chrome</b> o <b>Edge</b> (sul Mac anche <b>Safari</b>).'},
+    en:{ios:'iPhone & iPad',pc:'Computer',introc:'Install NexusCharts on your computer: it opens in its own window like a real app, with its icon, always up to date.',tipc:'From then on open it from its icon: it opens in its own window, remembers your sign-in and updates itself.',
+      chr:['Open this page in <b>Chrome</b> or <b>Edge</b>.','Click the <b>Install</b> icon {inst} on the right of the address bar. If you don’t see it: in Chrome menu {vdots} › <b>Cast, save and share</b> › <b>Install page as app</b>; in Edge menu {dots} › <b>Apps</b> › <b>Install this site as an app</b>.','Confirm with <b>Install</b>: the name is already <b>NexusCharts</b>.','Open <b>NexusCharts</b> from the Dock, the Start menu or the desktop.'],
+      saf:['Open this page in <b>Safari</b> on your Mac (macOS Sonoma or later).','In the menu bar choose <b>File</b> › <b>Add to Dock</b>.','Check that the name is <b>NexusCharts</b> and click <b>Add</b>.','Open <b>NexusCharts</b> from the Dock or Launchpad.'],
+      ff:'Firefox doesn’t install web apps: use <b>Chrome</b> or <b>Edge</b> (on a Mac also <b>Safari</b>).'},
+    es:{ios:'iPhone y iPad',pc:'Ordenador',introc:'Instala NexusCharts en el ordenador: se abre en su propia ventana como una app de verdad, con su icono, siempre actualizada.',tipc:'Desde entonces ábrela desde su icono: se abre en su ventana, recuerda tu acceso y se actualiza sola.',
+      chr:['Abre esta página con <b>Chrome</b> o <b>Edge</b>.','Haz clic en el icono <b>Instalar</b> {inst} a la derecha de la barra de direcciones. Si no lo ves: en Chrome menú {vdots} › <b>Enviar, guardar y compartir</b> › <b>Instalar página como aplicación</b>; en Edge menú {dots} › <b>Aplicaciones</b> › <b>Instalar este sitio como aplicación</b>.','Confirma con <b>Instalar</b>: el nombre ya es <b>NexusCharts</b>.','Abre <b>NexusCharts</b> desde el Dock, el menú Inicio o el escritorio.'],
+      saf:['Abre esta página con <b>Safari</b> en el Mac (macOS Sonoma o posterior).','En la barra de menús elige <b>Archivo</b> › <b>Añadir al Dock</b>.','Comprueba que el nombre sea <b>NexusCharts</b> y haz clic en <b>Añadir</b>.','Abre <b>NexusCharts</b> desde el Dock o el Launchpad.'],
+      ff:'Firefox no instala web apps: usa <b>Chrome</b> o <b>Edge</b> (en Mac también <b>Safari</b>).'},
+    fr:{ios:'iPhone et iPad',pc:'Ordinateur',introc:'Installe NexusCharts sur l’ordinateur : elle s’ouvre dans sa propre fenêtre comme une vraie app, avec son icône, toujours à jour.',tipc:'Ensuite, ouvre-la depuis son icône : elle s’ouvre dans sa fenêtre, retient ta connexion et se met à jour toute seule.',
+      chr:['Ouvre cette page avec <b>Chrome</b> ou <b>Edge</b>.','Clique sur l’icône <b>Installer</b> {inst} à droite de la barre d’adresse. Si tu ne la vois pas : dans Chrome menu {vdots} › <b>Caster, enregistrer et partager</b> › <b>Installer la page en tant qu’application</b> ; dans Edge menu {dots} › <b>Applications</b> › <b>Installer ce site en tant qu’application</b>.','Confirme avec <b>Installer</b> : le nom est déjà <b>NexusCharts</b>.','Ouvre <b>NexusCharts</b> depuis le Dock, le menu Démarrer ou le bureau.'],
+      saf:['Ouvre cette page avec <b>Safari</b> sur le Mac (macOS Sonoma ou plus récent).','Dans la barre des menus choisis <b>Fichier</b> › <b>Ajouter au Dock</b>.','Vérifie que le nom est <b>NexusCharts</b> et clique sur <b>Ajouter</b>.','Ouvre <b>NexusCharts</b> depuis le Dock ou le Launchpad.'],
+      ff:'Firefox n’installe pas les web apps : utilise <b>Chrome</b> ou <b>Edge</b> (sur Mac aussi <b>Safari</b>).'},
+    de:{ios:'iPhone & iPad',pc:'Computer',introc:'Installiere NexusCharts auf dem Computer: Es öffnet sich in einem eigenen Fenster wie eine echte App, mit eigenem Symbol, immer aktuell.',tipc:'Öffne es ab dann über sein Symbol: Es öffnet sich in seinem Fenster, merkt sich deine Anmeldung und aktualisiert sich selbst.',
+      chr:['Öffne diese Seite in <b>Chrome</b> oder <b>Edge</b>.','Klicke rechts in der Adressleiste auf das Symbol <b>Installieren</b> {inst}. Wenn du es nicht siehst: in Chrome Menü {vdots} › <b>Streamen, speichern und teilen</b> › <b>Seite als App installieren</b>; in Edge Menü {dots} › <b>Apps</b> › <b>Diese Website als App installieren</b>.','Bestätige mit <b>Installieren</b>: Der Name ist schon <b>NexusCharts</b>.','Öffne <b>NexusCharts</b> über das Dock, das Startmenü oder den Desktop.'],
+      saf:['Öffne diese Seite in <b>Safari</b> auf dem Mac (macOS Sonoma oder neuer).','Wähle in der Menüleiste <b>Ablage</b> › <b>Zum Dock hinzufügen</b>.','Prüfe, dass der Name <b>NexusCharts</b> ist, und klicke auf <b>Hinzufügen</b>.','Öffne <b>NexusCharts</b> über das Dock oder das Launchpad.'],
+      ff:'Firefox installiert keine Web-Apps: Nutze <b>Chrome</b> oder <b>Edge</b> (auf dem Mac auch <b>Safari</b>).'}
+  };
+  const gc=k=>{const L=GC[lang]||GC.it;return L[k]!=null?L[k]:GC.it[k]};
+  GUIDE.os=D.ios?'i':D.os==='android'?'a':'c';
+  openGuide=function(){
+    openSheet(s=>{
+      s.classList.add('guide');
+      const pc=GUIDE.os==='c';
+      const h=document.createElement('div');h.className='gdhead';
+      h.innerHTML='<img alt="" src="'+LOGO_SRC+'"><div class="gdt"></div><div class="gdi"></div>';
+      h.querySelector('.gdt').textContent=gd('title');h.querySelector('.gdi').textContent=pc?gc('introc'):gd('intro');
+      s.appendChild(h);
+      const seg=document.createElement('div');seg.className='pfseg gdseg';
+      [['i',gc('ios')],['a',gd('and')],['c',gc('pc')]].forEach(([k,txt])=>{
+        const b=document.createElement('button');b.className=GUIDE.os===k?'on':'';b.textContent=txt;
+        b.onclick=()=>{GUIDE.os=k;openGuide()};seg.appendChild(b);
+      });
+      s.appendChild(seg);
+      if(pc&&D.br==='firefox'){const n=document.createElement('div');n.className='gdtip';n.innerHTML=gc('ff');s.appendChild(n)}
+      const steps=pc?gc(D.os==='mac'&&D.br==='safari'?'saf':'chr'):gd(GUIDE.os);
+      const ol=document.createElement('ol');ol.className='gdsteps';
+      steps.forEach(tx=>{const li=document.createElement('li');li.innerHTML='<span class="gdtx">'+tx.replace(/\{(\w+)\}/g,(m,k)=>'<i class="gdic">'+(GIC[k]||'')+'</i>')+'</span>';ol.appendChild(li)});
+      s.appendChild(ol);
+      const tip=document.createElement('div');tip.className='gdtip';tip.textContent=pc?gc('tipc'):gd('tip');s.appendChild(tip);
+      const ok=document.createElement('button');ok.className='gdok';ok.textContent=gd('ok');ok.onclick=closeSheet;s.appendChild(ok);
+    });
+  };
+  try{$('gdbtn').onclick=openGuide}catch(e){}
+  try{document.documentElement.dataset.dev=D.os;document.documentElement.dataset.br=D.br}catch(e){}
+  /* i testi già mostrati (accesso, guida) si aggiornano subito */
+  try{applyLang()}catch(e){}
 })();

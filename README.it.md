@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.28.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.29.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.28.1 — Titoli nella legenda e pagina Notifiche
+### 🆕 Novità della 1.29.0 — L'app si adatta al tuo dispositivo
+
+- 📱 NexusCharts riconosce iPhone, iPad, Android, Mac e Windows e il browser che usi, e adatta i testi: Face ID, Touch ID, impronta o volto, Windows Hello.
+- 🔔 Quando le notifiche sono bloccate, i passaggi per riattivarle sono quelli del tuo dispositivo e del tuo browser.
+- 💻 Guida Installa con la nuova scheda Computer (Chrome, Edge, Safari sul Mac); si apre sulla scheda del tuo dispositivo.
+
+### In precedenza, nella 1.28.1 — Titoli nella legenda e pagina Notifiche
 
 - 🏷️ I titoli degli indicatori nella legenda si vedono interi anche con input e valori nascosti.
 - 🔔 Pagina Notifiche rifatta: due righe con gli interruttori dell'app, per tutte le notifiche e per le notifiche degli alert.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🛡️ Due passaggi voluti: niente si elimina con un tocco per sbaglio; uno script già sul grafico resta lì finché non lo togli.
 - 🎨 Stesso menu e stessa conferma della watchlist, in tema chiaro e scuro.
 
-### In precedenza, nella 1.27.0 — Nuovi indicatori di trend
+<details>
+<summary>In precedenza, nella 1.27.0 — Nuovi indicatori di trend</summary>
 
 - 📈 Nuovi: Parabolic SAR, Williams Alligator, Williams Fractals, Guppy Multiple Moving Average (GMMA) e Vortex Indicator, con le impostazioni di TradingView più colori, altro timeframe, segnali e avvisi.
 - ⏩ Le linee spostate in avanti (offset) ora continuano oltre l'ultima candela, come su TradingView: per esempio la nuvola dell'Ichimoku 26 candele avanti.
 - 🎨 I riempimenti tra linee spostate seguono le linee; la vista resta sull'ultima candela vera.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.26.0 — Arrotondamento a metà in su</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🧩 Ogni funzione di Pine v6 con più di una forma è stata controllata sul manuale ufficiale, ogni forma contro l'altra.
 - 🎚️ input.int e input.float con le opzioni scritte in fila ora mostrano il menu a tendina; input(close) mostra il menu Sorgente.
 - 🕒 time e time_close accettano bars_back e timeframe_bars_back in entrambe le forme della v6.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.24.0 — Riempimenti a sfumatura e script più compatibili</summary>
-
-- 🌈 I riempimenti a sfumatura (valore e colore in alto e in basso) sono disegnati come su TradingView, con i colori in alto e in basso in Stile; l'RSI li usa per ipercomprato e ipervenduto.
-- 🧓 Script vecchi Pine v3/v4: ora valgono la trasparenza transp, la trasparenza di serie di sfondi e riempimenti e la condizione when degli ordini delle strategie.
-- 🧩 line.new, box.new e label.new con chart.point, i nomi alternativi ufficiali dei parametri e l'avviso automatico dei parametri non supportati.
 
 </details>
 

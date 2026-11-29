@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.28.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.29.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.28.1 — Títulos en la leyenda y página Notificaciones
+### 🆕 Novedades de la 1.29.0 — La app se adapta a tu dispositivo
+
+- 📱 NexusCharts reconoce iPhone, iPad, Android, Mac y Windows y el navegador que usas, y adapta los textos: Face ID, Touch ID, huella o rostro, Windows Hello.
+- 🔔 Cuando las notificaciones están bloqueadas, los pasos para activarlas son los de tu dispositivo y tu navegador.
+- 💻 Guía Instalar con la nueva pestaña Ordenador (Chrome, Edge, Safari en Mac); se abre en la pestaña de tu dispositivo.
+
+### Anteriormente, en la 1.28.1 — Títulos en la leyenda y página Notificaciones
 
 - 🏷️ Los títulos de los indicadores en la leyenda se ven completos aunque las entradas y los valores estén ocultos.
 - 🔔 Página Notificaciones rehecha: dos filas con los interruptores de la app, para todas las notificaciones y para las de las alertas.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🛡️ Dos pasos voluntarios: nada se elimina con un toque por error; un script ya en el gráfico se queda ahí hasta que lo quites.
 - 🎨 Mismo menú y misma confirmación que la watchlist, en tema claro y oscuro.
 
-### Anteriormente, en la 1.27.0 — Nuevos indicadores de tendencia
+<details>
+<summary>Anteriormente, en la 1.27.0 — Nuevos indicadores de tendencia</summary>
 
 - 📈 Nuevos: Parabolic SAR, Williams Alligator, Williams Fractals, Guppy Multiple Moving Average (GMMA) y Vortex Indicator, con los ajustes de TradingView más colores, otra temporalidad, señales y alertas.
 - ⏩ Las líneas desplazadas hacia delante (offset) ahora continúan después de la última vela, como en TradingView: por ejemplo la nube de Ichimoku 26 velas por delante.
 - 🎨 Los rellenos entre líneas desplazadas siguen las líneas; la vista se queda en la última vela real.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.26.0 — Redondeo de la mitad hacia arriba</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧩 Cada función de Pine v6 con más de una forma se ha comprobado con el manual oficial, cada forma contra la otra.
 - 🎚️ input.int e input.float con las opciones escritas en orden ahora muestran el menú desplegable; input(close) muestra el menú Fuente.
 - 🕒 time y time_close aceptan bars_back y timeframe_bars_back en las dos formas de la v6.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.24.0 — Rellenos degradados y scripts más compatibles</summary>
-
-- 🌈 Los rellenos degradados (valor y color superior e inferior) se dibujan como en TradingView, con los colores superior e inferior en Estilo; el RSI los usa para sobrecompra y sobreventa.
-- 🧓 Scripts antiguos Pine v3/v4: ahora se aplican la transparencia transp, la transparencia por defecto de fondos y rellenos y la condición when de las órdenes de estrategia.
-- 🧩 line.new, box.new y label.new con chart.point, los nombres alternativos oficiales de los parámetros y el aviso automático de parámetros no soportados.
 
 </details>
 
