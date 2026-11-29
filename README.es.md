@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.34.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.35.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.34.0 — Mercado cerrado de un vistazo
+### 🆕 Novedades de la 1.35.0 — Panel personal
+
+- 🧩 Perfil: tres recuadros que rellenas tú — watchlist, alertas activas, rango de hoy frente al ADR, variación del día, distancia al máximo/mínimo semanal, horario del mercado, cierre diario y semanal, próxima sesión, el que más se mueve y fuerza del dólar.
+- 🌍 Nuevo panel Sesiones: Sídney, Tokio, Londres y Nueva York en una línea de 24 horas en tu zona horaria, con solapamientos y cuentas atrás.
+- 👆 Toca un recuadro para abrirlo, mantenlo pulsado para cambiarlo o quitarlo.
+
+### Anteriormente, en la 1.34.0 — Mercado cerrado de un vistazo
 
 - 🌙 Con el mercado cerrado, la etiqueta del precio y la línea punteada se vuelven grises y se oculta la cuenta atrás de la vela.
 - 🔄 Todo vuelve a la normalidad solo cuando el mercado reabre; los mercados siempre abiertos, como las criptomonedas, no cambian.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎯 Volumen al alza/baja, total o delta, Point of Control y área de valor con porcentaje, colores y ancho editables.
 - 🧮 Comprobados con un cálculo independiente.
 
-### Anteriormente, en la 1.32.0 — Nuevos indicadores de volumen
+<details>
+<summary>Anteriormente, en la 1.32.0 — Nuevos indicadores de volumen</summary>
 
 - 📊 Nuevos: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator y Ease of Movement.
 - ⚙️ Ajustes de TradingView más líneas de señal, medias móviles, niveles, otra temporalidad y alertas.
 - 🧮 Comprobados con un cálculo independiente en cada vela.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.31.0 — Nuevos osciladores (2ª parte)</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📉 Nuevos: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic y Relative Vigor Index.
 - ⚙️ Ajustes de TradingView más líneas de señal, niveles editables, otra temporalidad y alertas.
 - 🧮 Comprobados con un cálculo independiente en cada vela.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.29.0 — La app se adapta a tu dispositivo</summary>
-
-- 📱 NexusCharts reconoce iPhone, iPad, Android, Mac y Windows y el navegador que usas, y adapta los textos: Face ID, Touch ID, huella o rostro, Windows Hello.
-- 🔔 Cuando las notificaciones están bloqueadas, los pasos para activarlas son los de tu dispositivo y tu navegador.
-- 💻 Guía Instalar con la nueva pestaña Ordenador (Chrome, Edge, Safari en Mac); se abre en la pestaña de tu dispositivo.
 
 </details>
 

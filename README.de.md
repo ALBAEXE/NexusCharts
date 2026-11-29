@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.34.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.35.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.34.0 — Geschlossener Markt auf einen Blick
+### 🆕 Neu in 1.35.0 — Persönliches Dashboard
+
+- 🧩 Profil: drei Kacheln, die du selbst füllst — Watchlist, aktive Alarme, heutige Spanne im Vergleich zur ADR, Tagesänderung, Abstand zum Wochenhoch/-tief, Marktzeiten, Tages- und Wochenschluss, nächste Sitzung, größte Bewegung und Dollarstärke.
+- 🌍 Neues Sitzungen-Panel: Sydney, Tokio, London und New York auf einer 24-Stunden-Linie in deiner Zeitzone, mit Überschneidungen und Countdowns.
+- 👆 Tippe eine Kachel zum Öffnen, halte sie gedrückt, um sie zu ändern oder zu entfernen.
+
+### Vorher in 1.34.0 — Geschlossener Markt auf einen Blick
 
 - 🌙 Bei geschlossenem Markt werden das Preisetikett und die gestrichelte Preislinie grau, der Kerzen-Countdown verschwindet.
 - 🔄 Bei Marktöffnung wird alles von selbst wieder normal; immer offene Märkte wie Krypto bleiben unverändert.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎯 Steigendes/fallendes Volumen, Gesamt oder Delta, Point of Control und Value Area mit änderbarem Prozentsatz, Farben und Breite.
 - 🧮 Mit einer unabhängigen Berechnung geprüft.
 
-### Vorher in 1.32.0 — Neue Volumenindikatoren
+<details>
+<summary>Vorher in 1.32.0 — Neue Volumenindikatoren</summary>
 
 - 📊 Neu: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator und Ease of Movement.
 - ⚙️ Einstellungen von TradingView plus Signallinien, gleitende Durchschnitte, Niveaus, andere Zeiteinheit und Alarme.
 - 🧮 Mit einer unabhängigen Berechnung auf jeder Kerze geprüft.
+
+</details>
 
 <details>
 <summary>Vorher in 1.31.0 — Neue Oszillatoren (Teil 2)</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📉 Neu: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic und Relative Vigor Index.
 - ⚙️ Einstellungen von TradingView plus Signallinien, änderbare Niveaus, andere Zeiteinheit und Alarme.
 - 🧮 Mit einer unabhängigen Berechnung auf jeder Kerze geprüft.
-
-</details>
-
-<details>
-<summary>Vorher in 1.29.0 — Die App passt sich deinem Gerät an</summary>
-
-- 📱 NexusCharts erkennt iPhone, iPad, Android, Mac und Windows sowie den Browser und passt die Texte an: Face ID, Touch ID, Fingerabdruck oder Gesicht, Windows Hello.
-- 🔔 Sind Mitteilungen blockiert, zeigt die App die Schritte für dein Gerät und deinen Browser.
-- 💻 Installationsanleitung mit neuem Tab Computer (Chrome, Edge, Safari auf dem Mac); sie öffnet sich auf dem Tab deines Geräts.
 
 </details>
 

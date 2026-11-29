@@ -1,7 +1,8 @@
-# v1.34.0 — Closed market look
-### Changed
-- When the market of the selected instrument is closed, the price label on the scale and the dotted price line turn grey, matching the status dot, and the candle countdown is hidden.
-- Everything returns to the normal colours when the market reopens. Always-open markets and Bar Replay are unchanged.
+# v1.35.0 — Personal dashboard
+### Added
+- Profile: three customisable tiles replace the language, theme and watchlist tiles. Each can show: watchlist, active alerts, today's range vs ADR, today's change, distance from the week's high and low, market open/closed with countdown, daily close, weekly close, next session, top mover in the watchlist, dollar strength (7 Forex pairs). Tiles tied to a price let you pick any instrument.
+- Tap a tile to open the related screen; press and hold to change or remove it. Choices are saved on the device.
+- Sessions panel: Sydney, Tokyo, London and New York on a 24-hour line in the device's time zone, with a "now" marker, overlaps, open sessions with time to close and the next session to open. Daylight saving time is handled automatically.
 
 ### Documentation
-- README updated in 5 languages: new in 1.34.0.
+- README updated in 5 languages: new in 1.35.0.
