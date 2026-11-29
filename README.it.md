@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.36.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.36.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.36.0 — Notifiche delle sessioni
+### 🆕 Novità della 1.36.1 — Correzione del pannello Sessioni
+
+- 🕒 Il segno «adesso» del pannello Sessioni ora sta esattamente sulla linea delle 24 ore.
+- 🟡 Le barre delle sovrapposizioni hanno la loro scritta: si capisce che sono le ore con due sessioni aperte insieme.
+- 🔔 Notifiche delle sessioni invariate.
+
+### In precedenza, nella 1.36.0 — Notifiche delle sessioni
 
 - 🔔 Notifiche facoltative quando aprono o chiudono le sessioni di Sydney, Tokyo, Londra e New York, anche ad app chiusa.
 - 🎛️ Profilo › Notifiche: un interruttore generale, uno per sessione e due per aperture e chiusure.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌍 Nuovo pannello Sessioni: Sydney, Tokyo, Londra e New York sulle 24 ore del tuo fuso orario, con sovrapposizioni e conti alla rovescia.
 - 👆 Tocca un riquadro per aprirlo, tienilo premuto per cambiarlo o toglierlo.
 
-### In precedenza, nella 1.34.0 — Mercato chiuso a colpo d'occhio
+<details>
+<summary>In precedenza, nella 1.34.0 — Mercato chiuso a colpo d'occhio</summary>
 
 - 🌙 A mercato chiuso l'etichetta del prezzo e la linea tratteggiata diventano grigie e il conto alla rovescia della candela sparisce.
 - 🔄 Quando il mercato riapre torna tutto come prima da solo; i mercati sempre aperti come le cripto non cambiano.
 - ⏪ Il Bar Replay non cambia.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.33.0 — Volume Profile</summary>
@@ -99,15 +108,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📊 Nuovi: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator ed Ease of Movement.
 - ⚙️ Impostazioni di TradingView più linee di segnale, medie mobili, livelli, altro timeframe e avvisi.
-- 🧮 Controllati con un calcolo indipendente su ogni candela.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.31.0 — Nuovi oscillatori (2ª parte)</summary>
-
-- 📉 Nuovi: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index e Correlation Coefficient.
-- 🔗 Gli script ora leggono i prezzi di un altro strumento (per esempio EURUSD mentre sei sull'oro), anche con i nomi dei simboli più usati su TradingView.
 - 🧮 Controllati con un calcolo indipendente su ogni candela.
 
 </details>

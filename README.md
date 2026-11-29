@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.36.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.36.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.36.0 — Session notifications
+### 🆕 New in 1.36.1 — Sessions panel fix
+
+- 🕒 The "now" marker in the Sessions panel now sits exactly on the 24-hour line.
+- 🟡 The overlap bars are labelled, so it is clear that they show when two sessions are open together.
+- 🔔 Session notifications unchanged.
+
+### Previously in 1.36.0 — Session notifications
 
 - 🔔 Optional notifications when the Sydney, Tokyo, London and New York sessions open or close, even with the app closed.
 - 🎛️ Profile › Notifications: one main switch, one per session, and separate switches for openings and closings.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🌍 New Sessions panel: Sydney, Tokyo, London and New York on a 24-hour line in your time zone, with overlaps and countdowns.
 - 👆 Tap a tile to open it, press and hold to change or remove it.
 
-### Previously in 1.34.0 — Closed market look
+<details>
+<summary>Previously in 1.34.0 — Closed market look</summary>
 
 - 🌙 When the market is closed, the price label and the dotted price line turn grey and the candle countdown is hidden.
 - 🔄 Everything returns to normal by itself when the market reopens; always-open markets such as crypto stay unchanged.
 - ⏪ Bar Replay is not affected.
+
+</details>
 
 <details>
 <summary>Previously in 1.33.0 — Volume Profile</summary>
@@ -99,15 +108,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📊 New: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator and Ease of Movement.
 - ⚙️ TradingView's settings plus signal lines, moving averages, levels, another timeframe and alerts.
-- 🧮 Checked against an independent calculation on every candle.
-
-</details>
-
-<details>
-<summary>Previously in 1.31.0 — New oscillators (part 2)</summary>
-
-- 📉 New: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index and Correlation Coefficient.
-- 🔗 Scripts can now read the prices of another instrument (for example EURUSD while on gold), with the most common TradingView symbol names.
 - 🧮 Checked against an independent calculation on every candle.
 
 </details>

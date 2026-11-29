@@ -1,4 +1,4 @@
-const VERSION='1.36.0';
+const VERSION='1.36.1';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -14964,7 +14964,7 @@ var NXDEV=(function(){
 (function(){
   var KEY='tc_pfdash';
   var TX={
-    it:{closesS:'chiude',wkS:'sett.',opensS:'apre',usdS:'Forza USD',add:'Aggiungi',pick:'Scegli cosa vedere',pickSym:'Scegli lo strumento',g_acc:'Il tuo account',g_sym:'Su uno strumento',g_time:'Tempo',g_mkt:'Mercato',
+    it:{ovS:'Insieme',closesS:'chiude',wkS:'sett.',opensS:'apre',usdS:'Forza USD',add:'Aggiungi',pick:'Scegli cosa vedere',pickSym:'Scegli lo strumento',g_acc:'Il tuo account',g_sym:'Su uno strumento',g_time:'Tempo',g_mkt:'Mercato',
       mine:'La tua watchlist',others:'Altri strumenti',change:'Cambia',remove:'Togli',cancel:'Annulla',
       wl:'Watchlist',wlD:'Quanti simboli hai nella watchlist',al:'Alert attivi',alD:'Quanti avvisi di prezzo sono accesi',
       adr:'Range di oggi',adrD:'Quanto si è già mosso oggi rispetto all’ADR (media 14 giorni)',chg:'Variazione di oggi',chgD:'In percentuale, verde o rossa',
@@ -14975,7 +14975,7 @@ var NXDEV=(function(){
       open:'Aperto',closed:'Chiuso',opensIn:'apre tra',closesIn:'chiude tra',sess:'Sessioni',now:'Adesso',overlap:'Sovrapposizione',
       allClosed:'Mercato chiuso',reopens:'riapre tra',nextOpen:'Prossima',noData:'—',empty:'Vuoto',
       S:['Sydney','Tokyo','Londra','New York'],u:['g','h','m']},
-    en:{closesS:'closes',wkS:'week',opensS:'opens',usdS:'USD strength',add:'Add',pick:'Choose what to show',pickSym:'Choose the instrument',g_acc:'Your account',g_sym:'On one instrument',g_time:'Time',g_mkt:'Market',
+    en:{ovS:'Overlap',closesS:'closes',wkS:'week',opensS:'opens',usdS:'USD strength',add:'Add',pick:'Choose what to show',pickSym:'Choose the instrument',g_acc:'Your account',g_sym:'On one instrument',g_time:'Time',g_mkt:'Market',
       mine:'Your watchlist',others:'Other instruments',change:'Change',remove:'Remove',cancel:'Cancel',
       wl:'Watchlist',wlD:'How many symbols are in your watchlist',al:'Active alerts',alD:'How many price alerts are on',
       adr:'Today’s range',adrD:'How much it has moved today compared with the ADR (14-day average)',chg:'Today’s change',chgD:'In percent, green or red',
@@ -14986,7 +14986,7 @@ var NXDEV=(function(){
       open:'Open',closed:'Closed',opensIn:'opens in',closesIn:'closes in',sess:'Sessions',now:'Now',overlap:'Overlap',
       allClosed:'Market closed',reopens:'reopens in',nextOpen:'Next',noData:'—',empty:'Empty',
       S:['Sydney','Tokyo','London','New York'],u:['d','h','m']},
-    es:{closesS:'cierra',wkS:'sem.',opensS:'abre',usdS:'Fuerza USD',add:'Añadir',pick:'Elige qué ver',pickSym:'Elige el instrumento',g_acc:'Tu cuenta',g_sym:'Sobre un instrumento',g_time:'Tiempo',g_mkt:'Mercado',
+    es:{ovS:'Juntas',closesS:'cierra',wkS:'sem.',opensS:'abre',usdS:'Fuerza USD',add:'Añadir',pick:'Elige qué ver',pickSym:'Elige el instrumento',g_acc:'Tu cuenta',g_sym:'Sobre un instrumento',g_time:'Tiempo',g_mkt:'Mercado',
       mine:'Tu watchlist',others:'Otros instrumentos',change:'Cambiar',remove:'Quitar',cancel:'Cancelar',
       wl:'Watchlist',wlD:'Cuántos símbolos tienes en la watchlist',al:'Alertas activas',alD:'Cuántas alertas de precio están activas',
       adr:'Rango de hoy',adrD:'Cuánto se ha movido hoy frente al ADR (media de 14 días)',chg:'Variación de hoy',chgD:'En porcentaje, verde o roja',
@@ -14997,7 +14997,7 @@ var NXDEV=(function(){
       open:'Abierto',closed:'Cerrado',opensIn:'abre en',closesIn:'cierra en',sess:'Sesiones',now:'Ahora',overlap:'Solapamiento',
       allClosed:'Mercado cerrado',reopens:'reabre en',nextOpen:'Próxima',noData:'—',empty:'Vacío',
       S:['Sídney','Tokio','Londres','Nueva York'],u:['d','h','m']},
-    fr:{closesS:'ferme',wkS:'sem.',opensS:'ouvre',usdS:'Force USD',add:'Ajouter',pick:'Choisis quoi afficher',pickSym:'Choisis l’instrument',g_acc:'Ton compte',g_sym:'Sur un instrument',g_time:'Temps',g_mkt:'Marché',
+    fr:{ovS:'Ensemble',closesS:'ferme',wkS:'sem.',opensS:'ouvre',usdS:'Force USD',add:'Ajouter',pick:'Choisis quoi afficher',pickSym:'Choisis l’instrument',g_acc:'Ton compte',g_sym:'Sur un instrument',g_time:'Temps',g_mkt:'Marché',
       mine:'Ta watchlist',others:'Autres instruments',change:'Changer',remove:'Retirer',cancel:'Annuler',
       wl:'Watchlist',wlD:'Combien de symboles sont dans ta watchlist',al:'Alertes actives',alD:'Combien d’alertes de prix sont activées',
       adr:'Range du jour',adrD:'Combien il a bougé aujourd’hui par rapport à l’ADR (moyenne 14 jours)',chg:'Variation du jour',chgD:'En pourcentage, verte ou rouge',
@@ -15008,7 +15008,7 @@ var NXDEV=(function(){
       open:'Ouvert',closed:'Fermé',opensIn:'ouvre dans',closesIn:'ferme dans',sess:'Séances',now:'Maintenant',overlap:'Chevauchement',
       allClosed:'Marché fermé',reopens:'rouvre dans',nextOpen:'Prochaine',noData:'—',empty:'Vide',
       S:['Sydney','Tokyo','Londres','New York'],u:['j','h','m']},
-    de:{closesS:'schließt',wkS:'Woche',opensS:'öffnet',usdS:'USD-Stärke',add:'Hinzufügen',pick:'Wähle, was angezeigt wird',pickSym:'Wähle das Instrument',g_acc:'Dein Konto',g_sym:'Zu einem Instrument',g_time:'Zeit',g_mkt:'Markt',
+    de:{ovS:'Zugleich',closesS:'schließt',wkS:'Woche',opensS:'öffnet',usdS:'USD-Stärke',add:'Hinzufügen',pick:'Wähle, was angezeigt wird',pickSym:'Wähle das Instrument',g_acc:'Dein Konto',g_sym:'Zu einem Instrument',g_time:'Zeit',g_mkt:'Markt',
       mine:'Deine Watchlist',others:'Weitere Instrumente',change:'Ändern',remove:'Entfernen',cancel:'Abbrechen',
       wl:'Watchlist',wlD:'Wie viele Symbole in deiner Watchlist sind',al:'Aktive Alarme',alD:'Wie viele Preisalarme aktiv sind',
       adr:'Heutige Spanne',adrD:'Wie stark es sich heute im Vergleich zur ADR (14-Tage-Schnitt) bewegt hat',chg:'Heutige Änderung',chgD:'In Prozent, grün oder rot',
@@ -15103,7 +15103,7 @@ var NXDEV=(function(){
     B+'.pfses .hd{display:flex;align-items:center;gap:10px;font-family:var(--d3m,monospace);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}'+
     B+'.pfses .hd::before{content:"";flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--fg)}'+
     B+'.pfses .hd{flex-wrap:wrap}'+B+'.pfses .hd .st{flex:1 0 100%;margin:6px 0 0 18px;letter-spacing:.02em;text-transform:none;font-family:-apple-system,system-ui,"Helvetica Neue",sans-serif;font-size:14px;font-weight:600;color:var(--fg)}'+
-    B+'.pfses .tl{position:relative;margin:14px 0 4px;padding-left:86px}'+
+    B+'.pfses .tl{--pl:86px;position:relative;margin:14px 0 4px;padding-left:var(--pl)}'+
     B+'.pfses .ln{position:relative;height:22px;margin-bottom:6px}'+
     B+'.pfses .ln .n{position:absolute;left:-86px;top:0;bottom:0;width:80px;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden}'+
     B+'.pfses .ln .n i{flex:0 0 7px;width:7px;height:7px;border-radius:50%;background:var(--faint)}'+
@@ -15111,8 +15111,8 @@ var NXDEV=(function(){
     B+'.pfses .ln .tr{position:absolute;inset:8px 0;border-radius:4px;background:var(--line);opacity:.55}'+
     B+'.pfses .ln .sg{position:absolute;top:5px;bottom:5px;border-radius:6px;background:var(--c);opacity:.45}'+
     B+'.pfses .ln.on .sg.cur{opacity:1}'+
-    B+'.pfses .ov{position:relative;height:6px;margin:2px 0 4px}'+
-    B+'.pfses .ov i{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--goldfg);opacity:.8}'+
+    B+'.pfses .ov{position:relative;height:6px;margin:2px 0 8px}'+
+    B+'.pfses .ov .lb{position:absolute;left:-86px;top:-4px;width:80px;font-family:var(--d3m,monospace);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--goldfg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:14px}'+B+'.pfses .ov i{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--goldfg);opacity:.8}'+
     B+'.pfses .now{position:absolute;top:-4px;bottom:-2px;width:2px;margin-left:-1px;background:var(--fg);border-radius:1px;pointer-events:none}'+
     B+'.pfses .now::before{content:"";position:absolute;left:-3px;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--fg)}'+
     B+'.pfses .ax{position:relative;height:14px;font-family:var(--d3m,monospace);font-size:9.5px;color:var(--muted)}'+
@@ -15124,7 +15124,7 @@ var NXDEV=(function(){
     B+'.pfses .ft span.nx{color:var(--muted)}'+
     B+'.pfses .ft span.ovl{border-color:var(--goldfg);color:var(--goldfg)}'+
     B+'.pfses.off .ln .sg{opacity:.18}'+
-    '@media (max-width:360px){'+B+'.pfses .tl{padding-left:76px}'+B+'.pfses .ln .n{left:-76px;width:72px;font-size:11px}'+B+'.d3tele.pfd>div .ub{left:10px;right:16px}}';
+    '@media (max-width:360px){'+B+'.pfses .tl{--pl:76px}'+B+'.pfses .ov .lb{left:-76px;width:72px}'+B+'.pfses .ln .n{left:-76px;width:72px;font-size:11px}'+B+'.d3tele.pfd>div .ub{left:10px;right:16px}}';
     document.head.appendChild(s)}
   function picker(i,step,kind){
     var a=load();
@@ -15186,8 +15186,9 @@ var NXDEV=(function(){
     SES.forEach(function(s,i){var r=lns[i];r.querySelector('.n span').textContent=L[i];r.querySelectorAll('.sg').forEach(function(x){x.remove()});
       var isOn=sesOn(s,now);r.classList.toggle('on',isOn);if(isOn){anyOn=true;openNow.push(i)}
       segs(on[i],function(v){return v}).forEach(function(g){var e=document.createElement('div');e.className='sg';var a=t0+g[0]*STEP,b=t0+g[1]*STEP;if(now>=a&&now<b)e.classList.add('cur');e.style.left=(g[0]/N*100)+'%';e.style.width=((g[1]-g[0])/N*100)+'%';r.appendChild(e)})});
-    var ov=box.querySelector('.ov');ov.innerHTML='';segs(cnt,function(c){return c>=2}).forEach(function(g){var e=document.createElement('i');e.style.left=(g[0]/N*100)+'%';e.style.width=((g[1]-g[0])/N*100)+'%';ov.appendChild(e)});
-    box.querySelector('.now').style.left=((now-t0)/W*100)+'%';
+    var ov=box.querySelector('.ov');ov.innerHTML='<span class="lb"></span>';ov.firstChild.textContent=tx('ovS');segs(cnt,function(c){return c>=2}).forEach(function(g){var e=document.createElement('i');e.style.left=(g[0]/N*100)+'%';e.style.width=((g[1]-g[0])/N*100)+'%';ov.appendChild(e)});
+    /* il segno «adesso» sta sulla linea delle ore, non sopra i nomi delle sessioni */
+    box.querySelector('.now').style.left='calc(var(--pl) + (100% - var(--pl)) * '+((now-t0)/W).toFixed(5)+')';
     box.classList.toggle('off',!fxOpen(now));
     var ft=box.querySelector('.ft');ft.innerHTML='';
     openNow.forEach(function(i){var nx=sesNext(SES[i],now);var e=document.createElement('span');e.style.setProperty('--c',SES[i].col);e.innerHTML='<i></i>';e.appendChild(document.createTextNode(L[i]+' · '+tx('closesIn')+' '+(nx?dur(nx-now):'')));ft.appendChild(e)});

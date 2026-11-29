@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.36.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.36.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.36.0 — Notifications des séances
+### 🆕 Nouveautés de la 1.36.1 — Correction du panneau Séances
+
+- 🕒 Le repère « maintenant » du panneau Séances est désormais exactement sur la ligne de 24 heures.
+- 🟡 Les barres de chevauchement ont leur étiquette : on voit que ce sont les heures avec deux séances ouvertes en même temps.
+- 🔔 Notifications des séances inchangées.
+
+### Auparavant, dans la 1.36.0 — Notifications des séances
 
 - 🔔 Notifications facultatives à l'ouverture ou à la fermeture des séances de Sydney, Tokyo, Londres et New York, même app fermée.
 - 🎛️ Profil › Notifications : un interrupteur général, un par séance et deux pour les ouvertures et les fermetures.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🌍 Nouveau panneau Séances : Sydney, Tokyo, Londres et New York sur une ligne de 24 heures dans ton fuseau horaire, avec chevauchements et comptes à rebours.
 - 👆 Touche une case pour l'ouvrir, maintiens-la pour la changer ou la retirer.
 
-### Auparavant, dans la 1.34.0 — Marché fermé en un coup d'œil
+<details>
+<summary>Auparavant, dans la 1.34.0 — Marché fermé en un coup d'œil</summary>
 
 - 🌙 Marché fermé : l'étiquette du prix et la ligne pointillée deviennent grises et le compte à rebours de la bougie disparaît.
 - 🔄 Tout redevient normal tout seul à la réouverture ; les marchés toujours ouverts comme les cryptos ne changent pas.
 - ⏪ Le Bar Replay ne change pas.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.33.0 — Volume Profile</summary>
@@ -99,15 +108,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📊 Nouveaux : Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator et Ease of Movement.
 - ⚙️ Réglages de TradingView plus lignes de signal, moyennes mobiles, niveaux, autre unité de temps et alertes.
-- 🧮 Vérifiés avec un calcul indépendant sur chaque bougie.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.31.0 — Nouveaux oscillateurs (2e partie)</summary>
-
-- 📉 Nouveaux : Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index et Correlation Coefficient.
-- 🔗 Les scripts lisent désormais les prix d'un autre instrument (par exemple EURUSD sur le graphique de l'or), aussi avec les noms de symboles les plus utilisés sur TradingView.
 - 🧮 Vérifiés avec un calcul indépendant sur chaque bougie.
 
 </details>
