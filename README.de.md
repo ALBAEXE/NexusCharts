@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.30.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.31.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.30.0 — Neue Oszillatoren (Teil 1)
+### 🆕 Neu in 1.31.0 — Neue Oszillatoren (Teil 2)
+
+- 📉 Neu: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index und Correlation Coefficient.
+- 🔗 Skripte lesen jetzt die Preise eines anderen Instruments (zum Beispiel EURUSD auf dem Gold-Chart), auch mit den gängigsten Symbolnamen von TradingView.
+- 🧮 Mit einer unabhängigen Berechnung auf jeder Kerze geprüft.
+
+### Vorher in 1.30.0 — Neue Oszillatoren (Teil 1)
 
 - 📉 Neu: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic und Relative Vigor Index.
 - ⚙️ Einstellungen von TradingView plus Signallinien, änderbare Niveaus, andere Zeiteinheit und Alarme.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔔 Sind Mitteilungen blockiert, zeigt die App die Schritte für dein Gerät und deinen Browser.
 - 💻 Installationsanleitung mit neuem Tab Computer (Chrome, Edge, Safari auf dem Mac); sie öffnet sich auf dem Tab deines Geräts.
 
-### Vorher in 1.28.1 — Titel in der Legende und Seite Mitteilungen
+<details>
+<summary>Vorher in 1.28.1 — Titel in der Legende und Seite Mitteilungen</summary>
 
 - 🏷️ Indikatortitel in der Legende werden vollständig angezeigt, auch wenn Eingaben und Werte ausgeblendet sind.
 - 🔔 Seite Mitteilungen neu gestaltet: zwei Zeilen mit den Schaltern der App, für alle Mitteilungen und für Alarm-Mitteilungen.
 - ✨ Goldene Glocke bei aktiven Mitteilungen; klarer Hinweis, wenn das iPhone sie blockiert.
+
+</details>
 
 <details>
 <summary>Vorher in 1.28.0 — Skripte aus Meine Skripte löschen</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📈 Neu: Parabolic SAR, Williams Alligator, Williams Fractals, Guppy Multiple Moving Average (GMMA) und Vortex Indicator, mit den Einstellungen von TradingView plus Farben, anderer Zeiteinheit, Signalen und Alarmen.
 - ⏩ Nach vorne verschobene Linien (Offset) gehen jetzt über die letzte Kerze hinaus, wie bei TradingView: zum Beispiel die Ichimoku-Wolke 26 Kerzen voraus.
 - 🎨 Füllungen zwischen verschobenen Linien folgen den Linien; die Ansicht bleibt auf der letzten echten Kerze.
-
-</details>
-
-<details>
-<summary>Vorher in 1.26.0 — Kaufmännisches Runden</summary>
-
-- 🔢 Zahlen genau in der Mitte werden aufgerundet (3971,165 → 3971,17) in math.round, str.tostring, math.round_to_mintick und bei den Preisen im Chart.
-- 🧮 Keine Fehler mehr durch die Art, wie Computer Dezimalzahlen speichern (3971,16499…).
-- ✅ Gleiche Ergebnisse wie zuvor bei allen Testskripten und bei der unabhängigen Rechenprüfung.
 
 </details>
 

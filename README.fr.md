@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.30.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.31.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.30.0 — Nouveaux oscillateurs (1re partie)
+### 🆕 Nouveautés de la 1.31.0 — Nouveaux oscillateurs (2e partie)
+
+- 📉 Nouveaux : Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index et Correlation Coefficient.
+- 🔗 Les scripts lisent désormais les prix d'un autre instrument (par exemple EURUSD sur le graphique de l'or), aussi avec les noms de symboles les plus utilisés sur TradingView.
+- 🧮 Vérifiés avec un calcul indépendant sur chaque bougie.
+
+### Auparavant, dans la 1.30.0 — Nouveaux oscillateurs (1re partie)
 
 - 📉 Nouveaux : TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic et Relative Vigor Index.
 - ⚙️ Réglages de TradingView plus lignes de signal, niveaux modifiables, autre unité de temps et alertes.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔔 Quand les notifications sont bloquées, les étapes pour les réactiver sont celles de ton appareil et de ton navigateur.
 - 💻 Guide Installer avec le nouvel onglet Ordinateur (Chrome, Edge, Safari sur Mac) ; il s'ouvre sur l'onglet de ton appareil.
 
-### Auparavant, dans la 1.28.1 — Titres dans la légende et page Notifications
+<details>
+<summary>Auparavant, dans la 1.28.1 — Titres dans la légende et page Notifications</summary>
 
 - 🏷️ Les titres des indicateurs dans la légende s'affichent en entier même quand les paramètres et les valeurs sont masqués.
 - 🔔 Page Notifications refaite : deux lignes avec les interrupteurs de l'app, pour toutes les notifications et pour celles des alertes.
 - ✨ Cloche dorée quand les notifications sont actives ; explication claire quand l'iPhone les bloque.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.28.0 — Supprimer des scripts depuis Mes scripts</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📈 Nouveaux : Parabolic SAR, Williams Alligator, Williams Fractals, Guppy Multiple Moving Average (GMMA) et Vortex Indicator, avec les réglages de TradingView plus couleurs, autre unité de temps, signaux et alertes.
 - ⏩ Les lignes décalées vers l'avant (offset) continuent maintenant après la dernière bougie, comme sur TradingView : par exemple le nuage Ichimoku 26 bougies en avant.
 - 🎨 Les remplissages entre lignes décalées suivent les lignes ; la vue reste sur la dernière bougie réelle.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.26.0 — Arrondi de la moitié vers le haut</summary>
-
-- 🔢 Les nombres exactement à mi-chemin sont arrondis vers le haut (3971,165 → 3971,17) dans math.round, str.tostring, math.round_to_mintick et dans les prix affichés sur le graphique.
-- 🧮 Plus d'erreurs dues à la façon dont l'ordinateur stocke les décimales (3971,16499…).
-- ✅ Mêmes résultats qu'avant sur tous les scripts de test et sur le contrôle indépendant des calculs.
 
 </details>
 
