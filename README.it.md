@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.35.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.36.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.35.0 — Cruscotto personale
+### 🆕 Novità della 1.36.0 — Notifiche delle sessioni
+
+- 🔔 Notifiche facoltative quando aprono o chiudono le sessioni di Sydney, Tokyo, Londra e New York, anche ad app chiusa.
+- 🎛️ Profilo › Notifiche: un interruttore generale, uno per sessione e due per aperture e chiusure.
+- ➕ Il «+» dei riquadri del profilo ora è perfettamente centrato.
+
+### In precedenza, nella 1.35.0 — Cruscotto personale
 
 - 🧩 Profilo: tre riquadri che riempi tu — watchlist, alert attivi, range di oggi rispetto all'ADR, variazione del giorno, distanza dal massimo/minimo della settimana, orari del mercato, chiusura daily e weekly, prossima sessione, più mosso e forza del dollaro.
 - 🌍 Nuovo pannello Sessioni: Sydney, Tokyo, Londra e New York sulle 24 ore del tuo fuso orario, con sovrapposizioni e conti alla rovescia.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔄 Quando il mercato riapre torna tutto come prima da solo; i mercati sempre aperti come le cripto non cambiano.
 - ⏪ Il Bar Replay non cambia.
 
-### In precedenza, nella 1.33.0 — Volume Profile
+<details>
+<summary>In precedenza, nella 1.33.0 — Volume Profile</summary>
 
 - 📊 Nuovi: Volume Profile Visible Range (si ricalcola quando sposti o ingrandisci il grafico) e Session Volume Profile.
 - 🎯 Volume in rialzo/ribasso, totale o delta, Point of Control e area di valore con percentuale, colori e larghezza modificabili.
 - 🧮 Controllati con un calcolo indipendente.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.32.0 — Nuovi indicatori di volume</summary>
@@ -99,15 +108,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📉 Nuovi: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index e Correlation Coefficient.
 - 🔗 Gli script ora leggono i prezzi di un altro strumento (per esempio EURUSD mentre sei sull'oro), anche con i nomi dei simboli più usati su TradingView.
-- 🧮 Controllati con un calcolo indipendente su ogni candela.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.30.0 — Nuovi oscillatori (1ª parte)</summary>
-
-- 📉 Nuovi: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic e Relative Vigor Index.
-- ⚙️ Impostazioni di TradingView più linee di segnale, livelli modificabili, altro timeframe e avvisi.
 - 🧮 Controllati con un calcolo indipendente su ogni candela.
 
 </details>

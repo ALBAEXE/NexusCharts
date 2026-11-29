@@ -1,4 +1,4 @@
-const VERSION='1.35.0';
+const VERSION='1.36.0';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -14964,7 +14964,7 @@ var NXDEV=(function(){
 (function(){
   var KEY='tc_pfdash';
   var TX={
-    it:{opensS:'apre',usdS:'Forza USD',add:'Aggiungi',pick:'Scegli cosa vedere',pickSym:'Scegli lo strumento',g_acc:'Il tuo account',g_sym:'Su uno strumento',g_time:'Tempo',g_mkt:'Mercato',
+    it:{closesS:'chiude',wkS:'sett.',opensS:'apre',usdS:'Forza USD',add:'Aggiungi',pick:'Scegli cosa vedere',pickSym:'Scegli lo strumento',g_acc:'Il tuo account',g_sym:'Su uno strumento',g_time:'Tempo',g_mkt:'Mercato',
       mine:'La tua watchlist',others:'Altri strumenti',change:'Cambia',remove:'Togli',cancel:'Annulla',
       wl:'Watchlist',wlD:'Quanti simboli hai nella watchlist',al:'Alert attivi',alD:'Quanti avvisi di prezzo sono accesi',
       adr:'Range di oggi',adrD:'Quanto si è già mosso oggi rispetto all’ADR (media 14 giorni)',chg:'Variazione di oggi',chgD:'In percentuale, verde o rossa',
@@ -14975,7 +14975,7 @@ var NXDEV=(function(){
       open:'Aperto',closed:'Chiuso',opensIn:'apre tra',closesIn:'chiude tra',sess:'Sessioni',now:'Adesso',overlap:'Sovrapposizione',
       allClosed:'Mercato chiuso',reopens:'riapre tra',nextOpen:'Prossima',noData:'—',empty:'Vuoto',
       S:['Sydney','Tokyo','Londra','New York'],u:['g','h','m']},
-    en:{opensS:'opens',usdS:'USD strength',add:'Add',pick:'Choose what to show',pickSym:'Choose the instrument',g_acc:'Your account',g_sym:'On one instrument',g_time:'Time',g_mkt:'Market',
+    en:{closesS:'closes',wkS:'week',opensS:'opens',usdS:'USD strength',add:'Add',pick:'Choose what to show',pickSym:'Choose the instrument',g_acc:'Your account',g_sym:'On one instrument',g_time:'Time',g_mkt:'Market',
       mine:'Your watchlist',others:'Other instruments',change:'Change',remove:'Remove',cancel:'Cancel',
       wl:'Watchlist',wlD:'How many symbols are in your watchlist',al:'Active alerts',alD:'How many price alerts are on',
       adr:'Today’s range',adrD:'How much it has moved today compared with the ADR (14-day average)',chg:'Today’s change',chgD:'In percent, green or red',
@@ -14986,7 +14986,7 @@ var NXDEV=(function(){
       open:'Open',closed:'Closed',opensIn:'opens in',closesIn:'closes in',sess:'Sessions',now:'Now',overlap:'Overlap',
       allClosed:'Market closed',reopens:'reopens in',nextOpen:'Next',noData:'—',empty:'Empty',
       S:['Sydney','Tokyo','London','New York'],u:['d','h','m']},
-    es:{opensS:'abre',usdS:'Fuerza USD',add:'Añadir',pick:'Elige qué ver',pickSym:'Elige el instrumento',g_acc:'Tu cuenta',g_sym:'Sobre un instrumento',g_time:'Tiempo',g_mkt:'Mercado',
+    es:{closesS:'cierra',wkS:'sem.',opensS:'abre',usdS:'Fuerza USD',add:'Añadir',pick:'Elige qué ver',pickSym:'Elige el instrumento',g_acc:'Tu cuenta',g_sym:'Sobre un instrumento',g_time:'Tiempo',g_mkt:'Mercado',
       mine:'Tu watchlist',others:'Otros instrumentos',change:'Cambiar',remove:'Quitar',cancel:'Cancelar',
       wl:'Watchlist',wlD:'Cuántos símbolos tienes en la watchlist',al:'Alertas activas',alD:'Cuántas alertas de precio están activas',
       adr:'Rango de hoy',adrD:'Cuánto se ha movido hoy frente al ADR (media de 14 días)',chg:'Variación de hoy',chgD:'En porcentaje, verde o roja',
@@ -14997,7 +14997,7 @@ var NXDEV=(function(){
       open:'Abierto',closed:'Cerrado',opensIn:'abre en',closesIn:'cierra en',sess:'Sesiones',now:'Ahora',overlap:'Solapamiento',
       allClosed:'Mercado cerrado',reopens:'reabre en',nextOpen:'Próxima',noData:'—',empty:'Vacío',
       S:['Sídney','Tokio','Londres','Nueva York'],u:['d','h','m']},
-    fr:{opensS:'ouvre',usdS:'Force USD',add:'Ajouter',pick:'Choisis quoi afficher',pickSym:'Choisis l’instrument',g_acc:'Ton compte',g_sym:'Sur un instrument',g_time:'Temps',g_mkt:'Marché',
+    fr:{closesS:'ferme',wkS:'sem.',opensS:'ouvre',usdS:'Force USD',add:'Ajouter',pick:'Choisis quoi afficher',pickSym:'Choisis l’instrument',g_acc:'Ton compte',g_sym:'Sur un instrument',g_time:'Temps',g_mkt:'Marché',
       mine:'Ta watchlist',others:'Autres instruments',change:'Changer',remove:'Retirer',cancel:'Annuler',
       wl:'Watchlist',wlD:'Combien de symboles sont dans ta watchlist',al:'Alertes actives',alD:'Combien d’alertes de prix sont activées',
       adr:'Range du jour',adrD:'Combien il a bougé aujourd’hui par rapport à l’ADR (moyenne 14 jours)',chg:'Variation du jour',chgD:'En pourcentage, verte ou rouge',
@@ -15008,7 +15008,7 @@ var NXDEV=(function(){
       open:'Ouvert',closed:'Fermé',opensIn:'ouvre dans',closesIn:'ferme dans',sess:'Séances',now:'Maintenant',overlap:'Chevauchement',
       allClosed:'Marché fermé',reopens:'rouvre dans',nextOpen:'Prochaine',noData:'—',empty:'Vide',
       S:['Sydney','Tokyo','Londres','New York'],u:['j','h','m']},
-    de:{opensS:'öffnet',usdS:'USD-Stärke',add:'Hinzufügen',pick:'Wähle, was angezeigt wird',pickSym:'Wähle das Instrument',g_acc:'Dein Konto',g_sym:'Zu einem Instrument',g_time:'Zeit',g_mkt:'Markt',
+    de:{closesS:'schließt',wkS:'Woche',opensS:'öffnet',usdS:'USD-Stärke',add:'Hinzufügen',pick:'Wähle, was angezeigt wird',pickSym:'Wähle das Instrument',g_acc:'Dein Konto',g_sym:'Zu einem Instrument',g_time:'Zeit',g_mkt:'Markt',
       mine:'Deine Watchlist',others:'Weitere Instrumente',change:'Ändern',remove:'Entfernen',cancel:'Abbrechen',
       wl:'Watchlist',wlD:'Wie viele Symbole in deiner Watchlist sind',al:'Aktive Alarme',alD:'Wie viele Preisalarme aktiv sind',
       adr:'Heutige Spanne',adrD:'Wie stark es sich heute im Vergleich zur ADR (14-Tage-Schnitt) bewegt hat',chg:'Heutige Änderung',chgD:'In Prozent, grün oder rot',
@@ -15074,9 +15074,9 @@ var NXDEV=(function(){
     if(k==='adr'){var b=daily(s);if(!b||b.length<5)return{l:nm(s)+' · ADR',v:tx('noData'),go:goS};
       var t=b[b.length-1],past=b.slice(-15,-1),avg=past.reduce(function(a,x){return a+(x.h-x.l)},0)/past.length;
       var p=avg>0?Math.round((t.h-t.l)/avg*100):0;return{l:nm(s)+' · ADR',v:p+'%',c:p>=100?'hot':'',go:goS}}
-    if(k==='wk'){var b2=daily(s),w=weekHL(b2),L=lastOf(s);if(!w||L==null)return{l:nm(s)+' · '+tx('wk'),v:tx('noData'),go:goS};
-      var d=decOfSym(s,b2);return{l:nm(s)+' · '+tx('wk'),v:'↑'+dist(s,Math.max(0,w.hi-L),d)+'\u2009↓'+dist(s,Math.max(0,L-w.lo),d),go:goS}}
-    if(k==='mkt'){var o=mktOpen(s),nx=mktNext(s);return{l:nm(s)+' · '+(o?tx('open'):tx('closed')),v:nx?dur(nx-now):(o?tx('open'):tx('closed')),c:o?'up':'',go:goS}}
+    if(k==='wk'){var b2=daily(s),w=weekHL(b2),L=lastOf(s);if(!w||L==null)return{l:nm(s)+' · '+tx('wkS'),v:tx('noData'),go:goS};
+      var d=decOfSym(s,b2);return{l:nm(s)+' · '+tx('wkS'),v:'↑'+dist(s,Math.max(0,w.hi-L),d)+'\u2009↓'+dist(s,Math.max(0,L-w.lo),d),go:goS}}
+    if(k==='mkt'){var o=mktOpen(s),nx=mktNext(s);return{l:nm(s)+' · '+(o?tx('closesS'):tx('opensS')),v:nx?dur(nx-now):(o?tx('open'):tx('closed')),c:o?'up':'',go:goS}}
     if(k==='dcl'||k==='wcl'){var t3=nextDaily(s,k==='wcl');return{l:nm(s)+' · '+(k==='dcl'?'D':'W'),v:t3?dur(t3-now):tx('noData'),go:goS}}
     if(k==='nses'){var best=null,bi=-1;SES.forEach(function(x,i){if(sesOn(x,now))return;var t4=sesNext(x,now);if(t4&&(!best||t4<best)){best=t4;bi=i}});
       return{l:bi<0?tx('nses'):tx('S')[bi]+' · '+tx('opensS'),v:bi<0?tx('noData'):dur(best-now)}}
@@ -15092,13 +15092,13 @@ var NXDEV=(function(){
     B+'.d3tele.pfd>div:active{transform:scale(.96)}'+
     B+'.d3tele.pfd>div.hold{transform:scale(.94);border-color:var(--goldfg)}'+
     B+'.d3tele.pfd>div.emp{border-style:dashed;align-items:center}'+
-    B+'.d3tele.pfd>div.emp::after{display:none}'+
-    B+'.d3tele.pfd>div.emp b{font-size:15px;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:6px}'+
-    B+'.d3tele.pfd>div.emp b i{font-style:normal;width:22px;height:22px;border-radius:50%;border:1px solid var(--d3o,var(--line));display:grid;place-items:center;font-size:15px;line-height:1;color:var(--fg)}'+
+    B+'.d3tele.pfd>div.emp::after{display:none}'+B+'.d3tele.pfd>div:not(.emp)::after{background:var(--d3sat);opacity:1;box-shadow:0 0 6px var(--d3sat)}'+
+    B+'.d3tele.pfd>div.emp span{display:none}'+B+'.d3tele.pfd>div.emp b{max-width:100%;font-size:14px;color:var(--muted);font-weight:600;display:flex;flex-direction:column;align-items:center;gap:5px;overflow:visible}'+
+    B+'.d3tele.pfd>div.emp b i{flex:0 0 22px;position:relative;width:22px;height:22px;border-radius:50%;border:1px solid var(--d3o,var(--line));box-sizing:border-box}'+B+'.d3tele.pfd>div.emp b i::before,'+B+'.d3tele.pfd>div.emp b i::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:2px;margin:-1px 0 0 -5px;border-radius:1px;background:var(--fg)}'+B+'.d3tele.pfd>div.emp b i::after{transform:rotate(90deg)}'+
     B+'.d3tele.pfd>div b.up{color:var(--up)}'+B+'.d3tele.pfd>div b.dn{color:var(--down)}'+B+'.d3tele.pfd>div b.hot{color:var(--goldfg)}'+
     B+'.d3tele.pfd>div .ub{position:absolute;left:14px;right:22px;bottom:9px;height:3px;border-radius:2px;background:var(--line);overflow:hidden}'+
     B+'.d3tele.pfd>div .ub i{position:absolute;top:0;bottom:0;border-radius:2px}'+
-    B+'.d3tele.pfd>div b{font-variant-numeric:tabular-nums}'+B+'.d3tele.pfd>div span{letter-spacing:.08em;max-width:calc(100% - 8px)}'+
+    B+'.d3tele.pfd>div b{font-variant-numeric:tabular-nums}'+B+'.d3tele.pfd>div span.two{white-space:normal;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;text-overflow:clip}'+B+'.d3tele.pfd>div span{letter-spacing:.08em;max-width:calc(100% - 8px)}'+
     B+'.pfses{position:relative;margin:14px 0 18px;padding:16px 16px 14px;border-radius:28px;border:1px solid var(--line);overflow:hidden}'+
     B+'.pfses .hd{display:flex;align-items:center;gap:10px;font-family:var(--d3m,monospace);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}'+
     B+'.pfses .hd::before{content:"";flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--fg)}'+
@@ -15150,14 +15150,23 @@ var NXDEV=(function(){
     ['pointerup','pointercancel','pointerleave'].forEach(function(ev){el.addEventListener(ev,stop)});
     el.addEventListener('contextmenu',function(e){e.preventDefault()});
     el.addEventListener('click',function(){if(fired){fired=false;return}var a=load();if(!a[i]){hap();return picker(i)}var v=val(a[i]);if(v.go){hap();v.go()}})}
+  /* il testo è più largo del suo spazio? (misura precisa, anche sotto il pixel) */
+  var MC=document.createElement('canvas').getContext('2d');
+  function over(el,extra){try{var cs=getComputedStyle(el),pc=getComputedStyle(el.parentElement);
+    MC.font=cs.fontStyle+' '+cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;var t=el.textContent,ls=parseFloat(cs.letterSpacing)||0;
+    var w=MC.measureText(cs.textTransform==='uppercase'?t.toUpperCase():t).width+ls*t.length;
+    var avail=el.parentElement.clientWidth-parseFloat(pc.paddingLeft)-parseFloat(pc.paddingRight)-extra;return w>avail}catch(e){return false}}
   function drawSlots(tl){var a=load();
     if(!tl._pfd){tl._pfd=1;tl.classList.add('pfd');tl.innerHTML='';for(var i=0;i<3;i++){var d=document.createElement('div');d.appendChild(document.createElement('span'));d.appendChild(document.createElement('b'));tl.appendChild(d);wire(d,i)}}
     Array.prototype.forEach.call(tl.children,function(d,i){var sl=a[i],sp=d.children[0],b=d.children[1],ub=d.querySelector('.ub');
       d.classList.toggle('emp',!sl);
-      if(!sl){sp.textContent=tx('empty');b.className='';b.innerHTML='<i>+</i>';b.appendChild(document.createTextNode(tx('add')));if(ub)ub.remove();d.setAttribute('aria-label',tx('add'));return}
+      if(!sl){sp.textContent=tx('empty');b.className='';b.innerHTML='<i></i>';b.appendChild(document.createTextNode(tx('add')));if(ub)ub.remove();d.setAttribute('aria-label',tx('add'));return}
       var v=val(sl);sp.textContent=v.l;b.textContent=v.v;b.className=v.c||'';d.setAttribute('aria-label',v.l+' '+v.v);
       /* il valore deve stare intero: se non ci sta, carattere più piccolo (fino a 12 px) */
-      b.style.fontSize='';var fs=parseFloat(getComputedStyle(b).fontSize)||17;while(b.scrollWidth>b.clientWidth+1&&fs>12){fs-=1;b.style.fontSize=fs+'px'}
+      sp.style.fontSize='';sp.style.letterSpacing='';var ls=parseFloat(getComputedStyle(sp).fontSize)||9;while(over(sp,14)&&ls>7.5){ls-=.5;sp.style.fontSize=ls+'px';sp.style.letterSpacing='.04em'}
+      /* schermi molto stretti: se non basta, l'etichetta va su due righe invece di tagliarsi */
+      sp.classList.toggle('two',over(sp,14))
+      b.style.fontSize='';var fs=parseFloat(getComputedStyle(b).fontSize)||17;while(over(b,16)&&fs>11){fs-=1;b.style.fontSize=fs+'px'}
       if(v.bar!=null){if(!ub){ub=document.createElement('div');ub.className='ub';ub.appendChild(document.createElement('i'));d.appendChild(ub)}
         var w=Math.abs(v.bar)/2,ii=ub.firstChild;ii.style.left=(v.bar>=0?50:50-w)+'%';ii.style.width=w+'%';ii.style.background=v.bar>=0?'var(--up)':'var(--down)'}
       else if(ub)ub.remove()})}
@@ -15193,8 +15202,84 @@ var NXDEV=(function(){
     var box=pf.querySelector('.pfses');if(!box){box=document.createElement('div');box.className='pfses';h.parentNode.insertBefore(box,h.nextSibling)}
     drawSes(box)}
   window.nxPfDash=draw;
+  /* quando arrivano i caratteri (monospace) le misure cambiano: si ridisegna per non tagliare le scritte */
+  try{document.fonts.ready.then(function(){setTimeout(draw,50)});document.fonts.addEventListener('loadingdone',function(){setTimeout(draw,50)})}catch(e){}
   function hook(){var pf=document.getElementById('pf-screen');if(!pf)return false;new MutationObserver(function(){setTimeout(draw,10)}).observe(pf,{childList:true});setTimeout(draw,30);return true}
   if(!hook()){var iv=setInterval(function(){if(hook())clearInterval(iv)},300)}
   setInterval(function(){if(tab==='pf'&&!document.hidden)draw()},15000);
   try{var prev=NXAPP.onLang;NXAPP.onLang=function(k){try{prev&&prev(k)}catch(e){}setTimeout(function(){var pf=document.getElementById('pf-screen');var b=pf&&pf.querySelector('.pfses');if(b)b._b=0;draw()},60)}}catch(e){}
+})();
+
+/* =====================================================================
+   1.36.0: notifiche delle sessioni di mercato (Sydney, Tokyo, Londra, New York) quando aprono e/o chiudono.
+   Profilo › Notifiche › «Sessioni di mercato»: un interruttore generale, uno per sessione, «All'apertura» e «Alla chiusura».
+   Le scelte restano sul telefono (tc_sespush) e vanno al server (/ses/sync) insieme all'abbonamento alle notifiche,
+   così l'avviso arriva anche con l'app chiusa. Il server manda solo ciò che hai acceso.
+   ===================================================================== */
+var SESP_T={
+ it:{sec:'Sessioni di mercato',all:'Avvisi delle sessioni',allsub:'Una notifica quando una sessione apre o chiude',need:'Prima accendi le notifiche qui sopra',
+   o:'All’apertura',c:'Alla chiusura',S:['Sydney','Tokyo','Londra','New York'],note:'Orari: Sydney 7–16, Tokyo 9–18, Londra 8–17, New York 8–17, ognuno nell’ora della sua città, solo con il Forex aperto.'},
+ en:{sec:'Market sessions',all:'Session alerts',allsub:'A notification when a session opens or closes',need:'Turn on notifications above first',
+   o:'When it opens',c:'When it closes',S:['Sydney','Tokyo','London','New York'],note:'Hours: Sydney 7–16, Tokyo 9–18, London 8–17, New York 8–17, each in its own city’s time, only while Forex is open.'},
+ es:{sec:'Sesiones de mercado',all:'Avisos de sesiones',allsub:'Una notificación cuando una sesión abre o cierra',need:'Primero activa las notificaciones de arriba',
+   o:'Al abrir',c:'Al cerrar',S:['Sídney','Tokio','Londres','Nueva York'],note:'Horario: Sídney 7–16, Tokio 9–18, Londres 8–17, Nueva York 8–17, cada uno en la hora de su ciudad, solo con el Forex abierto.'},
+ fr:{sec:'Séances de marché',all:'Alertes de séance',allsub:'Une notification quand une séance ouvre ou ferme',need:'Active d’abord les notifications ci-dessus',
+   o:'À l’ouverture',c:'À la fermeture',S:['Sydney','Tokyo','Londres','New York'],note:'Horaires : Sydney 7–16, Tokyo 9–18, Londres 8–17, New York 8–17, chacun à l’heure de sa ville, seulement quand le Forex est ouvert.'},
+ de:{sec:'Marktsitzungen',all:'Sitzungs-Mitteilungen',allsub:'Eine Mitteilung, wenn eine Sitzung öffnet oder schließt',need:'Schalte zuerst oben die Mitteilungen ein',
+   o:'Beim Öffnen',c:'Beim Schließen',S:['Sydney','Tokio','London','New York'],note:'Zeiten: Sydney 7–16, Tokio 9–18, London 8–17, New York 8–17, jeweils in der Ortszeit der Stadt, nur bei geöffnetem Forex.'}
+};
+function sesp(k){const L=SESP_T[lang]||SESP_T.it;return L[k]!=null?L[k]:SESP_T.it[k]}
+function sespCfg(){let c=null;try{c=JSON.parse(localStorage.getItem('tc_sespush')||'null')}catch(e){}
+  if(!c||typeof c!=='object')c={};return{on:!!c.on,s:Array.isArray(c.s)&&c.s.length===4?c.s.map(x=>!!x):[true,true,true,true],o:c.o!==false,c:c.c!==false}}
+function sespSave(c){try{localStorage.setItem('tc_sespush',JSON.stringify(c))}catch(e){}sespSync(0)}
+var SESP_T0=0;
+function sespSync(delay){clearTimeout(SESP_T0);SESP_T0=setTimeout(sespSyncNow,delay==null?1500:delay)}
+async function sespSyncNow(){
+  try{
+    if(typeof pushState!=='function'||await pushState()!=='on')return;
+    const r=await swReady(),s=r&&await r.pushManager.getSubscription();if(!s)return;
+    const c=sespCfg();
+    await fetch(WORKER+'/ses/sync',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:s.toJSON(),lang,cfg:c})});
+  }catch(e){}
+}
+(function(){
+  const st=document.createElement('style');
+  st.textContent='.nt3w .sesp-sub .swrow{margin-left:14px}.nt3w .sesp-sub .swrow b{font-size:15px}.nt3w .sesp-sub .swrow i.c{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px}'+
+    '.nt3w .sesp-sub.off{display:none}.nt3w .sesp-note{margin:6px 18px 4px;font-size:12px;color:var(--muted);line-height:1.4}';
+  document.head.appendChild(st);
+  const COL=['#26a69a','#ef5350','#5b8def','#d9a441'];
+  const row=(wrap,title,sub,on,dis,fn,dot)=>{
+    const r=document.createElement('label');r.className='swrow'+(dis?' dis':'');
+    r.innerHTML='<span class="nt3t"><b></b>'+(sub?'<small></small>':'')+'</span>';
+    const b=r.querySelector('b');if(dot){const i=document.createElement('i');i.className='c';i.style.background=dot;b.appendChild(i)}b.appendChild(document.createTextNode(title));
+    if(sub)r.querySelector('small').textContent=sub;
+    const i=document.createElement('input');i.type='checkbox';i.setAttribute('switch','');i.checked=!!on;i.disabled=!!dis;i.onchange=()=>fn(i.checked,i,r);
+    r.appendChild(i);wrap.appendChild(r);return r;
+  };
+  const prev=renderNotif;
+  renderNotif=function(p){
+    prev(p);
+    const wrap=p.querySelector('.nt3w');if(!wrap)return;
+    /* la pagina di prima si riempie quando sa se le notifiche sono accese: aggiungo la sezione subito dopo */
+    pushState().then(stt=>{
+      if(stt==='old'||stt==='home'||stt==='denied')return;
+      const on=stt==='on';
+      setTimeout(()=>{
+        if(!wrap.isConnected||wrap.querySelector('.sesp'))return;
+        const box=document.createElement('div');box.className='sesp';wrap.appendChild(box);
+        shEl(box,'sh-l',sesp('sec'));
+        const c=sespCfg();
+        const sub=document.createElement('div');
+        row(box,sesp('all'),on?sesp('allsub'):sesp('need'),on&&c.on,!on,v=>{const k=sespCfg();k.on=v;sespSave(k);sub.classList.toggle('off',!v);try{haptic()}catch(e){}});
+        sub.className='sesp-sub'+(on&&c.on?'':' off');box.appendChild(sub);
+        sesp('S').forEach((n,i)=>row(sub,n,'',c.s[i],false,v=>{const k=sespCfg();k.s[i]=v;sespSave(k);try{haptic()}catch(e){}},COL[i]));
+        row(sub,sesp('o'),'',c.o,false,v=>{const k=sespCfg();k.o=v;sespSave(k);try{haptic()}catch(e){}});
+        row(sub,sesp('c'),'',c.c,false,v=>{const k=sespCfg();k.c=v;sespSave(k);try{haptic()}catch(e){}});
+        shEl(sub,'sesp-note',sesp('note'));
+      },0);
+    }).catch(()=>{});
+  };
+  /* all'avvio e quando cambia la lingua: il server riceve la lingua giusta e l'abbonamento aggiornato */
+  setTimeout(()=>{if(sespCfg().on)sespSync(0)},4000);
+  try{const pl=NXAPP.onLang;NXAPP.onLang=function(k){try{pl&&pl(k)}catch(e){}if(sespCfg().on)sespSync(800)}}catch(e){}
 })();

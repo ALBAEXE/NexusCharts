@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.35.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.36.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.35.0 — Panel personal
+### 🆕 Novedades de la 1.36.0 — Notificaciones de sesiones
+
+- 🔔 Notificaciones opcionales cuando abren o cierran las sesiones de Sídney, Tokio, Londres y Nueva York, incluso con la app cerrada.
+- 🎛️ Perfil › Notificaciones: un interruptor general, uno por sesión y dos para aperturas y cierres.
+- ➕ El «+» de los recuadros del perfil ahora está perfectamente centrado.
+
+### Anteriormente, en la 1.35.0 — Panel personal
 
 - 🧩 Perfil: tres recuadros que rellenas tú — watchlist, alertas activas, rango de hoy frente al ADR, variación del día, distancia al máximo/mínimo semanal, horario del mercado, cierre diario y semanal, próxima sesión, el que más se mueve y fuerza del dólar.
 - 🌍 Nuevo panel Sesiones: Sídney, Tokio, Londres y Nueva York en una línea de 24 horas en tu zona horaria, con solapamientos y cuentas atrás.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔄 Todo vuelve a la normalidad solo cuando el mercado reabre; los mercados siempre abiertos, como las criptomonedas, no cambian.
 - ⏪ El Bar Replay no cambia.
 
-### Anteriormente, en la 1.33.0 — Volume Profile
+<details>
+<summary>Anteriormente, en la 1.33.0 — Volume Profile</summary>
 
 - 📊 Nuevos: Volume Profile Visible Range (se recalcula al mover o ampliar el gráfico) y Session Volume Profile.
 - 🎯 Volumen al alza/baja, total o delta, Point of Control y área de valor con porcentaje, colores y ancho editables.
 - 🧮 Comprobados con un cálculo independiente.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.32.0 — Nuevos indicadores de volumen</summary>
@@ -99,15 +108,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📉 Nuevos: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index y Correlation Coefficient.
 - 🔗 Los scripts ahora leen los precios de otro instrumento (por ejemplo EURUSD estando en el oro), también con los nombres de símbolos más usados en TradingView.
-- 🧮 Comprobados con un cálculo independiente en cada vela.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.30.0 — Nuevos osciladores (1ª parte)</summary>
-
-- 📉 Nuevos: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic y Relative Vigor Index.
-- ⚙️ Ajustes de TradingView más líneas de señal, niveles editables, otra temporalidad y alertas.
 - 🧮 Comprobados con un cálculo independiente en cada vela.
 
 </details>

@@ -1,8 +1,11 @@
-# v1.35.0 — Personal dashboard
+# v1.36.0 — Session notifications
 ### Added
-- Profile: three customisable tiles replace the language, theme and watchlist tiles. Each can show: watchlist, active alerts, today's range vs ADR, today's change, distance from the week's high and low, market open/closed with countdown, daily close, weekly close, next session, top mover in the watchlist, dollar strength (7 Forex pairs). Tiles tied to a price let you pick any instrument.
-- Tap a tile to open the related screen; press and hold to change or remove it. Choices are saved on the device.
-- Sessions panel: Sydney, Tokyo, London and New York on a 24-hour line in the device's time zone, with a "now" marker, overlaps, open sessions with time to close and the next session to open. Daylight saving time is handled automatically.
+- Optional push notifications when the Sydney, Tokyo, London and New York sessions open or close, delivered even when the app is closed.
+- Profile › Notifications › Market sessions: a main switch (off by default), one switch per session, and separate switches for openings and closings. Choices are stored on the device and sent with the notification subscription.
+
+### Changed
+- Profile tiles: all filled tiles now show the lit status dot; empty tiles show a centred "+" above "Add".
+- Tile labels and values shrink to fit, and wrap to two lines on very narrow screens, instead of being cut.
 
 ### Documentation
-- README updated in 5 languages: new in 1.35.0.
+- README updated in 5 languages: new in 1.36.0.
