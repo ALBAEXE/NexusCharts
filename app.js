@@ -1,4 +1,4 @@
-const VERSION='1.33.0';
+const VERSION='1.34.0';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -14924,4 +14924,32 @@ var NXDEV=(function(){
   ED_BUILTIN.length=0;IND_LIB.forEach(x=>ED_BUILTIN.push([x[1],x[3]]));
   try{let ch=false;IND.forEach(x=>{const m=/^b:(.+)$/.exec(x.sid||'');if(!m||!NEW[m[1]])return;if(x.code!==NEW[m[1]][1]){x.code=NEW[m[1]][1];ch=true}});if(ch){indSave();indSchedule(true)}}catch(e){}
   Object.assign(INTR,{"Row Size": ["Numero di righe", "Número de filas", "Nombre de lignes", "Anzahl der Zeilen"], "Rows": ["Righe", "Filas", "Lignes", "Zeilen"], "How many price rows the profile is divided into": ["In quante righe di prezzo è diviso il profilo", "En cuántas filas de precio se divide el perfil", "En combien de lignes de prix le profil est divisé", "In wie viele Preiszeilen das Profil aufgeteilt wird"], "Volume": ["Volume", "Volumen", "Volume", "Volumen"], "Up/Down": ["Rialzo/Ribasso", "Alza/Baja", "Hausse/Baisse", "Steigend/Fallend"], "Total": ["Totale", "Total", "Total", "Gesamt"], "Delta": ["Delta", "Delta", "Delta", "Delta"], "Value Area Volume %": ["Volume dell'area di valore %", "Volumen del área de valor %", "Volume de la zone de valeur %", "Volumen der Value Area %"], "Width (% of the session)": ["Larghezza (% della sessione)", "Ancho (% de la sesión)", "Largeur (% de la séance)", "Breite (% der Sitzung)"], "Width (% of the visible area)": ["Larghezza (% della parte visibile)", "Ancho (% del área visible)", "Largeur (% de la zone visible)", "Breite (% des sichtbaren Bereichs)"], "Appearance": ["Aspetto", "Apariencia", "Apparence", "Darstellung"], "Placement": ["Posizione", "Posición", "Position", "Position"], "Session start": ["Inizio della sessione", "Inicio de la sesión", "Début de la séance", "Sitzungsbeginn"], "Sessions": ["Sessioni", "Sesiones", "Séances", "Sitzungen"], "17:00 New York is the trading day of gold, Forex, indices and oil": ["Le 17:00 di New York sono l'inizio della giornata di oro, Forex, indici e petrolio", "Las 17:00 de Nueva York marcan el día de negociación del oro, Forex, índices y petróleo", "17h00 New York correspond à la journée de cotation de l'or, du Forex, des indices et du pétrole", "17:00 Uhr New York ist der Handelstag von Gold, Forex, Indizes und Öl"], "17:00 New York": ["17:00 New York", "17:00 Nueva York", "17h00 New York", "17:00 New York"], "00:00 UTC": ["00:00 UTC", "00:00 UTC", "00h00 UTC", "00:00 UTC"], "Sessions to show": ["Sessioni da mostrare", "Sesiones a mostrar", "Séances à afficher", "Anzuzeigende Sitzungen"], "The most recent sessions. Each one uses up to two boxes per row, and the chart can hold 500 boxes": ["Le sessioni più recenti. Ognuna usa fino a due riquadri per riga e il grafico ne contiene al massimo 500", "Las sesiones más recientes. Cada una usa hasta dos cajas por fila y el gráfico admite 500", "Les séances les plus récentes. Chacune utilise jusqu'à deux boîtes par ligne, et le graphique en contient 500 au maximum", "Die neuesten Sitzungen. Jede nutzt bis zu zwei Boxen pro Zeile, der Chart fasst höchstens 500"], "Space between rows %": ["Spazio tra le righe %", "Espacio entre filas %", "Espace entre les lignes %", "Abstand zwischen Zeilen %"], "Up Volume": ["Volume in rialzo", "Volumen al alza", "Volume haussier", "Steigendes Volumen"], "Down Volume": ["Volume in ribasso", "Volumen a la baja", "Volume baissier", "Fallendes Volumen"], "Up Volume (outside the Value Area)": ["Volume in rialzo (fuori dall'area di valore)", "Volumen al alza (fuera del área de valor)", "Volume haussier (hors zone de valeur)", "Steigendes Volumen (außerhalb der Value Area)"], "Down Volume (outside the Value Area)": ["Volume in ribasso (fuori dall'area di valore)", "Volumen a la baja (fuera del área de valor)", "Volume baissier (hors zone de valeur)", "Fallendes Volumen (außerhalb der Value Area)"], "Show POC": ["Mostra il POC", "Mostrar el POC", "Afficher le POC", "POC anzeigen"], "POC and Value Area": ["POC e area di valore", "POC y área de valor", "POC et zone de valeur", "POC und Value Area"], "Point of Control: the price with the most volume": ["Point of Control: il prezzo con più volume", "Point of Control: el precio con más volumen", "Point of Control : le prix avec le plus de volume", "Point of Control: der Preis mit dem meisten Volumen"], "POC color": ["Colore del POC", "Color del POC", "Couleur du POC", "POC-Farbe"], "POC width": ["Spessore del POC", "Grosor del POC", "Épaisseur du POC", "POC-Stärke"], "Show Value Area lines": ["Mostra le linee dell'area di valore", "Mostrar las líneas del área de valor", "Afficher les lignes de la zone de valeur", "Value-Area-Linien anzeigen"], "Value Area High and Low: where most of the volume was traded": ["Massimo e minimo dell'area di valore: dove è passata la maggior parte del volume", "Máximo y mínimo del área de valor: donde se negoció la mayor parte del volumen", "Haut et bas de la zone de valeur : là où s'est échangé l'essentiel du volume", "Hoch und Tief der Value Area: wo das meiste Volumen gehandelt wurde"], "Value Area lines": ["Linee dell'area di valore", "Líneas del área de valor", "Lignes de la zone de valeur", "Value-Area-Linien"]});
+})();
+
+/* =====================================================================
+   1.34.0: a mercato chiuso l'etichetta del prezzo e la linea tratteggiata diventano grigie (come il pallino in alto)
+   e il conto alla rovescia della candela sparisce. Quando il mercato riapre torna tutto blu. Nel Bar Replay non cambia niente.
+   ===================================================================== */
+(function(){
+  const GRAY='#8e8e93';
+  const st={c:null,s:null};
+  function isClosed(){try{return !!cur&&!(window.RP&&RP.on)&&!mktOpen(cur)}catch(e){return false}}
+  function apply(){
+    if(typeof series==='undefined'||!series)return;
+    const c=isClosed();
+    if(c===st.c&&series===st.s&&!c)return;
+    st.c=c;st.s=series;
+    document.body.classList.toggle('mclosed',c);
+    try{series.applyOptions({priceLineColor:c?GRAY:(themeVar('--blue')||'#2962ff')})}catch(e){}
+  }
+  window.nxMktLook=apply;
+  const st0=document.createElement('style');
+  st0.textContent='body.mclosed #pxtag{background:'+GRAY+'}body.mclosed #tagcd{display:none!important}';
+  document.head.appendChild(st0);
+  const old=tagText;
+  tagText=function(){old.apply(this,arguments);apply()};
+  const oldDot=mktDot;
+  mktDot=function(){oldDot.apply(this,arguments);apply()};
+  /* il tema o il tipo di grafico ricreano la serie: al prossimo giro si riapplica (st.s diverso) */
+  setInterval(apply,2000);
 })();

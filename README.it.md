@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.33.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.34.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.33.0 — Volume Profile
+### 🆕 Novità della 1.34.0 — Mercato chiuso a colpo d'occhio
+
+- 🌙 A mercato chiuso l'etichetta del prezzo e la linea tratteggiata diventano grigie e il conto alla rovescia della candela sparisce.
+- 🔄 Quando il mercato riapre torna tutto come prima da solo; i mercati sempre aperti come le cripto non cambiano.
+- ⏪ Il Bar Replay non cambia.
+
+### In precedenza, nella 1.33.0 — Volume Profile
 
 - 📊 Nuovi: Volume Profile Visible Range (si ricalcola quando sposti o ingrandisci il grafico) e Session Volume Profile.
 - 🎯 Volume in rialzo/ribasso, totale o delta, Point of Control e area di valore con percentuale, colori e larghezza modificabili.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚙️ Impostazioni di TradingView più linee di segnale, medie mobili, livelli, altro timeframe e avvisi.
 - 🧮 Controllati con un calcolo indipendente su ogni candela.
 
-### In precedenza, nella 1.31.0 — Nuovi oscillatori (2ª parte)
+<details>
+<summary>In precedenza, nella 1.31.0 — Nuovi oscillatori (2ª parte)</summary>
 
 - 📉 Nuovi: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index e Correlation Coefficient.
 - 🔗 Gli script ora leggono i prezzi di un altro strumento (per esempio EURUSD mentre sei sull'oro), anche con i nomi dei simboli più usati su TradingView.
 - 🧮 Controllati con un calcolo indipendente su ogni candela.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.30.0 — Nuovi oscillatori (1ª parte)</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📱 NexusCharts riconosce iPhone, iPad, Android, Mac e Windows e il browser che usi, e adatta i testi: Face ID, Touch ID, impronta o volto, Windows Hello.
 - 🔔 Quando le notifiche sono bloccate, i passaggi per riattivarle sono quelli del tuo dispositivo e del tuo browser.
 - 💻 Guida Installa con la nuova scheda Computer (Chrome, Edge, Safari sul Mac); si apre sulla scheda del tuo dispositivo.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.28.1 — Titoli nella legenda e pagina Notifiche</summary>
-
-- 🏷️ I titoli degli indicatori nella legenda si vedono interi anche con input e valori nascosti.
-- 🔔 Pagina Notifiche rifatta: due righe con gli interruttori dell'app, per tutte le notifiche e per le notifiche degli alert.
-- ✨ Campanella dorata con le notifiche attive; spiegazione chiara quando iPhone le blocca.
 
 </details>
 

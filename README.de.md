@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.33.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.34.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.33.0 — Volume Profile
+### 🆕 Neu in 1.34.0 — Geschlossener Markt auf einen Blick
+
+- 🌙 Bei geschlossenem Markt werden das Preisetikett und die gestrichelte Preislinie grau, der Kerzen-Countdown verschwindet.
+- 🔄 Bei Marktöffnung wird alles von selbst wieder normal; immer offene Märkte wie Krypto bleiben unverändert.
+- ⏪ Bar Replay bleibt unverändert.
+
+### Vorher in 1.33.0 — Volume Profile
 
 - 📊 Neu: Volume Profile Visible Range (neu berechnet beim Verschieben oder Zoomen des Charts) und Session Volume Profile.
 - 🎯 Steigendes/fallendes Volumen, Gesamt oder Delta, Point of Control und Value Area mit änderbarem Prozentsatz, Farben und Breite.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⚙️ Einstellungen von TradingView plus Signallinien, gleitende Durchschnitte, Niveaus, andere Zeiteinheit und Alarme.
 - 🧮 Mit einer unabhängigen Berechnung auf jeder Kerze geprüft.
 
-### Vorher in 1.31.0 — Neue Oszillatoren (Teil 2)
+<details>
+<summary>Vorher in 1.31.0 — Neue Oszillatoren (Teil 2)</summary>
 
 - 📉 Neu: Connors RSI, Detrended Price Oscillator, Elder Force Index, Balance of Power, Choppiness Index, Chop Zone, Mass Index, Relative Volatility Index und Correlation Coefficient.
 - 🔗 Skripte lesen jetzt die Preise eines anderen Instruments (zum Beispiel EURUSD auf dem Gold-Chart), auch mit den gängigsten Symbolnamen von TradingView.
 - 🧮 Mit einer unabhängigen Berechnung auf jeder Kerze geprüft.
+
+</details>
 
 <details>
 <summary>Vorher in 1.30.0 — Neue Oszillatoren (Teil 1)</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📱 NexusCharts erkennt iPhone, iPad, Android, Mac und Windows sowie den Browser und passt die Texte an: Face ID, Touch ID, Fingerabdruck oder Gesicht, Windows Hello.
 - 🔔 Sind Mitteilungen blockiert, zeigt die App die Schritte für dein Gerät und deinen Browser.
 - 💻 Installationsanleitung mit neuem Tab Computer (Chrome, Edge, Safari auf dem Mac); sie öffnet sich auf dem Tab deines Geräts.
-
-</details>
-
-<details>
-<summary>Vorher in 1.28.1 — Titel in der Legende und Seite Mitteilungen</summary>
-
-- 🏷️ Indikatortitel in der Legende werden vollständig angezeigt, auch wenn Eingaben und Werte ausgeblendet sind.
-- 🔔 Seite Mitteilungen neu gestaltet: zwei Zeilen mit den Schaltern der App, für alle Mitteilungen und für Alarm-Mitteilungen.
-- ✨ Goldene Glocke bei aktiven Mitteilungen; klarer Hinweis, wenn das iPhone sie blockiert.
 
 </details>
 

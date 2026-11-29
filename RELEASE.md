@@ -1,11 +1,7 @@
-# v1.33.0 — Volume Profile
-### Added
-- Volume Profile Visible Range: profile of the candles on screen, recalculated after you move or zoom the chart; placement right or left, width as a share of the visible area.
-- Session Volume Profile: one profile per trading day (17:00 New York or 00:00 UTC), for the most recent sessions.
-- Both: number of rows, Up/Down, Total or Delta volume, Value Area percentage, Point of Control, optional Value Area lines, editable colours and row spacing.
-
+# v1.34.0 — Closed market look
 ### Changed
-- `chart.left_visible_bar_time` and `chart.right_visible_bar_time` now return the visible part of the chart.
+- When the market of the selected instrument is closed, the price label on the scale and the dotted price line turn grey, matching the status dot, and the candle countdown is hidden.
+- Everything returns to the normal colours when the market reopens. Always-open markets and Bar Replay are unchanged.
 
 ### Documentation
-- README updated in 5 languages: new in 1.33.0.
+- README updated in 5 languages: new in 1.34.0.
