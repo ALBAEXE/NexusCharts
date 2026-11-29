@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.32.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.33.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.32.0 — New volume indicators
+### 🆕 New in 1.33.0 — Volume Profile
+
+- 📊 New: Volume Profile Visible Range (recalculated when you move or zoom the chart) and Session Volume Profile.
+- 🎯 Up/Down, Total or Delta volume, Point of Control and Value Area with editable percentage, colours and width.
+- 🧮 Checked against an independent calculation.
+
+### Previously in 1.32.0 — New volume indicators
 
 - 📊 New: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator and Ease of Movement.
 - ⚙️ TradingView's settings plus signal lines, moving averages, levels, another timeframe and alerts.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔗 Scripts can now read the prices of another instrument (for example EURUSD while on gold), with the most common TradingView symbol names.
 - 🧮 Checked against an independent calculation on every candle.
 
-### Previously in 1.30.0 — New oscillators (part 1)
+<details>
+<summary>Previously in 1.30.0 — New oscillators (part 1)</summary>
 
 - 📉 New: TRIX, True Strength Index, Fisher Transform, Chande Momentum, Coppock Curve, Know Sure Thing, Price Oscillator (PPO), SMI Ergodic and Relative Vigor Index.
 - ⚙️ TradingView's settings plus signal lines, editable levels, another timeframe and alerts.
 - 🧮 Checked against an independent calculation on every candle.
+
+</details>
 
 <details>
 <summary>Previously in 1.29.0 — The app adapts to your device</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🏷️ Indicator titles in the legend are shown in full even when inputs and values are hidden.
 - 🔔 Notifications page redesigned: two rows with the app's switches, for all notifications and for alert notifications.
 - ✨ Golden bell when notifications are on; clear note when iPhone blocks them.
-
-</details>
-
-<details>
-<summary>Previously in 1.28.0 — Delete scripts from My scripts</summary>
-
-- 🗑️ Press and hold a script in My scripts (also in Favorites and search) to delete it, with a confirmation first.
-- 🛡️ Two deliberate steps: nothing is deleted by an accidental tap; a script already on the chart stays there until you remove it.
-- 🎨 Same menu and confirmation style as the watchlist, in light and dark theme.
 
 </details>
 

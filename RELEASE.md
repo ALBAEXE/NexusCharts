@@ -1,14 +1,11 @@
-# v1.32.0 — New volume indicators
+# v1.33.0 — Volume Profile
 ### Added
-- Chaikin Money Flow (length) with optional levels and colour by zero line.
-- Chaikin Oscillator (fast and slow length).
-- Accumulation/Distribution with optional moving average (SMA, EMA, WMA, RMA).
-- Klinger Oscillator (fast, slow, signal) with optional histogram.
-- Price Volume Trend with optional signal line.
-- Net Volume as coloured columns or a line.
-- Volume Oscillator (short and long length).
-- Ease of Movement (length, divisor).
-- All except Net Volume can be calculated on another timeframe and include alerts.
+- Volume Profile Visible Range: profile of the candles on screen, recalculated after you move or zoom the chart; placement right or left, width as a share of the visible area.
+- Session Volume Profile: one profile per trading day (17:00 New York or 00:00 UTC), for the most recent sessions.
+- Both: number of rows, Up/Down, Total or Delta volume, Value Area percentage, Point of Control, optional Value Area lines, editable colours and row spacing.
+
+### Changed
+- `chart.left_visible_bar_time` and `chart.right_visible_bar_time` now return the visible part of the chart.
 
 ### Documentation
-- README updated in 5 languages: new in 1.32.0.
+- README updated in 5 languages: new in 1.33.0.
