@@ -1,11 +1,11 @@
-# v1.39.0 — Chart types
+# v1.40.0 — Favourite timeframes
 ### Added
-- Five new chart types: hollow candles, columns, line with markers, step line and baseline. They use the candle colours chosen in Chart appearance.
-- General notifications are delivered in each device's app language, with automatic translation.
+- Timeframe window: a tap on the timeframe opens every timeframe in groups (favourites, minutes, hours, days and weeks, months), with the active one highlighted.
+- Favourite timeframes: press and hold a timeframe in the window to add it to or remove it from favourites.
+- Pressing and holding the timeframe on the chart opens a wheel with favourites only, to switch quickly without opening the window.
 
 ### Changed
-- The Chart type page has animated icons, two groups (candles and bars, lines and areas) and a short description for each type.
-- Saved layouts show the name of any chart type.
+- The picker for the Profile tiles has animated, coloured icons, live values, the tile being chosen, and a label when an item is already used in another tile. The instrument list shows icons and today's change.
 
 ### Documentation
-- README updated in 5 languages: new in 1.39.0.
+- README updated in 5 languages: new in 1.40.0.

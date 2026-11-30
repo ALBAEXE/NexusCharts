@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.39.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.40.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.39.0 — Types de graphique
+### 🆕 Nouveautés de la 1.40.0 — Unités de temps favorites
+
+- ⭐ Touche l'unité de temps pour une nouvelle fenêtre avec toutes les unités ; appuie longuement sur une unité pour l'ajouter aux favoris.
+- 🎡 Appuie longuement sur l'unité du graphique : la roue ne montre que tes favoris, pour changer sans ouvrir la fenêtre.
+- 🧩 Choix des cases du Profil plus soigné, avec icônes animées et valeurs en direct.
+
+### Auparavant, dans la 1.39.0 — Types de graphique
 
 - 📊 Cinq nouveaux types de graphique : bougies creuses, colonnes, ligne avec points, ligne en escalier et ligne de base (dix au total).
 - ✨ La page Type de graphique a des icônes animées, deux groupes et une courte description pour chaque type.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🪟 Les confirmations utilisent la fenêtre de l'app et les avis apparaissent comme une petite pastille en bas.
 - 🔐 Désactiver Face ID le met en pause : pour le réactiver, Face ID suffit, sans nouvelle clé d'identification. La version de l'app est en bas du Profil.
 
-### Auparavant, dans la 1.37.0 — Apparence du graphique
+<details>
+<summary>Auparavant, dans la 1.37.0 — Apparence du graphique</summary>
 
 - 🎨 Les réglages du graphique et le Canvas forment désormais une seule entrée, « Apparence du graphique », avec quatre onglets : Bougies, Fond, Grille, Légende.
 - 👁️ Un aperçu en direct en haut affiche chaque modification immédiatement.
 - 🧰 Les options peu utilisées sont regroupées dans « Avancé » et chaque onglet a sa propre réinitialisation.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.36.1 — Correction du panneau Séances</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔔 Notifications facultatives à l'ouverture ou à la fermeture des séances de Sydney, Tokyo, Londres et New York, même app fermée.
 - 🎛️ Profil › Notifications : un interrupteur général, un par séance et deux pour les ouvertures et les fermetures.
 - ➕ Le « + » des cases du profil est maintenant parfaitement centré.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.35.0 — Tableau de bord personnel</summary>
-
-- 🧩 Profil : trois cases que tu remplis — watchlist, alertes actives, range du jour par rapport à l'ADR, variation du jour, distance au plus haut/bas de la semaine, horaires du marché, clôture daily et weekly, prochaine séance, plus forte variation et force du dollar.
-- 🌍 Nouveau panneau Séances : Sydney, Tokyo, Londres et New York sur une ligne de 24 heures dans ton fuseau horaire, avec chevauchements et comptes à rebours.
-- 👆 Touche une case pour l'ouvrir, maintiens-la pour la changer ou la retirer.
 
 </details>
 

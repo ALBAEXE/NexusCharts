@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.39.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.40.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.39.0 — Chart types
+### 🆕 New in 1.40.0 — Favourite timeframes
+
+- ⭐ Tap the timeframe for a new window with every timeframe; press and hold one to add it to your favourites.
+- 🎡 Press and hold the timeframe on the chart: the wheel shows only your favourites, to switch without opening the window.
+- 🧩 A more polished picker for the Profile tiles, with animated icons and live values.
+
+### Previously in 1.39.0 — Chart types
 
 - 📊 Five new chart types: hollow candles, columns, line with markers, step line and baseline (ten in total).
 - ✨ The Chart type page has animated icons, two groups and a short description for every type.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🪟 Confirmations use the app's own dialog, and notices appear as a small pill at the bottom.
 - 🔐 Turning Face ID off pauses it: turning it back on needs only Face ID, no new passkey. The app version is shown at the bottom of the Profile.
 
-### Previously in 1.37.0 — Chart appearance
+<details>
+<summary>Previously in 1.37.0 — Chart appearance</summary>
 
 - 🎨 Chart settings and Canvas are now a single entry, «Chart appearance», with four tabs: Candles, Canvas, Grid, Legend.
 - 👁️ A live preview at the top shows every change immediately.
 - 🧰 Rarely used options are grouped under «Advanced», and each tab has its own reset.
+
+</details>
 
 <details>
 <summary>Previously in 1.36.1 — Sessions panel fix</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔔 Optional notifications when the Sydney, Tokyo, London and New York sessions open or close, even with the app closed.
 - 🎛️ Profile › Notifications: one main switch, one per session, and separate switches for openings and closings.
 - ➕ The add button in the profile tiles is now perfectly centred.
-
-</details>
-
-<details>
-<summary>Previously in 1.35.0 — Personal dashboard</summary>
-
-- 🧩 Profile: three tiles you fill yourself — watchlist, active alerts, today's range vs ADR, daily change, weekly high/low distance, market hours, daily and weekly close, next session, top mover and dollar strength.
-- 🌍 New Sessions panel: Sydney, Tokyo, London and New York on a 24-hour line in your time zone, with overlaps and countdowns.
-- 👆 Tap a tile to open it, press and hold to change or remove it.
 
 </details>
 

@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.39.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.40.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.39.0 — Tipologie di grafico
+### 🆕 Novità della 1.40.0 — Timeframe preferiti
+
+- ⭐ Tocca il timeframe per una nuova finestra con tutti i timeframe; tienine premuto uno per aggiungerlo ai preferiti.
+- 🎡 Tieni premuto il timeframe sul grafico: la ruota mostra solo i tuoi preferiti, per cambiarlo senza aprire la finestra.
+- 🧩 Scelta dei riquadri del Profilo più curata, con icone animate e valori dal vivo.
+
+### In precedenza, nella 1.39.0 — Tipologie di grafico
 
 - 📊 Cinque nuovi tipi di grafico: candele vuote, colonne, linea con punti, linea a gradini e baseline (dieci in tutto).
 - ✨ La pagina Tipologia di grafico ha icone animate, due gruppi e una breve descrizione per ogni tipo.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🪟 Le conferme usano la finestra dell'app e gli avvisi compaiono come una piccola pillola in basso.
 - 🔐 Spegnere Face ID lo mette in pausa: per riaccenderlo basta Face ID, senza una nuova passkey. La versione dell'app è in fondo al Profilo.
 
-### In precedenza, nella 1.37.0 — Aspetto del grafico
+<details>
+<summary>In precedenza, nella 1.37.0 — Aspetto del grafico</summary>
 
 - 🎨 Impostazioni grafico e Canvas diventano un'unica voce, «Aspetto del grafico», con quattro schede: Candele, Sfondo, Griglia, Legenda.
 - 👁️ Un'anteprima dal vivo in alto mostra subito ogni modifica.
 - 🧰 Le opzioni meno usate sono raccolte in «Avanzate» e ogni scheda ha il suo ripristino.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.36.1 — Correzione del pannello Sessioni</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔔 Notifiche facoltative quando aprono o chiudono le sessioni di Sydney, Tokyo, Londra e New York, anche ad app chiusa.
 - 🎛️ Profilo › Notifiche: un interruttore generale, uno per sessione e due per aperture e chiusure.
 - ➕ Il «+» dei riquadri del profilo ora è perfettamente centrato.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.35.0 — Cruscotto personale</summary>
-
-- 🧩 Profilo: tre riquadri che riempi tu — watchlist, alert attivi, range di oggi rispetto all'ADR, variazione del giorno, distanza dal massimo/minimo della settimana, orari del mercato, chiusura daily e weekly, prossima sessione, più mosso e forza del dollaro.
-- 🌍 Nuovo pannello Sessioni: Sydney, Tokyo, Londra e New York sulle 24 ore del tuo fuso orario, con sovrapposizioni e conti alla rovescia.
-- 👆 Tocca un riquadro per aprirlo, tienilo premuto per cambiarlo o toglierlo.
 
 </details>
 
