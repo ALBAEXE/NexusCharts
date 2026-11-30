@@ -1,11 +1,11 @@
-# v1.40.0 — Favourite timeframes
+# v1.41.0 — Custom timeframes
 ### Added
-- Timeframe window: a tap on the timeframe opens every timeframe in groups (favourites, minutes, hours, days and weeks, months), with the active one highlighted.
-- Favourite timeframes: press and hold a timeframe in the window to add it to or remove it from favourites.
-- Pressing and holding the timeframe on the chart opens a wheel with favourites only, to switch quickly without opening the window.
+- Custom timeframe button in the timeframe window: choose a number and a unit (minutes, hours, days, weeks, months) to create a new timeframe, with a live name preview. No limit on how many can be created.
+- New timeframes can be added to favourites (and the wheel) when created; custom ones are marked with a gold dot and can be deleted with a long press.
+- Equivalent timeframes are detected (for example 60 minutes = 1H) and are not duplicated.
 
 ### Changed
-- The picker for the Profile tiles has animated, coloured icons, live values, the tile being chosen, and a label when an item is already used in another tile. The instrument list shows icons and today's change.
+- Custom timeframes are built from the largest base timeframe that divides them exactly (for example 90m from 15m), so more history loads.
 
 ### Documentation
-- README updated in 5 languages: new in 1.40.0.
+- README updated in 5 languages: new in 1.41.0.

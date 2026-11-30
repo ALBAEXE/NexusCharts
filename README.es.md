@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.40.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.41.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.40.0 — Temporalidades favoritas
+### 🆕 Novedades de la 1.41.0 — Temporalidades personalizadas
+
+- ➕ Crea tus propias temporalidades (minutos, horas, días, semanas o meses) con el botón Temporalidad personalizada.
+- ⭐ Las nuevas pueden ir directamente a favoritos y a la rueda; mantén pulsada una tuya para eliminarla.
+- 🧱 Se construyen a partir de la temporalidad base más grande que cabe, para tener más historial.
+
+### Anteriormente, en la 1.40.0 — Temporalidades favoritas
 
 - ⭐ Toca la temporalidad para una nueva ventana con todas; mantén pulsada una para añadirla a favoritos.
 - 🎡 Mantén pulsada la temporalidad del gráfico: la rueda muestra solo tus favoritas, para cambiar sin abrir la ventana.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✨ La página Tipo de gráfico tiene iconos animados, dos grupos y una breve descripción de cada tipo.
 - 🌍 Las notificaciones generales llegan en el idioma de la app de cada teléfono.
 
-### Anteriormente, en la 1.38.0 — Música de fondo y nuevas ventanas
+<details>
+<summary>Anteriormente, en la 1.38.0 — Música de fondo y nuevas ventanas</summary>
 
 - 🎵 Música chill de fondo opcional, creada por la app mientras suena (sin descargas, siempre algo distinta). Apagada al inicio: Perfil › Ajustes › Música, con volumen.
 - 🪟 Las confirmaciones usan la ventana de la app y los avisos aparecen como una pequeña píldora abajo.
 - 🔐 Apagar Face ID lo pone en pausa: para reactivarlo basta Face ID, sin una nueva llave de acceso. La versión de la app está al final del Perfil.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.37.0 — Aspecto del gráfico</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🕒 La marca «ahora» del panel Sesiones ahora está exactamente sobre la línea de 24 horas.
 - 🟡 Las barras de solapamiento tienen su etiqueta: se entiende que son las horas con dos sesiones abiertas a la vez.
 - 🔔 Notificaciones de sesiones sin cambios.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.36.0 — Notificaciones de sesiones</summary>
-
-- 🔔 Notificaciones opcionales cuando abren o cierran las sesiones de Sídney, Tokio, Londres y Nueva York, incluso con la app cerrada.
-- 🎛️ Perfil › Notificaciones: un interruptor general, uno por sesión y dos para aperturas y cierres.
-- ➕ El «+» de los recuadros del perfil ahora está perfectamente centrado.
 
 </details>
 

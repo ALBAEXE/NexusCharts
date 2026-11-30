@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.40.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.41.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.40.0 — Favorisierte Zeiteinheiten
+### 🆕 Neu in 1.41.0 — Eigene Zeiteinheiten
+
+- ➕ Erstelle eigene Zeiteinheiten (Minuten, Stunden, Tage, Wochen oder Monate) mit der Schaltfläche Eigene Zeiteinheit.
+- ⭐ Neue Zeiteinheiten können direkt in die Favoriten und das Rad; halte eine eigene gedrückt, um sie zu löschen.
+- 🧱 Sie entstehen aus der größten passenden Basis-Zeiteinheit, für mehr Historie.
+
+### Vorher in 1.40.0 — Favorisierte Zeiteinheiten
 
 - ⭐ Tippe auf die Zeiteinheit für ein neues Fenster mit allen Zeiteinheiten; halte eine gedrückt, um sie zu den Favoriten hinzuzufügen.
 - 🎡 Halte die Zeiteinheit im Chart gedrückt: Das Rad zeigt nur deine Favoriten, zum Wechseln ohne Fenster.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✨ Die Seite Chart-Typ hat animierte Symbole, zwei Gruppen und eine kurze Beschreibung für jeden Typ.
 - 🌍 Allgemeine Mitteilungen kommen in der App-Sprache jedes Telefons an.
 
-### Vorher in 1.38.0 — Hintergrundmusik und neue Dialoge
+<details>
+<summary>Vorher in 1.38.0 — Hintergrundmusik und neue Dialoge</summary>
 
 - 🎵 Optionale entspannte Hintergrundmusik, live von der App erzeugt (keine Downloads, immer etwas anders). Standardmäßig aus: Profil › Einstellungen › Musik, mit Lautstärke.
 - 🪟 Bestätigungen nutzen das App-eigene Fenster, Hinweise erscheinen als kleine Pille unten.
 - 🔐 Face ID ausschalten pausiert es: Zum Wiedereinschalten reicht Face ID, ohne neuen Passkey. Die App-Version steht unten im Profil.
+
+</details>
 
 <details>
 <summary>Vorher in 1.37.0 — Chart-Darstellung</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🕒 Die „Jetzt“-Markierung im Sitzungen-Panel liegt jetzt genau auf der 24-Stunden-Linie.
 - 🟡 Die Überschneidungsbalken sind beschriftet: Man sieht, dass dort zwei Sitzungen gleichzeitig offen sind.
 - 🔔 Sitzungs-Mitteilungen unverändert.
-
-</details>
-
-<details>
-<summary>Vorher in 1.36.0 — Sitzungs-Mitteilungen</summary>
-
-- 🔔 Optionale Mitteilungen, wenn die Sitzungen in Sydney, Tokio, London und New York öffnen oder schließen, auch bei geschlossener App.
-- 🎛️ Profil › Mitteilungen: ein Hauptschalter, einer pro Sitzung und zwei für Öffnungen und Schließungen.
-- ➕ Das „+“ in den Profilkacheln ist jetzt genau zentriert.
 
 </details>
 

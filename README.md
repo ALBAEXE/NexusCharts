@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.40.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.41.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.40.0 — Favourite timeframes
+### 🆕 New in 1.41.0 — Custom timeframes
+
+- ➕ Create your own timeframes (minutes, hours, days, weeks or months) from the Custom timeframe button in the timeframe window.
+- ⭐ New timeframes can go straight into your favourites and the wheel; press and hold one of yours to delete it.
+- 🧱 They are built from the largest base timeframe that fits, for longer history.
+
+### Previously in 1.40.0 — Favourite timeframes
 
 - ⭐ Tap the timeframe for a new window with every timeframe; press and hold one to add it to your favourites.
 - 🎡 Press and hold the timeframe on the chart: the wheel shows only your favourites, to switch without opening the window.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ✨ The Chart type page has animated icons, two groups and a short description for every type.
 - 🌍 General notifications now arrive in each phone's app language.
 
-### Previously in 1.38.0 — Background music and new dialogs
+<details>
+<summary>Previously in 1.38.0 — Background music and new dialogs</summary>
 
 - 🎵 Optional chill background music, created live by the app (no downloads, always slightly different). Off by default: Profile › Settings › Music, with volume.
 - 🪟 Confirmations use the app's own dialog, and notices appear as a small pill at the bottom.
 - 🔐 Turning Face ID off pauses it: turning it back on needs only Face ID, no new passkey. The app version is shown at the bottom of the Profile.
+
+</details>
 
 <details>
 <summary>Previously in 1.37.0 — Chart appearance</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🕒 The "now" marker in the Sessions panel now sits exactly on the 24-hour line.
 - 🟡 The overlap bars are labelled, so it is clear that they show when two sessions are open together.
 - 🔔 Session notifications unchanged.
-
-</details>
-
-<details>
-<summary>Previously in 1.36.0 — Session notifications</summary>
-
-- 🔔 Optional notifications when the Sydney, Tokyo, London and New York sessions open or close, even with the app closed.
-- 🎛️ Profile › Notifications: one main switch, one per session, and separate switches for openings and closings.
-- ➕ The add button in the profile tiles is now perfectly centred.
 
 </details>
 

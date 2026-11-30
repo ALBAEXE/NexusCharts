@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.40.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.41.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.40.0 — Timeframe preferiti
+### 🆕 Novità della 1.41.0 — Timeframe personalizzati
+
+- ➕ Crea i tuoi timeframe (minuti, ore, giorni, settimane o mesi) con il bottone Timeframe personalizzato nella finestra dei timeframe.
+- ⭐ I nuovi timeframe possono finire subito nei preferiti e nella ruota; tieni premuto uno dei tuoi per eliminarlo.
+- 🧱 Si costruiscono dal timeframe base più grande che ci sta dentro, per avere più storico.
+
+### In precedenza, nella 1.40.0 — Timeframe preferiti
 
 - ⭐ Tocca il timeframe per una nuova finestra con tutti i timeframe; tienine premuto uno per aggiungerlo ai preferiti.
 - 🎡 Tieni premuto il timeframe sul grafico: la ruota mostra solo i tuoi preferiti, per cambiarlo senza aprire la finestra.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✨ La pagina Tipologia di grafico ha icone animate, due gruppi e una breve descrizione per ogni tipo.
 - 🌍 Le notifiche generali arrivano nella lingua dell'app di ogni telefono.
 
-### In precedenza, nella 1.38.0 — Musica di sottofondo e nuove finestre
+<details>
+<summary>In precedenza, nella 1.38.0 — Musica di sottofondo e nuove finestre</summary>
 
 - 🎵 Musica chill di sottofondo facoltativa, creata dall'app mentre suona (niente download, sempre un po' diversa). Spenta di partenza: Profilo › Impostazioni › Musica, con il volume.
 - 🪟 Le conferme usano la finestra dell'app e gli avvisi compaiono come una piccola pillola in basso.
 - 🔐 Spegnere Face ID lo mette in pausa: per riaccenderlo basta Face ID, senza una nuova passkey. La versione dell'app è in fondo al Profilo.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.37.0 — Aspetto del grafico</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🕒 Il segno «adesso» del pannello Sessioni ora sta esattamente sulla linea delle 24 ore.
 - 🟡 Le barre delle sovrapposizioni hanno la loro scritta: si capisce che sono le ore con due sessioni aperte insieme.
 - 🔔 Notifiche delle sessioni invariate.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.36.0 — Notifiche delle sessioni</summary>
-
-- 🔔 Notifiche facoltative quando aprono o chiudono le sessioni di Sydney, Tokyo, Londra e New York, anche ad app chiusa.
-- 🎛️ Profilo › Notifiche: un interruttore generale, uno per sessione e due per aperture e chiusure.
-- ➕ Il «+» dei riquadri del profilo ora è perfettamente centrato.
 
 </details>
 
