@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.45.2-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.46.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.45.2 — Opacidad precisa
+### 🆕 Novedades de la 1.46.0 — Regla y dibujos favoritos
+
+- 📏 Nueva **Regla**: toca dos puntos y ve la diferencia de precio y %, ticks y pips, barras, tiempo y volumen. Verde si sube, rojo si baja; desaparece al siguiente toque.
+- ⭐ **Favoritos** en Dibujos: mantén pulsada una herramienta para ponerla arriba.
+- 🧭 Ticks y pips juntos en todos los instrumentos: Forex, oro, índices, cripto y acciones.
+
+### Anteriormente, en la 1.45.2 — Opacidad precisa
 
 - 🎚️ Todos los controles de opacidad se mueven de 1% en 1% y llegan con suavidad a 0% y 100%.
 - ⌨️ Toca el porcentaje junto a un control para escribir el valor exacto.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📍 La paleta ya no se abre bajo la barra inferior.
 - ● Puntos de las sesiones abiertas más limpios, sin el halo cortado.
 
-### Anteriormente, en la 1.45.0 — Colores y borrado de dibujos
+<details>
+<summary>Anteriormente, en la 1.45.0 — Colores y borrado de dibujos</summary>
 
 - 🎨 Paleta completa para los dibujos: grises, 10 colores con 6 tonos cada uno, tus propios colores y opacidad de 0 a 100%.
 - 🗑️ La papelera elimina el dibujo para siempre, sin añadir un paso de Deshacer.
 - 📏 Menú de grosor y estilo más ordenado; se quitó el botón ••• de la barra del dibujo.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.44.0 — Compartir vídeo más sencillo</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔍 Zoom: desde el gráfico completo la vista se acerca al último movimiento, con la variación subiendo.
 - ✏️ Mi setup: primero las velas, luego tus dibujos aparecen uno a uno.
 - 📘 README actualizado por completo: 83 indicadores, tipos de gráfico, temporalidades, perfil e historial.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.42.0 — Vídeos del gráfico</summary>
-
-- 🎬 Compartir el gráfico ahora ofrece Foto o Vídeo: un breve vídeo animado en el que el gráfico se construye vela a vela y la última vela late.
-- 📱 Dos formatos: Original y Vertical 9:16 para historias, creados en el teléfono en pocos segundos.
-- ✨ Cada vídeo termina con la firma y el lema de NexusCharts.
 
 </details>
 
@@ -155,11 +155,13 @@ Se guardan automáticamente para cada símbolo.
 | Grupo | Herramientas |
 |---|---|
 | Tendencia | Línea de tendencia · Línea horizontal · Canal paralelo |
-| Previsión y medición | Posición larga · Posición corta (con objetivo, stop y R:R) |
+| Previsión y medición | Posición larga · Posición corta (con objetivo, stop y R:R) · Regla |
 | Formas | Pincel · Flecha · Rectángulo · Trayectoria · Elipse |
 | Anotaciones | Texto · Nota |
 
 Selecciona un dibujo para moverlo, cambiarle el color con una **paleta completa con opacidad**, **el grosor y el estilo**, o eliminarlo. La papelera elimina el dibujo para siempre; el botón **Deshacer** vuelve atrás hasta 30 cambios en los dibujos que quedan.
+
+La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, barras, tiempo y volumen, y desaparece al siguiente toque. Mantén pulsada una herramienta para añadirla a **Favoritos**, arriba en la ventana de dibujos.
 
 ### 🔔 Alertas
 - Crea una alerta de precio desde el **"+"** de la retícula o desde el gestor de **Alertas**
@@ -271,7 +273,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.45.2):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.46.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -343,6 +345,7 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Panel personal, sesiones de mercado y notificaciones de sesiones |
 | ✅ | 10 tipos de gráfico, Aspecto del gráfico, temporalidades favoritas y personalizadas |
 | ✅ | Compartir como foto o vídeo, notificaciones en tu idioma |
+| ✅ | Regla y herramientas de dibujo favoritas |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
 | 💡 | Sincronización entre dispositivos |

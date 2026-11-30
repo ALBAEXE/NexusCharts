@@ -1,11 +1,11 @@
-# v1.45.2 — Precise opacity
-### Fixed
-- Opacity sliders (drawing palette, Chart appearance candles and legend, indicator Style and indicator settings) move in 1% steps instead of 5%.
-- The drawing palette opacity uses a new slider that follows the finger smoothly and reaches both 0% and 100%.
-- The "+" button for custom drawing colours is now centred.
-
+# v1.46.0 — Ruler and favourite drawings
 ### Added
-- Tap the value next to an opacity slider to type an exact number (clamped to 0–100).
+- Ruler drawing tool (Forecasting & measurement): tap or drag between two points to see price change and percentage, ticks and pips, number of bars, elapsed time and volume. The box is green when price rises and red when it falls.
+- The ruler is temporary: it disappears on the next tap or when the symbol or timeframe changes, is not saved and does not add an Undo step.
+- Favourites in the drawing tools: long-press a tool to add or remove it; favourites appear in their own section at the top.
+
+### Notes
+- Pips follow common conventions: 0.0001 for Forex (0.01 for JPY pairs), 0.1 for gold, 0.01 for silver and other commodities, 1 point for indices and crypto, 0.01 for stocks. Ticks use the instrument's smallest price step.
 
 ### Documentation
-- README updated in 5 languages: new in 1.45.2.
+- README updated in 5 languages: new in 1.46.0, drawing tools table, roadmap.

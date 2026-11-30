@@ -1,4 +1,4 @@
-const VERSION='1.45.2';
+const VERSION='1.46.0';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -16493,4 +16493,129 @@ function nxValEdit(rg,lab,suf){
     '.nxval.ed{border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 18%,transparent)}'+
     '.nxvali{width:3em;height:100%;margin:0;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:center;outline:none;-webkit-appearance:none;appearance:none}';
   document.head.appendChild(st);
+})();
+/* ===== Righello e preferiti dei disegni (1.46.0) =====
+   Righello: da un punto all'altro mostra differenza di prezzo e %, tick e pip, barre e tempo, volume.
+   È temporaneo come su TradingView: sparisce al tocco successivo, non si salva e non entra in Annulla.
+   Preferiti: tieni premuto uno strumento nella finestra dei disegni per metterlo (o toglierlo) nei preferiti in alto. */
+var RUL_T={
+ it:{name:'Righello',bars:'barre',bar:'barra',tick:'tick',pip:'pip',vol:'Vol',fav:'Preferiti',add:'Aggiungi ai preferiti',rem:'Togli dai preferiti',added:'{n} aggiunto ai preferiti',removed:'{n} tolto dai preferiti',d:'g',h:'h',m:'m'},
+ en:{name:'Ruler',bars:'bars',bar:'bar',tick:'ticks',pip:'pips',vol:'Vol',fav:'Favourites',add:'Add to favourites',rem:'Remove from favourites',added:'{n} added to favourites',removed:'{n} removed from favourites',d:'d',h:'h',m:'m'},
+ es:{name:'Regla',bars:'barras',bar:'barra',tick:'ticks',pip:'pips',vol:'Vol',fav:'Favoritos',add:'Añadir a favoritos',rem:'Quitar de favoritos',added:'{n} añadido a favoritos',removed:'{n} quitado de favoritos',d:'d',h:'h',m:'m'},
+ fr:{name:'Règle',bars:'barres',bar:'barre',tick:'ticks',pip:'pips',vol:'Vol',fav:'Favoris',add:'Ajouter aux favoris',rem:'Retirer des favoris',added:'{n} ajouté aux favoris',removed:'{n} retiré des favoris',d:'j',h:'h',m:'min'},
+ de:{name:'Lineal',bars:'Balken',bar:'Balken',tick:'Ticks',pip:'Pips',vol:'Vol',fav:'Favoriten',add:'Zu Favoriten hinzufügen',rem:'Aus Favoriten entfernen',added:'{n} zu Favoriten hinzugefügt',removed:'{n} aus Favoriten entfernt',d:'T',h:'Std',m:'Min'}
+};
+function rult(k,n){const L=RUL_T[lang]||RUL_T.it;const s=L[k]!=null?L[k]:RUL_T.it[k];return n==null?s:s.replace('{n}',n)}
+(function(){
+  /* strumento nella finestra dei disegni */
+  try{['it','en','es','fr','de'].forEach(l=>{if(T[l])T[l].d_ruler=RUL_T[l].name})}catch(e){}
+  try{const g=DTOOLS.find(x=>x.sec==='sec_fore');if(g&&g.items.indexOf('ruler')<0)g.items.push('ruler')}catch(e){}
+  DICON.ruler='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="8" width="19" height="8" rx="1.6" transform="rotate(-35 12 12)"/><g class="tk" transform="rotate(-35 12 12)"><path d="M6 8v3M9 8v2M12 8v3M15 8v2M18 8v3"/></g></svg>';
+  DCOL2.ruler='#38bdf8';
+  const st=document.createElement('style');
+  st.textContent='.tile[data-k=ruler] svg .tk{animation:ncBreath 1.6s ease-in-out infinite}.tile[data-k=ruler] svg{animation:ncTilt 2.6s ease-in-out infinite}'+
+    '#d3ctx.dfm button{border-color:color-mix(in srgb,var(--gold) 55%,transparent);color:var(--fg)}#d3ctx.dfm button span{border-color:color-mix(in srgb,var(--gold) 55%,transparent);color:var(--gold)}'+
+    '#d3ctx.dfm button.rm{border-color:rgba(242,54,69,.42);color:var(--danger,#f23645)}#d3ctx.dfm button.rm span{border-color:rgba(242,54,69,.42);color:var(--danger,#f23645)}'+
+    '.tile.dfav-held{transform:scale(.95)}.tile .dfst{position:absolute;top:8px;right:10px;width:11px;height:11px;color:var(--gold)}.tile .dfst svg{width:11px;height:11px;display:block}.tile{position:relative}'+
+    '.tile,.tile *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}';
+  document.head.appendChild(st);
+
+  /* ---- disegno del righello ---- */
+  const isFx=s=>{try{const it=BYN[s];return it&&info(it).cat==='fx'}catch(e){return false}};
+  const kfmt=v=>{const a=Math.abs(v);return a>=1e6?(v/1e6).toLocaleString(lang,{maximumFractionDigits:2})+'M':a>=1e3?(v/1e3).toLocaleString(lang,{maximumFractionDigits:2})+'K':Math.round(v).toLocaleString(lang)};
+  const durTxt=s=>{let m=Math.round(s/60);const d=Math.floor(m/1440);m-=d*1440;const h=Math.floor(m/60);m-=h*60;const o=[];if(d)o.push(d+rult('d'));if(h)o.push(h+rult('h'));if(m||!o.length)o.push(m+rult('m'));return o.join(' ')};
+  function arrow(c,x0,y0,x1,y1){c.beginPath();c.moveTo(x0,y0);c.lineTo(x1,y1);c.stroke();const a=Math.atan2(y1-y0,x1-x0),L=7;
+    c.beginPath();c.moveTo(x1,y1);c.lineTo(x1-L*Math.cos(a-.45),y1-L*Math.sin(a-.45));c.moveTo(x1,y1);c.lineTo(x1-L*Math.cos(a+.45),y1-L*Math.sin(a+.45));c.stroke()}
+  function rulerInfo(d){
+    const a=d.pts[0],b=d.pts[1]||d.pts[0],dp=b.p-a.p,pc=a.p?dp/a.p*100:0;
+    const la=tToL(a.t),lb=tToL(b.t),nb=(la!=null&&lb!=null)?Math.round(Math.abs(lb-la)):0;
+    let vol=0;try{const t0=Math.min(a.t,b.t),t1=Math.max(a.t,b.t);lastBars.forEach(x=>{const ct=toChart(x).time;if(ct>=t0&&ct<=t1)vol+=x.v||0})}catch(e){}
+    const tk=Math.pow(10,-(dec||2)),cat=(()=>{try{return info(BYN[cur]).cat}catch(e){return ''}})(),n=String(cur||'').toUpperCase();
+    const pip=cat==='fx'?(/JPY/.test(n)?0.01:0.0001):/^XAU/.test(n)?0.1:/^XAG/.test(n)?0.01:cat==='com'?0.01:(cat==='idx'||cat==='cry')?1:cat==='stk'?0.01:tk*10;
+    const sg=dp>0?'+':'';const unit=sg+Math.round(dp/tk).toLocaleString(lang)+' '+rult('tick')+' · '+sg+(Math.round(dp/pip*10)/10).toLocaleString(lang)+' '+rult('pip');
+    return{dp,pc,nb,vol,unit,sec:nb*(SECS[res]||60)};
+  }
+  const o_r=dRender;
+  dRender=function(c,d,sel){
+    if(!d||d.type!=='ruler')return o_r(c,d,sel);
+    const a=d.pts[0],b=d.pts[1]||d.pts[0];const x0=X(a.t),y0=Y(a.p),x1=X(b.t),y1=Y(b.p);if([x0,y0,x1,y1].some(v=>v==null))return;
+    const I=rulerInfo(d),up=I.dp>=0,col=(up?themeVar('--up'):themeVar('--down'))||(up?'#22ab94':'#f23645');
+    const L=Math.min(x0,x1),R=Math.max(x0,x1),Tp=Math.min(y0,y1),B=Math.max(y0,y1);
+    c.save();c.setLineDash([]);
+    c.globalAlpha=.16;c.fillStyle=col;c.fillRect(L,Tp,Math.max(1,R-L),Math.max(1,B-Tp));
+    c.globalAlpha=.9;c.strokeStyle=col;c.lineWidth=1;c.strokeRect(L+.5,Tp+.5,Math.max(1,R-L-1),Math.max(1,B-Tp-1));
+    c.lineWidth=1.5;c.globalAlpha=1;
+    const my=(y0+y1)/2,mx=(x0+x1)/2;
+    if(Math.abs(x1-x0)>14)arrow(c,x0,my,x1,my);
+    if(Math.abs(y1-y0)>14)arrow(c,mx,y0,mx,y1);
+    /* etichetta */
+    const rows=[fmtSigned(I.dp,dec)+'  ('+fmtSigned(I.pc,2)+'%)',I.unit,I.nb+' '+(I.nb===1?rult('bar'):rult('bars'))+' · '+durTxt(I.sec),rult('vol')+' '+kfmt(I.vol)];
+    c.font='600 12px -apple-system,system-ui,sans-serif';const w=Math.max(...rows.map(r=>c.measureText(r).width))+20,h=rows.length*16+12;
+    const cw=c.canvas.width/(window.devicePixelRatio||1);
+    let lx=Math.max(4,Math.min(cw-w-80,mx-w/2)),ly=up?Tp-h-8:B+8;if(ly<4)ly=B+8;
+    c.fillStyle=themeVar('--bg')||'#000';c.globalAlpha=.94;rrect(c,lx,ly,w,h,10);c.fill();c.globalAlpha=1;c.strokeStyle=col;c.lineWidth=1.5;rrect(c,lx,ly,w,h,10);c.stroke();
+    c.fillStyle=themeVar('--fg')||'#fff';c.textBaseline='middle';
+    rows.forEach((r,i)=>{c.font=(i===0?'700 12.5px ':'500 12px ')+'-apple-system,system-ui,sans-serif';c.fillStyle=i===0?col:(themeVar('--fg')||'#fff');if(i>0)c.globalAlpha=.85;c.fillText(r,lx+10,ly+6+8+i*16);c.globalAlpha=1});
+    c.textBaseline='alphabetic';c.restore();
+  };
+  /* mai salvato e mai in Annulla */
+  const o_save=dSave;
+  dSave=function(){const keep=drawings;const tmp=keep.filter(x=>x&&x.type==='ruler');if(!tmp.length)return o_save.apply(this,arguments);
+    drawings=keep.filter(x=>!x||x.type!=='ruler');try{return o_save.apply(this,arguments)}finally{tmp.forEach(t=>{if(drawings.indexOf(t)<0)drawings.push(t)})}};
+  const o_fin=finishTemp;
+  finishTemp=function(){const r=dTemp&&dTemp.type==='ruler'?dTemp:null;o_fin.apply(this,arguments);
+    if(r){if(drawings.indexOf(r)<0)drawings.push(r);r._tmp=1;dSel=null;try{setMode('idle')}catch(e){}window.__nxRuler=r}};
+  const clear=()=>{if(!drawings.some(x=>x&&x.type==='ruler'))return;drawings=drawings.filter(x=>!x||x.type!=='ruler');window.__nxRuler=null};
+  /* sparisce al tocco successivo (dopo averlo finito), e quando cambi simbolo o timeframe */
+  document.addEventListener('pointerdown',e=>{if(!window.__nxRuler)return;if(typeof dMode!=='undefined'&&dMode==='place')return;clear()},true);
+  const o_set=setRes;setRes=function(){clear();return o_set.apply(this,arguments)};
+  try{const o_cur=setCur;setCur=function(){clear();return o_cur.apply(this,arguments)}}catch(e){}
+  const o_load=dLoad;dLoad=function(){window.__nxRuler=null;return o_load.apply(this,arguments)};
+  /* il righello non si seleziona */
+  try{const o_hit=dHit;dHit=function(d){if(d&&d.type==='ruler')return false;return o_hit.apply(this,arguments)}}catch(e){}
+
+  /* ---- preferiti nella finestra dei disegni ---- */
+  const FKEY='tc_dfav';
+  const favs=()=>{let a=null;try{a=JSON.parse(localStorage.getItem(FKEY)||'null')}catch(e){}return Array.isArray(a)?a.filter(k=>DICON[k]):[]};
+  const saveF=a=>{try{localStorage.setItem(FKEY,JSON.stringify(a))}catch(e){}};
+  const STAR='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg>';
+  const STARO='<svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8L3.6 9.6l5.8-.8z"/></svg>';
+  const closeMenu=()=>{const a=document.getElementById('d3ctx'),b=document.getElementById('d3ctxbg');if(a)a.remove();if(b)b.remove()};
+  function menu(el,k){
+    closeMenu();try{haptic()}catch(e){}
+    const g=document.createElement('div');g.id='d3ctxbg';g.style.zIndex='94';g.addEventListener('pointerdown',ev=>{ev.preventDefault();ev.stopPropagation();closeMenu()});document.body.appendChild(g);
+    const m=document.createElement('div');m.id='d3ctx';m.className='dfm';m.style.zIndex='95';m.setAttribute('role','menu');
+    m.innerHTML='<div class="d3c-h"><i aria-hidden="true"></i><span></span></div>';m.querySelector('.d3c-h span').textContent=t('d_'+k);
+    const on=favs().indexOf(k)>=0;const bt=document.createElement('button');bt.type='button';bt.setAttribute('role','menuitem');if(on)bt.className='rm';
+    bt.innerHTML='<span aria-hidden="true">'+STARO+'</span><em style="font-style:normal"></em>';bt.querySelector('em').textContent=rult(on?'rem':'add');
+    if(!on)bt.querySelector('span svg').style.fill='currentColor';
+    bt.onclick=()=>{closeMenu();let f=favs();if(on)f=f.filter(x=>x!==k);else f.push(k);saveF(f);try{haptic()}catch(e){}
+      try{nxToast(rult(on?'removed':'added',t('d_'+k)),true)}catch(e){}try{hubRender()}catch(e){}};
+    m.appendChild(bt);document.body.appendChild(m);
+    const r=el.getBoundingClientRect(),mw=m.offsetWidth,mh=m.offsetHeight,vw=innerWidth,vh=innerHeight;
+    const left=Math.max(12,Math.min(vw-mw-12,r.left+r.width/2-mw/2));let top=r.bottom+8,upw=false;if(top+mh>vh-12){top=r.top-mh-8;upw=true}
+    m.style.left=left+'px';m.style.top=Math.max(12,top)+'px';m.classList.toggle('up',upw);m.style.setProperty('--cx',Math.max(16,Math.min(mw-16,(r.left+r.width/2)-left))+'px');m.style.setProperty('--cy',upw?'100%':'0');
+  }
+  function wire(x){
+    const k=x.dataset.k;let t0=0,fired=false,sx=0,sy=0;
+    const clr=()=>{clearTimeout(t0);t0=0;x.classList.remove('dfav-held')};
+    x.addEventListener('pointerdown',e=>{fired=false;sx=e.clientX;sy=e.clientY;clr();x.classList.add('dfav-held');t0=setTimeout(()=>{t0=0;fired=true;x.classList.remove('dfav-held');menu(x,k)},450)});
+    x.addEventListener('pointermove',e=>{if(t0&&(Math.abs(e.clientX-sx)>9||Math.abs(e.clientY-sy)>9))clr()});
+    ['pointerup','pointercancel','pointerleave'].forEach(n=>x.addEventListener(n,()=>{if(t0)clr()}));
+    x.addEventListener('contextmenu',e=>{e.preventDefault();if(!fired){fired=true;clr();menu(x,k)}});
+    x.addEventListener('click',e=>{if(fired){fired=false;e.stopImmediatePropagation();e.preventDefault()}},true);
+    if(favs().indexOf(k)>=0&&!x.querySelector('.dfst')){const s=document.createElement('i');s.className='dfst';s.innerHTML=STAR;x.appendChild(s)}
+  }
+  const o_root=drawRoot;
+  drawRoot=function(b){
+    o_root(b);
+    const f=favs();
+    if(f.length){
+      const lab=document.createElement('div');lab.className='sh-l';lab.textContent=rult('fav');
+      const grid=document.createElement('div');grid.className='tgrid';
+      f.forEach(k=>{const x=document.createElement('button');x.className='tile';x.dataset.k=k;x.innerHTML='<i class="hic">'+DICON[k]+'</i><span></span>';x.lastChild.textContent=t('d_'+k);try{icTint(x,DCOL2[k])}catch(e){}x.onclick=()=>startTool(k);grid.appendChild(x)});
+      b.insertBefore(grid,b.firstChild);b.insertBefore(lab,grid);
+    }
+    [...b.querySelectorAll('.tile[data-k]')].forEach(wire);
+  };
 })();

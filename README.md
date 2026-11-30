@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.45.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.46.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.45.2 — Precise opacity
+### 🆕 New in 1.46.0 — Ruler and favourite drawings
+
+- 📏 New **Ruler**: tap two points to see price change and %, ticks and pips, bars, time and volume. Green when up, red when down; it disappears on the next tap.
+- ⭐ **Favourites** in Drawings: long-press a tool to pin it at the top.
+- 🧭 Ticks and pips together on every instrument: Forex, gold, indices, crypto and stocks.
+
+### Previously in 1.45.2 — Precise opacity
 
 - 🎚️ Every opacity slider moves 1% at a time and reaches 0% and 100% smoothly.
 - ⌨️ Tap the percentage next to a slider to type the exact value.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📍 The palette never opens under the bottom bar.
 - ● Cleaner dots for the open market sessions, without the cut glow.
 
-### Previously in 1.45.0 — Drawing colours and delete
+<details>
+<summary>Previously in 1.45.0 — Drawing colours and delete</summary>
 
 - 🎨 Full colour palette for drawings: greys, 10 colours with 6 shades each, your own colours and opacity from 0 to 100%.
 - 🗑️ The trash can deletes the whole drawing for good, without adding an Undo step.
 - 📏 Tidier width and style menu; the ••• button on the drawing bar is gone.
+
+</details>
 
 <details>
 <summary>Previously in 1.44.0 — Simpler video sharing</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔍 Zoom: from the whole chart the view glides in on the latest move, with the change counting up.
 - ✏️ My setup: candles first, then your drawings appear one by one.
 - 📘 README fully updated: 83 indicators, chart types, timeframes, profile and history.
-
-</details>
-
-<details>
-<summary>Previously in 1.42.0 — Chart videos</summary>
-
-- 🎬 Share chart now offers Photo or Video: a short animated clip where the chart builds up candle by candle and the last candle pulses.
-- 📱 Two formats: Original and Vertical 9:16 for stories, made on the phone in a few seconds.
-- ✨ Every video ends with the NexusCharts signature and motto.
 
 </details>
 
@@ -155,11 +155,13 @@ Saved automatically for each symbol.
 | Group | Tools |
 |---|---|
 | Trend | Trend line · Horizontal line · Parallel channel |
-| Forecasting & measurement | Long position · Short position (with target, stop and R:R) |
+| Forecasting & measurement | Long position · Short position (with target, stop and R:R) · Ruler |
 | Shapes | Brush · Arrow · Rectangle · Path · Ellipse |
 | Annotations | Text · Note |
 
 Select a drawing to move it, change its color from a **full palette with opacity**, its **line width and style**, or delete it. The trash can removes the drawing for good; the **Undo** button takes back up to 30 changes on the drawings you keep.
+
+The **Ruler** measures price change and %, ticks and pips, bars, time and volume between two points, and disappears on the next tap. Long-press a tool to add it to **Favourites**, at the top of the drawing tools.
 
 ### 🔔 Alerts
 - Create a price alert from the crosshair **"+"** or from the **Alerts** manager
@@ -271,7 +273,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.45.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.46.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -343,6 +345,7 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Personal dashboard, market sessions and session notifications |
 | ✅ | 10 chart types, Chart appearance, favourite and custom timeframes |
 | ✅ | Share as photo or video, notifications in your language |
+| ✅ | Ruler and favourite drawing tools |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
 | 💡 | Sync between devices |

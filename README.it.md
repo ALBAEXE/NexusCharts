@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.45.2-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.46.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.45.2 — Opacità precisa
+### 🆕 Novità della 1.46.0 — Righello e disegni preferiti
+
+- 📏 Nuovo **Righello**: tocca due punti e vedi differenza di prezzo e %, tick e pip, barre, tempo e volume. Verde se sale, rosso se scende; sparisce al tocco successivo.
+- ⭐ **Preferiti** nei Disegni: tieni premuto uno strumento per metterlo in cima.
+- 🧭 Tick e pip insieme su tutti gli strumenti: Forex, oro, indici, crypto e azioni.
+
+### In precedenza, nella 1.45.2 — Opacità precisa
 
 - 🎚️ Tutte le leve dell'opacità si muovono di 1% alla volta e arrivano fluide fino a 0% e 100%.
 - ⌨️ Tocca la percentuale accanto a una leva per scrivere il valore esatto.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📍 La tavolozza non si apre più sotto la barra in basso.
 - ● Pallini delle sessioni aperte più puliti, senza l'alone tagliato.
 
-### In precedenza, nella 1.45.0 — Colori ed eliminazione dei disegni
+<details>
+<summary>In precedenza, nella 1.45.0 — Colori ed eliminazione dei disegni</summary>
 
 - 🎨 Tavolozza completa per i disegni: grigi, 10 colori con 6 sfumature ciascuno, colori tuoi e opacità da 0 a 100%.
 - 🗑️ Il cestino elimina il disegno per sempre, senza aggiungere un passo di Annulla.
 - 📏 Menu di spessore e stile più ordinato; il tasto ••• della barra del disegno è stato tolto.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.44.0 — Condivisione video più semplice</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔍 Zoom: dal grafico intero la vista si avvicina sull'ultimo movimento, con la variazione che sale.
 - ✏️ Il mio setup: prima le candele, poi i tuoi disegni compaiono uno alla volta.
 - 📘 README aggiornato in tutte le parti: 83 indicatori, tipi di grafico, timeframe, profilo e storico.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.42.0 — Video del grafico</summary>
-
-- 🎬 Condividi il grafico ora offre Foto o Video: un breve video animato in cui il grafico si costruisce candela dopo candela e l'ultima candela pulsa.
-- 📱 Due formati: Originale e Verticale 9:16 per le storie, creati sul telefono in pochi secondi.
-- ✨ Ogni video finisce con la firma e il motto di NexusCharts.
 
 </details>
 
@@ -155,11 +155,13 @@ Salvati in automatico per ogni simbolo.
 | Gruppo | Strumenti |
 |---|---|
 | Trend | Trendline · Linea orizzontale · Canale parallelo |
-| Previsione e misurazione | Posizione long · Posizione short (con target, stop e R:R) |
+| Previsione e misurazione | Posizione long · Posizione short (con target, stop e R:R) · Righello |
 | Figure | Pennello · Freccia · Rettangolo · Percorso · Ellisse |
 | Annotazioni | Testo · Nota |
 
 Seleziona un disegno per spostarlo, cambiargli colore da una **tavolozza completa con opacità**, **spessore e stile**, o eliminarlo. Il cestino elimina il disegno per sempre; il pulsante **Annulla** torna indietro fino a 30 modifiche sui disegni che restano.
+
+Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pip, barre, tempo e volume, e sparisce al tocco successivo. Tieni premuto uno strumento per aggiungerlo ai **Preferiti**, in cima alla finestra dei disegni.
 
 ### 🔔 Alert
 - Crea un alert sul prezzo dal **"+"** del mirino o dalla gestione **Alert**
@@ -271,7 +273,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.45.2):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.46.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -343,6 +345,7 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Cruscotto personale, sessioni di mercato e notifiche delle sessioni |
 | ✅ | 10 tipi di grafico, Aspetto del grafico, timeframe preferiti e personalizzati |
 | ✅ | Condivisione come foto o video, notifiche nella tua lingua |
+| ✅ | Righello e strumenti di disegno preferiti |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |
 | 💡 | Sincronizzazione tra dispositivi |
