@@ -39,7 +39,7 @@
   /* errori del codice e file che non si caricano */
   addEventListener('error',function(e){
     var t=e&&e.target;
-    if(t&&t!==window&&(t.tagName==='SCRIPT'||t.tagName==='LINK')){if(t.id==='nxlwc'&&t.dataset.left!=='0')return;if(navigator.onLine===false)return;send('File non caricato: '+clean(t.src||t.href),'','');return}
+    if(t&&t!==window&&(t.tagName==='SCRIPT'||t.tagName==='LINK')){if(t.id==='nxeng'&&t.dataset.left!=='0')return;if(navigator.onLine===false)return;send('File non caricato: '+clean(t.src||t.href),'','');return}
     var er=e&&e.error;send((er&&er.message)||e.message,(e.lineno?('riga '+e.lineno+':'+(e.colno||0)):''),er&&er.stack);
   },true);
   addEventListener('unhandledrejection',function(e){var r=e&&e.reason;send('Promise: '+((r&&r.message)||String(r)),'',r&&r.stack)});
@@ -112,9 +112,9 @@ html,body{margin:0;background:#000}
 <div id="root"></div>
 
 <script>
-/* 1.48.1: libreria del grafico con 3 tentativi; l'errore si segnala solo se fallisce anche l'ultimo */
-(function(){var n=0;function add(){var s=document.createElement('script');s.async=true;s.id='nxlwc';s.dataset.left=String(3-n);
-  s.src='lightweight-charts.js?v=5.3.0-p1'+(n?'&r='+n:'');s.onerror=function(){s.remove();if(n<3){n++;setTimeout(add,[800,2000,4000][n-1])}};document.head.appendChild(s)}add()})();
+/* 1.49.0: motore del grafico NexusCharts Engine, con 3 tentativi; l'errore si segnala solo se fallisce anche l'ultimo */
+(function(){var n=0;function add(){var s=document.createElement('script');s.async=true;s.id='nxeng';s.dataset.left=String(3-n);
+  s.src='nexus-engine.js?v=1.0.0'+(n?'&r='+n:'');s.onerror=function(){s.remove();if(n<3){n++;setTimeout(add,[800,2000,4000][n-1])}};document.head.appendChild(s)}add()})();
 </script>
 <script>
 /* Guscio fisso: mostra subito il logo al centro e scarica app.js nuovo a ogni apertura.

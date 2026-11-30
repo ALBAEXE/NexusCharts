@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.48.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.48.2 — Dates in your language
+### 🆕 New in 1.49.0 — NexusCharts chart engine
+
+- ⚙️ The chart is now drawn by **NexusCharts Engine**, the chart engine written for NexusCharts.
+- 🖐️ Same candles, same gestures and same smoothness as before, with code that is all our own.
+- 🏷️ Indicator labels on the price scale no longer cover each other.
+
+### Previously in 1.48.2 — Dates in your language
 
 - 📅 The chart's time axis and crosshair show months and dates in the app's language.
 - 🕐 On daily, weekly and monthly charts the crosshair shows only the date, without the time.
@@ -77,11 +83,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔁 If the connection drops while opening, the app retries by itself; if that isn't enough, a "Try again" button appears.
 - 🖐️ More stable chart when using several fingers on the price scale.
 
-### Previously in 1.48.0 — Full screen
+<details>
+<summary>Previously in 1.48.0 — Full screen</summary>
 
 - ⛶ New **Full screen** in the Chart hub: only the chart stays, with no bars at the bottom.
 - ✖️ An X at the top right brings everything back as it was.
 - 🖐️ Panning, zoom and crosshair keep working in full screen.
+
+</details>
 
 <details>
 <summary>Previously in 1.47.1 — Delete all drawings</summary>
@@ -96,13 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔎 Drawings window with search: type two letters to find the tool.
 - 🏷️ Categories at the top (All, Favourites, Trend, Measure, Shapes, Notes) always visible: tap one to see only those.
 - 🧩 More compact tiles, 4 per row, with favourites at the top.
-
-</details>
-
-<details>
-<summary>Previously in 1.46.1 — Ruler guide</summary>
-
-- 🧭 The Ruler's top guide counts the right steps again (1 of 4 … 4 of 4).
 
 </details>
 
@@ -267,7 +269,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.48.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -340,6 +342,7 @@ Not yet: they're saved on the device where you made them.
 | ✅ | 10 chart types, Chart appearance, favourite and custom timeframes, full screen |
 | ✅ | Share as photo or video, notifications in your language |
 | ✅ | Ruler, favourite drawings, drawing search and categories |
+| ✅ | Our own chart engine: NexusCharts Engine |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
 | 💡 | Sync between devices |
@@ -348,12 +351,12 @@ Not yet: they're saved on the device where you made them.
 
 ## 🙏 Credits
 
-- Charts powered by [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
+- Charts drawn by NexusCharts Engine, the chart engine written for NexusCharts.
 - Part of the price history (from 2011) comes from Dukascopy Bank SA.
 - Market data served by the NexusCharts servers. Prices are for analysis and may differ from your broker's.
 - Crypto icons from [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Stock logos: Apple, NVIDIA, Google, Meta and Tesla from [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft and Amazon from [Wikimedia Commons](https://commons.wikimedia.org) (public domain). The logos are trademarks of their respective owners and are only used to identify the stock; NexusCharts is not affiliated with these companies.
-- TradingView and Pine Script are trademarks of TradingView, Inc. NexusCharts is not affiliated with TradingView.
+- Pine Script is a trademark of TradingView, Inc. NexusCharts is not affiliated with TradingView.
 
 ---
 

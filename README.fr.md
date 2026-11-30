@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.48.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.48.2 — Dates dans ta langue
+### 🆕 Nouveautés de la 1.49.0 — Moteur graphique NexusCharts
+
+- ⚙️ Le graphique est désormais dessiné par **NexusCharts Engine**, le moteur graphique écrit pour NexusCharts.
+- 🖐️ Mêmes bougies, mêmes gestes et même fluidité qu'avant, avec un code entièrement à nous.
+- 🏷️ Sur l'échelle des prix, les étiquettes des indicateurs ne se recouvrent plus.
+
+### Auparavant, dans la 1.48.2 — Dates dans ta langue
 
 - 📅 L'axe du temps et le réticule du graphique affichent mois et dates dans la langue de l'app.
 - 🕐 En journalier, hebdomadaire et mensuel, le réticule affiche seulement la date, sans l'heure.
@@ -77,11 +83,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔁 Si la connexion coupe à l'ouverture, l'app réessaie toute seule ; sinon, un bouton « Réessayer » apparaît.
 - 🖐️ Graphique plus stable avec plusieurs doigts sur l'échelle des prix.
 
-### Auparavant, dans la 1.48.0 — Plein écran
+<details>
+<summary>Auparavant, dans la 1.48.0 — Plein écran</summary>
 
 - ⛶ Nouveau **Plein écran** dans le Hub du graphique : il ne reste que le graphique, sans barres en bas.
 - ✖️ Un X en haut à droite remet tout comme avant.
 - 🖐️ Déplacement, zoom et réticule fonctionnent aussi en plein écran.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.47.1 — Supprimer tous les dessins</summary>
@@ -96,13 +105,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔎 Fenêtre des Dessins avec recherche : tape deux lettres pour trouver l'outil.
 - 🏷️ Catégories en haut (Tous, Favoris, Tendance, Mesure, Formes, Notes) toujours visibles : touche-en une pour ne voir qu'elle.
 - 🧩 Cases plus compactes, 4 par ligne, avec les favoris en haut.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.46.1 — Guide de la Règle</summary>
-
-- 🧭 Le guide en haut de la Règle compte de nouveau les bonnes étapes (1 sur 4 … 4 sur 4).
 
 </details>
 
@@ -267,7 +269,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.48.2) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -340,6 +342,7 @@ Pas encore : ils restent sur l'appareil où tu les as créés.
 | ✅ | 10 types de graphique, Apparence du graphique, unités de temps favorites et personnalisées, plein écran |
 | ✅ | Partage en photo ou vidéo, notifications dans ta langue |
 | ✅ | Règle, dessins favoris, recherche et catégories des dessins |
+| ✅ | Notre propre moteur graphique : NexusCharts Engine |
 | 🔜 | Des années d'historique pour les autres paires Forex |
 | 🔜 | Version complète pour ordinateur |
 | 💡 | Synchronisation entre appareils |
@@ -348,12 +351,12 @@ Pas encore : ils restent sur l'appareil où tu les as créés.
 
 ## 🙏 Crédits
 
-- Graphiques réalisés avec [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
+- Graphiques dessinés par NexusCharts Engine, le moteur graphique écrit pour NexusCharts.
 - Une partie de l'historique des prix (depuis 2011) provient de Dukascopy Bank SA.
 - Données de marché fournies par les serveurs NexusCharts. Les prix servent à l'analyse et peuvent différer de ceux de ton courtier.
 - Icônes crypto de [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Logos des actions : Apple, NVIDIA, Google, Meta et Tesla de [Simple Icons](https://simpleicons.org) (CC0 1.0) ; Microsoft et Amazon de [Wikimedia Commons](https://commons.wikimedia.org) (domaine public). Les logos sont des marques de leurs propriétaires respectifs et servent seulement à reconnaître le titre ; NexusCharts n'est pas liée à ces entreprises.
-- TradingView et Pine Script sont des marques de TradingView, Inc. NexusCharts n'est pas affiliée à TradingView.
+- Pine Script est une marque de TradingView, Inc. NexusCharts n'est pas affiliée à TradingView.
 
 ---
 

@@ -1,8 +1,11 @@
-# v1.48.2 — Dates in your language
+# v1.49.0 — NexusCharts chart engine
+### Changed
+- The chart is now drawn by NexusCharts Engine, a chart engine written from scratch for NexusCharts. It replaces the third-party chart library and keeps the same look, gestures and behaviour: candles and all chart types, price and time scales, panning, pinch zoom, crosshair, indicator panes, price lines, compare mode, Bar Replay, history loading and photo/video sharing.
+- Credits and the Data sources page now describe the new engine.
+- The public app no longer ships internal code comments, so the file is smaller.
+
 ### Fixed
-- Chart time axis and crosshair label now use the app language (month names and date order) instead of English.
-- Daily, weekly and monthly charts no longer show a time (such as "01:00") in the crosshair label; monthly shows month and year.
-- Intraday crosshair label uses the "30 Nov · 16:30" style, adding the year only for other years.
+- Price scale labels of indicators (for example MACD) no longer overlap.
 
 ### Documentation
-- README updated in 5 languages: new in 1.48.2.
+- README updated in 5 languages: new in 1.49.0, credits, roadmap.

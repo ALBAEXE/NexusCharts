@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.48.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.48.2 — Datum in deiner Sprache
+### 🆕 Neu in 1.49.0 — NexusCharts-Chart-Engine
+
+- ⚙️ Der Chart wird jetzt von **NexusCharts Engine** gezeichnet, der für NexusCharts geschriebenen Chart-Engine.
+- 🖐️ Gleiche Kerzen, gleiche Gesten und gleiche Flüssigkeit wie vorher, mit komplett eigenem Code.
+- 🏷️ Auf der Preisskala überdecken sich die Indikator-Etiketten nicht mehr.
+
+### Vorher in 1.48.2 — Datum in deiner Sprache
 
 - 📅 Zeitachse und Fadenkreuz des Charts zeigen Monate und Daten in der Sprache der App.
 - 🕐 Auf Tages-, Wochen- und Monatscharts zeigt das Fadenkreuz nur das Datum, ohne Uhrzeit.
@@ -77,11 +83,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔁 Bricht die Verbindung beim Öffnen ab, versucht es die App selbst erneut; reicht das nicht, erscheint „Erneut versuchen“.
 - 🖐️ Stabilerer Chart, wenn mehrere Finger auf der Preisskala sind.
 
-### Vorher in 1.48.0 — Vollbild
+<details>
+<summary>Vorher in 1.48.0 — Vollbild</summary>
 
 - ⛶ Neues **Vollbild** im Chart-Hub: Nur der Chart bleibt, ohne Leisten unten.
 - ✖️ Ein X oben rechts stellt alles wieder her.
 - 🖐️ Verschieben, Zoom und Fadenkreuz funktionieren auch im Vollbild.
+
+</details>
 
 <details>
 <summary>Vorher in 1.47.1 — Alle Zeichnungen löschen</summary>
@@ -96,13 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔎 Zeichenfenster mit Suche: Tippe zwei Buchstaben und finde das Werkzeug.
 - 🏷️ Kategorien oben (Alle, Favoriten, Trend, Messen, Formen, Notizen) immer sichtbar: Tippe eine an und sieh nur diese.
 - 🧩 Kompaktere Kacheln, 4 pro Reihe, mit den Favoriten oben.
-
-</details>
-
-<details>
-<summary>Vorher in 1.46.1 — Lineal-Anleitung</summary>
-
-- 🧭 Die Anleitung oben beim Lineal zählt wieder die richtigen Schritte (1 von 4 … 4 von 4).
 
 </details>
 
@@ -268,7 +270,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.48.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.49.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -342,6 +344,7 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | 10 Chart-Typen, Chart-Darstellung, favorisierte und eigene Zeiteinheiten, Vollbild |
 | ✅ | Teilen als Foto oder Video, Mitteilungen in deiner Sprache |
 | ✅ | Lineal, Lieblingszeichnungen, Suche und Kategorien der Zeichnungen |
+| ✅ | Eigene Chart-Engine: NexusCharts Engine |
 | 🔜 | Jahre an Historie für die übrigen Forex-Paare |
 | 🔜 | Volle Computer-Version |
 | 💡 | Synchronisierung zwischen Geräten |
@@ -350,12 +353,12 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 
 ## 🙏 Danksagungen
 
-- Charts mit [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
+- Charts gezeichnet von NexusCharts Engine, der für NexusCharts geschriebenen Chart-Engine.
 - Ein Teil der Preishistorie (ab 2011) stammt von Dukascopy Bank SA.
 - Marktdaten von den NexusCharts-Servern. Die Preise dienen der Analyse und können von denen deines Brokers abweichen.
 - Krypto-Icons von [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Aktien-Logos: Apple, NVIDIA, Google, Meta und Tesla von [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft und Amazon von [Wikimedia Commons](https://commons.wikimedia.org) (gemeinfrei). Die Logos sind Marken ihrer jeweiligen Inhaber und dienen nur dazu, die Aktie zu erkennen; NexusCharts ist mit diesen Unternehmen nicht verbunden.
-- TradingView und Pine Script sind Marken von TradingView, Inc. NexusCharts ist nicht mit TradingView verbunden.
+- Pine Script ist eine Marke von TradingView, Inc. NexusCharts ist nicht mit TradingView verbunden.
 
 ---
 
