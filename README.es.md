@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.45.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.45.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.45.0 — Colores y borrado de dibujos
+### 🆕 Novedades de la 1.45.1 — Paleta compacta
+
+- 🎨 Paleta de colores y menú de grosor/estilo más pequeños: el gráfico sigue visible alrededor.
+- 📍 La paleta ya no se abre bajo la barra inferior.
+- ● Puntos de las sesiones abiertas más limpios, sin el halo cortado.
+
+### Anteriormente, en la 1.45.0 — Colores y borrado de dibujos
 
 - 🎨 Paleta completa para los dibujos: grises, 10 colores con 6 tonos cada uno, tus propios colores y opacidad de 0 a 100%.
 - 🗑️ La papelera elimina el dibujo para siempre, sin añadir un paso de Deshacer.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⏱️ Elige un vídeo corto (6 s) o largo (11 s).
 - 🖤 La ventana de compartir tiene fondo negro sólido, con marcos y botones más visibles.
 
-### Anteriormente, en la 1.43.0 — Dos nuevos estilos de vídeo
+<details>
+<summary>Anteriormente, en la 1.43.0 — Dos nuevos estilos de vídeo</summary>
 
 - 🔍 Zoom: desde el gráfico completo la vista se acerca al último movimiento, con la variación subiendo.
 - ✏️ Mi setup: primero las velas, luego tus dibujos aparecen uno a uno.
 - 📘 README actualizado por completo: 83 indicadores, tipos de gráfico, temporalidades, perfil e historial.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.42.0 — Vídeos del gráfico</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ➕ Crea tus propias temporalidades (minutos, horas, días, semanas o meses) con el botón Temporalidad personalizada.
 - ⭐ Las nuevas pueden ir directamente a favoritos y a la rueda; mantén pulsada una tuya para eliminarla.
 - 🧱 Se construyen a partir de la temporalidad base más grande que cabe, para tener más historial.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.40.0 — Temporalidades favoritas</summary>
-
-- ⭐ Toca la temporalidad para una nueva ventana con todas; mantén pulsada una para añadirla a favoritos.
-- 🎡 Mantén pulsada la temporalidad del gráfico: la rueda muestra solo tus favoritas, para cambiar sin abrir la ventana.
-- 🧩 Selector de los recuadros del Perfil más cuidado, con iconos animados y valores en vivo.
 
 </details>
 
@@ -271,7 +271,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.45.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.45.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

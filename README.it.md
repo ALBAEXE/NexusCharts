@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.45.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.45.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.45.0 — Colori ed eliminazione dei disegni
+### 🆕 Novità della 1.45.1 — Tavolozza compatta
+
+- 🎨 Tavolozza dei colori e menu di spessore/stile più piccoli: il grafico resta visibile intorno.
+- 📍 La tavolozza non si apre più sotto la barra in basso.
+- ● Pallini delle sessioni aperte più puliti, senza l'alone tagliato.
+
+### In precedenza, nella 1.45.0 — Colori ed eliminazione dei disegni
 
 - 🎨 Tavolozza completa per i disegni: grigi, 10 colori con 6 sfumature ciascuno, colori tuoi e opacità da 0 a 100%.
 - 🗑️ Il cestino elimina il disegno per sempre, senza aggiungere un passo di Annulla.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⏱️ Scegli un video breve (6 s) o lungo (11 s).
 - 🖤 La finestra di condivisione ha lo sfondo nero pieno, con cornici e bottoni più visibili.
 
-### In precedenza, nella 1.43.0 — Due nuovi stili video
+<details>
+<summary>In precedenza, nella 1.43.0 — Due nuovi stili video</summary>
 
 - 🔍 Zoom: dal grafico intero la vista si avvicina sull'ultimo movimento, con la variazione che sale.
 - ✏️ Il mio setup: prima le candele, poi i tuoi disegni compaiono uno alla volta.
 - 📘 README aggiornato in tutte le parti: 83 indicatori, tipi di grafico, timeframe, profilo e storico.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.42.0 — Video del grafico</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ➕ Crea i tuoi timeframe (minuti, ore, giorni, settimane o mesi) con il bottone Timeframe personalizzato nella finestra dei timeframe.
 - ⭐ I nuovi timeframe possono finire subito nei preferiti e nella ruota; tieni premuto uno dei tuoi per eliminarlo.
 - 🧱 Si costruiscono dal timeframe base più grande che ci sta dentro, per avere più storico.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.40.0 — Timeframe preferiti</summary>
-
-- ⭐ Tocca il timeframe per una nuova finestra con tutti i timeframe; tienine premuto uno per aggiungerlo ai preferiti.
-- 🎡 Tieni premuto il timeframe sul grafico: la ruota mostra solo i tuoi preferiti, per cambiarlo senza aprire la finestra.
-- 🧩 Scelta dei riquadri del Profilo più curata, con icone animate e valori dal vivo.
 
 </details>
 
@@ -271,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.45.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.45.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

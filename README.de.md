@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.45.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.45.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.45.0 — Farben und Löschen von Zeichnungen
+### 🆕 Neu in 1.45.1 — Kompakte Farbpalette
+
+- 🎨 Kleinere Farbpalette und kleineres Menü für Stärke/Stil: Der Chart bleibt rundherum sichtbar.
+- 📍 Die Palette öffnet sich nicht mehr unter der unteren Leiste.
+- ● Saubere Punkte für offene Marktsitzungen, ohne abgeschnittenen Schein.
+
+### Vorher in 1.45.0 — Farben und Löschen von Zeichnungen
 
 - 🎨 Volle Farbpalette für Zeichnungen: Grautöne, 10 Farben mit je 6 Abstufungen, eigene Farben und Deckkraft von 0 bis 100 %.
 - 🗑️ Der Papierkorb löscht die Zeichnung endgültig, ohne einen Rückgängig-Schritt hinzuzufügen.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⏱️ Wähle ein kurzes (6 s) oder langes (11 s) Video.
 - 🖤 Das Teilen-Fenster hat einen schwarzen Hintergrund mit besser sichtbaren Rahmen und Schaltflächen.
 
-### Vorher in 1.43.0 — Zwei neue Videostile
+<details>
+<summary>Vorher in 1.43.0 — Zwei neue Videostile</summary>
 
 - 🔍 Zoom: Vom ganzen Chart gleitet die Ansicht auf die letzte Bewegung, die Veränderung zählt mit.
 - ✏️ Mein Setup: zuerst die Kerzen, dann erscheinen deine Zeichnungen nacheinander.
 - 📘 README vollständig aktualisiert: 83 Indikatoren, Chart-Typen, Zeiteinheiten, Profil und Historie.
+
+</details>
 
 <details>
 <summary>Vorher in 1.42.0 — Chart-Videos</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ➕ Erstelle eigene Zeiteinheiten (Minuten, Stunden, Tage, Wochen oder Monate) mit der Schaltfläche Eigene Zeiteinheit.
 - ⭐ Neue Zeiteinheiten können direkt in die Favoriten und das Rad; halte eine eigene gedrückt, um sie zu löschen.
 - 🧱 Sie entstehen aus der größten passenden Basis-Zeiteinheit, für mehr Historie.
-
-</details>
-
-<details>
-<summary>Vorher in 1.40.0 — Favorisierte Zeiteinheiten</summary>
-
-- ⭐ Tippe auf die Zeiteinheit für ein neues Fenster mit allen Zeiteinheiten; halte eine gedrückt, um sie zu den Favoriten hinzuzufügen.
-- 🎡 Halte die Zeiteinheit im Chart gedrückt: Das Rad zeigt nur deine Favoriten, zum Wechseln ohne Fenster.
-- 🧩 Schönere Auswahl der Profil-Kacheln, mit animierten Symbolen und Live-Werten.
 
 </details>
 
@@ -272,7 +272,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.45.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.45.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

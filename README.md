@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.45.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.45.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.45.0 — Drawing colours and delete
+### 🆕 New in 1.45.1 — Compact palette
+
+- 🎨 Smaller colour palette and width/style menu: the chart stays visible around them.
+- 📍 The palette never opens under the bottom bar.
+- ● Cleaner dots for the open market sessions, without the cut glow.
+
+### Previously in 1.45.0 — Drawing colours and delete
 
 - 🎨 Full colour palette for drawings: greys, 10 colours with 6 shades each, your own colours and opacity from 0 to 100%.
 - 🗑️ The trash can deletes the whole drawing for good, without adding an Undo step.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⏱️ Choose a short (6 s) or long (11 s) video.
 - 🖤 The share window has a solid black background with clearer frames and buttons.
 
-### Previously in 1.43.0 — Two new video styles
+<details>
+<summary>Previously in 1.43.0 — Two new video styles</summary>
 
 - 🔍 Zoom: from the whole chart the view glides in on the latest move, with the change counting up.
 - ✏️ My setup: candles first, then your drawings appear one by one.
 - 📘 README fully updated: 83 indicators, chart types, timeframes, profile and history.
+
+</details>
 
 <details>
 <summary>Previously in 1.42.0 — Chart videos</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ➕ Create your own timeframes (minutes, hours, days, weeks or months) from the Custom timeframe button in the timeframe window.
 - ⭐ New timeframes can go straight into your favourites and the wheel; press and hold one of yours to delete it.
 - 🧱 They are built from the largest base timeframe that fits, for longer history.
-
-</details>
-
-<details>
-<summary>Previously in 1.40.0 — Favourite timeframes</summary>
-
-- ⭐ Tap the timeframe for a new window with every timeframe; press and hold one to add it to your favourites.
-- 🎡 Press and hold the timeframe on the chart: the wheel shows only your favourites, to switch without opening the window.
-- 🧩 A more polished picker for the Profile tiles, with animated icons and live values.
 
 </details>
 
@@ -271,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.45.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.45.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.
