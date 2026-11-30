@@ -1,11 +1,11 @@
-# v1.44.0 — Simpler video sharing
-### Changed
-- Share chart offers just Photo or Video. The video always uses the build-up animation, which already includes drawings, positions and indicators; the Zoom and My setup styles were removed.
-- The share window uses the solid theme background (black or white) like the other windows, with higher-contrast frames for the selectors, preview and buttons.
-
+# v1.45.0 — Drawing colours and delete
 ### Added
-- Video length: short (6 seconds) or long (11 seconds, with a slower, even build-up).
-- Switching option while a video is being prepared stops it and starts the new one straight away.
+- Full colour palette for drawings: a row of greys, 10 base colours and 6 shades of each (light to dark), custom colours with "+" (the last 10 are remembered) and an opacity slider from 0 to 100%. The palette stays open while you choose.
+
+### Changed
+- The trash can on the drawing bar deletes the whole drawing for good: it does not add an Undo step, and the drawing's earlier changes are removed from the Undo history.
+- The ••• button on the drawing bar was removed.
+- The width and style menu has rounded corners that fit its buttons and stays inside the screen on narrow phones.
 
 ### Documentation
-- README updated in 5 languages: new in 1.44.0, Chart Hub share options.
+- README updated in 5 languages: new in 1.45.0 and drawing tools.

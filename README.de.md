@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.44.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.45.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.44.0 — Einfacheres Video-Teilen
+### 🆕 Neu in 1.45.0 — Farben und Löschen von Zeichnungen
+
+- 🎨 Volle Farbpalette für Zeichnungen: Grautöne, 10 Farben mit je 6 Abstufungen, eigene Farben und Deckkraft von 0 bis 100 %.
+- 🗑️ Der Papierkorb löscht die Zeichnung endgültig, ohne einen Rückgängig-Schritt hinzuzufügen.
+- 📏 Aufgeräumtes Menü für Stärke und Stil; die •••-Taste der Zeichenleiste wurde entfernt.
+
+### Vorher in 1.44.0 — Einfacheres Video-Teilen
 
 - 🎬 Teilen heißt jetzt nur Foto oder Video: Das Video baut den Chart immer mit allem auf, was du gezeichnet hast.
 - ⏱️ Wähle ein kurzes (6 s) oder langes (11 s) Video.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✏️ Mein Setup: zuerst die Kerzen, dann erscheinen deine Zeichnungen nacheinander.
 - 📘 README vollständig aktualisiert: 83 Indikatoren, Chart-Typen, Zeiteinheiten, Profil und Historie.
 
-### Vorher in 1.42.0 — Chart-Videos
+<details>
+<summary>Vorher in 1.42.0 — Chart-Videos</summary>
 
 - 🎬 Chart teilen bietet jetzt Foto oder Video: ein kurzes animiertes Video, in dem sich der Chart Kerze für Kerze aufbaut und die letzte Kerze pulsiert.
 - 📱 Zwei Formate: Original und Hochformat 9:16 für Storys, in wenigen Sekunden auf dem Telefon erstellt.
 - ✨ Jedes Video endet mit der Signatur und dem Motto von NexusCharts.
+
+</details>
 
 <details>
 <summary>Vorher in 1.41.0 — Eigene Zeiteinheiten</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⭐ Tippe auf die Zeiteinheit für ein neues Fenster mit allen Zeiteinheiten; halte eine gedrückt, um sie zu den Favoriten hinzuzufügen.
 - 🎡 Halte die Zeiteinheit im Chart gedrückt: Das Rad zeigt nur deine Favoriten, zum Wechseln ohne Fenster.
 - 🧩 Schönere Auswahl der Profil-Kacheln, mit animierten Symbolen und Live-Werten.
-
-</details>
-
-<details>
-<summary>Vorher in 1.39.0 — Chart-Typen</summary>
-
-- 📊 Fünf neue Chart-Typen: hohle Kerzen, Säulen, Linie mit Punkten, Stufenlinie und Basislinie (insgesamt zehn).
-- ✨ Die Seite Chart-Typ hat animierte Symbole, zwei Gruppen und eine kurze Beschreibung für jeden Typ.
-- 🌍 Allgemeine Mitteilungen kommen in der App-Sprache jedes Telefons an.
 
 </details>
 
@@ -160,7 +160,7 @@ Werden für jedes Symbol automatisch gespeichert.
 | Formen | Pinsel · Pfeil · Rechteck · Pfad · Ellipse |
 | Anmerkungen | Text · Notiz |
 
-Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe, **Linienstärke und Stil** zu ändern oder sie zu löschen. Die Taste **Rückgängig** nimmt bis zu 30 Schritte zurück.
+Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe aus einer **vollen Farbpalette mit Deckkraft**, **Linienstärke und Stil** zu ändern oder sie zu löschen. Der Papierkorb löscht die Zeichnung endgültig; die Taste **Rückgängig** nimmt bis zu 30 Änderungen an den verbleibenden Zeichnungen zurück.
 
 ### 🔔 Alarme
 - Erstelle einen Preisalarm über das **„+“** am Fadenkreuz oder in der Alarmverwaltung
@@ -272,7 +272,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.44.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.45.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.44.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.45.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.44.0 — Partage vidéo plus simple
+### 🆕 Nouveautés de la 1.45.0 — Couleurs et suppression des dessins
+
+- 🎨 Palette complète pour les dessins : gris, 10 couleurs avec 6 nuances chacune, tes propres couleurs et une opacité de 0 à 100 %.
+- 🗑️ La corbeille supprime le dessin définitivement, sans ajouter d'étape à Annuler.
+- 📏 Menu épaisseur et style plus net ; le bouton ••• de la barre du dessin a été retiré.
+
+### Auparavant, dans la 1.44.0 — Partage vidéo plus simple
 
 - 🎬 Partager, c'est maintenant Photo ou Vidéo : la vidéo construit toujours le graphique avec tout ce que tu as dessiné.
 - ⏱️ Choisis une vidéo courte (6 s) ou longue (11 s).
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ✏️ Mon setup : d'abord les bougies, puis tes dessins apparaissent un par un.
 - 📘 README entièrement mis à jour : 83 indicateurs, types de graphique, unités de temps, profil et historique.
 
-### Auparavant, dans la 1.42.0 — Vidéos du graphique
+<details>
+<summary>Auparavant, dans la 1.42.0 — Vidéos du graphique</summary>
 
 - 🎬 Partager le graphique propose maintenant Photo ou Vidéo : une courte vidéo animée où le graphique se construit bougie après bougie et la dernière bougie pulse.
 - 📱 Deux formats : Original et Vertical 9:16 pour les stories, créés sur le téléphone en quelques secondes.
 - ✨ Chaque vidéo se termine par la signature et la devise de NexusCharts.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.41.0 — Unités de temps personnalisées</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⭐ Touche l'unité de temps pour une nouvelle fenêtre avec toutes les unités ; appuie longuement sur une unité pour l'ajouter aux favoris.
 - 🎡 Appuie longuement sur l'unité du graphique : la roue ne montre que tes favoris, pour changer sans ouvrir la fenêtre.
 - 🧩 Choix des cases du Profil plus soigné, avec icônes animées et valeurs en direct.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.39.0 — Types de graphique</summary>
-
-- 📊 Cinq nouveaux types de graphique : bougies creuses, colonnes, ligne avec points, ligne en escalier et ligne de base (dix au total).
-- ✨ La page Type de graphique a des icônes animées, deux groupes et une courte description pour chaque type.
-- 🌍 Les notifications générales arrivent dans la langue de l'app de chaque téléphone.
 
 </details>
 
@@ -159,7 +159,7 @@ Enregistrés automatiquement pour chaque symbole.
 | Formes | Pinceau · Flèche · Rectangle · Chemin · Ellipse |
 | Annotations | Texte · Note |
 
-Sélectionne un dessin pour le déplacer, changer sa couleur, **son épaisseur et son style** ou le supprimer. Le bouton **Annuler** revient jusqu'à 30 étapes en arrière.
+Sélectionne un dessin pour le déplacer, changer sa couleur avec une **palette complète avec opacité**, **son épaisseur et son style**, ou le supprimer. La corbeille supprime le dessin définitivement ; le bouton **Annuler** revient jusqu'à 30 modifications sur les dessins restants.
 
 ### 🔔 Alertes
 - Crée une alerte de prix depuis le **« + »** du réticule ou depuis le gestionnaire d'**Alertes**
@@ -271,7 +271,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.44.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.45.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
