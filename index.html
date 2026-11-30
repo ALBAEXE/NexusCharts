@@ -39,7 +39,7 @@
   /* errori del codice e file che non si caricano */
   addEventListener('error',function(e){
     var t=e&&e.target;
-    if(t&&t!==window&&(t.tagName==='SCRIPT'||t.tagName==='LINK')){send('File non caricato: '+clean(t.src||t.href),'','');return}
+    if(t&&t!==window&&(t.tagName==='SCRIPT'||t.tagName==='LINK')){if(t.id==='nxlwc'&&t.dataset.left!=='0')return;if(navigator.onLine===false)return;send('File non caricato: '+clean(t.src||t.href),'','');return}
     var er=e&&e.error;send((er&&er.message)||e.message,(e.lineno?('riga '+e.lineno+':'+(e.colno||0)):''),er&&er.stack);
   },true);
   addEventListener('unhandledrejection',function(e){var r=e&&e.reason;send('Promise: '+((r&&r.message)||String(r)),'',r&&r.stack)});
@@ -111,24 +111,41 @@ html,body{margin:0;background:#000}
 <div id="splash"></div>
 <div id="root"></div>
 
-<script async src="lightweight-charts.js?v=5.3.0"></script>
+<script>
+/* 1.48.1: libreria del grafico con 3 tentativi; l'errore si segnala solo se fallisce anche l'ultimo */
+(function(){var n=0;function add(){var s=document.createElement('script');s.async=true;s.id='nxlwc';s.dataset.left=String(3-n);
+  s.src='lightweight-charts.js?v=5.3.0-p1'+(n?'&r='+n:'');s.onerror=function(){s.remove();if(n<3){n++;setTimeout(add,[800,2000,4000][n-1])}};document.head.appendChild(s)}add()})();
+</script>
 <script>
 /* Guscio fisso: mostra subito il logo al centro e scarica app.js nuovo a ogni apertura.
-   Tutto il resto (spostamento del logo, login, grafico) sta in app.js. */
-fetch('app.js?t='+Date.now(),{cache:'no-store'})
-  .then(function(r){if(!r.ok)throw new Error('app.js '+r.status);return r.text()})
-  .then(function(code){
-    var s=document.createElement('script');
-    s.textContent=code;
-    document.body.appendChild(s);
-  })
-  .catch(function(e){
+   1.48.1: se la rete sbaglia riprova da solo (3 volte); solo alla fine mostra «Riprova» e segnala l'errore. */
+(function(){
+  var L=(navigator.language||'it').slice(0,2);
+  var TX={it:['Connessione assente o lenta','Non riesco a caricare NexusCharts. Controlla la connessione e riprova.','Riprova'],
+    en:['No or slow connection','NexusCharts could not load. Check your connection and try again.','Try again'],
+    es:['Conexión ausente o lenta','No se pudo cargar NexusCharts. Revisa la conexión y vuelve a intentarlo.','Reintentar'],
+    fr:['Connexion absente ou lente','Impossible de charger NexusCharts. Vérifie ta connexion et réessaie.','Réessayer'],
+    de:['Keine oder langsame Verbindung','NexusCharts konnte nicht geladen werden. Prüfe die Verbindung und versuche es erneut.','Erneut versuchen']};
+  var T=TX[L]||TX.en;
+  function fail(e){
     var sp=document.getElementById('splash');if(sp)sp.remove();
-    var r=document.getElementById('root');
-    r.style.padding='24px';
-    r.textContent='Impossibile caricare l\'app: '+e.message+'. Controlla la connessione e riapri.';
-    try{window.NXErr&&NXErr('App non caricata: '+e.message,'','')}catch(_){}
-  });
+    var r=document.getElementById('root');r.innerHTML='';
+    r.style.cssText='position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;background:#000;color:#e6e9ee;font:15px -apple-system,system-ui,sans-serif';
+    var b=document.createElement('b');b.textContent=T[0];b.style.cssText='font-size:19px';
+    var p=document.createElement('div');p.textContent=T[1];p.style.cssText='max-width:300px;color:#9aa0a6;line-height:1.4';
+    var k=document.createElement('button');k.textContent=T[2];k.style.cssText='margin-top:8px;height:46px;padding:0 26px;border-radius:999px;border:0;background:#d9a441;color:#111;font:600 16px -apple-system,system-ui,sans-serif';
+    k.onclick=function(){location.reload()};
+    r.appendChild(b);r.appendChild(p);r.appendChild(k);
+    try{if(navigator.onLine!==false&&window.NXErr)NXErr('App non caricata dopo 3 tentativi: '+e.message,'','')}catch(_){}
+  }
+  function load(n){
+    fetch('app.js?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){if(!r.ok)throw new Error('app.js '+r.status);return r.text()})
+      .then(function(code){var s=document.createElement('script');s.textContent=code;document.body.appendChild(s)})
+      .catch(function(e){if(n<3)setTimeout(function(){load(n+1)},[800,2000,4000][n]);else fail(e)});
+  }
+  load(0);
+})();
 </script>
 </body>
 </html>

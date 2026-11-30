@@ -1,4 +1,4 @@
-const VERSION='1.48.0';
+const VERSION='1.48.1';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -1302,7 +1302,7 @@ $('inds').onclick=()=>openSoon(t('inds'),['in_ma','in_rsi','in_macd','in_bb','in
 function start(){
   if(!window.LightweightCharts){
     let n=0;
-    const w=setInterval(()=>{if(window.LightweightCharts){clearInterval(w);start()}else if(++n>100){clearInterval(w);msg(t('nolib'))}},100);
+    const w=setInterval(()=>{if(window.LightweightCharts){clearInterval(w);start()}else if(++n>200){clearInterval(w);msg(t('nolib'))}},100);
     return;
   }
   if(!chart){

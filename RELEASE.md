@@ -1,7 +1,10 @@
-# v1.48.0 — Full screen
-### Added
-- Full screen option in the Chart hub (Chart section): hides the symbol bar and the bottom navigation so the chart fills the whole screen.
-- A round X button at the top right exits full screen and restores the previous layout. Full screen is temporary: it is not saved and ends when switching to another screen.
+# v1.48.1 — More reliable start
+### Fixed
+- Chart: a rare "Value is null" error when a vertical drag and a price scale gesture ended at the same time (small guard added to the bundled chart library, noted in its header).
+
+### Changed
+- App start: app.js and the chart library retry up to 3 times on network errors; if all attempts fail, a translated screen with a "Try again" button is shown.
+- Loading errors are reported only after the last attempt and not while the device is offline.
 
 ### Documentation
-- README updated in 5 languages: new in 1.48.0, Chart hub table, roadmap.
+- README updated in 5 languages: new in 1.48.1.

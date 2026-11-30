@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.48.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.48.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.48.0 — Plein écran
+### 🆕 Nouveautés de la 1.48.1 — Démarrage plus fiable
+
+- 🔁 Si la connexion coupe à l'ouverture, l'app réessaie toute seule ; sinon, un bouton « Réessayer » apparaît.
+- 🖐️ Graphique plus stable avec plusieurs doigts sur l'échelle des prix.
+
+### Auparavant, dans la 1.48.0 — Plein écran
 
 - ⛶ Nouveau **Plein écran** dans le Hub du graphique : il ne reste que le graphique, sans barres en bas.
 - ✖️ Un X en haut à droite remet tout comme avant.
@@ -77,11 +82,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🗑️ « Supprimer tous les dessins » efface définitivement les dessins du symbole, sans laisser d'étapes d'Annuler, après une confirmation.
 
-### Auparavant, dans la 1.47.0 — Dessins rangés
+<details>
+<summary>Auparavant, dans la 1.47.0 — Dessins rangés</summary>
 
 - 🔎 Fenêtre des Dessins avec recherche : tape deux lettres pour trouver l'outil.
 - 🏷️ Catégories en haut (Tous, Favoris, Tendance, Mesure, Formes, Notes) toujours visibles : touche-en une pour ne voir qu'elle.
 - 🧩 Cases plus compactes, 4 par ligne, avec les favoris en haut.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.46.1 — Guide de la Règle</summary>
@@ -96,15 +104,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📏 Nouvelle **Règle** : touche deux points pour voir l'écart de prix et en %, ticks et pips, barres, durée et volume. Vert à la hausse, rouge à la baisse ; elle disparaît au toucher suivant.
 - ⭐ **Favoris** dans Dessins : appuie longuement sur un outil pour le placer en haut.
 - 🧭 Ticks et pips ensemble sur tous les instruments : Forex, or, indices, crypto et actions.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.45.2 — Opacité précise</summary>
-
-- 🎚️ Tous les curseurs d'opacité avancent de 1 % et vont en douceur jusqu'à 0 % et 100 %.
-- ⌨️ Touche le pourcentage à côté d'un curseur pour saisir la valeur exacte.
-- ➕ Le « + » des couleurs perso des dessins est centré.
 
 </details>
 
@@ -269,7 +268,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.48.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.48.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
