@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.41.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.42.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.41.0 — Eigene Zeiteinheiten
+### 🆕 Neu in 1.42.0 — Chart-Videos
+
+- 🎬 Chart teilen bietet jetzt Foto oder Video: ein kurzes animiertes Video, in dem sich der Chart Kerze für Kerze aufbaut und die letzte Kerze pulsiert.
+- 📱 Zwei Formate: Original und Hochformat 9:16 für Storys, in wenigen Sekunden auf dem Telefon erstellt.
+- ✨ Jedes Video endet mit der Signatur und dem Motto von NexusCharts.
+
+### Vorher in 1.41.0 — Eigene Zeiteinheiten
 
 - ➕ Erstelle eigene Zeiteinheiten (Minuten, Stunden, Tage, Wochen oder Monate) mit der Schaltfläche Eigene Zeiteinheit.
 - ⭐ Neue Zeiteinheiten können direkt in die Favoriten und das Rad; halte eine eigene gedrückt, um sie zu löschen.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎡 Halte die Zeiteinheit im Chart gedrückt: Das Rad zeigt nur deine Favoriten, zum Wechseln ohne Fenster.
 - 🧩 Schönere Auswahl der Profil-Kacheln, mit animierten Symbolen und Live-Werten.
 
-### Vorher in 1.39.0 — Chart-Typen
+<details>
+<summary>Vorher in 1.39.0 — Chart-Typen</summary>
 
 - 📊 Fünf neue Chart-Typen: hohle Kerzen, Säulen, Linie mit Punkten, Stufenlinie und Basislinie (insgesamt zehn).
 - ✨ Die Seite Chart-Typ hat animierte Symbole, zwei Gruppen und eine kurze Beschreibung für jeden Typ.
 - 🌍 Allgemeine Mitteilungen kommen in der App-Sprache jedes Telefons an.
+
+</details>
 
 <details>
 <summary>Vorher in 1.38.0 — Hintergrundmusik und neue Dialoge</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎨 Chart-Einstellungen und Canvas sind jetzt ein einziger Eintrag, „Chart-Darstellung“, mit vier Tabs: Kerzen, Canvas, Raster, Legende.
 - 👁️ Eine Live-Vorschau oben zeigt jede Änderung sofort.
 - 🧰 Selten genutzte Optionen liegen unter „Erweitert“, und jeder Tab hat einen eigenen Reset.
-
-</details>
-
-<details>
-<summary>Vorher in 1.36.1 — Korrektur des Sitzungen-Panels</summary>
-
-- 🕒 Die „Jetzt“-Markierung im Sitzungen-Panel liegt jetzt genau auf der 24-Stunden-Linie.
-- 🟡 Die Überschneidungsbalken sind beschriftet: Man sieht, dass dort zwei Sitzungen gleichzeitig offen sind.
-- 🔔 Sitzungs-Mitteilungen unverändert.
 
 </details>
 

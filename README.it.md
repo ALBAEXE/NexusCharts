@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.41.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.42.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.41.0 — Timeframe personalizzati
+### 🆕 Novità della 1.42.0 — Video del grafico
+
+- 🎬 Condividi il grafico ora offre Foto o Video: un breve video animato in cui il grafico si costruisce candela dopo candela e l'ultima candela pulsa.
+- 📱 Due formati: Originale e Verticale 9:16 per le storie, creati sul telefono in pochi secondi.
+- ✨ Ogni video finisce con la firma e il motto di NexusCharts.
+
+### In precedenza, nella 1.41.0 — Timeframe personalizzati
 
 - ➕ Crea i tuoi timeframe (minuti, ore, giorni, settimane o mesi) con il bottone Timeframe personalizzato nella finestra dei timeframe.
 - ⭐ I nuovi timeframe possono finire subito nei preferiti e nella ruota; tieni premuto uno dei tuoi per eliminarlo.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎡 Tieni premuto il timeframe sul grafico: la ruota mostra solo i tuoi preferiti, per cambiarlo senza aprire la finestra.
 - 🧩 Scelta dei riquadri del Profilo più curata, con icone animate e valori dal vivo.
 
-### In precedenza, nella 1.39.0 — Tipologie di grafico
+<details>
+<summary>In precedenza, nella 1.39.0 — Tipologie di grafico</summary>
 
 - 📊 Cinque nuovi tipi di grafico: candele vuote, colonne, linea con punti, linea a gradini e baseline (dieci in tutto).
 - ✨ La pagina Tipologia di grafico ha icone animate, due gruppi e una breve descrizione per ogni tipo.
 - 🌍 Le notifiche generali arrivano nella lingua dell'app di ogni telefono.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.38.0 — Musica di sottofondo e nuove finestre</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎨 Impostazioni grafico e Canvas diventano un'unica voce, «Aspetto del grafico», con quattro schede: Candele, Sfondo, Griglia, Legenda.
 - 👁️ Un'anteprima dal vivo in alto mostra subito ogni modifica.
 - 🧰 Le opzioni meno usate sono raccolte in «Avanzate» e ogni scheda ha il suo ripristino.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.36.1 — Correzione del pannello Sessioni</summary>
-
-- 🕒 Il segno «adesso» del pannello Sessioni ora sta esattamente sulla linea delle 24 ore.
-- 🟡 Le barre delle sovrapposizioni hanno la loro scritta: si capisce che sono le ore con due sessioni aperte insieme.
-- 🔔 Notifiche delle sessioni invariate.
 
 </details>
 

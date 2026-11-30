@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.41.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.42.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.41.0 — Temporalidades personalizadas
+### 🆕 Novedades de la 1.42.0 — Vídeos del gráfico
+
+- 🎬 Compartir el gráfico ahora ofrece Foto o Vídeo: un breve vídeo animado en el que el gráfico se construye vela a vela y la última vela late.
+- 📱 Dos formatos: Original y Vertical 9:16 para historias, creados en el teléfono en pocos segundos.
+- ✨ Cada vídeo termina con la firma y el lema de NexusCharts.
+
+### Anteriormente, en la 1.41.0 — Temporalidades personalizadas
 
 - ➕ Crea tus propias temporalidades (minutos, horas, días, semanas o meses) con el botón Temporalidad personalizada.
 - ⭐ Las nuevas pueden ir directamente a favoritos y a la rueda; mantén pulsada una tuya para eliminarla.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎡 Mantén pulsada la temporalidad del gráfico: la rueda muestra solo tus favoritas, para cambiar sin abrir la ventana.
 - 🧩 Selector de los recuadros del Perfil más cuidado, con iconos animados y valores en vivo.
 
-### Anteriormente, en la 1.39.0 — Tipos de gráfico
+<details>
+<summary>Anteriormente, en la 1.39.0 — Tipos de gráfico</summary>
 
 - 📊 Cinco nuevos tipos de gráfico: velas huecas, columnas, línea con puntos, línea escalonada y línea base (diez en total).
 - ✨ La página Tipo de gráfico tiene iconos animados, dos grupos y una breve descripción de cada tipo.
 - 🌍 Las notificaciones generales llegan en el idioma de la app de cada teléfono.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.38.0 — Música de fondo y nuevas ventanas</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎨 Ajustes del gráfico y Canvas pasan a ser una sola entrada, «Aspecto del gráfico», con cuatro pestañas: Velas, Fondo, Cuadrícula, Leyenda.
 - 👁️ Una vista previa en directo arriba muestra cada cambio al instante.
 - 🧰 Las opciones menos usadas están en «Avanzado» y cada pestaña tiene su propio restablecimiento.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.36.1 — Corrección del panel Sesiones</summary>
-
-- 🕒 La marca «ahora» del panel Sesiones ahora está exactamente sobre la línea de 24 horas.
-- 🟡 Las barras de solapamiento tienen su etiqueta: se entiende que son las horas con dos sesiones abiertas a la vez.
-- 🔔 Notificaciones de sesiones sin cambios.
 
 </details>
 

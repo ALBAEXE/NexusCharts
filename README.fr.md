@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.41.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.42.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.41.0 — Unités de temps personnalisées
+### 🆕 Nouveautés de la 1.42.0 — Vidéos du graphique
+
+- 🎬 Partager le graphique propose maintenant Photo ou Vidéo : une courte vidéo animée où le graphique se construit bougie après bougie et la dernière bougie pulse.
+- 📱 Deux formats : Original et Vertical 9:16 pour les stories, créés sur le téléphone en quelques secondes.
+- ✨ Chaque vidéo se termine par la signature et la devise de NexusCharts.
+
+### Auparavant, dans la 1.41.0 — Unités de temps personnalisées
 
 - ➕ Crée tes propres unités de temps (minutes, heures, jours, semaines ou mois) avec le bouton Unité personnalisée.
 - ⭐ Les nouvelles peuvent aller directement dans les favoris et la roue ; appuie longuement sur l'une des tiennes pour la supprimer.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎡 Appuie longuement sur l'unité du graphique : la roue ne montre que tes favoris, pour changer sans ouvrir la fenêtre.
 - 🧩 Choix des cases du Profil plus soigné, avec icônes animées et valeurs en direct.
 
-### Auparavant, dans la 1.39.0 — Types de graphique
+<details>
+<summary>Auparavant, dans la 1.39.0 — Types de graphique</summary>
 
 - 📊 Cinq nouveaux types de graphique : bougies creuses, colonnes, ligne avec points, ligne en escalier et ligne de base (dix au total).
 - ✨ La page Type de graphique a des icônes animées, deux groupes et une courte description pour chaque type.
 - 🌍 Les notifications générales arrivent dans la langue de l'app de chaque téléphone.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.38.0 — Musique de fond et nouvelles fenêtres</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎨 Les réglages du graphique et le Canvas forment désormais une seule entrée, « Apparence du graphique », avec quatre onglets : Bougies, Fond, Grille, Légende.
 - 👁️ Un aperçu en direct en haut affiche chaque modification immédiatement.
 - 🧰 Les options peu utilisées sont regroupées dans « Avancé » et chaque onglet a sa propre réinitialisation.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.36.1 — Correction du panneau Séances</summary>
-
-- 🕒 Le repère « maintenant » du panneau Séances est désormais exactement sur la ligne de 24 heures.
-- 🟡 Les barres de chevauchement ont leur étiquette : on voit que ce sont les heures avec deux séances ouvertes en même temps.
-- 🔔 Notifications des séances inchangées.
 
 </details>
 
