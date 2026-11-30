@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.37.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.38.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.37.0 — Chart appearance
+### 🆕 New in 1.38.0 — Background music and new dialogs
+
+- 🎵 Optional chill background music, created live by the app (no downloads, always slightly different). Off by default: Profile › Settings › Music, with volume.
+- 🪟 Confirmations use the app's own dialog, and notices appear as a small pill at the bottom.
+- 🔐 Turning Face ID off pauses it: turning it back on needs only Face ID, no new passkey. The app version is shown at the bottom of the Profile.
+
+### Previously in 1.37.0 — Chart appearance
 
 - 🎨 Chart settings and Canvas are now a single entry, «Chart appearance», with four tabs: Candles, Canvas, Grid, Legend.
 - 👁️ A live preview at the top shows every change immediately.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🟡 The overlap bars are labelled, so it is clear that they show when two sessions are open together.
 - 🔔 Session notifications unchanged.
 
-### Previously in 1.36.0 — Session notifications
+<details>
+<summary>Previously in 1.36.0 — Session notifications</summary>
 
 - 🔔 Optional notifications when the Sydney, Tokyo, London and New York sessions open or close, even with the app closed.
 - 🎛️ Profile › Notifications: one main switch, one per session, and separate switches for openings and closings.
 - ➕ The add button in the profile tiles is now perfectly centred.
+
+</details>
 
 <details>
 <summary>Previously in 1.35.0 — Personal dashboard</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🌙 When the market is closed, the price label and the dotted price line turn grey and the candle countdown is hidden.
 - 🔄 Everything returns to normal by itself when the market reopens; always-open markets such as crypto stay unchanged.
 - ⏪ Bar Replay is not affected.
-
-</details>
-
-<details>
-<summary>Previously in 1.33.0 — Volume Profile</summary>
-
-- 📊 New: Volume Profile Visible Range (recalculated when you move or zoom the chart) and Session Volume Profile.
-- 🎯 Up/Down, Total or Delta volume, Point of Control and Value Area with editable percentage, colours and width.
-- 🧮 Checked against an independent calculation.
 
 </details>
 

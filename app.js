@@ -1,4 +1,4 @@
-const VERSION='1.37.0';
+const VERSION='1.38.0';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -595,9 +595,21 @@ const DAYS={'1m':2,'5m':7,'15m':14,'1H':60,'4H':200,'1D':1000};
 let tok,accNum,accId,tid,route,res='5m',chart,series;
 let msgTimer=0;
 const msg=tx=>{
-  const el=$('msg');el.textContent=tx;clearTimeout(msgTimer);
-  if(tx&&document.body.classList.contains('inapp'))msgTimer=setTimeout(()=>{if(el.textContent===tx)el.textContent=''},5000);
+  const el=$('msg');clearTimeout(msgTimer);
+  /* dentro l'app gli avvisi usano la pillola del Design 3.0 in basso (1.38.0) */
+  if(tx&&document.body.classList.contains('inapp')){el.textContent='';nxToast(tx);return}
+  el.textContent=tx;
 };
+let nxTT=0;
+function nxToast(tx,short){
+  let e=document.getElementById('d3toast');
+  if(!e){e=document.createElement('div');e.id='d3toast';e.setAttribute('role','status');e.setAttribute('aria-live','polite');e.innerHTML='<i></i><span></span>';document.body.appendChild(e)}
+  const ok=/^\u2713\s*/.test(tx);
+  e.classList.toggle('ok',ok);e.lastChild.textContent=String(tx).replace(/^\u2713\s*/,'');
+  e.classList.remove('d3t2');const two=e.offsetHeight>48;e.classList.toggle('d3t2',two);
+  e.classList.remove('show');void e.offsetWidth;e.classList.add('show');clearTimeout(nxTT);
+  nxTT=setTimeout(()=>e.classList.remove('show'),short?(two?2600:1900):Math.min(6000,2200+String(tx).length*30));
+}
 $('ver').textContent='v'+VERSION;
 
 /* ---------- lingue ---------- */
@@ -1429,7 +1441,9 @@ async function unlock(){
 
 /* RIPRISTINA: cancella tutto quello che l'app ha salvato su questo iPhone e riparte pulita */
 function resetApp(){
-  if(!confirm(t('resetq')))return;
+  nxAsk(t('resetq'),{title:t('reset'),ok:askT('reset'),red:true}).then(ok=>{if(ok)resetNow()});
+}
+function resetNow(){
   try{localStorage.clear()}catch(e){}
   try{sessionStorage.clear()}catch(e){}
   try{indexedDB.deleteDatabase('tc')}catch(e){}
@@ -1639,6 +1653,7 @@ function errText(e){
   if(isMany(e))return manyText(e.retry);
   const m=(e&&e.message)||String(e);
   if(e instanceof TypeError&&/fetch|load failed|network/i.test(m))return t('cors');
+  if(m==='nexus only')return t('slow');
   return m;
 }
 
@@ -3438,7 +3453,7 @@ function pageOpen(b){
   const TN={candles:'t_candles',bars:'t_bars',line:'t_line',area:'t_area',ha:'t_ha'};
   LAYOUTS.forEach(l=>{
     const del=document.createElement('button');del.className='addb';del.innerHTML='✕';del.setAttribute('aria-label',t('del'));
-    del.onclick=e=>{e.stopPropagation();if(!confirm(lyt('delq')))return;LAYOUTS=LAYOUTS.filter(x=>x!==l);if(l.id===LY_CUR)lyCurSet(null);saveLayouts();hubRender()};
+    del.onclick=e=>{e.stopPropagation();nxAsk(lyt('delq'),{title:l.name,ok:scdt('del'),red:true}).then(ok=>{if(!ok)return;LAYOUTS=LAYOUTS.filter(x=>x!==l);if(l.id===LY_CUR)lyCurSet(null);saveLayouts();hubRender()})};
     const it=BYN[l.sym],nd=lyDrawCount(l);
     const card=document.createElement('button');card.className='lycard'+(l.id===LY_CUR?' on':'');
     if(it)card.appendChild(iconEl(it,34));
@@ -3454,7 +3469,7 @@ function pageOpen(b){
     card.onclick=()=>{
       if(l.id===LY_CUR){lyApply(l);return}
       if(lyActive())lySaveActive(true);
-      else if(Object.keys(allDraws()).length&&!confirm(lyt('openq')))return;
+      else if(Object.keys(allDraws()).length){nxAsk(lyt('openq'),{title:l.name,ok:askT('go')}).then(ok=>{if(ok)lyApply(l)});return}
       lyApply(l);
     };
     b.appendChild(card);
@@ -5427,10 +5442,9 @@ function edSave(name){
   ED.msgs.unshift({lv:'ok',m:edt('saved'),t:now});
   if(errs.length)edRunCheck(true);else msg(edt('saved'));
 }
-function edConfirmLeave(){return!edDirty()||confirm(edt('discq'))}
+function edLeave(fn){if(!edDirty())return fn();nxAsk(edt('discq'),{ok:askT('go'),red:true}).then(ok=>{if(ok)fn()})}
 function edCreate(kind,code,name){
-  if(!edConfirmLeave())return;
-  edLoad(edNew(kind,code,name));
+  edLeave(()=>edLoad(edNew(kind,code,name)));
 }
 function edFab(){const f=ED.w.querySelector('.sedfab'),ft=ED.w.querySelector('.sedfoot');f.style.bottom=(ft.offsetHeight+(ED.con.hidden?0:ED.con.offsetHeight)+12)+'px'}
 function edRunCheck(open){
@@ -5515,7 +5529,7 @@ function edOpenMenu(){
     ED.list.forEach(s=>{
       const d=new Date(s.ts).toLocaleDateString(LOC[lang]||'it-IT',{day:'2-digit',month:'short'});
       const it=smItem(m,s.name,{ic:s.kind==='strategy'?'strat':s.kind==='library'?'lib':'ind',note:edt(s.kind==='strategy'?'strat':s.kind==='library'?'lib':'ind')+' · '+(s.code||'').split('\n').length+' '+edt('lines')+' · '+d,
-        on:()=>{if(ED.cur&&ED.cur.id===s.id)return;if(!edConfirmLeave())return;edLoad({id:s.id,name:s.name,kind:s.kind,code:s.code,saved:s.code})}});
+        on:()=>{if(ED.cur&&ED.cur.id===s.id)return;edLeave(()=>edLoad({id:s.id,name:s.name,kind:s.kind,code:s.code,saved:s.code}))}});
       if(ED.cur&&ED.cur.id===s.id)it.style.background='var(--glasssel)';
     });
   });
@@ -5541,9 +5555,9 @@ function edMoreMenu(){
     if(ED.cur&&ED.cur.id){
       smSep(m);
       smItem(m,edt('del'),{ic:'trash',danger:true,on:()=>{
-        if(!confirm(edt('delq')))return;
-        ED.list=ED.list.filter(x=>x.id!==ED.cur.id);edSaveList();
-        const n=ED.list[0];edLoad(n?{id:n.id,name:n.name,kind:n.kind,code:n.code,saved:n.code}:edNew('indicator'));msg(edt('deleted'));
+        const did=ED.cur.id;nxAsk(edt('delq'),{title:ED.cur.name,ok:scdt('del'),red:true}).then(ok=>{if(!ok)return;
+        ED.list=ED.list.filter(x=>x.id!==did);edSaveList();
+        const n=ED.list[0];edLoad(n?{id:n.id,name:n.name,kind:n.kind,code:n.code,saved:n.code}:edNew('indicator'));msg(edt('deleted'))});
       }});
     }
   });
@@ -7791,8 +7805,8 @@ function pageIndSet(b,ind){
   });
   shEl(b,'sh-sep','');
   if(list.length)shItem(b,itx('reset'),{on:()=>{ind.inputs={};indSave();indSchedule(true);setTimeout(hubRender,600)}});
-  if(ind.sid&&!/^b:/.test(ind.sid))shItem(b,itx('editcode'),{on:()=>{const s=ED.list.find(x=>x.id===ind.sid);closeHub();openEditor();if(s&&(!ED.cur||ED.cur.id!==s.id)&&edConfirmLeave())edLoad({id:s.id,name:s.name,kind:s.kind,code:s.code,saved:s.code})}});
-  shItem(b,itx('remove'),{danger:true,on:()=>{if(!confirm(itx('removeq')))return;indRemove(ind);hubBack()}});
+  if(ind.sid&&!/^b:/.test(ind.sid))shItem(b,itx('editcode'),{on:()=>{const s=ED.list.find(x=>x.id===ind.sid);closeHub();openEditor();if(s&&(!ED.cur||ED.cur.id!==s.id))edLeave(()=>edLoad({id:s.id,name:s.name,kind:s.kind,code:s.code,saved:s.code}))}});
+  shItem(b,itx('remove'),{danger:true,on:()=>{nxAsk(itx('removeq'),{title:ind.name||'Script',ok:askT('remove'),red:true}).then(ok=>{if(ok){indRemove(ind);hubBack()}})}});
 }
 /* il riquadro "Indicatori" dell'Hub apre la pagina vera */
 (function(){
@@ -7819,9 +7833,9 @@ edMoreMenu=function(){
     if(ED.cur&&ED.cur.id){
       smSep(m);
       smItem(m,edt('del'),{ic:'trash',danger:true,on:()=>{
-        if(!confirm(edt('delq')))return;
-        ED.list=ED.list.filter(x=>x.id!==ED.cur.id);edSaveList();
-        const n=ED.list[0];edLoad(n?{id:n.id,name:n.name,kind:n.kind,code:n.code,saved:n.code}:edNew('indicator'));msg(edt('deleted'));
+        const did=ED.cur.id;nxAsk(edt('delq'),{title:ED.cur.name,ok:scdt('del'),red:true}).then(ok=>{if(!ok)return;
+        ED.list=ED.list.filter(x=>x.id!==did);edSaveList();
+        const n=ED.list[0];edLoad(n?{id:n.id,name:n.name,kind:n.kind,code:n.code,saved:n.code}:edNew('indicator'));msg(edt('deleted'))});
       }});
     }
   });
@@ -8003,6 +8017,14 @@ img,svg,canvas{-webkit-user-drag:none;-webkit-touch-callout:none}
   document.head.appendChild(st);
 })();
 /* uscita con conferma */
+/* 1.38.0: il testo dipende da come si è entrati (codice amico oppure account) */
+var LOGOUT_X={
+  it:{f:"Per rientrare ti servirà di nuovo il tuo codice amico.",a:"Per rientrare ti basterà accedere di nuovo con il tuo account."},
+  es:{f:"Para volver a entrar necesitarás otra vez tu código de amigo.",a:"Para volver a entrar, solo tendrás que iniciar sesión otra vez con tu cuenta."},
+  en:{f:"To come back in you'll need your friend code again.",a:"To come back in, just sign in again with your account."},
+  fr:{f:"Pour revenir, il te faudra à nouveau ton code ami.",a:"Pour revenir, il te suffira de te reconnecter avec ton compte."},
+  de:{f:"Um wieder hineinzukommen, brauchst du erneut deinen Freundescode.",a:"Um wieder hineinzukommen, meldest du dich einfach erneut mit deinem Konto an."}
+};
 var LOGOUT_T={
   it:{t:"Vuoi uscire?",x:"Per rientrare servirà di nuovo il tuo codice amico o il tuo accesso.",ok:"Esci",no:"Annulla"},
   es:{t:"¿Quieres salir?",x:"Para volver a entrar necesitarás otra vez tu código de amigo o tu acceso.",ok:"Salir",no:"Cancelar"},
@@ -8011,7 +8033,7 @@ var LOGOUT_T={
 };
 (function(){
   const o=logout;
-  logout=function(){const L=LOGOUT_T[lang]||LOGOUT_T.it;closeSheet&&closeSheet();ncConfirm({title:L.t,text:L.x,ok:L.ok,cancel:L.no}).then(y=>{if(y)o()})};
+  logout=function(){const L=LOGOUT_T[lang]||LOGOUT_T.it,X=LOGOUT_X[lang]||LOGOUT_X.it;closeSheet&&closeSheet();ncConfirm({title:L.t,text:(typeof FRIEND!=='undefined'&&FRIEND)?X.f:X.a,ok:L.ok,cancel:L.no}).then(y=>{if(y)o()})};
 })();
 
 /* =====================================================================
@@ -10477,6 +10499,7 @@ ${L}#d3ctxbg,html[data-theme="light"] #d3ctxbg{background:rgba(0,0,0,.08)}
 @media (prefers-reduced-motion:reduce){#wl .d3empty.d3in{animation:none}}
 #d3toast.d3t2{border-radius:20px}
 #d3toast.show{opacity:1;transform:translate(-50%,0)}
+#d3toast.ok i{background:#22ab94;box-shadow:0 0 7px #22ab94}
 #d3toast i{flex:0 0 7px;width:7px;height:7px;border-radius:50%;background:var(--d3sat);box-shadow:0 0 7px var(--d3sat)}
 /* ===== ruote della barra del grafico: contenuto centrato, pallini simmetrici ===== */
 body #wheel .wrow{justify-content:center;padding:0 31px;gap:9px}
@@ -12003,7 +12026,8 @@ ${B}#d3cpop button.on::after{content:"";position:absolute;inset:-4px;border-radi
 
   /* ---------- avviso ---------- */
   var tT=0;
-  function toastX(txt){
+  function toastX(txt){nxToast(txt,true)}
+  function toastOld(txt){
     var e=document.getElementById('d3toast');
     if(!e){e=document.createElement('div');e.id='d3toast';e.setAttribute('role','status');e.setAttribute('aria-live','polite');e.innerHTML='<i></i><span></span>';document.body.appendChild(e)}
     e.lastChild.textContent=txt;var two=e.offsetHeight>48;e.classList.toggle('d3t2',two);e.classList.add('show');clearTimeout(tT);tT=setTimeout(function(){e.classList.remove('show')},two?2600:1900);
@@ -13203,7 +13227,9 @@ ${B}#d3cpop button.on::after{content:"";position:absolute;inset:-4px;border-radi
     var oA=authed;
     authed=async function(path){
       var p=String(path||'');
-      if(p.indexOf('/trade/history?')===0&&usable()){
+      /* strumenti che ha solo il nostro server (id negativo): si prova sempre lui, anche nel minuto di pausa */
+      var nxo=false;try{var m0=/[?&]tradableInstrumentId=(-?\d+)/.exec(p);nxo=!!m0&&+m0[1]<0}catch(e){}
+      if(p.indexOf('/trade/history?')===0&&(usable()||(nxo&&!!cred()))){
         var q=new URLSearchParams(p.split('?')[1]),id=+q.get('tradableInstrumentId'),it=null;
         try{for(var i=0;i<INST.length;i++)if(+INST[i].tid===id){it=INST[i];break}}catch(e){}
         var sym=it&&symOf(it.name),reso=q.get('resolution');
@@ -13219,7 +13245,7 @@ ${B}#d3cpop button.on::after{content:"";position:absolute;inset:-4px;border-radi
         }
       }
       /* strumenti che il broker non ha: solo il nostro server, mai richieste al broker */
-      try{var mm=/[?&]tradableInstrumentId=(-?\d+)/.exec(p),xid=mm?+mm[1]:0;if(xid<0){var e0=new Error('nexus only');e0.status=0;throw e0}}catch(e){if(e&&e.message==='nexus only')throw e}
+      try{var mm=/[?&]tradableInstrumentId=(-?\d+)/.exec(p),xid=mm?+mm[1]:0;if(xid<0){var e0=new Error('nexus only');e0.status=503;throw e0}}catch(e){if(e&&e.message==='nexus only')throw e}
       if(p.indexOf('/trade/history?')===0&&!usable()){
         try{var q2=new URLSearchParams(p.split('?')[1]),id2=+q2.get('tradableInstrumentId');for(var j2=0;j2<INST.length;j2++)if(+INST[j2].tid===id2&&symOf(INST[j2].name)){srcIs('tl');break}}catch(e){}
       }
@@ -13410,7 +13436,16 @@ ${B}#d3cpop button.on::after{content:"";position:absolute;inset:-4px;border-radi
       if(!c)return {ok:false,error:'pk_cancel'};
       return call('pkRegister',{id:c.id,clientDataJSON:enb(c.response.clientDataJSON),attestationObject:enb(c.response.attestationObject)});
     },
-    pkRemove:function(){return call('pkRemove',{})}
+    pkRemove:function(){return call('pkRemove',{})},
+    /* 1.38.0: Face ID spento = in pausa; per riaccenderlo basta firmare con la passkey che c'e' gia' */
+    pkResume:async function(){
+      var o=await call('pkResumeOptions',{});if(!o.ok)return o;
+      var pk=o.publicKey;pk.challenge=unb(pk.challenge);(pk.allowCredentials||[]).forEach(function(x){x.id=unb(x.id)});
+      var c;try{c=await navigator.credentials.get({publicKey:pk})}catch(e){return {ok:false,error:e&&e.name==='NotAllowedError'?'pk_cancel':'pk_failed'}}
+      if(!c)return {ok:false,error:'pk_cancel'};
+      var rs=c.response;
+      return call('pkResume',{id:c.id,clientDataJSON:enb(rs.clientDataJSON),authenticatorData:enb(rs.authenticatorData),signature:enb(rs.signature)});
+    }
   };
   function enb(b){var u=new Uint8Array(b),s='';for(var i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
   function unb(s){s=String(s).replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u.buffer}
@@ -14030,17 +14065,25 @@ ${B}#d3cpop button.on::after{content:"";position:absolute;inset:-4px;border-radi
 
   /* ---------- 1.1.0: Face ID (passkey) ---------- */
   var FXT={
-    it:{row:'Accedi con Face ID',on:'Attivo: entri senza password',off:'Entra senza password',ask:'Vuoi entrare con Face ID?',asksub:'La prossima volta ti basta guardare il telefono: niente password da scrivere. Il tuo volto resta sul tuo iPhone.',yes:'Attiva Face ID',later:'Non ora',done:'Face ID attivato',removed:'Face ID disattivato. Puoi cancellare la passkey anche da Impostazioni iPhone > Password.',unknown:'Face ID non è attivo per questo account: entra con la password e attivalo in Impostazioni.',fail:'Face ID non attivato. Riprova.',exists:'Face ID è già attivo su questo dispositivo.',max:'Hai già 5 dispositivi con Face ID: disattivalo e riattivalo.'},
-    en:{row:'Sign in with Face ID',on:'On: sign in without a password',off:'Sign in without a password',ask:'Sign in with Face ID?',asksub:'Next time just look at your phone: no password to type. Your face stays on your iPhone.',yes:'Turn on Face ID',later:'Not now',done:'Face ID turned on',removed:'Face ID turned off. You can also delete the passkey in iPhone Settings > Passwords.',unknown:'Face ID is not on for this account: sign in with your password and turn it on in Settings.',fail:'Face ID was not turned on. Try again.',exists:'Face ID is already on for this device.',max:'You already have 5 devices with Face ID: turn it off and on again.'},
-    es:{row:'Entrar con Face ID',on:'Activado: entras sin contraseña',off:'Entra sin contraseña',ask:'¿Quieres entrar con Face ID?',asksub:'La próxima vez solo tienes que mirar el teléfono: sin escribir contraseña. Tu cara se queda en tu iPhone.',yes:'Activar Face ID',later:'Ahora no',done:'Face ID activado',removed:'Face ID desactivado. También puedes borrar la llave de acceso en Ajustes del iPhone > Contraseñas.',unknown:'Face ID no está activado en esta cuenta: entra con la contraseña y actívalo en Ajustes.',fail:'Face ID no se ha activado. Inténtalo de nuevo.',exists:'Face ID ya está activado en este dispositivo.',max:'Ya tienes 5 dispositivos con Face ID: desactívalo y vuelve a activarlo.'},
-    fr:{row:'Connexion avec Face ID',on:'Activé : connexion sans mot de passe',off:'Connexion sans mot de passe',ask:'Se connecter avec Face ID ?',asksub:'La prochaine fois, il suffit de regarder votre téléphone : aucun mot de passe à saisir. Votre visage reste sur votre iPhone.',yes:'Activer Face ID',later:'Pas maintenant',done:'Face ID activé',removed:'Face ID désactivé. Vous pouvez aussi supprimer la clé d’identification dans Réglages iPhone > Mots de passe.',unknown:'Face ID n’est pas activé pour ce compte : connectez-vous avec le mot de passe et activez-le dans Réglages.',fail:'Face ID n’a pas été activé. Réessayez.',exists:'Face ID est déjà activé sur cet appareil.',max:'Vous avez déjà 5 appareils avec Face ID : désactivez-le puis réactivez-le.'},
-    de:{row:'Mit Face ID anmelden',on:'Aktiv: Anmeldung ohne Passwort',off:'Anmeldung ohne Passwort',ask:'Mit Face ID anmelden?',asksub:'Beim nächsten Mal reicht ein Blick aufs Handy: kein Passwort eintippen. Dein Gesicht bleibt auf deinem iPhone.',yes:'Face ID aktivieren',later:'Nicht jetzt',done:'Face ID aktiviert',removed:'Face ID deaktiviert. Du kannst den Passkey auch in den iPhone‑Einstellungen > Passwörter löschen.',unknown:'Face ID ist für dieses Konto nicht aktiv: Melde dich mit dem Passwort an und aktiviere es in den Einstellungen.',fail:'Face ID wurde nicht aktiviert. Versuche es erneut.',exists:'Face ID ist auf diesem Gerät schon aktiv.',max:'Du hast schon 5 Geräte mit Face ID: deaktiviere und aktiviere es neu.'}
+    it:{row:'Accedi con Face ID',on:'Attivo: entri senza password',off:'Entra senza password',ask:'Vuoi entrare con Face ID?',asksub:'La prossima volta ti basta guardare il telefono: niente password da scrivere. Il tuo volto resta sul tuo iPhone.',yes:'Attiva Face ID',later:'Non ora',done:'Face ID attivato',removed:'Face ID disattivato. Per riattivarlo ti basterà il Face ID: la passkey che hai già resta valida.',nokey:'Su questo telefono non trovo la passkey di prima. Vuoi crearne una nuova?',newkey:'Crea passkey',unknown:'Face ID non è attivo per questo account: entra con la password e attivalo in Impostazioni.',fail:'Face ID non attivato. Riprova.',exists:'Face ID è già attivo su questo dispositivo.',max:'Hai già 5 dispositivi con Face ID: disattivalo e riattivalo.'},
+    en:{row:'Sign in with Face ID',on:'On: sign in without a password',off:'Sign in without a password',ask:'Sign in with Face ID?',asksub:'Next time just look at your phone: no password to type. Your face stays on your iPhone.',yes:'Turn on Face ID',later:'Not now',done:'Face ID turned on',removed:'Face ID turned off. To turn it back on, Face ID is enough: the passkey you already have stays valid.',nokey:'I can’t find your previous passkey on this phone. Create a new one?',newkey:'Create passkey',unknown:'Face ID is not on for this account: sign in with your password and turn it on in Settings.',fail:'Face ID was not turned on. Try again.',exists:'Face ID is already on for this device.',max:'You already have 5 devices with Face ID: turn it off and on again.'},
+    es:{row:'Entrar con Face ID',on:'Activado: entras sin contraseña',off:'Entra sin contraseña',ask:'¿Quieres entrar con Face ID?',asksub:'La próxima vez solo tienes que mirar el teléfono: sin escribir contraseña. Tu cara se queda en tu iPhone.',yes:'Activar Face ID',later:'Ahora no',done:'Face ID activado',removed:'Face ID desactivado. Para reactivarlo bastará con Face ID: la llave de acceso que ya tienes sigue siendo válida.',nokey:'No encuentro tu llave de acceso anterior en este teléfono. ¿Quieres crear una nueva?',newkey:'Crear llave',unknown:'Face ID no está activado en esta cuenta: entra con la contraseña y actívalo en Ajustes.',fail:'Face ID no se ha activado. Inténtalo de nuevo.',exists:'Face ID ya está activado en este dispositivo.',max:'Ya tienes 5 dispositivos con Face ID: desactívalo y vuelve a activarlo.'},
+    fr:{row:'Connexion avec Face ID',on:'Activé : connexion sans mot de passe',off:'Connexion sans mot de passe',ask:'Se connecter avec Face ID ?',asksub:'La prochaine fois, il suffit de regarder votre téléphone : aucun mot de passe à saisir. Votre visage reste sur votre iPhone.',yes:'Activer Face ID',later:'Pas maintenant',done:'Face ID activé',removed:'Face ID désactivé. Pour le réactiver, Face ID suffira : la clé d’identification que vous avez déjà reste valable.',nokey:'Je ne trouve pas votre clé d’identification précédente sur ce téléphone. En créer une nouvelle ?',newkey:'Créer une clé',unknown:'Face ID n’est pas activé pour ce compte : connectez-vous avec le mot de passe et activez-le dans Réglages.',fail:'Face ID n’a pas été activé. Réessayez.',exists:'Face ID est déjà activé sur cet appareil.',max:'Vous avez déjà 5 appareils avec Face ID : désactivez-le puis réactivez-le.'},
+    de:{row:'Mit Face ID anmelden',on:'Aktiv: Anmeldung ohne Passwort',off:'Anmeldung ohne Passwort',ask:'Mit Face ID anmelden?',asksub:'Beim nächsten Mal reicht ein Blick aufs Handy: kein Passwort eintippen. Dein Gesicht bleibt auf deinem iPhone.',yes:'Face ID aktivieren',later:'Nicht jetzt',done:'Face ID aktiviert',removed:'Face ID deaktiviert. Zum Wiedereinschalten reicht Face ID: Dein bestehender Passkey bleibt gültig.',nokey:'Ich finde deinen bisherigen Passkey auf diesem Telefon nicht. Einen neuen erstellen?',newkey:'Passkey erstellen',unknown:'Face ID ist für dieses Konto nicht aktiv: Melde dich mit dem Passwort an und aktiviere es in den Einstellungen.',fail:'Face ID wurde nicht aktiviert. Versuche es erneut.',exists:'Face ID ist auf diesem Gerät schon aktiv.',max:'Du hast schon 5 Geräte mit Face ID: deaktiviere und aktiviere es neu.'}
   };
   function FX(k){var d=FXT[LANGS_OK(typeof lang!=='undefined'?lang:'en')];return d[k]!==undefined?d[k]:FXT.en[k]}
   var FIDIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 10v1.5M15 10v1.5M12 10v3.5h-1M9 16.2c1.8 1.4 4.2 1.4 6 0"/></svg>';
   (function(){var st=document.createElement('style');st.textContent='.ntask.nxfid i{background:rgba(207,165,81,.16);color:var(--gold,#cfa551);animation:none}.ntask.nxfid i svg{width:34px;height:34px}.pkrow.pfrow{display:flex;align-items:center;gap:13px;width:100%;margin:0!important;padding:8px 14px 8px 8px!important;box-sizing:border-box}.pkrow .pftx{flex:1;min-width:0}.pkrow input[switch]{flex:0 0 auto}';document.head.appendChild(st)})();
   function pkHave(){var u=NXAuth.user()||{};return (u.pk||0)>0}
   async function pkTurnOn(){
+    /* se c'e' una passkey in pausa si riaccende quella (solo Face ID); se sul telefono non c'e' piu', se ne crea una nuova */
+    var m=null;try{m=await NXAuth.me()}catch(e){}
+    if(m&&m.ok&&(m.user.pkp||0)>0){
+      var r0=await NXAuth.pkResume();
+      if(r0.ok){msg('\u2713 '+FX('done'));return true}
+      if(r0.error==='pk_cancel'||r0.error==='pk_unknown'||r0.error==='pk_failed'){if(!(await nxAsk(FX('nokey'),{title:FX('row'),ok:FX('newkey')})))return false}
+      else if(r0.error!=='pk_none'){msg(r0.error==='network'?E('network'):FX('fail'));return false}
+    }
     var r=await NXAuth.pkRegister();
     if(r.ok){try{localStorage.setItem('nx_pkask','1')}catch(e){}msg('✓ '+FX('done'));return true}
     if(r.error!=='pk_cancel')msg(r.error==='pk_exists'?FX('exists'):r.error==='pk_max'?FX('max'):r.error==='network'?E('network'):FX('fail'));
@@ -15403,4 +15446,294 @@ var LOOK={tab:0,adv:{}};
     }
     return oT.call(this,b,cls,items);
   };
+})();
+/* ===== Musica di sottofondo (1.38.0) =====
+   La musica non è un file: la crea l'app mentre suona (Web Audio), quindi niente download, niente diritti,
+   e non è mai identica. Lo-fi chill a 74 bpm: piano elettrico, pad, basso, batteria morbida, melodia a frasi, fruscio del vinile.
+   Spenta di partenza (tc_music {on,vol}); si accende in Profilo › Impostazioni › Musica.
+   Su iPhone il suono può partire solo dopo un tocco: se è accesa parte al primo tocco dopo l'apertura e si ferma quando esci dall'app. */
+var MZ_T={
+ it:{grp:'Musica',t:'Musica di sottofondo',sub:'Brano chill dell\u2019app, in loop',vol:'Volume',note:'La musica la crea l’app mentre suona: cambia sempre un po’ e non consuma dati. Su iPhone parte al primo tocco dopo che apri l’app e si ferma quando esci.'},
+ en:{grp:'Music',t:'Background music',sub:'Chill track by the app, looping',vol:'Volume',note:'The app creates the music as it plays: it keeps changing a little and uses no data. On iPhone it starts at your first tap after opening the app and stops when you leave.'},
+ es:{grp:'Música',t:'Música de fondo',sub:'Pista chill de la app, en bucle',vol:'Volumen',note:'La app crea la música mientras suena: cambia siempre un poco y no gasta datos. En iPhone empieza con tu primer toque al abrir la app y se para al salir.'},
+ fr:{grp:'Musique',t:'Musique de fond',sub:'Morceau chill de l\u2019app, en boucle',vol:'Volume',note:'L’app crée la musique pendant qu’elle joue : elle change toujours un peu et ne consomme pas de données. Sur iPhone, elle démarre à votre premier toucher après l’ouverture et s’arrête quand vous quittez.'},
+ de:{grp:'Musik',t:'Hintergrundmusik',sub:'Chill-Track der App, in Schleife',vol:'Lautstärke',note:'Die App erzeugt die Musik beim Abspielen: Sie verändert sich ständig ein wenig und verbraucht keine Daten. Auf dem iPhone startet sie beim ersten Tippen nach dem Öffnen und stoppt, wenn du die App verlässt.'}
+};
+function mzt(k){const L=MZ_T[lang]||MZ_T.it;return L[k]!=null?L[k]:MZ_T.it[k]}
+var NXMZ=(function(){
+  const KEY='tc_music';
+  const AC=window.AudioContext||window.webkitAudioContext;
+  const BPM=74,BEAT=60/BPM,E8=BEAT/2,BAR=BEAT*4,SW=.16;
+  const R=Math.random,pick=a=>a[Math.floor(R()*a.length)],mf=m=>440*Math.pow(2,(m-69)/12);
+  /* accordi (un accordo per battuta): b = basso, k = note del piano. Tutti in Do maggiore / La minore, così la melodia pentatonica sta bene su tutti */
+  const PROGS=[
+    [{b:41,k:[57,60,64,67]},{b:40,k:[55,59,62,64]},{b:38,k:[53,57,60,64]},{b:36,k:[52,55,59,62]}],
+    [{b:45,k:[55,59,60,64]},{b:38,k:[53,57,60,64]},{b:43,k:[53,57,59,64]},{b:36,k:[52,55,59,62]}],
+    [{b:41,k:[52,57,60,64]},{b:43,k:[52,55,59,62]},{b:40,k:[55,59,62,64]},{b:45,k:[55,59,60,64]}],
+    [{b:38,k:[53,57,60,64]},{b:40,k:[55,59,62,64]},{b:41,k:[57,60,64,67]},{b:43,k:[52,55,59,62]}]
+  ];
+  const SCALE=[67,69,72,74,76,79,81,84];
+  const DR=[{k:[0,3]},{k:[0,3,5]},{k:[0,4,5]}];
+  const LV={keys:.30,pad:.11,bass:.40,mel:.15,drum:.52,vin:.035};
+  let ctx=null,G=null,timer=null,running=false,armed=false,bufs=null,nextBar=0,S=null;
+
+  function cfg(){let c=null;try{c=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}c=c&&typeof c==='object'?c:{};
+    return{on:!!c.on,vol:c.vol==null?60:Math.max(0,Math.min(100,+c.vol||0))}}
+  function save(c){try{localStorage.setItem(KEY,JSON.stringify(c))}catch(e){}}
+  const gainOf=v=>Math.pow(v/100,1.6)*1.4;
+
+  function makeBufs(c){
+    const sr=c.sampleRate;
+    const noise=c.createBuffer(1,sr,sr),nd=noise.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=R()*2-1;
+    const len=Math.floor(sr*2.8),ir=c.createBuffer(2,len,sr);
+    for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(R()*2-1)*Math.pow(1-i/len,2.8)}
+    const vl=sr*4,vin=c.createBuffer(1,vl,sr),vd=vin.getChannelData(0);let y=0,k=0,amp=0;
+    for(let i=0;i<vl;i++){y=.96*y+.04*(R()*2-1);if(k<=0&&R()<.0003){k=24;amp=(.4+R()*.6)*(R()<.5?-1:1)}
+      let s=y*.5;if(k>0){s+=amp*(k/24);k--}vd[i]=s}
+    return{noise,ir,vin};
+  }
+  function makeGraph(c,dest){
+    const g={};
+    g.out=c.createGain();g.out.gain.value=0;
+    g.comp=c.createDynamicsCompressor();g.comp.threshold.value=-20;g.comp.knee.value=12;g.comp.ratio.value=3;g.comp.attack.value=.01;g.comp.release.value=.25;
+    g.warm=c.createBiquadFilter();g.warm.type='lowpass';g.warm.frequency.value=2600;g.warm.Q.value=.4;
+    g.warm.connect(g.comp);g.comp.connect(g.out);g.out.connect(dest);
+    g.rev=c.createConvolver();g.rev.buffer=bufs.ir;const rg=c.createGain();rg.gain.value=.8;g.rev.connect(rg);rg.connect(g.warm);
+    g.dly=c.createDelay(2);g.dly.delayTime.value=E8*3;const fb=c.createGain();fb.gain.value=.3;const df=c.createBiquadFilter();df.type='lowpass';df.frequency.value=2000;
+    g.dly.connect(df);df.connect(fb);fb.connect(g.dly);const dg=c.createGain();dg.gain.value=.45;df.connect(dg);dg.connect(g.warm);
+    /* il piano e il pad si abbassano un attimo sulla cassa: la «pompa» tipica del lo-fi */
+    g.duck=c.createGain();g.duck.connect(g.warm);
+    g.bus={};Object.keys(LV).forEach(k=>{const b=c.createGain();b.gain.value=LV[k];b.connect(k==='keys'||k==='pad'?g.duck:g.warm);g.bus[k]=b});
+    g.kf=c.createBiquadFilter();g.kf.type='lowpass';g.kf.frequency.value=2300;g.kf.connect(g.bus.keys);
+    g.pf=c.createBiquadFilter();g.pf.type='lowpass';g.pf.frequency.value=850;g.pf.connect(g.bus.pad);
+    g.bf=c.createBiquadFilter();g.bf.type='lowpass';g.bf.frequency.value=360;g.bf.connect(g.bus.bass);
+    g.df=c.createBiquadFilter();g.df.type='lowpass';g.df.frequency.value=6500;g.df.connect(g.bus.drum);
+    g.sk=c.createGain();g.sk.gain.value=.22;g.sk.connect(g.rev);g.kf.connect(g.sk);
+    g.sp=c.createGain();g.sp.gain.value=.5;g.sp.connect(g.rev);g.pf.connect(g.sp);
+    g.sm=c.createGain();g.sm.gain.value=.35;g.sm.connect(g.rev);g.bus.mel.connect(g.sm);g.bus.mel.connect(g.dly);
+    g.sd=c.createGain();g.sd.gain.value=.12;g.sd.connect(g.rev);
+    /* «wow» del nastro: il piano ondeggia di pochi centesimi */
+    g.wow=c.createOscillator();g.wow.frequency.value=.33;g.wowG=c.createGain();g.wowG.gain.value=6;g.wow.connect(g.wowG);g.wow.start();
+    g.vin=c.createBufferSource();g.vin.buffer=bufs.vin;g.vin.loop=true;const vh=c.createBiquadFilter();vh.type='highpass';vh.frequency.value=250;
+    g.vin.connect(vh);vh.connect(g.bus.vin);g.vin.start();
+    return g;
+  }
+  /* ---- strumenti ---- */
+  function ep(c,g,t,m,dur,vel){
+    const f=mf(m),o=c.createOscillator(),mo=c.createOscillator(),mg=c.createGain(),a=c.createGain();
+    o.frequency.value=f;mo.frequency.value=f;
+    mg.gain.setValueAtTime(f*1.1,t);mg.gain.exponentialRampToValueAtTime(f*.06,t+1.1);
+    mo.connect(mg);mg.connect(o.frequency);g.wowG.connect(o.detune);
+    a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(vel*.2,t+.006);a.gain.exponentialRampToValueAtTime(vel*.09,t+.45);
+    a.gain.exponentialRampToValueAtTime(vel*.04,t+dur);a.gain.linearRampToValueAtTime(0,t+dur+.35);
+    o.connect(a);a.connect(g.kf);const e=t+dur+.4;o.start(t);mo.start(t);o.stop(e);mo.stop(e);
+    o.onended=()=>{try{g.wowG.disconnect(o.detune)}catch(x){}};
+  }
+  function pad(c,g,t,ms,dur){
+    ms.forEach((m,i)=>{[0,9].forEach(dt=>{
+      const o=c.createOscillator(),a=c.createGain();o.type='triangle';o.frequency.value=mf(m);o.detune.value=dt-4+i;
+      a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(.05,t+1.1);a.gain.setValueAtTime(.05,t+dur);a.gain.linearRampToValueAtTime(0,t+dur+1.3);
+      o.connect(a);a.connect(g.pf);o.start(t);o.stop(t+dur+1.4);
+    })});
+  }
+  function bass(c,g,t,m,dur,vel){
+    const f=mf(m),o=c.createOscillator(),o2=c.createOscillator(),a=c.createGain(),a2=c.createGain();
+    o.frequency.value=f;o2.type='triangle';o2.frequency.value=f*2;a2.gain.value=.14;
+    a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(vel*.5,t+.012);a.gain.exponentialRampToValueAtTime(vel*.22,t+dur);a.gain.linearRampToValueAtTime(0,t+dur+.09);
+    o.connect(a);o2.connect(a2);a2.connect(a);a.connect(g.bf);const e=t+dur+.12;o.start(t);o2.start(t);o.stop(e);o2.stop(e);
+  }
+  function mel(c,g,t,m,dur,vel){
+    const f=mf(m),o=c.createOscillator(),o2=c.createOscillator(),a=c.createGain(),a2=c.createGain();
+    o.frequency.value=f;o2.frequency.value=f*2;
+    a2.gain.setValueAtTime(.3,t);a2.gain.exponentialRampToValueAtTime(.01,t+.3);
+    a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(vel*.3,t+.014);a.gain.exponentialRampToValueAtTime(vel*.08,t+dur);a.gain.exponentialRampToValueAtTime(.0005,t+dur+.9);
+    o.connect(a);o2.connect(a2);a2.connect(a);a.connect(g.bus.mel);const e=t+dur+1;o.start(t);o2.start(t);o.stop(e);o2.stop(e);
+  }
+  function nz(c,t,len){const s=c.createBufferSource();s.buffer=bufs.noise;s.start(t,R()*.5);s.stop(t+len);return s}
+  function kick(c,g,t,v){
+    const o=c.createOscillator(),a=c.createGain();
+    o.frequency.setValueAtTime(125,t);o.frequency.exponentialRampToValueAtTime(46,t+.11);
+    a.gain.setValueAtTime(v,t);a.gain.exponentialRampToValueAtTime(.001,t+.42);
+    o.connect(a);a.connect(g.df);o.start(t);o.stop(t+.45);
+    const d=g.duck.gain;d.setValueAtTime(1,t);d.linearRampToValueAtTime(.72,t+.02);d.setTargetAtTime(1,t+.06,.13);
+  }
+  function snare(c,g,t,v){
+    const s=nz(c,t,.25),bp=c.createBiquadFilter(),a=c.createGain();bp.type='bandpass';bp.frequency.value=1800;bp.Q.value=.8;
+    a.gain.setValueAtTime(v*.38,t);a.gain.exponentialRampToValueAtTime(.001,t+.17);s.connect(bp);bp.connect(a);a.connect(g.df);a.connect(g.sd);
+    const o=c.createOscillator(),b=c.createGain();o.type='triangle';o.frequency.value=185;
+    b.gain.setValueAtTime(v*.2,t);b.gain.exponentialRampToValueAtTime(.001,t+.08);o.connect(b);b.connect(g.df);o.start(t);o.stop(t+.1);
+  }
+  function hat(c,g,t,v,open){
+    const len=open?.25:.05,s=nz(c,t,len),hp=c.createBiquadFilter(),a=c.createGain();hp.type='highpass';hp.frequency.value=7200;
+    a.gain.setValueAtTime(v*.085,t);a.gain.exponentialRampToValueAtTime(.001,t+(open?.22:.035));s.connect(hp);hp.connect(a);a.connect(g.df);
+  }
+  /* ---- arrangiamento: sezioni di 8 battute che cambiano strati, giro di accordi e ritmo ---- */
+  const st=i=>i*E8+(i%2?SW*E8:0);
+  function motif(){
+    for(let n=0;n<6;n++){
+      const out=[];let ix=2+Math.floor(R()*3);
+      for(let s=0;s<16;s++){let p=s%2?.2:.4;if(s===0)p=.75;if(s===15)p=.05;
+        if(R()<p){ix=Math.max(0,Math.min(SCALE.length-1,ix+pick([-2,-1,-1,0,1,1,2])));out.push([s,ix])}}
+      if(out.length>=3&&out.length<=7){out.forEach((x,i)=>{const nx=i+1<out.length?out[i+1][0]:16;x[2]=Math.min(4,nx-x[0])});return out}
+    }
+    return[[0,3,3],[4,4,2],[8,2,4]];
+  }
+  function newSection(t){
+    const s=S.sec;
+    if(s===0)S.L={pad:1,dr:0,bass:0,mel:0};
+    else{
+      let dr=s===1||S.noDr>=1?1:(R()<.82?1:0);S.noDr=dr?0:S.noDr+1;
+      const m=S.lastMel>=2?0:(R()<.55?1:0);S.lastMel=m?S.lastMel+1:0;
+      S.L={dr,bass:dr?(R()<.92?1:0):(R()<.4?1:0),pad:R()<.6?1:0,mel:m};
+      if(R()<.45){let p;do{p=Math.floor(R()*PROGS.length)}while(p===S.prog);S.prog=p}
+      if(R()<.35)S.dr=Math.floor(R()*DR.length);
+      S.keys=R()<.6?'hold':'rh';
+    }
+    if(S.L.mel)S.mot=motif();
+    try{G.warm.frequency.setTargetAtTime(S.L.dr?5200:2600,t,1.6)}catch(e){}
+    S.sec++;
+  }
+  function schedBar(c,g,t){
+    const b8=S.bar%8;if(b8===0)newSection(t);
+    const P=PROGS[S.prog],ch=P[S.bar%4],L=S.L;
+    if(S.keys==='hold')ch.k.forEach((m,i)=>ep(c,g,t+i*.013+R()*.008,m,BAR*.95,.75+R()*.2));
+    else{ch.k.forEach((m,i)=>ep(c,g,t+i*.01,m,BEAT*1.4,.8+R()*.15));ch.k.forEach((m,i)=>ep(c,g,t+st(3)+i*.008,m,BEAT*2.3,.6+R()*.15))}
+    if(L.pad)pad(c,g,t,ch.k,BAR);
+    if(L.bass){bass(c,g,t,ch.b,BEAT*1.6,.9);if(R()<.6)bass(c,g,t+st(4),ch.b,BEAT*1.2,.7);if(R()<.4)bass(c,g,t+st(7),ch.b+7,BEAT*.4,.5)}
+    if(L.dr){
+      const D=DR[S.dr],j=()=>(R()-.5)*.008;
+      for(let i=0;i<8;i++){
+        const tt=t+st(i);
+        if(R()>.08)hat(c,g,tt+j(),(i%2?.5:.8)+(R()-.5)*.3,i===7&&R()<.2);
+        if(D.k.indexOf(i)>=0)kick(c,g,tt,.8);
+        if(i===2||i===6)snare(c,g,tt+j()+.01,.85);
+      }
+      if(b8===7){snare(c,g,t+st(7)+.01,.3);if(R()<.5)snare(c,g,t+st(5)+.01,.22)}
+      else if(R()<.15)snare(c,g,t+st(7)+.01,.18);
+    }
+    if(L.mel&&S.mot){
+      const half=S.bar%2,grp=b8>>1;
+      S.mot.forEach((x,i)=>{
+        let s=x[0]-half*8;if(s<0||s>7)return;
+        let ix=x[1],len=x[2];
+        if(grp===1&&i===S.mot.length-1)ix=Math.max(0,Math.min(SCALE.length-1,ix+(R()<.5?-1:1)));
+        if(grp===3&&half===1){if(i!==S.mot.length-1)return;s=0;len=6;ix=Math.min(ix,4)}
+        mel(c,g,t+st(s)+(R()-.5)*.01,SCALE[ix],len*E8*.9,.8+R()*.2);
+      });
+    }
+    S.bar++;
+  }
+  function reset(){S={sec:0,bar:0,prog:Math.floor(R()*PROGS.length),dr:0,keys:'hold',L:{},mot:null,lastMel:0,noDr:0}}
+  function tick(){if(!running||!ctx)return;while(nextBar<ctx.currentTime+.6){schedBar(ctx,G,nextBar);nextBar+=BAR}}
+  /* ---- accendi / spegni ---- */
+  function ensure(){
+    if(ctx)return ctx;if(!AC)return null;
+    try{ctx=new AC({latencyHint:'playback'})}catch(e){try{ctx=new AC()}catch(x){return null}}
+    bufs=makeBufs(ctx);
+    ctx.onstatechange=()=>{if(running&&ctx.state!=='running'&&document.visibilityState==='visible')arm()};
+    return ctx;
+  }
+  function start(){
+    if(running)return;const c=ensure();if(!c)return;
+    try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+    try{const s=c.createBufferSource();s.buffer=c.createBuffer(1,1,22050);s.connect(c.destination);s.start(0)}catch(e){}
+    const go=()=>{
+      if(running||!cfg().on||document.visibilityState!=='visible')return;
+      if(c.state!=='running'){arm();return}
+      disarm();running=true;reset();G=makeGraph(c,c.destination);
+      const n=c.currentTime;G.out.gain.setValueAtTime(0,n);G.out.gain.linearRampToValueAtTime(gainOf(cfg().vol),n+3);
+      nextBar=n+.15;tick();clearInterval(timer);timer=setInterval(tick,120);
+    };
+    if(c.state==='running')go();else{let p=null;try{p=c.resume()}catch(e){}if(p&&p.then)p.then(go,()=>arm());else go()}
+  }
+  function stop(){
+    disarm();if(!running&&!G)return;running=false;clearInterval(timer);timer=null;
+    const old=G;G=null;
+    try{const n=ctx.currentTime;old.out.gain.cancelScheduledValues(n);old.out.gain.setValueAtTime(old.out.gain.value,n);old.out.gain.linearRampToValueAtTime(0,n+.4)}catch(e){}
+    setTimeout(()=>{try{old.vin.stop();old.wow.stop();old.out.disconnect()}catch(e){}if(!running&&ctx){try{ctx.suspend()}catch(e){}}},500);
+    try{if(navigator.audioSession&&!cfg().on)navigator.audioSession.type='auto'}catch(e){}
+  }
+  function setVol(v){const c=cfg();c.vol=v;save(c);if(G&&ctx)try{G.out.gain.cancelScheduledValues(ctx.currentTime);G.out.gain.setTargetAtTime(gainOf(v),ctx.currentTime,.08)}catch(e){}}
+  function setOn(on){const c=cfg();c.on=!!on;save(c);if(on)start();else stop()}
+  /* iPhone: il suono parte solo dopo un tocco */
+  const EV=['touchend','pointerup','click','keydown'];
+  function onGesture(){disarm();if(cfg().on)start()}
+  function arm(){if(armed)return;armed=true;EV.forEach(e=>document.addEventListener(e,onGesture,{capture:true,passive:true}))}
+  function disarm(){if(!armed)return;armed=false;EV.forEach(e=>document.removeEventListener(e,onGesture,{capture:true}))}
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')stop();else if(cfg().on)start()});
+  window.addEventListener('pagehide',()=>stop());
+  setTimeout(()=>{if(cfg().on)start()},600);
+  /* per i test: suona in un contesto offline e restituisce il risultato */
+  function render(sec){
+    const OC=window.OfflineAudioContext||window.webkitOfflineAudioContext;const c=new OC(2,Math.floor(44100*sec),44100);
+    bufs=makeBufs(c);reset();const g=makeGraph(c,c.destination);G=g;g.out.gain.value=gainOf(60);
+    let t=.05;while(t<sec){schedBar(c,g,t);t+=BAR}
+    return c.startRendering().then(b=>{G=null;bufs=ctx?makeBufs(ctx):null;return b});
+  }
+  return{cfg,setOn,setVol,start,stop,render,get playing(){return running}};
+})();
+(function(){
+  const st=document.createElement('style');
+  st.textContent='#pf-screen .pfrow.mzrow,#pf-screen .pfrow.mzvol{padding-right:16px!important;cursor:default}#pf-screen .pfrow .mzsw{padding:0!important;border:0!important;background:none!important;min-height:0!important;border-radius:0!important;box-shadow:none!important}.pfrow.mzrow .pftx{flex:1;min-width:0}'+
+    '.pfrow.mzvol .ccrng{flex:1;min-width:0}.pfrow.mzvol.off{display:none}.pfrow.mzvol b{font-weight:500;font-size:15px;white-space:nowrap}'+
+    '.pfrow.mzvol output{min-width:34px;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}'+
+    '.pfrow .mzsw{padding:0;display:flex;flex:0 0 auto;margin-left:auto}.pfrow.mzrow .pftx{flex:1 1 auto;min-width:0}.mznote{margin:8px 6px 0;font-size:12.5px;line-height:1.4;color:var(--muted)}';
+  document.head.appendChild(st);
+  const NOTE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>';
+  const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  const COL='#ec4899';
+  const prev=renderSettings;
+  renderSettings=function(p){
+    prev(p);
+    try{
+      const dl=[...p.querySelectorAll('.pfl')].find(l=>l.textContent===pt('data'));
+      const lab=document.createElement('div');lab.className='pfl';lab.textContent=mzt('grp');
+      const g=document.createElement('div');g.className='pfg mzg';
+      if(dl){dl.before(lab);dl.before(g)}else{p.appendChild(lab);p.appendChild(g)}
+      const c=NXMZ.cfg();
+      const r=document.createElement('label');r.className='pfrow mzrow';
+      r.innerHTML='<span class="pfic">'+NOTE+'</span><span class="pftx"><span></span><small></small></span>';
+      r.querySelector('.pfic').style.color=COL;r.querySelector('.pftx span').textContent=mzt('t');r.querySelector('small').textContent=mzt('sub');
+      const sw=document.createElement('input');sw.type='checkbox';sw.setAttribute('switch','');sw.checked=c.on;const sww=document.createElement('span');sww.className='swrow mzsw';sww.appendChild(sw);r.appendChild(sww);g.appendChild(r);
+      const v=document.createElement('div');v.className='pfrow mzvol'+(c.on?'':' off');
+      v.innerHTML='<span class="pfic">'+SPK+'</span><b></b>';v.querySelector('.pfic').style.color=COL;v.querySelector('b').textContent=mzt('vol');
+      const rg=document.createElement('input');rg.type='range';rg.min=0;rg.max=100;rg.step=5;rg.value=c.vol;rg.className='ccrng';rg.setAttribute('aria-label',mzt('vol'));
+      const o=document.createElement('output');o.textContent=c.vol;
+      rg.oninput=()=>{o.textContent=rg.value;NXMZ.setVol(+rg.value)};
+      v.appendChild(rg);v.appendChild(o);g.appendChild(v);
+      sw.onchange=()=>{NXMZ.setOn(sw.checked);v.classList.toggle('off',!sw.checked);try{haptic()}catch(e){}};
+      const n=document.createElement('div');n.className='mznote';n.textContent=mzt('note');g.after(n);
+    }catch(e){}
+  };
+})();
+/* ===== Conferme con il foglio del Design 3.0 (1.38.0) =====
+   Al posto della finestrella di sistema (confirm) si usa lo stesso foglio dal basso di «Elimina script». nxAsk(testo,{title,ok,red}) → Promise<boolean> */
+var ASK_T={
+ it:{reset:'Ripristina',go:'Continua',remove:'Togli'},
+ en:{reset:'Reset',go:'Continue',remove:'Remove'},
+ es:{reset:'Restablecer',go:'Continuar',remove:'Quitar'},
+ fr:{reset:'Réinitialiser',go:'Continuer',remove:'Retirer'},
+ de:{reset:'Zurücksetzen',go:'Weiter',remove:'Entfernen'}
+};
+function askT(k){const L=ASK_T[lang]||ASK_T.it;return L[k]!=null?L[k]:ASK_T.it[k]}
+function nxAsk(text,o){
+  o=o||{};
+  /* stessa finestra di «Vuoi uscire?» */
+  return ncConfirm(o.title?{title:o.title,text:text,ok:o.ok||'OK',cancel:scdt('cancel'),primary:!o.red}:{title:text,ok:o.ok||'OK',cancel:scdt('cancel'),primary:!o.red});
+}
+/* ===== Versione in fondo al Profilo, sotto «Esci» (1.38.0) ===== */
+(function(){
+  const st=document.createElement('style');
+  st.textContent='.pfver{margin:18px 0 6px;text-align:center;font-family:var(--d3m,ui-monospace,monospace);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);opacity:.8}.pfver b{color:var(--goldfg);font-weight:600}';
+  document.head.appendChild(st);
+  const prev=renderProfile;
+  renderProfile=function(){
+    prev.apply(this,arguments);
+    try{if(PF.page)return;const p=$('pf-screen');if(!p||p.querySelector('.pfver'))return;
+      const d=document.createElement('div');d.className='pfver';d.innerHTML='NexusCharts · <b></b>';d.querySelector('b').textContent='v'+VERSION;p.appendChild(d)}catch(e){}
+  };
+})();
+/* se un avviso è partito un attimo prima di entrare nell'app, appena dentro diventa la pillola in basso */
+(function(){
+  try{new MutationObserver(()=>{if(!document.body.classList.contains('inapp'))return;const el=$('msg');if(el&&el.textContent){const tx=el.textContent;el.textContent='';nxToast(tx)}}).observe(document.body,{attributes:true,attributeFilter:['class']})}catch(e){}
 })();
