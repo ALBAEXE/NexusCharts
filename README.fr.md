@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.46.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.46.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.46.0 — Règle et dessins favoris
+### 🆕 Nouveautés de la 1.46.1 — Guide de la Règle
+
+- 🧭 Le guide en haut de la Règle compte de nouveau les bonnes étapes (1 sur 4 … 4 sur 4).
+
+### Auparavant, dans la 1.46.0 — Règle et dessins favoris
 
 - 📏 Nouvelle **Règle** : touche deux points pour voir l'écart de prix et en %, ticks et pips, barres, durée et volume. Vert à la hausse, rouge à la baisse ; elle disparaît au toucher suivant.
 - ⭐ **Favoris** dans Dessins : appuie longuement sur un outil pour le placer en haut.
@@ -79,11 +83,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⌨️ Touche le pourcentage à côté d'un curseur pour saisir la valeur exacte.
 - ➕ Le « + » des couleurs perso des dessins est centré.
 
-### Auparavant, dans la 1.45.1 — Palette compacte
+<details>
+<summary>Auparavant, dans la 1.45.1 — Palette compacte</summary>
 
 - 🎨 Palette de couleurs et menu épaisseur/style plus petits : le graphique reste visible autour.
 - 📍 La palette ne s'ouvre plus sous la barre du bas.
 - ● Points des séances ouvertes plus nets, sans le halo coupé.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.45.0 — Couleurs et suppression des dessins</summary>
@@ -100,15 +107,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎬 Partager, c'est maintenant Photo ou Vidéo : la vidéo construit toujours le graphique avec tout ce que tu as dessiné.
 - ⏱️ Choisis une vidéo courte (6 s) ou longue (11 s).
 - 🖤 La fenêtre de partage a un fond noir uni, avec des cadres et des boutons plus visibles.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.43.0 — Deux nouveaux styles vidéo</summary>
-
-- 🔍 Zoom : depuis le graphique entier, la vue se rapproche du dernier mouvement, avec la variation qui monte.
-- ✏️ Mon setup : d'abord les bougies, puis tes dessins apparaissent un par un.
-- 📘 README entièrement mis à jour : 83 indicateurs, types de graphique, unités de temps, profil et historique.
 
 </details>
 
@@ -273,7 +271,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.46.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.46.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

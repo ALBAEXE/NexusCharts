@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.46.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.46.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.46.0 — Righello e disegni preferiti
+### 🆕 Novità della 1.46.1 — Guida del Righello
+
+- 🧭 La guida in alto del Righello conta di nuovo i passaggi giusti (1 di 4 … 4 di 4).
+
+### In precedenza, nella 1.46.0 — Righello e disegni preferiti
 
 - 📏 Nuovo **Righello**: tocca due punti e vedi differenza di prezzo e %, tick e pip, barre, tempo e volume. Verde se sale, rosso se scende; sparisce al tocco successivo.
 - ⭐ **Preferiti** nei Disegni: tieni premuto uno strumento per metterlo in cima.
@@ -79,11 +83,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⌨️ Tocca la percentuale accanto a una leva per scrivere il valore esatto.
 - ➕ Il «+» per i colori tuoi dei disegni è centrato.
 
-### In precedenza, nella 1.45.1 — Tavolozza compatta
+<details>
+<summary>In precedenza, nella 1.45.1 — Tavolozza compatta</summary>
 
 - 🎨 Tavolozza dei colori e menu di spessore/stile più piccoli: il grafico resta visibile intorno.
 - 📍 La tavolozza non si apre più sotto la barra in basso.
 - ● Pallini delle sessioni aperte più puliti, senza l'alone tagliato.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.45.0 — Colori ed eliminazione dei disegni</summary>
@@ -100,15 +107,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎬 Condividi ora è solo Foto o Video: il video costruisce sempre il grafico con tutto quello che ci hai disegnato.
 - ⏱️ Scegli un video breve (6 s) o lungo (11 s).
 - 🖤 La finestra di condivisione ha lo sfondo nero pieno, con cornici e bottoni più visibili.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.43.0 — Due nuovi stili video</summary>
-
-- 🔍 Zoom: dal grafico intero la vista si avvicina sull'ultimo movimento, con la variazione che sale.
-- ✏️ Il mio setup: prima le candele, poi i tuoi disegni compaiono uno alla volta.
-- 📘 README aggiornato in tutte le parti: 83 indicatori, tipi di grafico, timeframe, profilo e storico.
 
 </details>
 
@@ -273,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.46.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.46.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

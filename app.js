@@ -1,4 +1,4 @@
-const VERSION='1.46.0';
+const VERSION='1.46.1';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -11156,6 +11156,7 @@ body.inapp.d3pick #dban button{padding:0 14px;font-size:14px}
   /* ---- passi di ogni disegno: per ogni punto [testo per spostare, testo per toccare] ---- */
   var STEPS={
     trend:[['g_ms','g_ts'],['g_mn','g_te']],
+    ruler:[['g_ms','g_ts'],['g_mn','g_te']],
     arrow:[['g_ms','g_ts'],['g_mt','g_te']],
     rect:[['g_m1','g_t1'],['g_m2','g_te']],
     ellipse:[['g_m1','g_t1'],['g_m2','g_te']],
