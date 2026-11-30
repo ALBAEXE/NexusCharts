@@ -1,8 +1,8 @@
-# v1.42.0 — Chart videos
+# v1.43.0 — Two new video styles
 ### Added
-- Share chart: choose Photo or Video. The video (about 6 seconds) shows the chart building from left to right behind a moving gold line, with the price following the candle under the line; then the last candle pulses and the clip ends with the NexusCharts signature and motto.
-- Video formats: Original (same layout as the photo) and Vertical 9:16.
-- The video is created on the device (no upload), with a progress indicator and a looping preview before sharing. If a device cannot record video, the photo remains available.
+- Chart video style "Zoom": starting from the whole chart, a dashed gold frame marks the latest move and the view glides in on it, while the daily change counts up; the last candle then pulses.
+- Chart video style "My setup": candles and indicators appear first, then the drawings on the chart are revealed one at a time.
+- Style picker in the video options (Build-up · Zoom · My setup), alongside the Original and Vertical 9:16 formats.
 
 ### Documentation
-- README updated in 5 languages: new in 1.42.0.
+- README fully reviewed and updated in 5 languages: indicator count and groups, chart types, timeframe window with favourite and custom timeframes, Chart appearance, sharing as photo or video, session notifications, profile dashboard, Face ID, roadmap and credits for the historical price data.

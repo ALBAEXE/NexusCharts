@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.42.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.43.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 | | |
 |---|---|
 | ⚡ **Precios en vivo** | Los precios llegan en directo desde nuestro servidor de datos, a menudo varias veces por segundo |
-| 📈 **42 indicadores + tus scripts** | Biblioteca integrada y un motor compatible con Pine Script™ |
+| 📈 **83 indicadores + tus scripts** | Biblioteca integrada y un motor compatible con Pine Script™ |
 | 🔔 **Alertas de verdad** | Notificaciones push incluso con la app cerrada |
 | 📱 **Como una app nativa** | Pantalla completa, vibración al tocar, animaciones fluidas, sin barras del navegador |
 | 🔄 **Siempre actualizada** | Cada vez que la abres tienes la última versión, automáticamente |
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.42.0 — Vídeos del gráfico
+### 🆕 Novedades de la 1.43.0 — Dos nuevos estilos de vídeo
+
+- 🔍 Zoom: desde el gráfico completo la vista se acerca al último movimiento, con la variación subiendo.
+- ✏️ Mi setup: primero las velas, luego tus dibujos aparecen uno a uno.
+- 📘 README actualizado por completo: 83 indicadores, tipos de gráfico, temporalidades, perfil e historial.
+
+### Anteriormente, en la 1.42.0 — Vídeos del gráfico
 
 - 🎬 Compartir el gráfico ahora ofrece Foto o Vídeo: un breve vídeo animado en el que el gráfico se construye vela a vela y la última vela late.
 - 📱 Dos formatos: Original y Vertical 9:16 para historias, creados en el teléfono en pocos segundos.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⭐ Las nuevas pueden ir directamente a favoritos y a la rueda; mantén pulsada una tuya para eliminarla.
 - 🧱 Se construyen a partir de la temporalidad base más grande que cabe, para tener más historial.
 
-### Anteriormente, en la 1.40.0 — Temporalidades favoritas
+<details>
+<summary>Anteriormente, en la 1.40.0 — Temporalidades favoritas</summary>
 
 - ⭐ Toca la temporalidad para una nueva ventana con todas; mantén pulsada una para añadirla a favoritos.
 - 🎡 Mantén pulsada la temporalidad del gráfico: la rueda muestra solo tus favoritas, para cambiar sin abrir la ventana.
 - 🧩 Selector de los recuadros del Perfil más cuidado, con iconos animados y valores en vivo.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.39.0 — Tipos de gráfico</summary>
@@ -103,15 +112,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 </details>
 
-<details>
-<summary>Anteriormente, en la 1.37.0 — Aspecto del gráfico</summary>
-
-- 🎨 Ajustes del gráfico y Canvas pasan a ser una sola entrada, «Aspecto del gráfico», con cuatro pestañas: Velas, Fondo, Cuadrícula, Leyenda.
-- 👁️ Una vista previa en directo arriba muestra cada cambio al instante.
-- 🧰 Las opciones menos usadas están en «Avanzado» y cada pestaña tiene su propio restablecimiento.
-
-</details>
-
 ---
 
 ## 🚀 Funciones
@@ -126,17 +126,17 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 ### 📊 Gráfico
 - Gráfico a pantalla completa con **actualización en vivo** y **cuenta atrás** de la vela
-- **Temporalidades:** minutos 1m · 3m · 5m · 15m · 30m · 45m — horas 1H · 2H · 3H · 4H — días 1D · 1W · 1M · 3M · 6M · 12M
-- **Tipos de gráfico:** Velas · Barras · Línea · Área · Heikin Ashi
-- **Colores personalizados:** cuerpo, bordes y mechas de las velas con opacidad, además del fondo y las escalas
-- **Selector rápido:** mantén pulsado y desliza sobre la píldora del símbolo o de la temporalidad para cambiarla al instante
+- **Temporalidades:** minutos 1m · 3m · 5m · 15m · 30m · 45m — horas 1H · 2H · 3H · 4H — días 1D · 1W · 1M · 3M · 6M · 12M — además de tus **temporalidades personalizadas** (p. ej. 7m, 90m, 2D) y **favoritas**
+- **Tipos de gráfico:** Velas · Velas huecas · Heikin Ashi · Barras · Columnas · Línea · Línea con puntos · Línea escalonada · Área · Línea base
+- **Aspecto del gráfico:** velas, fondo, cuadrícula y leyenda en una sola página con vista previa en directo
+- **Ventana de temporalidades:** toca la temporalidad para verlas todas; mantenla pulsada en el gráfico para la rueda de tus favoritas
 - **Retícula** con etiquetas de precio y hora y **botón "+"** para crear alertas rápidas
 - **Compara** un segundo símbolo en porcentaje
-- Pellizca para hacer zoom, arrastra para desplazarte, comparte una imagen del gráfico
+- Pellizca para hacer zoom, arrastra para desplazarte, comparte el gráfico como **foto o vídeo corto**
 
 ### 📈 Indicadores
 - Pantalla **Indicadores y métricas** con búsqueda, **Favoritos** (toca la estrella) y **Mis scripts**
-- **34 Técnicos:** SMA, EMA, WMA, HMA, VWMA, ALMA, MA Ribbon, Bandas de Bollinger (+ %B y BandWidth), Keltner, Donchian, Envelopes, Supertrend, Ichimoku, VWAP, Regresión lineal, RSI, Stoch RSI, Estocástico, MACD, CCI, ADX, ATR, MFI, Williams %R, Momentum, ROC, Awesome Oscillator, Aroon, OBV, Volumen, Pivot Points, ZigZag
+- **75 Técnicos:** medias móviles (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bandas y canales (Bollinger, Keltner, Donchian, Envelopes, Regresión lineal), tendencia (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), osciladores (RSI, Stoch RSI, Estocástico, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volumen (OBV, CMF, Klinger, A/D, Volume Profile VPVR y SVP) y niveles (Pivot Points, ZigZag)
 - **8 Fundamentales** (calculados a partir de los precios): máximo/mínimo del día y de la semana anterior, apertura diaria, rango medio diario, variación diaria %, volatilidad histórica, máximo/mínimo de 52 semanas, máximo/mínimo de la sesión
 - **Leyenda compacta:** toca un indicador para **mostrarlo/ocultarlo**, abrir sus **ajustes** o **quitarlo**
 - **Ventana de ajustes** con **Entradas**, **Estilo** (visibilidad, color y grosor de cada línea) y **Visibilidad** (minutos / horas / días)
@@ -166,6 +166,7 @@ Selecciona un dibujo para moverlo, cambiarle el color, **el grosor y el estilo**
 - Línea de la alerta en el gráfico: tócala para eliminarla
 - Lista de activas / inactivas, cancelar y eliminar
 - **Notificaciones push incluso con la app cerrada** (se desactivan en Perfil › Notificaciones)
+- **Notificaciones de las sesiones de mercado:** apertura y cierre de Sídney, Tokio, Londres y Nueva York, cada una se puede apagar
 
 ### ⏪ Bar Replay
 - Coloca una **línea guía** en la vela exacta que quieras y empieza desde ahí
@@ -175,13 +176,16 @@ Selecciona un dibujo para moverlo, cambiarle el color, **el grosor y el estilo**
 | Sección | Qué hace |
 |---|---|
 | **Diseños** | Nuevo · Guardar · Abrir tus configuraciones del gráfico |
-| **Gráfico** | Tipo, ajustes del gráfico, lienzo, detalles del símbolo |
+| **Gráfico** | Tipo de gráfico · Aspecto del gráfico · Detalles del símbolo |
 | **Análisis** | Comparar · Bar Replay · Alertas · Técnicos · Editor de scripts |
 | **Técnicos** | Indicador de compra/venta a partir de osciladores y medias móviles |
-| **Compartir** | Crea una imagen del gráfico y abre el menú para compartir |
+| **Compartir** | Foto o vídeo animado corto (original o vertical 9:16) |
 
 ### 👤 Perfil y ajustes
 - Tema (oscuro/claro), idioma y notificaciones
+- **Panel personal:** tres recuadros a elegir (watchlist, alertas, ADR, variación, sesiones, cierres…) y el panel de sesiones de mercado
+- **Música de fondo** opcional, creada por la app
+- Acceso con **Face ID** mediante llave de acceso y versión de la app al final del Perfil
 - Formulario para avisar de un problema o proponer una idea
 - Redes sociales: canal de Telegram, Instagram, TikTok, YouTube y X, que se abren directamente en sus apps
 - Actualizar datos, restablecimiento seguro, salir
@@ -248,6 +252,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 - 👤 Para la cuenta solo hacen falta **usuario, correo y contraseña**. Nunca vemos tu contraseña: en el servidor solo hay una huella cifrada.
 - 📜 Todos los detalles están en la **[Política de Privacidad](https://nexuscharts.app/privacy.html)**.
 - 📱 Dibujos, diseños, indicadores, scripts y ajustes se guardan **solo en tu dispositivo**.
+- 🙂 **Face ID** usa una llave de acceso: tu cara nunca sale del teléfono, el servidor solo recibe una firma.
 - 📡 El servidor de datos guarda solo precios de mercado: ninguna dirección IP ni datos personales.
 - 🔔 Si activas las notificaciones, tus alertas activas se guardan en el servidor solo para avisarte; borras la alerta y desaparece.
 - 🔐 En este repositorio no hay contraseñas ni claves privadas.
@@ -266,7 +271,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 0.43.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.43.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -324,7 +329,7 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 |---|---|
 | ✅ | Watchlist, gráfico en vivo, temporalidades, tipos de gráfico, colores personalizados |
 | ✅ | Herramientas de dibujo, Bar Replay, Centro del gráfico, diseños |
-| ✅ | 42 indicadores integrados, favoritos, ajustes de indicador |
+| ✅ | 83 indicadores integrados, favoritos, ajustes de indicador |
 | ✅ | Motor compatible con Pine Script™ y editor de scripts |
 | ✅ | Alertas de precio con notificaciones push |
 | ✅ | 5 idiomas (alemán desde la 0.44.0), tema oscuro y claro |
@@ -334,7 +339,11 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Servidor de datos propio: precios en directo, 79 instrumentos, nombres en 5 idiomas |
 | ✅ | Cuentas NexusCharts, nueva dirección nexuscharts.app, Política de Privacidad |
 | ✅ | Acciones: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, con horario de Bolsa |
-| 🔜 | Historial de velas más largo (años) |
+| ✅ | Años de historial de velas (desde 2011–2012) para oro, plata, petróleo, índices y EURUSD |
+| ✅ | Panel personal, sesiones de mercado y notificaciones de sesiones |
+| ✅ | 10 tipos de gráfico, Aspecto del gráfico, temporalidades favoritas y personalizadas |
+| ✅ | Compartir como foto o vídeo, notificaciones en tu idioma |
+| 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
 | 💡 | Sincronización entre dispositivos |
 
@@ -343,6 +352,7 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 ## 🙏 Créditos
 
 - Gráficos creados con [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
+- Parte del historial de precios (desde 2011) procede de Dukascopy Bank SA.
 - Datos de mercado servidos por los servidores de NexusCharts. Los precios son para análisis y pueden diferir de los de tu bróker.
 - Iconos cripto de [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Logotipos de las acciones: Apple, NVIDIA, Google, Meta y Tesla de [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft y Amazon de [Wikimedia Commons](https://commons.wikimedia.org) (dominio público). Los logotipos son marcas de sus respectivos propietarios y solo sirven para reconocer el valor; NexusCharts no está vinculada a estas empresas.

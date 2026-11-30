@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.42.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.43.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 | | |
 |---|---|
 | ⚡ **Live-Preise** | Preise kommen live von unserem eigenen Datenserver, oft mehrmals pro Sekunde |
-| 📈 **42 Indikatoren + deine Skripte** | Integrierte Bibliothek und eine mit Pine Script™ kompatible Engine |
+| 📈 **83 Indikatoren + deine Skripte** | Integrierte Bibliothek und eine mit Pine Script™ kompatible Engine |
 | 🔔 **Echte Alarme** | Push-Benachrichtigungen, auch wenn die App geschlossen ist |
 | 📱 **Wie eine native App** | Vollbild, haptisches Feedback, flüssige Animationen, keine Browserleisten |
 | 🔄 **Immer aktuell** | Bei jedem Öffnen bekommst du automatisch die neueste Version |
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.42.0 — Chart-Videos
+### 🆕 Neu in 1.43.0 — Zwei neue Videostile
+
+- 🔍 Zoom: Vom ganzen Chart gleitet die Ansicht auf die letzte Bewegung, die Veränderung zählt mit.
+- ✏️ Mein Setup: zuerst die Kerzen, dann erscheinen deine Zeichnungen nacheinander.
+- 📘 README vollständig aktualisiert: 83 Indikatoren, Chart-Typen, Zeiteinheiten, Profil und Historie.
+
+### Vorher in 1.42.0 — Chart-Videos
 
 - 🎬 Chart teilen bietet jetzt Foto oder Video: ein kurzes animiertes Video, in dem sich der Chart Kerze für Kerze aufbaut und die letzte Kerze pulsiert.
 - 📱 Zwei Formate: Original und Hochformat 9:16 für Storys, in wenigen Sekunden auf dem Telefon erstellt.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⭐ Neue Zeiteinheiten können direkt in die Favoriten und das Rad; halte eine eigene gedrückt, um sie zu löschen.
 - 🧱 Sie entstehen aus der größten passenden Basis-Zeiteinheit, für mehr Historie.
 
-### Vorher in 1.40.0 — Favorisierte Zeiteinheiten
+<details>
+<summary>Vorher in 1.40.0 — Favorisierte Zeiteinheiten</summary>
 
 - ⭐ Tippe auf die Zeiteinheit für ein neues Fenster mit allen Zeiteinheiten; halte eine gedrückt, um sie zu den Favoriten hinzuzufügen.
 - 🎡 Halte die Zeiteinheit im Chart gedrückt: Das Rad zeigt nur deine Favoriten, zum Wechseln ohne Fenster.
 - 🧩 Schönere Auswahl der Profil-Kacheln, mit animierten Symbolen und Live-Werten.
+
+</details>
 
 <details>
 <summary>Vorher in 1.39.0 — Chart-Typen</summary>
@@ -103,15 +112,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 </details>
 
-<details>
-<summary>Vorher in 1.37.0 — Chart-Darstellung</summary>
-
-- 🎨 Chart-Einstellungen und Canvas sind jetzt ein einziger Eintrag, „Chart-Darstellung“, mit vier Tabs: Kerzen, Canvas, Raster, Legende.
-- 👁️ Eine Live-Vorschau oben zeigt jede Änderung sofort.
-- 🧰 Selten genutzte Optionen liegen unter „Erweitert“, und jeder Tab hat einen eigenen Reset.
-
-</details>
-
 ---
 
 ## 🚀 Funktionen
@@ -126,17 +126,17 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 ### 📊 Chart
 - Vollbild-Chart mit **Live-Aktualisierung** und **Countdown** der Kerze
-- **Zeiteinheiten:** Minuten 1m · 3m · 5m · 15m · 30m · 45m — Stunden 1H · 2H · 3H · 4H — Tage 1D · 1W · 1M · 3M · 6M · 12M
-- **Chart-Typen:** Kerzen · Balken · Linie · Fläche · Heikin Ashi
-- **Eigene Farben:** Körper, Ränder und Dochte der Kerzen mit Deckkraft, dazu Hintergrund der Leinwand und Skalen
-- **Schnellauswahl:** auf Symbol oder Zeiteinheit gedrückt halten und wischen, um sie sofort zu wechseln
+- **Zeiteinheiten:** Minuten 1m · 3m · 5m · 15m · 30m · 45m — Stunden 1H · 2H · 3H · 4H — Tage 1D · 1W · 1M · 3M · 6M · 12M — dazu deine **eigenen Zeiteinheiten** (z. B. 7m, 90m, 2D) und **Favoriten**
+- **Chart-Typen:** Kerzen · Hohle Kerzen · Heikin Ashi · Balken · Säulen · Linie · Linie mit Punkten · Stufenlinie · Fläche · Basislinie
+- **Chart-Darstellung:** Kerzen, Hintergrund, Raster und Legende auf einer Seite mit Live-Vorschau
+- **Zeiteinheiten-Fenster:** tippe auf die Zeiteinheit für alle; halte sie im Chart gedrückt für das Rad deiner Favoriten
 - **Fadenkreuz** mit Preis- und Zeitangabe und einer **„+“-Taste** für schnelle Alarme
 - **Vergleiche** ein zweites Symbol in Prozent
-- Mit zwei Fingern zoomen, ziehen zum Scrollen, ein Bild des Charts teilen
+- Mit zwei Fingern zoomen, ziehen zum Scrollen, den Chart als **Foto oder kurzes Video** teilen
 
 ### 📈 Indikatoren
 - Bildschirm **Indikatoren & Kennzahlen** mit Suche, **Favoriten** (tippe auf den Stern) und **Meine Skripte**
-- **34 technische:** SMA, EMA, WMA, HMA, VWMA, ALMA, MA Ribbon, Bollinger-Bänder (+ %B und BandWidth), Keltner, Donchian, Envelopes, Supertrend, Ichimoku, VWAP, Lineare Regression, RSI, Stoch RSI, Stochastik, MACD, CCI, ADX, ATR, MFI, Williams %R, Momentum, ROC, Awesome Oscillator, Aroon, OBV, Volumen, Pivot-Punkte, ZigZag
+- **75 technische:** gleitende Durchschnitte (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), Bänder und Kanäle (Bollinger, Keltner, Donchian, Envelopes, lineare Regression), Trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), Oszillatoren (RSI, Stoch RSI, Stochastik, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), Volumen (OBV, CMF, Klinger, A/D, Volume Profile VPVR und SVP) und Niveaus (Pivot Points, ZigZag)
 - **8 fundamentale** (aus den Preisen berechnet): Hoch/Tief des Vortags, Hoch/Tief der Vorwoche, Tageseröffnung, durchschnittliche Tagesspanne, Tagesveränderung %, historische Volatilität, 52-Wochen-Hoch/Tief, Hoch/Tief der Session
 - **Kompakte Legende:** tippe auf einen Indikator, um ihn **ein- oder auszublenden**, seine **Einstellungen** zu öffnen oder ihn zu **entfernen**
 - **Einstellungsfenster** mit **Eingaben**, **Stil** (Sichtbarkeit, Farbe und Stärke jeder Linie) und **Sichtbarkeit** (Minuten / Stunden / Tage)
@@ -167,6 +167,7 @@ Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe, **Linienstärke un
 - Alarmlinie auf dem Chart: tippe darauf, um sie zu löschen
 - Liste aktiver und inaktiver Alarme, abbrechen und löschen
 - **Push-Benachrichtigungen auch bei geschlossener App** (abschaltbar unter Profil › Benachrichtigungen)
+- **Mitteilungen zu den Marktsitzungen:** Eröffnung und Schluss von Sydney, Tokio, London und New York, jede einzeln abschaltbar
 
 ### ⏪ Bar Replay
 - Setze eine **Hilfslinie** genau auf die gewünschte Kerze und starte dort
@@ -176,13 +177,16 @@ Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe, **Linienstärke un
 | Bereich | Was er macht |
 |---|---|
 | **Layouts** | Neu · Speichern · Öffnen deiner gespeicherten Chart-Einstellungen |
-| **Chart** | Chart-Typ, Chart-Einstellungen, Leinwand, Symboldetails |
+| **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails |
 | **Analyse** | Vergleichen · Bar Replay · Alarme · Technische Analyse · Skript-Editor |
 | **Technische Analyse** | Kauf-/Verkaufsanzeige aus Oszillatoren und gleitenden Durchschnitten |
-| **Teilen** | Erstellt ein Bild deines Charts und öffnet das Teilen-Menü |
+| **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16) |
 
 ### 👤 Profil & Einstellungen
 - Design (dunkel/hell), Sprache und Benachrichtigungen
+- **Persönliches Dashboard:** drei frei wählbare Kacheln (Watchlist, Alarme, ADR, Veränderung, Sitzungen, Schlusskurse…) und das Panel der Marktsitzungen
+- Optionale **Hintergrundmusik**, live von der App erzeugt
+- Anmeldung mit **Face ID** per Passkey und die App-Version unten im Profil
 - Formular, um ein Problem zu melden oder eine Idee vorzuschlagen
 - Soziale Netzwerke: Telegram-Kanal, Instagram, TikTok, YouTube und X, die sich direkt in ihren Apps öffnen
 - Daten aktualisieren, sicheres Zurücksetzen, Abmelden
@@ -249,6 +253,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 - 👤 Für ein Konto braucht es nur **Benutzername, E-Mail und Passwort**. Dein Passwort sehen wir nie: Auf dem Server liegt nur ein verschlüsselter Fingerabdruck davon.
 - 📜 Alle Details stehen in der **[Datenschutzerklärung](https://nexuscharts.app/privacy.html)**.
 - 📱 Zeichnungen, Layouts, Indikatoren, Skripte und Einstellungen werden **nur auf deinem Gerät** gespeichert.
+- 🙂 **Face ID** nutzt einen Passkey: Dein Gesicht verlässt nie das Telefon, der Server erhält nur eine Signatur.
 - 📡 Der Datenserver speichert nur Marktpreise: keine IP-Adressen und keine persönlichen Daten.
 - 🔔 Wenn du Benachrichtigungen aktivierst, bleiben deine aktiven Preisalarme nur auf dem Server, um dich zu benachrichtigen; löschst du einen Alarm, ist er weg.
 - 🔐 In diesem Repository sind keine Passwörter oder privaten Schlüssel gespeichert.
@@ -267,7 +272,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 0.44.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.43.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -325,7 +330,7 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 |---|---|
 | ✅ | Watchlist, Live-Chart, Zeiteinheiten, Chart-Typen, eigene Farben |
 | ✅ | Zeichenwerkzeuge, Bar Replay, Chart-Hub, Layouts |
-| ✅ | 42 integrierte Indikatoren, Favoriten, Indikator-Einstellungen |
+| ✅ | 83 integrierte Indikatoren, Favoriten, Indikator-Einstellungen |
 | ✅ | Mit Pine Script™ kompatible Engine und Skript-Editor |
 | ✅ | Preisalarme mit Push-Benachrichtigungen |
 | ✅ | Dunkles und helles Design |
@@ -336,7 +341,11 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Eigener Datenserver: Live-Preise, 79 Instrumente, Namen in 5 Sprachen |
 | ✅ | NexusCharts-Konten, neue Adresse nexuscharts.app, Datenschutzerklärung |
 | ✅ | Aktien: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, mit Börsenzeiten |
-| 🔜 | Längerer Kerzenverlauf (Jahre) |
+| ✅ | Jahre an Kerzenhistorie (ab 2011–2012) für Gold, Silber, Öl, Indizes und EURUSD |
+| ✅ | Persönliches Dashboard, Marktsitzungen und Sitzungs-Mitteilungen |
+| ✅ | 10 Chart-Typen, Chart-Darstellung, favorisierte und eigene Zeiteinheiten |
+| ✅ | Teilen als Foto oder Video, Mitteilungen in deiner Sprache |
+| 🔜 | Jahre an Historie für die übrigen Forex-Paare |
 | 🔜 | Volle Computer-Version |
 | 💡 | Synchronisierung zwischen Geräten |
 
@@ -345,6 +354,7 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 ## 🙏 Danksagungen
 
 - Charts mit [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
+- Ein Teil der Preishistorie (ab 2011) stammt von Dukascopy Bank SA.
 - Marktdaten von den NexusCharts-Servern. Die Preise dienen der Analyse und können von denen deines Brokers abweichen.
 - Krypto-Icons von [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Aktien-Logos: Apple, NVIDIA, Google, Meta und Tesla von [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft und Amazon von [Wikimedia Commons](https://commons.wikimedia.org) (gemeinfrei). Die Logos sind Marken ihrer jeweiligen Inhaber und dienen nur dazu, die Aktie zu erkennen; NexusCharts ist mit diesen Unternehmen nicht verbunden.

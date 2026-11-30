@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.42.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.43.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 | | |
 |---|---|
 | ⚡ **Live prices** | Prices stream live from our own data server, often several times per second |
-| 📈 **42 indicators + your scripts** | Built-in library and a Pine Script™-compatible engine |
+| 📈 **83 indicators + your scripts** | Built-in library and a Pine Script™-compatible engine |
 | 🔔 **Real alerts** | Push notifications even when the app is closed |
 | 📱 **Native feel** | Full screen, haptic feedback, smooth animations, no browser bars |
 | 🔄 **Always updated** | Every time you open it you get the latest version automatically |
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.42.0 — Chart videos
+### 🆕 New in 1.43.0 — Two new video styles
+
+- 🔍 Zoom: from the whole chart the view glides in on the latest move, with the change counting up.
+- ✏️ My setup: candles first, then your drawings appear one by one.
+- 📘 README fully updated: 83 indicators, chart types, timeframes, profile and history.
+
+### Previously in 1.42.0 — Chart videos
 
 - 🎬 Share chart now offers Photo or Video: a short animated clip where the chart builds up candle by candle and the last candle pulses.
 - 📱 Two formats: Original and Vertical 9:16 for stories, made on the phone in a few seconds.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⭐ New timeframes can go straight into your favourites and the wheel; press and hold one of yours to delete it.
 - 🧱 They are built from the largest base timeframe that fits, for longer history.
 
-### Previously in 1.40.0 — Favourite timeframes
+<details>
+<summary>Previously in 1.40.0 — Favourite timeframes</summary>
 
 - ⭐ Tap the timeframe for a new window with every timeframe; press and hold one to add it to your favourites.
 - 🎡 Press and hold the timeframe on the chart: the wheel shows only your favourites, to switch without opening the window.
 - 🧩 A more polished picker for the Profile tiles, with animated icons and live values.
+
+</details>
 
 <details>
 <summary>Previously in 1.39.0 — Chart types</summary>
@@ -103,15 +112,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 </details>
 
-<details>
-<summary>Previously in 1.37.0 — Chart appearance</summary>
-
-- 🎨 Chart settings and Canvas are now a single entry, «Chart appearance», with four tabs: Candles, Canvas, Grid, Legend.
-- 👁️ A live preview at the top shows every change immediately.
-- 🧰 Rarely used options are grouped under «Advanced», and each tab has its own reset.
-
-</details>
-
 ---
 
 ## 🚀 Features
@@ -126,17 +126,17 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 ### 📊 Chart
 - Full-screen chart with **live updates** and a candle **countdown**
-- **Timeframes:** minutes 1m · 3m · 5m · 15m · 30m · 45m — hours 1H · 2H · 3H · 4H — days 1D · 1W · 1M · 3M · 6M · 12M
-- **Chart types:** Candles · Bars · Line · Area · Heikin Ashi
-- **Custom colors:** candle body, borders and wicks with opacity, plus canvas background and scales
-- **Quick picker:** hold and swipe on the symbol or timeframe pill to change it instantly
+- **Timeframes:** minutes 1m · 3m · 5m · 15m · 30m · 45m — hours 1H · 2H · 3H · 4H — days 1D · 1W · 1M · 3M · 6M · 12M — plus your own **custom timeframes** (e.g. 7m, 90m, 2D) and **favourites**
+- **Chart types:** Candles · Hollow candles · Heikin Ashi · Bars · Columns · Line · Line with markers · Step line · Area · Baseline
+- **Chart appearance:** candles, background, grid and legend in one page with a live preview
+- **Timeframe window:** tap the timeframe for every timeframe; press and hold it on the chart for the wheel of your favourites
 - **Crosshair** with price and time labels and a **"+" button** for quick alerts
 - **Compare** a second symbol in percentage mode
-- Pinch to zoom, drag to scroll, share a snapshot of the chart
+- Pinch to zoom, drag to scroll, share the chart as a **photo or short video**
 
 ### 📈 Indicators
 - **Indicators & metrics** screen with search, **Favorites** (tap the star) and **My scripts**
-- **34 Technicals:** SMA, EMA, WMA, HMA, VWMA, ALMA, MA Ribbon, Bollinger Bands (+ %B and BandWidth), Keltner, Donchian, Envelopes, Supertrend, Ichimoku, VWAP, Linear Regression, RSI, Stoch RSI, Stochastic, MACD, CCI, ADX, ATR, MFI, Williams %R, Momentum, ROC, Awesome Oscillator, Aroon, OBV, Volume, Pivot Points, ZigZag
+- **75 Technicals:** moving averages (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bands and channels (Bollinger, Keltner, Donchian, Envelopes, Linear Regression), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillators (RSI, Stoch RSI, Stochastic, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR and SVP) and levels (Pivot Points, ZigZag)
 - **8 Fundamentals** (computed from prices): Previous Day High/Low, Previous Week High/Low, Daily Open, Average Daily Range, Daily Change %, Historical Volatility, 52-Week High/Low, Session High/Low
 - **Compact legend:** tap an indicator to **show/hide** it, open its **settings** or **remove** it
 - **Settings window** with **Inputs**, **Style** (visibility, color, width of each line) and **Visibility** (minutes / hours / days)
@@ -166,6 +166,7 @@ Select a drawing to move it, change its color, **line width and style** or delet
 - Alert line on the chart: tap it to delete it
 - Active / inactive list, cancel and delete
 - **Push notifications even when the app is closed** (can be turned off in Profile › Notifications)
+- **Market session notifications:** Sydney, Tokyo, London and New York opening and closing, each one can be turned off
 
 ### ⏪ Bar Replay
 - Place a **guide line** on the exact candle you want and start from there
@@ -175,13 +176,16 @@ Select a drawing to move it, change its color, **line width and style** or delet
 | Section | What it does |
 |---|---|
 | **Layouts** | New · Save · Open your saved chart setups |
-| **Chart** | Chart type, chart settings, canvas, symbol details |
+| **Chart** | Chart type · Chart appearance · Symbol details |
 | **Analysis** | Compare · Bar Replay · Alerts · Technicals · Script editor |
 | **Technicals** | Buy/sell gauge from oscillators and moving averages |
-| **Share** | Creates an image of your chart and opens the share sheet |
+| **Share** | Photo or short animated video (original or vertical 9:16) |
 
 ### 👤 Profile & settings
 - Theme (dark/light), language and notifications
+- **Personal dashboard:** three tiles you choose (watchlist, alerts, ADR, daily change, sessions, closes…) and the market sessions panel
+- Optional **background music**, created live by the app
+- **Face ID** sign-in with a passkey, and the app version at the bottom of the Profile
 - Feedback form to report a problem or suggest an idea
 - Social: Telegram channel, Instagram, TikTok, YouTube and X, opened straight in their apps
 - Refresh data, safe reset, sign out
@@ -248,6 +252,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 - 👤 An account needs only a **username, email and password**. We never see your password: the server keeps only an encrypted fingerprint of it.
 - 📜 All the details are in the **[Privacy Policy](https://nexuscharts.app/privacy.html)**.
 - 📱 Drawings, layouts, indicators, scripts and settings are saved **only on your device**.
+- 🙂 **Face ID** uses a passkey: your face never leaves your phone, the server only receives a signature.
 - 📡 The data server stores only market prices: no IP addresses and no personal data.
 - 🔔 If you turn on notifications, your active price alerts are kept on the server only to notify you; delete an alert and it's gone.
 - 🔐 No passwords or private keys are stored in this repository.
@@ -266,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 0.43.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.43.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -324,7 +329,7 @@ Not yet: they're saved on the device where you made them.
 |---|---|
 | ✅ | Watchlist, live chart, timeframes, chart types, custom colors |
 | ✅ | Drawing tools, Bar Replay, Chart Hub, layouts |
-| ✅ | 42 built-in indicators, favorites, indicator settings |
+| ✅ | 83 built-in indicators, favorites, indicator settings |
 | ✅ | Pine Script™-compatible engine and script editor |
 | ✅ | Price alerts with push notifications |
 | ✅ | 5 languages (German added in 0.44.0), dark and light theme |
@@ -334,7 +339,11 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Our own data server: live streaming, 79 instruments, names in 5 languages |
 | ✅ | NexusCharts accounts, new address nexuscharts.app, Privacy Policy |
 | ✅ | Stocks: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, with exchange hours |
-| 🔜 | Longer candle history (years) |
+| ✅ | Years of candle history (from 2011–2012) for gold, silver, oil, indices and EURUSD |
+| ✅ | Personal dashboard, market sessions and session notifications |
+| ✅ | 10 chart types, Chart appearance, favourite and custom timeframes |
+| ✅ | Share as photo or video, notifications in your language |
+| 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
 | 💡 | Sync between devices |
 
@@ -343,6 +352,7 @@ Not yet: they're saved on the device where you made them.
 ## 🙏 Credits
 
 - Charts powered by [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
+- Part of the price history (from 2011) comes from Dukascopy Bank SA.
 - Market data served by the NexusCharts servers. Prices are for analysis and may differ from your broker's.
 - Crypto icons from [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Stock logos: Apple, NVIDIA, Google, Meta and Tesla from [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft and Amazon from [Wikimedia Commons](https://commons.wikimedia.org) (public domain). The logos are trademarks of their respective owners and are only used to identify the stock; NexusCharts is not affiliated with these companies.

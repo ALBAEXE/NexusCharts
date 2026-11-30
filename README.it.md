@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.42.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.43.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 | | |
 |---|---|
 | ⚡ **Prezzi live** | I prezzi arrivano in diretta dal nostro server dati, spesso più volte al secondo |
-| 📈 **42 indicatori + i tuoi script** | Libreria integrata e un motore compatibile con Pine Script™ |
+| 📈 **83 indicatori + i tuoi script** | Libreria integrata e un motore compatibile con Pine Script™ |
 | 🔔 **Alert veri** | Notifiche push anche ad app chiusa |
 | 📱 **Come un'app vera** | Tutto schermo, vibrazione al tocco, animazioni fluide, niente barre del browser |
 | 🔄 **Sempre aggiornata** | Ogni volta che la apri hai l'ultima versione, in automatico |
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.42.0 — Video del grafico
+### 🆕 Novità della 1.43.0 — Due nuovi stili video
+
+- 🔍 Zoom: dal grafico intero la vista si avvicina sull'ultimo movimento, con la variazione che sale.
+- ✏️ Il mio setup: prima le candele, poi i tuoi disegni compaiono uno alla volta.
+- 📘 README aggiornato in tutte le parti: 83 indicatori, tipi di grafico, timeframe, profilo e storico.
+
+### In precedenza, nella 1.42.0 — Video del grafico
 
 - 🎬 Condividi il grafico ora offre Foto o Video: un breve video animato in cui il grafico si costruisce candela dopo candela e l'ultima candela pulsa.
 - 📱 Due formati: Originale e Verticale 9:16 per le storie, creati sul telefono in pochi secondi.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⭐ I nuovi timeframe possono finire subito nei preferiti e nella ruota; tieni premuto uno dei tuoi per eliminarlo.
 - 🧱 Si costruiscono dal timeframe base più grande che ci sta dentro, per avere più storico.
 
-### In precedenza, nella 1.40.0 — Timeframe preferiti
+<details>
+<summary>In precedenza, nella 1.40.0 — Timeframe preferiti</summary>
 
 - ⭐ Tocca il timeframe per una nuova finestra con tutti i timeframe; tienine premuto uno per aggiungerlo ai preferiti.
 - 🎡 Tieni premuto il timeframe sul grafico: la ruota mostra solo i tuoi preferiti, per cambiarlo senza aprire la finestra.
 - 🧩 Scelta dei riquadri del Profilo più curata, con icone animate e valori dal vivo.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.39.0 — Tipologie di grafico</summary>
@@ -103,15 +112,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 </details>
 
-<details>
-<summary>In precedenza, nella 1.37.0 — Aspetto del grafico</summary>
-
-- 🎨 Impostazioni grafico e Canvas diventano un'unica voce, «Aspetto del grafico», con quattro schede: Candele, Sfondo, Griglia, Legenda.
-- 👁️ Un'anteprima dal vivo in alto mostra subito ogni modifica.
-- 🧰 Le opzioni meno usate sono raccolte in «Avanzate» e ogni scheda ha il suo ripristino.
-
-</details>
-
 ---
 
 ## 🚀 Funzioni
@@ -126,17 +126,17 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 ### 📊 Grafico
 - Grafico a tutto schermo con **aggiornamento live** e **conto alla rovescia** della candela
-- **Timeframe:** minuti 1m · 3m · 5m · 15m · 30m · 45m — ore 1H · 2H · 3H · 4H — giorni 1D · 1W · 1M · 3M · 6M · 12M
-- **Tipi di grafico:** Candele · Barre · Linea · Area · Heikin Ashi
-- **Colori personalizzati:** corpo, bordi e stoppini delle candele con opacità, più sfondo e scale del grafico
-- **Selettore rapido:** tieni premuto e scorri sulla pillola del simbolo o del timeframe per cambiarlo al volo
+- **Timeframe:** minuti 1m · 3m · 5m · 15m · 30m · 45m — ore 1H · 2H · 3H · 4H — giorni 1D · 1W · 1M · 3M · 6M · 12M — più i tuoi **timeframe personalizzati** (es. 7m, 90m, 2D) e i **preferiti**
+- **Tipi di grafico:** Candele · Candele vuote · Heikin Ashi · Barre · Colonne · Linea · Linea con punti · Linea a gradini · Area · Baseline
+- **Aspetto del grafico:** candele, sfondo, griglia e legenda in un'unica pagina con anteprima dal vivo
+- **Finestra dei timeframe:** tocca il timeframe per vederli tutti; tienilo premuto sul grafico per la ruota dei tuoi preferiti
 - **Mirino** con etichette di prezzo e orario e **pulsante "+"** per creare alert al volo
 - **Confronta** un secondo simbolo in percentuale
-- Pizzica per lo zoom, trascina per scorrere, condividi un'immagine del grafico
+- Pizzica per lo zoom, trascina per scorrere, condividi il grafico come **foto o breve video**
 
 ### 📈 Indicatori
 - Schermata **Indicatori e metriche** con ricerca, **Preferiti** (tocca la stellina) e **I miei script**
-- **34 Tecnici:** SMA, EMA, WMA, HMA, VWMA, ALMA, MA Ribbon, Bande di Bollinger (+ %B e BandWidth), Keltner, Donchian, Envelopes, Supertrend, Ichimoku, VWAP, Regressione lineare, RSI, Stoch RSI, Stocastico, MACD, CCI, ADX, ATR, MFI, Williams %R, Momentum, ROC, Awesome Oscillator, Aroon, OBV, Volume, Pivot Points, ZigZag
+- **75 Tecnici:** medie mobili (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bande e canali (Bollinger, Keltner, Donchian, Envelopes, Regressione lineare), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillatori (RSI, Stoch RSI, Stocastico, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR e SVP) e livelli (Pivot Points, ZigZag)
 - **8 Fondamentali** (calcolati dai prezzi): massimo/minimo del giorno e della settimana precedente, apertura giornaliera, range medio giornaliero, variazione giornaliera %, volatilità storica, massimo/minimo a 52 settimane, massimo/minimo di sessione
 - **Legenda compatta:** tocca un indicatore per **mostrarlo/nasconderlo**, aprire le **impostazioni** o **toglierlo**
 - **Finestra impostazioni** con **Input**, **Stile** (visibilità, colore e spessore di ogni linea) e **Visibilità** (minuti / ore / giorni)
@@ -166,6 +166,7 @@ Seleziona un disegno per spostarlo, cambiargli colore, **spessore e stile** o el
 - Linea dell'alert sul grafico: toccala per eliminarla
 - Elenco attivi / non attivi, annulla ed elimina
 - **Notifiche push anche ad app chiusa** (si disattivano da Profilo › Notifiche)
+- **Notifiche delle sessioni di mercato:** apertura e chiusura di Sydney, Tokyo, Londra e New York, ognuna si può spegnere
 
 ### ⏪ Bar Replay
 - Metti una **linea guida** sulla candela esatta che vuoi e parti da lì
@@ -175,13 +176,16 @@ Seleziona un disegno per spostarlo, cambiargli colore, **spessore e stile** o el
 | Sezione | Cosa fa |
 |---|---|
 | **Layout** | Nuovo · Salva · Apri le tue configurazioni del grafico |
-| **Grafico** | Tipologia, impostazioni grafico, canvas, dettagli simbolo |
+| **Grafico** | Tipologia di grafico · Aspetto del grafico · Dettagli simbolo |
 | **Analisi** | Confronta · Bar Replay · Alert · Tecnici · Editor script |
 | **Tecnici** | Indicatore compra/vendi da oscillatori e medie mobili |
-| **Condividi** | Crea un'immagine del grafico e apre la condivisione |
+| **Condividi** | Foto o breve video animato (originale o verticale 9:16) |
 
 ### 👤 Profilo e impostazioni
 - Tema (scuro/chiaro), lingua e notifiche
+- **Cruscotto personale:** tre riquadri a scelta (watchlist, alert, ADR, variazione, sessioni, chiusure…) e il pannello delle sessioni di mercato
+- **Musica di sottofondo** facoltativa, creata dall'app
+- Accesso con **Face ID** tramite passkey e versione dell'app in fondo al Profilo
 - Modulo per segnalare un problema o proporre un'idea
 - Social: canale Telegram, Instagram, TikTok, YouTube e X, che si aprono direttamente nelle loro app
 - Aggiorna dati, ripristino sicuro, esci
@@ -248,6 +252,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 - 👤 Per l'account servono solo **username, email e password**. La password non la vediamo mai: sul server c'è solo una sua impronta cifrata.
 - 📜 Tutti i dettagli sono nell'**[Informativa Privacy](https://nexuscharts.app/privacy.html)**.
 - 📱 Disegni, layout, indicatori, script e impostazioni restano **solo sul tuo dispositivo**.
+- 🙂 **Face ID** usa una passkey: il tuo volto non lascia mai il telefono, al server arriva solo una firma.
 - 📡 Il server dati conserva solo i prezzi di mercato: nessun indirizzo IP e nessun dato personale.
 - 🔔 Se attivi le notifiche, i tuoi alert attivi vengono tenuti sul server solo per avvisarti; elimini l'alert e sparisce.
 - 🔐 In questo repository non ci sono password né chiavi private.
@@ -266,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 0.43.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.43.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -324,7 +329,7 @@ Non ancora: restano sul dispositivo dove li hai creati.
 |---|---|
 | ✅ | Watchlist, grafico live, timeframe, tipi di grafico, colori personalizzati |
 | ✅ | Strumenti di disegno, Bar Replay, Hub del grafico, layout |
-| ✅ | 42 indicatori integrati, preferiti, impostazioni indicatore |
+| ✅ | 83 indicatori integrati, preferiti, impostazioni indicatore |
 | ✅ | Motore compatibile con Pine Script™ ed editor script |
 | ✅ | Alert sul prezzo con notifiche push |
 | ✅ | 5 lingue (tedesco dalla 0.44.0), tema scuro e chiaro |
@@ -334,7 +339,11 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Server dati nostro: prezzi in diretta, 79 strumenti, nomi in 5 lingue |
 | ✅ | Account NexusCharts, nuovo indirizzo nexuscharts.app, Informativa Privacy |
 | ✅ | Azioni: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, con gli orari di Borsa |
-| 🔜 | Storico delle candele più lungo (anni) |
+| ✅ | Anni di storico delle candele (dal 2011–2012) per oro, argento, petrolio, indici ed EURUSD |
+| ✅ | Cruscotto personale, sessioni di mercato e notifiche delle sessioni |
+| ✅ | 10 tipi di grafico, Aspetto del grafico, timeframe preferiti e personalizzati |
+| ✅ | Condivisione come foto o video, notifiche nella tua lingua |
+| 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |
 | 💡 | Sincronizzazione tra dispositivi |
 
@@ -343,6 +352,7 @@ Non ancora: restano sul dispositivo dove li hai creati.
 ## 🙏 Riconoscimenti
 
 - Grafici realizzati con [TradingView Lightweight Charts™](https://www.tradingview.com/lightweight-charts/) (Apache 2.0).
+- Parte dello storico dei prezzi (dal 2011) viene da Dukascopy Bank SA.
 - Dati di mercato forniti dai server NexusCharts. I prezzi servono per l'analisi e possono essere diversi da quelli del tuo broker.
 - Icone cripto da [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Loghi delle azioni: Apple, NVIDIA, Google, Meta e Tesla da [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft e Amazon da [Wikimedia Commons](https://commons.wikimedia.org) (pubblico dominio). I loghi sono marchi dei rispettivi proprietari e servono solo a riconoscere il titolo; NexusCharts non è legata a queste aziende.
