@@ -571,7 +571,7 @@ class Chart{
     let xs=x;if(T.length&&l>=0&&l<T.length)xs=this._l2x(l);
     let ys=y;const p=this._paneAt(y);
     if((O.mode===1||O.mode===3)&&p&&T.length&&l>=0&&l<T.length){const s=p._series.find(q=>q._o.visible&&q._at(l));if(s){const d=s._at(l);ys=p.top+p._ps.p2y(s._toScale(s._val(d)))}}
-    this._xh={x:xs,y:ys,i:l,pane:p};this._dirty();this._emitXh(this._param(x,y,ev));
+    this._xh={x:xs,y:ys,rx:x,ry:y,i:l,pane:p};this._dirty();this._emitXh(this._param(x,y,ev));
   }
   _emitXh(param){const pr=param||this._param(null,null,null);this._subs.xh.forEach(f=>{try{f(pr)}catch(e){console.error(e)}})}
   _emitClick(x,y,ev,k){const pr=this._param(x,y,ev);(k==='dbl'?this._subs.dbl:this._subs.click).forEach(f=>{try{f(pr)}catch(e){console.error(e)}})}
@@ -594,6 +594,8 @@ class Chart{
       G={k:'pend',reg,x0:q.x,y0:q.y,t0:now(),bs0:this._bs,ro0:this._ro,touch:e.pointerType!=='mouse',hist:[{t:now(),x:q.x}],moved:false};
       if(reg==='price'){const p=this._paneAt(q.y)||this._panes[0];G.pane=p;G.min0=p._ps.min;G.max0=p._ps.max}
       if(reg.startsWith('sep:')){const k=+reg.slice(4);G.k='sep';G.pa=this._panes[k-1];G.pb=this._panes[k];G.ha=G.pa.h;G.hb=G.pb.h;G.sfa=G.pa._sf;G.sfb=G.pb._sf}
+      /* mirino già acceso (dopo una pressione lunga): il dito che scorre sposta il mirino, non il grafico; un tocco lo spegne */
+      if(reg==='pane'&&G.touch&&this._xh&&this._xh.fixed){G.k='xhpend';G.cx0=this._xh.rx!=null?this._xh.rx:this._xh.x;G.cy0=this._xh.ry!=null?this._xh.ry:this._xh.y;return}
       if(reg==='pane'&&G.touch){this._lp=setTimeout(()=>{if(G&&G.k==='pend'&&!G.moved){G.k='xh';this._setXh(q.x,q.y,e)}},240)}
       if(reg==='pane'&&!G.touch){const p=this._paneAt(q.y);if(p&&!p._ps.opts().autoScale){G.pane=p;G.min0=p._ps.min;G.max0=p._ps.max}}
     };
@@ -611,6 +613,8 @@ class Chart{
           if(G.reg==='pane')G.k='scroll';else if(G.reg==='price')G.k='pscale';else if(G.reg==='time')G.k='tscale';else G.k='none';
           if(G.k==='scroll'&&G.touch&&this._xh&&!this._xh.fixed){this._xh=null;this._emitXh(null)}}
         else return}
+      if(G.k==='xhpend'||G.k==='xhmove'){if(G.k==='xhpend'){if(Math.hypot(dx,dy)<=6)return;G.k='xhmove'}
+        const PW=this._plotW(),H=this._H-this._timeH;const nx=clamp(G.cx0+dx,0,PW-1),ny=clamp(G.cy0+dy,0,H-1);this._setXh(nx,ny,e);this._xh.fixed=true;return}
       if(G.k==='xh'){this._setXh(q.x,q.y,e);return}
       if(G.k==='scroll'){
         const hs=HS();const horz=G.touch?hs.horzTouchDrag!==false:hs.pressedMouseMove!==false;const vert=G.touch?hs.vertTouchDrag!==false:hs.pressedMouseMove!==false;
@@ -645,6 +649,7 @@ class Chart{
             this._ro-=v*d/this._bs;const r0=this._ro;this._clampView();this._dirty(true);if(this._ro!==r0){this._kin=0;return}this._kin=requestAnimationFrame(fr)};this._kin=requestAnimationFrame(fr)}}
       }
       if(G.k==='xh'&&G.touch){if(this._xh)this._xh.fixed=true}
+      if(G.k==='xhpend'){if(this._xh){this._xh=null;this._dirty();this._emitXh(null)}this._emitClick(q.x,q.y,e)}
       G=null;
     };
     el.addEventListener('pointerdown',down);
@@ -667,7 +672,7 @@ class Chart{
 const NX={
   createChart:(el,o)=>{if(typeof el==='string')el=document.getElementById(el);return new Chart(el,o)},
   createChartEx:(el,b,o)=>NX.createChart(el,o),
-  version:()=>'nexus-engine 1.0.0',
+  version:()=>'nexus-engine 1.0.1',
   isBusinessDay:t=>!!(t&&typeof t==='object'&&'year' in t),isUTCTimestamp:t=>typeof t==='number',
   LineStyle,LineType,CrosshairMode,PriceScaleMode,ColorType,TickMarkType,LastPriceAnimationMode,PriceLineSource,MismatchDirection,
   CandlestickSeries:DEF.CandlestickSeries,BarSeries:DEF.BarSeries,LineSeries:DEF.LineSeries,AreaSeries:DEF.AreaSeries,HistogramSeries:DEF.HistogramSeries,BaselineSeries:DEF.BaselineSeries,

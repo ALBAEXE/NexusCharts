@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.49.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.49.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.49.0 — Motor gráfico NexusCharts
+### 🆕 Novedades de la 1.49.1 — Cruz fijada
+
+- 🎯 Tras una pulsación larga la cruz sigue activa: al arrastrar se mueve la cruz y un toque la apaga.
+
+### Anteriormente, en la 1.49.0 — Motor gráfico NexusCharts
 
 - ⚙️ El gráfico ahora lo dibuja **NexusCharts Engine**, el motor gráfico creado para NexusCharts.
 - 🖐️ Mismas velas, mismos gestos y la misma fluidez de antes, con código totalmente nuestro.
@@ -78,10 +82,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📅 El eje del tiempo y la cruz del gráfico muestran meses y fechas en el idioma de la app.
 - 🕐 En diario, semanal y mensual la cruz muestra solo la fecha, sin la hora.
 
-### Anteriormente, en la 1.48.1 — Inicio más fiable
+<details>
+<summary>Anteriormente, en la 1.48.1 — Inicio más fiable</summary>
 
 - 🔁 Si la conexión falla al abrir, la app lo reintenta sola; si no basta, aparece «Reintentar».
 - 🖐️ Gráfico más estable al usar varios dedos en la escala de precios.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.48.0 — Pantalla completa</summary>
@@ -96,15 +103,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.47.1 — Eliminar todos los dibujos</summary>
 
 - 🗑️ «Eliminar todos los dibujos» borra para siempre los dibujos del símbolo, sin dejar pasos de Deshacer, tras una confirmación.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.47.0 — Dibujos ordenados</summary>
-
-- 🔎 Ventana de Dibujos con búsqueda: escribe dos letras y encuentras la herramienta.
-- 🏷️ Categorías arriba (Todos, Favoritos, Tendencia, Medición, Formas, Notas) siempre visibles: toca una y ves solo esas.
-- 🧩 Recuadros más compactos, 4 por fila, con los favoritos arriba.
 
 </details>
 
@@ -269,7 +267,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.49.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.49.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

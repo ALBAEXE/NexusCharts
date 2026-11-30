@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.49.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.49.0 — NexusCharts-Chart-Engine
+### 🆕 Neu in 1.49.1 — Fixiertes Fadenkreuz
+
+- 🎯 Nach langem Drücken bleibt das Fadenkreuz an: Ziehen bewegt das Fadenkreuz, ein Tippen schaltet es aus.
+
+### Vorher in 1.49.0 — NexusCharts-Chart-Engine
 
 - ⚙️ Der Chart wird jetzt von **NexusCharts Engine** gezeichnet, der für NexusCharts geschriebenen Chart-Engine.
 - 🖐️ Gleiche Kerzen, gleiche Gesten und gleiche Flüssigkeit wie vorher, mit komplett eigenem Code.
@@ -78,10 +82,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📅 Zeitachse und Fadenkreuz des Charts zeigen Monate und Daten in der Sprache der App.
 - 🕐 Auf Tages-, Wochen- und Monatscharts zeigt das Fadenkreuz nur das Datum, ohne Uhrzeit.
 
-### Vorher in 1.48.1 — Zuverlässigerer Start
+<details>
+<summary>Vorher in 1.48.1 — Zuverlässigerer Start</summary>
 
 - 🔁 Bricht die Verbindung beim Öffnen ab, versucht es die App selbst erneut; reicht das nicht, erscheint „Erneut versuchen“.
 - 🖐️ Stabilerer Chart, wenn mehrere Finger auf der Preisskala sind.
+
+</details>
 
 <details>
 <summary>Vorher in 1.48.0 — Vollbild</summary>
@@ -96,15 +103,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.47.1 — Alle Zeichnungen löschen</summary>
 
 - 🗑️ „Alle Zeichnungen löschen“ entfernt die Zeichnungen des Symbols nach einer Bestätigung endgültig, ohne Rückgängig-Schritte.
-
-</details>
-
-<details>
-<summary>Vorher in 1.47.0 — Aufgeräumte Zeichnungen</summary>
-
-- 🔎 Zeichenfenster mit Suche: Tippe zwei Buchstaben und finde das Werkzeug.
-- 🏷️ Kategorien oben (Alle, Favoriten, Trend, Messen, Formen, Notizen) immer sichtbar: Tippe eine an und sieh nur diese.
-- 🧩 Kompaktere Kacheln, 4 pro Reihe, mit den Favoriten oben.
 
 </details>
 
@@ -270,7 +268,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.49.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.49.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

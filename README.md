@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.49.0 — NexusCharts chart engine
+### 🆕 New in 1.49.1 — Locked crosshair
+
+- 🎯 After a long press the crosshair stays on: dragging moves the crosshair, a tap turns it off.
+
+### Previously in 1.49.0 — NexusCharts chart engine
 
 - ⚙️ The chart is now drawn by **NexusCharts Engine**, the chart engine written for NexusCharts.
 - 🖐️ Same candles, same gestures and same smoothness as before, with code that is all our own.
@@ -78,10 +82,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📅 The chart's time axis and crosshair show months and dates in the app's language.
 - 🕐 On daily, weekly and monthly charts the crosshair shows only the date, without the time.
 
-### Previously in 1.48.1 — More reliable start
+<details>
+<summary>Previously in 1.48.1 — More reliable start</summary>
 
 - 🔁 If the connection drops while opening, the app retries by itself; if that isn't enough, a "Try again" button appears.
 - 🖐️ More stable chart when using several fingers on the price scale.
+
+</details>
 
 <details>
 <summary>Previously in 1.48.0 — Full screen</summary>
@@ -96,15 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.47.1 — Delete all drawings</summary>
 
 - 🗑️ "Delete all drawings" removes the symbol's drawings for good, with no Undo steps left, after a confirmation.
-
-</details>
-
-<details>
-<summary>Previously in 1.47.0 — Tidy drawings</summary>
-
-- 🔎 Drawings window with search: type two letters to find the tool.
-- 🏷️ Categories at the top (All, Favourites, Trend, Measure, Shapes, Notes) always visible: tap one to see only those.
-- 🧩 More compact tiles, 4 per row, with favourites at the top.
 
 </details>
 
@@ -269,7 +267,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.

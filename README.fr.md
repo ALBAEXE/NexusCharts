@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.49.0 — Moteur graphique NexusCharts
+### 🆕 Nouveautés de la 1.49.1 — Réticule verrouillé
+
+- 🎯 Après un appui long, le réticule reste affiché : glisser le déplace, un toucher l'éteint.
+
+### Auparavant, dans la 1.49.0 — Moteur graphique NexusCharts
 
 - ⚙️ Le graphique est désormais dessiné par **NexusCharts Engine**, le moteur graphique écrit pour NexusCharts.
 - 🖐️ Mêmes bougies, mêmes gestes et même fluidité qu'avant, avec un code entièrement à nous.
@@ -78,10 +82,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📅 L'axe du temps et le réticule du graphique affichent mois et dates dans la langue de l'app.
 - 🕐 En journalier, hebdomadaire et mensuel, le réticule affiche seulement la date, sans l'heure.
 
-### Auparavant, dans la 1.48.1 — Démarrage plus fiable
+<details>
+<summary>Auparavant, dans la 1.48.1 — Démarrage plus fiable</summary>
 
 - 🔁 Si la connexion coupe à l'ouverture, l'app réessaie toute seule ; sinon, un bouton « Réessayer » apparaît.
 - 🖐️ Graphique plus stable avec plusieurs doigts sur l'échelle des prix.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.48.0 — Plein écran</summary>
@@ -96,15 +103,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.47.1 — Supprimer tous les dessins</summary>
 
 - 🗑️ « Supprimer tous les dessins » efface définitivement les dessins du symbole, sans laisser d'étapes d'Annuler, après une confirmation.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.47.0 — Dessins rangés</summary>
-
-- 🔎 Fenêtre des Dessins avec recherche : tape deux lettres pour trouver l'outil.
-- 🏷️ Catégories en haut (Tous, Favoris, Tendance, Mesure, Formes, Notes) toujours visibles : touche-en une pour ne voir qu'elle.
-- 🧩 Cases plus compactes, 4 par ligne, avec les favoris en haut.
 
 </details>
 
@@ -269,7 +267,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
