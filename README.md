@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.36.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.37.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.36.1 — Sessions panel fix
+### 🆕 New in 1.37.0 — Chart appearance
+
+- 🎨 Chart settings and Canvas are now a single entry, «Chart appearance», with four tabs: Candles, Canvas, Grid, Legend.
+- 👁️ A live preview at the top shows every change immediately.
+- 🧰 Rarely used options are grouped under «Advanced», and each tab has its own reset.
+
+### Previously in 1.36.1 — Sessions panel fix
 
 - 🕒 The "now" marker in the Sessions panel now sits exactly on the 24-hour line.
 - 🟡 The overlap bars are labelled, so it is clear that they show when two sessions are open together.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎛️ Profile › Notifications: one main switch, one per session, and separate switches for openings and closings.
 - ➕ The add button in the profile tiles is now perfectly centred.
 
-### Previously in 1.35.0 — Personal dashboard
+<details>
+<summary>Previously in 1.35.0 — Personal dashboard</summary>
 
 - 🧩 Profile: three tiles you fill yourself — watchlist, active alerts, today's range vs ADR, daily change, weekly high/low distance, market hours, daily and weekly close, next session, top mover and dollar strength.
 - 🌍 New Sessions panel: Sydney, Tokyo, London and New York on a 24-hour line in your time zone, with overlaps and countdowns.
 - 👆 Tap a tile to open it, press and hold to change or remove it.
+
+</details>
 
 <details>
 <summary>Previously in 1.34.0 — Closed market look</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📊 New: Volume Profile Visible Range (recalculated when you move or zoom the chart) and Session Volume Profile.
 - 🎯 Up/Down, Total or Delta volume, Point of Control and Value Area with editable percentage, colours and width.
 - 🧮 Checked against an independent calculation.
-
-</details>
-
-<details>
-<summary>Previously in 1.32.0 — New volume indicators</summary>
-
-- 📊 New: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator and Ease of Movement.
-- ⚙️ TradingView's settings plus signal lines, moving averages, levels, another timeframe and alerts.
-- 🧮 Checked against an independent calculation on every candle.
 
 </details>
 

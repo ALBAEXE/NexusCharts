@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.36.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.37.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.36.1 — Correzione del pannello Sessioni
+### 🆕 Novità della 1.37.0 — Aspetto del grafico
+
+- 🎨 Impostazioni grafico e Canvas diventano un'unica voce, «Aspetto del grafico», con quattro schede: Candele, Sfondo, Griglia, Legenda.
+- 👁️ Un'anteprima dal vivo in alto mostra subito ogni modifica.
+- 🧰 Le opzioni meno usate sono raccolte in «Avanzate» e ogni scheda ha il suo ripristino.
+
+### In precedenza, nella 1.36.1 — Correzione del pannello Sessioni
 
 - 🕒 Il segno «adesso» del pannello Sessioni ora sta esattamente sulla linea delle 24 ore.
 - 🟡 Le barre delle sovrapposizioni hanno la loro scritta: si capisce che sono le ore con due sessioni aperte insieme.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎛️ Profilo › Notifiche: un interruttore generale, uno per sessione e due per aperture e chiusure.
 - ➕ Il «+» dei riquadri del profilo ora è perfettamente centrato.
 
-### In precedenza, nella 1.35.0 — Cruscotto personale
+<details>
+<summary>In precedenza, nella 1.35.0 — Cruscotto personale</summary>
 
 - 🧩 Profilo: tre riquadri che riempi tu — watchlist, alert attivi, range di oggi rispetto all'ADR, variazione del giorno, distanza dal massimo/minimo della settimana, orari del mercato, chiusura daily e weekly, prossima sessione, più mosso e forza del dollaro.
 - 🌍 Nuovo pannello Sessioni: Sydney, Tokyo, Londra e New York sulle 24 ore del tuo fuso orario, con sovrapposizioni e conti alla rovescia.
 - 👆 Tocca un riquadro per aprirlo, tienilo premuto per cambiarlo o toglierlo.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.34.0 — Mercato chiuso a colpo d'occhio</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📊 Nuovi: Volume Profile Visible Range (si ricalcola quando sposti o ingrandisci il grafico) e Session Volume Profile.
 - 🎯 Volume in rialzo/ribasso, totale o delta, Point of Control e area di valore con percentuale, colori e larghezza modificabili.
 - 🧮 Controllati con un calcolo indipendente.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.32.0 — Nuovi indicatori di volume</summary>
-
-- 📊 Nuovi: Chaikin Money Flow, Chaikin Oscillator, Accumulation/Distribution, Klinger Oscillator, Price Volume Trend, Net Volume, Volume Oscillator ed Ease of Movement.
-- ⚙️ Impostazioni di TradingView più linee di segnale, medie mobili, livelli, altro timeframe e avvisi.
-- 🧮 Controllati con un calcolo indipendente su ogni candela.
 
 </details>
 
