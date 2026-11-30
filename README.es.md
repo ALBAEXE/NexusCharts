@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.45.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.45.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.45.1 — Paleta compacta
+### 🆕 Novedades de la 1.45.2 — Opacidad precisa
+
+- 🎚️ Todos los controles de opacidad se mueven de 1% en 1% y llegan con suavidad a 0% y 100%.
+- ⌨️ Toca el porcentaje junto a un control para escribir el valor exacto.
+- ➕ El «+» de los colores propios de los dibujos está centrado.
+
+### Anteriormente, en la 1.45.1 — Paleta compacta
 
 - 🎨 Paleta de colores y menú de grosor/estilo más pequeños: el gráfico sigue visible alrededor.
 - 📍 La paleta ya no se abre bajo la barra inferior.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🗑️ La papelera elimina el dibujo para siempre, sin añadir un paso de Deshacer.
 - 📏 Menú de grosor y estilo más ordenado; se quitó el botón ••• de la barra del dibujo.
 
-### Anteriormente, en la 1.44.0 — Compartir vídeo más sencillo
+<details>
+<summary>Anteriormente, en la 1.44.0 — Compartir vídeo más sencillo</summary>
 
 - 🎬 Compartir ahora es solo Foto o Vídeo: el vídeo siempre construye el gráfico con todo lo que dibujaste.
 - ⏱️ Elige un vídeo corto (6 s) o largo (11 s).
 - 🖤 La ventana de compartir tiene fondo negro sólido, con marcos y botones más visibles.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.43.0 — Dos nuevos estilos de vídeo</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎬 Compartir el gráfico ahora ofrece Foto o Vídeo: un breve vídeo animado en el que el gráfico se construye vela a vela y la última vela late.
 - 📱 Dos formatos: Original y Vertical 9:16 para historias, creados en el teléfono en pocos segundos.
 - ✨ Cada vídeo termina con la firma y el lema de NexusCharts.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.41.0 — Temporalidades personalizadas</summary>
-
-- ➕ Crea tus propias temporalidades (minutos, horas, días, semanas o meses) con el botón Temporalidad personalizada.
-- ⭐ Las nuevas pueden ir directamente a favoritos y a la rueda; mantén pulsada una tuya para eliminarla.
-- 🧱 Se construyen a partir de la temporalidad base más grande que cabe, para tener más historial.
 
 </details>
 
@@ -271,7 +271,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.45.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.45.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

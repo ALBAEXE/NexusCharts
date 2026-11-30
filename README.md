@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.45.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.45.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.45.1 — Compact palette
+### 🆕 New in 1.45.2 — Precise opacity
+
+- 🎚️ Every opacity slider moves 1% at a time and reaches 0% and 100% smoothly.
+- ⌨️ Tap the percentage next to a slider to type the exact value.
+- ➕ The "+" for custom drawing colours is centred.
+
+### Previously in 1.45.1 — Compact palette
 
 - 🎨 Smaller colour palette and width/style menu: the chart stays visible around them.
 - 📍 The palette never opens under the bottom bar.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🗑️ The trash can deletes the whole drawing for good, without adding an Undo step.
 - 📏 Tidier width and style menu; the ••• button on the drawing bar is gone.
 
-### Previously in 1.44.0 — Simpler video sharing
+<details>
+<summary>Previously in 1.44.0 — Simpler video sharing</summary>
 
 - 🎬 Share is now just Photo or Video: the video always builds the chart with everything you drew on it.
 - ⏱️ Choose a short (6 s) or long (11 s) video.
 - 🖤 The share window has a solid black background with clearer frames and buttons.
+
+</details>
 
 <details>
 <summary>Previously in 1.43.0 — Two new video styles</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎬 Share chart now offers Photo or Video: a short animated clip where the chart builds up candle by candle and the last candle pulses.
 - 📱 Two formats: Original and Vertical 9:16 for stories, made on the phone in a few seconds.
 - ✨ Every video ends with the NexusCharts signature and motto.
-
-</details>
-
-<details>
-<summary>Previously in 1.41.0 — Custom timeframes</summary>
-
-- ➕ Create your own timeframes (minutes, hours, days, weeks or months) from the Custom timeframe button in the timeframe window.
-- ⭐ New timeframes can go straight into your favourites and the wheel; press and hold one of yours to delete it.
-- 🧱 They are built from the largest base timeframe that fits, for longer history.
 
 </details>
 
@@ -271,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.45.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.45.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.

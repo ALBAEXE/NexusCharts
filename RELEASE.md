@@ -1,8 +1,11 @@
-# v1.45.1 — Compact palette
+# v1.45.2 — Precise opacity
 ### Fixed
-- The drawing colour palette and the width/style menu are smaller, so the chart stays visible around them.
-- The palette is placed above the drawing bar when there is no room below it and no longer opens under the bottom bar.
-- Market sessions panel: the dot of an open session uses a thin ring instead of a glow that was cut off.
+- Opacity sliders (drawing palette, Chart appearance candles and legend, indicator Style and indicator settings) move in 1% steps instead of 5%.
+- The drawing palette opacity uses a new slider that follows the finger smoothly and reaches both 0% and 100%.
+- The "+" button for custom drawing colours is now centred.
+
+### Added
+- Tap the value next to an opacity slider to type an exact number (clamped to 0–100).
 
 ### Documentation
-- README updated in 5 languages: new in 1.45.1.
+- README updated in 5 languages: new in 1.45.2.

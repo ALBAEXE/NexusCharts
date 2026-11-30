@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.45.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.45.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.45.1 — Tavolozza compatta
+### 🆕 Novità della 1.45.2 — Opacità precisa
+
+- 🎚️ Tutte le leve dell'opacità si muovono di 1% alla volta e arrivano fluide fino a 0% e 100%.
+- ⌨️ Tocca la percentuale accanto a una leva per scrivere il valore esatto.
+- ➕ Il «+» per i colori tuoi dei disegni è centrato.
+
+### In precedenza, nella 1.45.1 — Tavolozza compatta
 
 - 🎨 Tavolozza dei colori e menu di spessore/stile più piccoli: il grafico resta visibile intorno.
 - 📍 La tavolozza non si apre più sotto la barra in basso.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🗑️ Il cestino elimina il disegno per sempre, senza aggiungere un passo di Annulla.
 - 📏 Menu di spessore e stile più ordinato; il tasto ••• della barra del disegno è stato tolto.
 
-### In precedenza, nella 1.44.0 — Condivisione video più semplice
+<details>
+<summary>In precedenza, nella 1.44.0 — Condivisione video più semplice</summary>
 
 - 🎬 Condividi ora è solo Foto o Video: il video costruisce sempre il grafico con tutto quello che ci hai disegnato.
 - ⏱️ Scegli un video breve (6 s) o lungo (11 s).
 - 🖤 La finestra di condivisione ha lo sfondo nero pieno, con cornici e bottoni più visibili.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.43.0 — Due nuovi stili video</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎬 Condividi il grafico ora offre Foto o Video: un breve video animato in cui il grafico si costruisce candela dopo candela e l'ultima candela pulsa.
 - 📱 Due formati: Originale e Verticale 9:16 per le storie, creati sul telefono in pochi secondi.
 - ✨ Ogni video finisce con la firma e il motto di NexusCharts.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.41.0 — Timeframe personalizzati</summary>
-
-- ➕ Crea i tuoi timeframe (minuti, ore, giorni, settimane o mesi) con il bottone Timeframe personalizzato nella finestra dei timeframe.
-- ⭐ I nuovi timeframe possono finire subito nei preferiti e nella ruota; tieni premuto uno dei tuoi per eliminarlo.
-- 🧱 Si costruiscono dal timeframe base più grande che ci sta dentro, per avere più storico.
 
 </details>
 
@@ -271,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.45.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.45.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
