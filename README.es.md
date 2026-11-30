@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.46.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.47.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.46.1 — Guía de la Regla
+### 🆕 Novedades de la 1.47.0 — Dibujos ordenados
+
+- 🔎 Ventana de Dibujos con búsqueda: escribe dos letras y encuentras la herramienta.
+- 🏷️ Categorías arriba (Todos, Favoritos, Tendencia, Medición, Formas, Notas) siempre visibles: toca una y ves solo esas.
+- 🧩 Recuadros más compactos, 4 por fila, con los favoritos arriba.
+
+### Anteriormente, en la 1.46.1 — Guía de la Regla
 
 - 🧭 La guía superior de la Regla vuelve a contar bien los pasos (1 de 4 … 4 de 4).
 
@@ -77,11 +83,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⭐ **Favoritos** en Dibujos: mantén pulsada una herramienta para ponerla arriba.
 - 🧭 Ticks y pips juntos en todos los instrumentos: Forex, oro, índices, cripto y acciones.
 
-### Anteriormente, en la 1.45.2 — Opacidad precisa
+<details>
+<summary>Anteriormente, en la 1.45.2 — Opacidad precisa</summary>
 
 - 🎚️ Todos los controles de opacidad se mueven de 1% en 1% y llegan con suavidad a 0% y 100%.
 - ⌨️ Toca el porcentaje junto a un control para escribir el valor exacto.
 - ➕ El «+» de los colores propios de los dibujos está centrado.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.45.1 — Paleta compacta</summary>
@@ -98,15 +107,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎨 Paleta completa para los dibujos: grises, 10 colores con 6 tonos cada uno, tus propios colores y opacidad de 0 a 100%.
 - 🗑️ La papelera elimina el dibujo para siempre, sin añadir un paso de Deshacer.
 - 📏 Menú de grosor y estilo más ordenado; se quitó el botón ••• de la barra del dibujo.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.44.0 — Compartir vídeo más sencillo</summary>
-
-- 🎬 Compartir ahora es solo Foto o Vídeo: el vídeo siempre construye el gráfico con todo lo que dibujaste.
-- ⏱️ Elige un vídeo corto (6 s) o largo (11 s).
-- 🖤 La ventana de compartir tiene fondo negro sólido, con marcos y botones más visibles.
 
 </details>
 
@@ -159,7 +159,7 @@ Se guardan automáticamente para cada símbolo.
 
 Selecciona un dibujo para moverlo, cambiarle el color con una **paleta completa con opacidad**, **el grosor y el estilo**, o eliminarlo. La papelera elimina el dibujo para siempre; el botón **Deshacer** vuelve atrás hasta 30 cambios en los dibujos que quedan.
 
-La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, barras, tiempo y volumen, y desaparece al siguiente toque. Mantén pulsada una herramienta para añadirla a **Favoritos**, arriba en la ventana de dibujos.
+La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, barras, tiempo y volumen, y desaparece al siguiente toque. Mantén pulsada una herramienta para añadirla a **Favoritos**, arriba en la ventana de dibujos. Arriba también tienes la **búsqueda** y las **categorías** (Todos, Favoritos, Tendencia, Medición, Formas, Notas).
 
 ### 🔔 Alertas
 - Crea una alerta de precio desde el **"+"** de la retícula o desde el gestor de **Alertas**
@@ -271,7 +271,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.46.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.47.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -343,7 +343,7 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Panel personal, sesiones de mercado y notificaciones de sesiones |
 | ✅ | 10 tipos de gráfico, Aspecto del gráfico, temporalidades favoritas y personalizadas |
 | ✅ | Compartir como foto o vídeo, notificaciones en tu idioma |
-| ✅ | Regla y herramientas de dibujo favoritas |
+| ✅ | Regla, dibujos favoritos, búsqueda y categorías de dibujos |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
 | 💡 | Sincronización entre dispositivos |

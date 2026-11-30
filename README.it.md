@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.46.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.47.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.46.1 — Guida del Righello
+### 🆕 Novità della 1.47.0 — Disegni in ordine
+
+- 🔎 Finestra dei Disegni con ricerca: scrivi due lettere e trovi lo strumento.
+- 🏷️ Categorie in alto (Tutti, Preferiti, Trend, Misura, Figure, Note) sempre visibili: tocchi e vedi solo quelle.
+- 🧩 Riquadri più compatti, 4 per riga, con i preferiti in cima.
+
+### In precedenza, nella 1.46.1 — Guida del Righello
 
 - 🧭 La guida in alto del Righello conta di nuovo i passaggi giusti (1 di 4 … 4 di 4).
 
@@ -77,11 +83,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⭐ **Preferiti** nei Disegni: tieni premuto uno strumento per metterlo in cima.
 - 🧭 Tick e pip insieme su tutti gli strumenti: Forex, oro, indici, crypto e azioni.
 
-### In precedenza, nella 1.45.2 — Opacità precisa
+<details>
+<summary>In precedenza, nella 1.45.2 — Opacità precisa</summary>
 
 - 🎚️ Tutte le leve dell'opacità si muovono di 1% alla volta e arrivano fluide fino a 0% e 100%.
 - ⌨️ Tocca la percentuale accanto a una leva per scrivere il valore esatto.
 - ➕ Il «+» per i colori tuoi dei disegni è centrato.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.45.1 — Tavolozza compatta</summary>
@@ -98,15 +107,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎨 Tavolozza completa per i disegni: grigi, 10 colori con 6 sfumature ciascuno, colori tuoi e opacità da 0 a 100%.
 - 🗑️ Il cestino elimina il disegno per sempre, senza aggiungere un passo di Annulla.
 - 📏 Menu di spessore e stile più ordinato; il tasto ••• della barra del disegno è stato tolto.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.44.0 — Condivisione video più semplice</summary>
-
-- 🎬 Condividi ora è solo Foto o Video: il video costruisce sempre il grafico con tutto quello che ci hai disegnato.
-- ⏱️ Scegli un video breve (6 s) o lungo (11 s).
-- 🖤 La finestra di condivisione ha lo sfondo nero pieno, con cornici e bottoni più visibili.
 
 </details>
 
@@ -159,7 +159,7 @@ Salvati in automatico per ogni simbolo.
 
 Seleziona un disegno per spostarlo, cambiargli colore da una **tavolozza completa con opacità**, **spessore e stile**, o eliminarlo. Il cestino elimina il disegno per sempre; il pulsante **Annulla** torna indietro fino a 30 modifiche sui disegni che restano.
 
-Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pip, barre, tempo e volume, e sparisce al tocco successivo. Tieni premuto uno strumento per aggiungerlo ai **Preferiti**, in cima alla finestra dei disegni.
+Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pip, barre, tempo e volume, e sparisce al tocco successivo. Tieni premuto uno strumento per aggiungerlo ai **Preferiti**, in cima alla finestra dei disegni. In alto trovi la **ricerca** e le **categorie** (Tutti, Preferiti, Trend, Misura, Figure, Note).
 
 ### 🔔 Alert
 - Crea un alert sul prezzo dal **"+"** del mirino o dalla gestione **Alert**
@@ -271,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.46.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.47.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -343,7 +343,7 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Cruscotto personale, sessioni di mercato e notifiche delle sessioni |
 | ✅ | 10 tipi di grafico, Aspetto del grafico, timeframe preferiti e personalizzati |
 | ✅ | Condivisione come foto o video, notifiche nella tua lingua |
-| ✅ | Righello e strumenti di disegno preferiti |
+| ✅ | Righello, disegni preferiti, ricerca e categorie dei disegni |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |
 | 💡 | Sincronizzazione tra dispositivi |
