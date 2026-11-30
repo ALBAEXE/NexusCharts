@@ -1,8 +1,11 @@
-# v1.43.0 — Two new video styles
+# v1.44.0 — Simpler video sharing
+### Changed
+- Share chart offers just Photo or Video. The video always uses the build-up animation, which already includes drawings, positions and indicators; the Zoom and My setup styles were removed.
+- The share window uses the solid theme background (black or white) like the other windows, with higher-contrast frames for the selectors, preview and buttons.
+
 ### Added
-- Chart video style "Zoom": starting from the whole chart, a dashed gold frame marks the latest move and the view glides in on it, while the daily change counts up; the last candle then pulses.
-- Chart video style "My setup": candles and indicators appear first, then the drawings on the chart are revealed one at a time.
-- Style picker in the video options (Build-up · Zoom · My setup), alongside the Original and Vertical 9:16 formats.
+- Video length: short (6 seconds) or long (11 seconds, with a slower, even build-up).
+- Switching option while a video is being prepared stops it and starts the new one straight away.
 
 ### Documentation
-- README fully reviewed and updated in 5 languages: indicator count and groups, chart types, timeframe window with favourite and custom timeframes, Chart appearance, sharing as photo or video, session notifications, profile dashboard, Face ID, roadmap and credits for the historical price data.
+- README updated in 5 languages: new in 1.44.0, Chart Hub share options.

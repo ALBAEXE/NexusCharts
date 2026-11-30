@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.43.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.44.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.43.0 — Zwei neue Videostile
+### 🆕 Neu in 1.44.0 — Einfacheres Video-Teilen
+
+- 🎬 Teilen heißt jetzt nur Foto oder Video: Das Video baut den Chart immer mit allem auf, was du gezeichnet hast.
+- ⏱️ Wähle ein kurzes (6 s) oder langes (11 s) Video.
+- 🖤 Das Teilen-Fenster hat einen schwarzen Hintergrund mit besser sichtbaren Rahmen und Schaltflächen.
+
+### Vorher in 1.43.0 — Zwei neue Videostile
 
 - 🔍 Zoom: Vom ganzen Chart gleitet die Ansicht auf die letzte Bewegung, die Veränderung zählt mit.
 - ✏️ Mein Setup: zuerst die Kerzen, dann erscheinen deine Zeichnungen nacheinander.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📱 Zwei Formate: Original und Hochformat 9:16 für Storys, in wenigen Sekunden auf dem Telefon erstellt.
 - ✨ Jedes Video endet mit der Signatur und dem Motto von NexusCharts.
 
-### Vorher in 1.41.0 — Eigene Zeiteinheiten
+<details>
+<summary>Vorher in 1.41.0 — Eigene Zeiteinheiten</summary>
 
 - ➕ Erstelle eigene Zeiteinheiten (Minuten, Stunden, Tage, Wochen oder Monate) mit der Schaltfläche Eigene Zeiteinheit.
 - ⭐ Neue Zeiteinheiten können direkt in die Favoriten und das Rad; halte eine eigene gedrückt, um sie zu löschen.
 - 🧱 Sie entstehen aus der größten passenden Basis-Zeiteinheit, für mehr Historie.
+
+</details>
 
 <details>
 <summary>Vorher in 1.40.0 — Favorisierte Zeiteinheiten</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📊 Fünf neue Chart-Typen: hohle Kerzen, Säulen, Linie mit Punkten, Stufenlinie und Basislinie (insgesamt zehn).
 - ✨ Die Seite Chart-Typ hat animierte Symbole, zwei Gruppen und eine kurze Beschreibung für jeden Typ.
 - 🌍 Allgemeine Mitteilungen kommen in der App-Sprache jedes Telefons an.
-
-</details>
-
-<details>
-<summary>Vorher in 1.38.0 — Hintergrundmusik und neue Dialoge</summary>
-
-- 🎵 Optionale entspannte Hintergrundmusik, live von der App erzeugt (keine Downloads, immer etwas anders). Standardmäßig aus: Profil › Einstellungen › Musik, mit Lautstärke.
-- 🪟 Bestätigungen nutzen das App-eigene Fenster, Hinweise erscheinen als kleine Pille unten.
-- 🔐 Face ID ausschalten pausiert es: Zum Wiedereinschalten reicht Face ID, ohne neuen Passkey. Die App-Version steht unten im Profil.
 
 </details>
 
@@ -180,7 +180,7 @@ Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe, **Linienstärke un
 | **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails |
 | **Analyse** | Vergleichen · Bar Replay · Alarme · Technische Analyse · Skript-Editor |
 | **Technische Analyse** | Kauf-/Verkaufsanzeige aus Oszillatoren und gleitenden Durchschnitten |
-| **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16) |
+| **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16, 6 oder 11 Sekunden) |
 
 ### 👤 Profil & Einstellungen
 - Design (dunkel/hell), Sprache und Benachrichtigungen
@@ -272,7 +272,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.43.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.44.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

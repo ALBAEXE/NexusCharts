@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.43.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.44.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.43.0 — Due nuovi stili video
+### 🆕 Novità della 1.44.0 — Condivisione video più semplice
+
+- 🎬 Condividi ora è solo Foto o Video: il video costruisce sempre il grafico con tutto quello che ci hai disegnato.
+- ⏱️ Scegli un video breve (6 s) o lungo (11 s).
+- 🖤 La finestra di condivisione ha lo sfondo nero pieno, con cornici e bottoni più visibili.
+
+### In precedenza, nella 1.43.0 — Due nuovi stili video
 
 - 🔍 Zoom: dal grafico intero la vista si avvicina sull'ultimo movimento, con la variazione che sale.
 - ✏️ Il mio setup: prima le candele, poi i tuoi disegni compaiono uno alla volta.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📱 Due formati: Originale e Verticale 9:16 per le storie, creati sul telefono in pochi secondi.
 - ✨ Ogni video finisce con la firma e il motto di NexusCharts.
 
-### In precedenza, nella 1.41.0 — Timeframe personalizzati
+<details>
+<summary>In precedenza, nella 1.41.0 — Timeframe personalizzati</summary>
 
 - ➕ Crea i tuoi timeframe (minuti, ore, giorni, settimane o mesi) con il bottone Timeframe personalizzato nella finestra dei timeframe.
 - ⭐ I nuovi timeframe possono finire subito nei preferiti e nella ruota; tieni premuto uno dei tuoi per eliminarlo.
 - 🧱 Si costruiscono dal timeframe base più grande che ci sta dentro, per avere più storico.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.40.0 — Timeframe preferiti</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📊 Cinque nuovi tipi di grafico: candele vuote, colonne, linea con punti, linea a gradini e baseline (dieci in tutto).
 - ✨ La pagina Tipologia di grafico ha icone animate, due gruppi e una breve descrizione per ogni tipo.
 - 🌍 Le notifiche generali arrivano nella lingua dell'app di ogni telefono.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.38.0 — Musica di sottofondo e nuove finestre</summary>
-
-- 🎵 Musica chill di sottofondo facoltativa, creata dall'app mentre suona (niente download, sempre un po' diversa). Spenta di partenza: Profilo › Impostazioni › Musica, con il volume.
-- 🪟 Le conferme usano la finestra dell'app e gli avvisi compaiono come una piccola pillola in basso.
-- 🔐 Spegnere Face ID lo mette in pausa: per riaccenderlo basta Face ID, senza una nuova passkey. La versione dell'app è in fondo al Profilo.
 
 </details>
 
@@ -179,7 +179,7 @@ Seleziona un disegno per spostarlo, cambiargli colore, **spessore e stile** o el
 | **Grafico** | Tipologia di grafico · Aspetto del grafico · Dettagli simbolo |
 | **Analisi** | Confronta · Bar Replay · Alert · Tecnici · Editor script |
 | **Tecnici** | Indicatore compra/vendi da oscillatori e medie mobili |
-| **Condividi** | Foto o breve video animato (originale o verticale 9:16) |
+| **Condividi** | Foto o breve video animato (originale o verticale 9:16, 6 o 11 secondi) |
 
 ### 👤 Profilo e impostazioni
 - Tema (scuro/chiaro), lingua e notifiche
@@ -271,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.43.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.44.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

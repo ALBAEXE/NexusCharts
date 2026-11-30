@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.43.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.44.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.43.0 — Two new video styles
+### 🆕 New in 1.44.0 — Simpler video sharing
+
+- 🎬 Share is now just Photo or Video: the video always builds the chart with everything you drew on it.
+- ⏱️ Choose a short (6 s) or long (11 s) video.
+- 🖤 The share window has a solid black background with clearer frames and buttons.
+
+### Previously in 1.43.0 — Two new video styles
 
 - 🔍 Zoom: from the whole chart the view glides in on the latest move, with the change counting up.
 - ✏️ My setup: candles first, then your drawings appear one by one.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📱 Two formats: Original and Vertical 9:16 for stories, made on the phone in a few seconds.
 - ✨ Every video ends with the NexusCharts signature and motto.
 
-### Previously in 1.41.0 — Custom timeframes
+<details>
+<summary>Previously in 1.41.0 — Custom timeframes</summary>
 
 - ➕ Create your own timeframes (minutes, hours, days, weeks or months) from the Custom timeframe button in the timeframe window.
 - ⭐ New timeframes can go straight into your favourites and the wheel; press and hold one of yours to delete it.
 - 🧱 They are built from the largest base timeframe that fits, for longer history.
+
+</details>
 
 <details>
 <summary>Previously in 1.40.0 — Favourite timeframes</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📊 Five new chart types: hollow candles, columns, line with markers, step line and baseline (ten in total).
 - ✨ The Chart type page has animated icons, two groups and a short description for every type.
 - 🌍 General notifications now arrive in each phone's app language.
-
-</details>
-
-<details>
-<summary>Previously in 1.38.0 — Background music and new dialogs</summary>
-
-- 🎵 Optional chill background music, created live by the app (no downloads, always slightly different). Off by default: Profile › Settings › Music, with volume.
-- 🪟 Confirmations use the app's own dialog, and notices appear as a small pill at the bottom.
-- 🔐 Turning Face ID off pauses it: turning it back on needs only Face ID, no new passkey. The app version is shown at the bottom of the Profile.
 
 </details>
 
@@ -179,7 +179,7 @@ Select a drawing to move it, change its color, **line width and style** or delet
 | **Chart** | Chart type · Chart appearance · Symbol details |
 | **Analysis** | Compare · Bar Replay · Alerts · Technicals · Script editor |
 | **Technicals** | Buy/sell gauge from oscillators and moving averages |
-| **Share** | Photo or short animated video (original or vertical 9:16) |
+| **Share** | Photo or short animated video (original or vertical 9:16, 6 or 11 seconds) |
 
 ### 👤 Profile & settings
 - Theme (dark/light), language and notifications
@@ -271,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.43.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.44.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

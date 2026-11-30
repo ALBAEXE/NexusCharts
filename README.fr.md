@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.43.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.44.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.43.0 — Deux nouveaux styles vidéo
+### 🆕 Nouveautés de la 1.44.0 — Partage vidéo plus simple
+
+- 🎬 Partager, c'est maintenant Photo ou Vidéo : la vidéo construit toujours le graphique avec tout ce que tu as dessiné.
+- ⏱️ Choisis une vidéo courte (6 s) ou longue (11 s).
+- 🖤 La fenêtre de partage a un fond noir uni, avec des cadres et des boutons plus visibles.
+
+### Auparavant, dans la 1.43.0 — Deux nouveaux styles vidéo
 
 - 🔍 Zoom : depuis le graphique entier, la vue se rapproche du dernier mouvement, avec la variation qui monte.
 - ✏️ Mon setup : d'abord les bougies, puis tes dessins apparaissent un par un.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📱 Deux formats : Original et Vertical 9:16 pour les stories, créés sur le téléphone en quelques secondes.
 - ✨ Chaque vidéo se termine par la signature et la devise de NexusCharts.
 
-### Auparavant, dans la 1.41.0 — Unités de temps personnalisées
+<details>
+<summary>Auparavant, dans la 1.41.0 — Unités de temps personnalisées</summary>
 
 - ➕ Crée tes propres unités de temps (minutes, heures, jours, semaines ou mois) avec le bouton Unité personnalisée.
 - ⭐ Les nouvelles peuvent aller directement dans les favoris et la roue ; appuie longuement sur l'une des tiennes pour la supprimer.
 - 🧱 Elles sont construites à partir de la plus grande unité de base qui y tient, pour plus d'historique.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.40.0 — Unités de temps favorites</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📊 Cinq nouveaux types de graphique : bougies creuses, colonnes, ligne avec points, ligne en escalier et ligne de base (dix au total).
 - ✨ La page Type de graphique a des icônes animées, deux groupes et une courte description pour chaque type.
 - 🌍 Les notifications générales arrivent dans la langue de l'app de chaque téléphone.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.38.0 — Musique de fond et nouvelles fenêtres</summary>
-
-- 🎵 Musique chill de fond facultative, créée par l'app pendant qu'elle joue (aucun téléchargement, toujours un peu différente). Désactivée au départ : Profil › Réglages › Musique, avec le volume.
-- 🪟 Les confirmations utilisent la fenêtre de l'app et les avis apparaissent comme une petite pastille en bas.
-- 🔐 Désactiver Face ID le met en pause : pour le réactiver, Face ID suffit, sans nouvelle clé d'identification. La version de l'app est en bas du Profil.
 
 </details>
 
@@ -179,7 +179,7 @@ Sélectionne un dessin pour le déplacer, changer sa couleur, **son épaisseur e
 | **Graphique** | Type de graphique · Apparence du graphique · Détails du symbole |
 | **Analyse** | Comparer · Bar Replay · Alertes · Techniques · Éditeur de scripts |
 | **Techniques** | Jauge achat/vente à partir des oscillateurs et des moyennes mobiles |
-| **Partager** | Photo ou courte vidéo animée (originale ou verticale 9:16) |
+| **Partager** | Photo ou courte vidéo animée (originale ou verticale 9:16, 6 ou 11 secondes) |
 
 ### 👤 Profil et réglages
 - Thème (sombre/clair), langue et notifications
@@ -271,7 +271,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.43.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.44.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

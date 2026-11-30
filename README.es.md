@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.43.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.44.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.43.0 — Dos nuevos estilos de vídeo
+### 🆕 Novedades de la 1.44.0 — Compartir vídeo más sencillo
+
+- 🎬 Compartir ahora es solo Foto o Vídeo: el vídeo siempre construye el gráfico con todo lo que dibujaste.
+- ⏱️ Elige un vídeo corto (6 s) o largo (11 s).
+- 🖤 La ventana de compartir tiene fondo negro sólido, con marcos y botones más visibles.
+
+### Anteriormente, en la 1.43.0 — Dos nuevos estilos de vídeo
 
 - 🔍 Zoom: desde el gráfico completo la vista se acerca al último movimiento, con la variación subiendo.
 - ✏️ Mi setup: primero las velas, luego tus dibujos aparecen uno a uno.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📱 Dos formatos: Original y Vertical 9:16 para historias, creados en el teléfono en pocos segundos.
 - ✨ Cada vídeo termina con la firma y el lema de NexusCharts.
 
-### Anteriormente, en la 1.41.0 — Temporalidades personalizadas
+<details>
+<summary>Anteriormente, en la 1.41.0 — Temporalidades personalizadas</summary>
 
 - ➕ Crea tus propias temporalidades (minutos, horas, días, semanas o meses) con el botón Temporalidad personalizada.
 - ⭐ Las nuevas pueden ir directamente a favoritos y a la rueda; mantén pulsada una tuya para eliminarla.
 - 🧱 Se construyen a partir de la temporalidad base más grande que cabe, para tener más historial.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.40.0 — Temporalidades favoritas</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📊 Cinco nuevos tipos de gráfico: velas huecas, columnas, línea con puntos, línea escalonada y línea base (diez en total).
 - ✨ La página Tipo de gráfico tiene iconos animados, dos grupos y una breve descripción de cada tipo.
 - 🌍 Las notificaciones generales llegan en el idioma de la app de cada teléfono.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.38.0 — Música de fondo y nuevas ventanas</summary>
-
-- 🎵 Música chill de fondo opcional, creada por la app mientras suena (sin descargas, siempre algo distinta). Apagada al inicio: Perfil › Ajustes › Música, con volumen.
-- 🪟 Las confirmaciones usan la ventana de la app y los avisos aparecen como una pequeña píldora abajo.
-- 🔐 Apagar Face ID lo pone en pausa: para reactivarlo basta Face ID, sin una nueva llave de acceso. La versión de la app está al final del Perfil.
 
 </details>
 
@@ -179,7 +179,7 @@ Selecciona un dibujo para moverlo, cambiarle el color, **el grosor y el estilo**
 | **Gráfico** | Tipo de gráfico · Aspecto del gráfico · Detalles del símbolo |
 | **Análisis** | Comparar · Bar Replay · Alertas · Técnicos · Editor de scripts |
 | **Técnicos** | Indicador de compra/venta a partir de osciladores y medias móviles |
-| **Compartir** | Foto o vídeo animado corto (original o vertical 9:16) |
+| **Compartir** | Foto o vídeo animado corto (original o vertical 9:16, 6 u 11 segundos) |
 
 ### 👤 Perfil y ajustes
 - Tema (oscuro/claro), idioma y notificaciones
@@ -271,7 +271,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.43.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.44.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
