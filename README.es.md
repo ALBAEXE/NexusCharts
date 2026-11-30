@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.48.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.48.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.48.1 — Inicio más fiable
+### 🆕 Novedades de la 1.48.2 — Fechas en tu idioma
+
+- 📅 El eje del tiempo y la cruz del gráfico muestran meses y fechas en el idioma de la app.
+- 🕐 En diario, semanal y mensual la cruz muestra solo la fecha, sin la hora.
+
+### Anteriormente, en la 1.48.1 — Inicio más fiable
 
 - 🔁 Si la conexión falla al abrir, la app lo reintenta sola; si no basta, aparece «Reintentar».
 - 🖐️ Gráfico más estable al usar varios dedos en la escala de precios.
@@ -78,9 +83,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✖️ Una X arriba a la derecha lo deja todo como estaba.
 - 🖐️ Desplazamiento, zoom y cruz siguen funcionando en pantalla completa.
 
-### Anteriormente, en la 1.47.1 — Eliminar todos los dibujos
+<details>
+<summary>Anteriormente, en la 1.47.1 — Eliminar todos los dibujos</summary>
 
 - 🗑️ «Eliminar todos los dibujos» borra para siempre los dibujos del símbolo, sin dejar pasos de Deshacer, tras una confirmación.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.47.0 — Dibujos ordenados</summary>
@@ -95,15 +103,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.46.1 — Guía de la Regla</summary>
 
 - 🧭 La guía superior de la Regla vuelve a contar bien los pasos (1 de 4 … 4 de 4).
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.46.0 — Regla y dibujos favoritos</summary>
-
-- 📏 Nueva **Regla**: toca dos puntos y ve la diferencia de precio y %, ticks y pips, barras, tiempo y volumen. Verde si sube, rojo si baja; desaparece al siguiente toque.
-- ⭐ **Favoritos** en Dibujos: mantén pulsada una herramienta para ponerla arriba.
-- 🧭 Ticks y pips juntos en todos los instrumentos: Forex, oro, índices, cripto y acciones.
 
 </details>
 
@@ -268,7 +267,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.48.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.48.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

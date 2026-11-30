@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.48.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.48.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.48.1 — More reliable start
+### 🆕 New in 1.48.2 — Dates in your language
+
+- 📅 The chart's time axis and crosshair show months and dates in the app's language.
+- 🕐 On daily, weekly and monthly charts the crosshair shows only the date, without the time.
+
+### Previously in 1.48.1 — More reliable start
 
 - 🔁 If the connection drops while opening, the app retries by itself; if that isn't enough, a "Try again" button appears.
 - 🖐️ More stable chart when using several fingers on the price scale.
@@ -78,9 +83,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ✖️ An X at the top right brings everything back as it was.
 - 🖐️ Panning, zoom and crosshair keep working in full screen.
 
-### Previously in 1.47.1 — Delete all drawings
+<details>
+<summary>Previously in 1.47.1 — Delete all drawings</summary>
 
 - 🗑️ "Delete all drawings" removes the symbol's drawings for good, with no Undo steps left, after a confirmation.
+
+</details>
 
 <details>
 <summary>Previously in 1.47.0 — Tidy drawings</summary>
@@ -95,15 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.46.1 — Ruler guide</summary>
 
 - 🧭 The Ruler's top guide counts the right steps again (1 of 4 … 4 of 4).
-
-</details>
-
-<details>
-<summary>Previously in 1.46.0 — Ruler and favourite drawings</summary>
-
-- 📏 New **Ruler**: tap two points to see price change and %, ticks and pips, bars, time and volume. Green when up, red when down; it disappears on the next tap.
-- ⭐ **Favourites** in Drawings: long-press a tool to pin it at the top.
-- 🧭 Ticks and pips together on every instrument: Forex, gold, indices, crypto and stocks.
 
 </details>
 
@@ -268,7 +267,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.48.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.48.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.

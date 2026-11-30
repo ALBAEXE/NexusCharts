@@ -1,4 +1,4 @@
-const VERSION='1.48.1';
+const VERSION='1.48.2';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -16722,4 +16722,32 @@ function fst(k){return (FS_T[lang]||FS_T.it)[k]}
   hubRoot=function(b){oR(b);const ref=b.querySelector('.htile[data-k=det]')||b.querySelector('.htile[data-k=set]');if(!ref)return;
     const t2=document.createElement('button');t2.className='htile';t2.dataset.k='full';t2.innerHTML='<i class="hic">'+HIC.full+'</i><span></span>';t2.lastChild.textContent=fst('name');
     try{icTint(t2,HCOL.full)}catch(e){}t2.onclick=()=>nxFullOn();ref.parentNode.insertBefore(t2,ref.nextSibling)};
+})();
+/* ===== Date del grafico nella lingua dell'app (1.48.2) =====
+   Asse del tempo e etichetta del mirino: mesi in italiano (o nella lingua scelta); sul giornaliero e oltre niente ora. */
+(function(){
+  const LOC={it:'it-IT',en:'en-GB',es:'es-ES',fr:'fr-FR',de:'de-DE'};
+  const loc=()=>LOC[lang]||'it-IT';
+  const F={};const fm=(k,o)=>{const key=loc()+'|'+k;return F[key]||(F[key]=new Intl.DateTimeFormat(loc(),Object.assign({timeZone:'UTC'},o)))};
+  const clean=s=>String(s).replace(/\.$/,'');
+  const toD=t=>{if(typeof t==='number')return new Date(t*1000);if(typeof t==='string')return new Date(t+'T00:00:00Z');if(t&&t.year)return new Date(Date.UTC(t.year,t.month-1,t.day));return new Date(NaN)};
+  const sec=()=>{try{return SECS[res]||60}catch(e){return 60}};
+  const hm=d=>String(d.getUTCHours()).padStart(2,'0')+':'+String(d.getUTCMinutes()).padStart(2,'0');
+  const mon=d=>clean(fm('m',{month:'short'}).format(d));
+  function cross(t){const d=toD(t);if(isNaN(d))return '';const s=sec();
+    if(s>=2419200)return mon(d)+' '+d.getUTCFullYear();                      /* mese */
+    const day=d.getUTCDate()+' '+mon(d);
+    if(s>=86400)return day+' '+d.getUTCFullYear();                           /* giorno, settimana */
+    const y=d.getUTCFullYear()===new Date().getFullYear()?'':' '+d.getUTCFullYear();
+    return day+y+' · '+hm(d)}
+  function tick(t,type){const d=toD(t);if(isNaN(d))return null;
+    switch(type){case 0:return String(d.getUTCFullYear());case 1:return mon(d);case 2:return String(d.getUTCDate());
+      case 3:return sec()>=86400?String(d.getUTCDate()):hm(d);case 4:return hm(d)+':'+String(d.getUTCSeconds()).padStart(2,'0');default:return null}}
+  const extra=()=>({localization:{locale:loc(),timeFormatter:cross},timeScale:{tickMarkFormatter:tick}});
+  const o=chartOpts;
+  chartOpts=function(){const a=o.apply(this,arguments)||{};const e=extra();a.localization=Object.assign({},a.localization||{},e.localization);a.timeScale=Object.assign({},a.timeScale||{},e.timeScale);return a};
+  const re=()=>{try{if(chart)chart.applyOptions(extra())}catch(e){}};
+  window.nxDateRe=re;
+  try{const oL=applyLang;applyLang=function(){const r=oL.apply(this,arguments);re();return r}}catch(e){}
+  try{const oS=setRes;setRes=function(){const r=oS.apply(this,arguments);re();return r}}catch(e){}
 })();

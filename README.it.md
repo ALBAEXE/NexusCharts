@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.48.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.48.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.48.1 — Avvio più affidabile
+### 🆕 Novità della 1.48.2 — Date nella tua lingua
+
+- 📅 Asse del tempo e mirino del grafico mostrano mesi e date nella lingua dell'app.
+- 🕐 Su giornaliero, settimanale e mensile il mirino mostra solo la data, senza ora.
+
+### In precedenza, nella 1.48.1 — Avvio più affidabile
 
 - 🔁 Se la connessione salta all'apertura, l'app riprova da sola; se non basta, compare «Riprova».
 - 🖐️ Grafico più stabile quando usi più dita insieme sulla scala dei prezzi.
@@ -78,9 +83,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✖️ Una X in alto a destra riporta tutto com'era.
 - 🖐️ Grafico, zoom e mirino funzionano come sempre anche a schermo intero.
 
-### In precedenza, nella 1.47.1 — Elimina tutti i disegni
+<details>
+<summary>In precedenza, nella 1.47.1 — Elimina tutti i disegni</summary>
 
 - 🗑️ «Elimina tutti i disegni» cancella per sempre i disegni dello strumento, senza lasciare passi di Annulla, dopo una conferma.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.47.0 — Disegni in ordine</summary>
@@ -95,15 +103,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.46.1 — Guida del Righello</summary>
 
 - 🧭 La guida in alto del Righello conta di nuovo i passaggi giusti (1 di 4 … 4 di 4).
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.46.0 — Righello e disegni preferiti</summary>
-
-- 📏 Nuovo **Righello**: tocca due punti e vedi differenza di prezzo e %, tick e pip, barre, tempo e volume. Verde se sale, rosso se scende; sparisce al tocco successivo.
-- ⭐ **Preferiti** nei Disegni: tieni premuto uno strumento per metterlo in cima.
-- 🧭 Tick e pip insieme su tutti gli strumenti: Forex, oro, indici, crypto e azioni.
 
 </details>
 
@@ -268,7 +267,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.48.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.48.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

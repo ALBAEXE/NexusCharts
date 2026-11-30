@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.48.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.48.2-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.48.1 — Zuverlässigerer Start
+### 🆕 Neu in 1.48.2 — Datum in deiner Sprache
+
+- 📅 Zeitachse und Fadenkreuz des Charts zeigen Monate und Daten in der Sprache der App.
+- 🕐 Auf Tages-, Wochen- und Monatscharts zeigt das Fadenkreuz nur das Datum, ohne Uhrzeit.
+
+### Vorher in 1.48.1 — Zuverlässigerer Start
 
 - 🔁 Bricht die Verbindung beim Öffnen ab, versucht es die App selbst erneut; reicht das nicht, erscheint „Erneut versuchen“.
 - 🖐️ Stabilerer Chart, wenn mehrere Finger auf der Preisskala sind.
@@ -78,9 +83,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✖️ Ein X oben rechts stellt alles wieder her.
 - 🖐️ Verschieben, Zoom und Fadenkreuz funktionieren auch im Vollbild.
 
-### Vorher in 1.47.1 — Alle Zeichnungen löschen
+<details>
+<summary>Vorher in 1.47.1 — Alle Zeichnungen löschen</summary>
 
 - 🗑️ „Alle Zeichnungen löschen“ entfernt die Zeichnungen des Symbols nach einer Bestätigung endgültig, ohne Rückgängig-Schritte.
+
+</details>
 
 <details>
 <summary>Vorher in 1.47.0 — Aufgeräumte Zeichnungen</summary>
@@ -95,15 +103,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.46.1 — Lineal-Anleitung</summary>
 
 - 🧭 Die Anleitung oben beim Lineal zählt wieder die richtigen Schritte (1 von 4 … 4 von 4).
-
-</details>
-
-<details>
-<summary>Vorher in 1.46.0 — Lineal und Lieblingszeichnungen</summary>
-
-- 📏 Neues **Lineal**: Tippe zwei Punkte an und sieh Preisänderung und %, Ticks und Pips, Balken, Zeit und Volumen. Grün bei Anstieg, rot bei Rückgang; es verschwindet beim nächsten Tippen.
-- ⭐ **Favoriten** in Zeichnungen: Halte ein Werkzeug gedrückt, um es oben anzuheften.
-- 🧭 Ticks und Pips zusammen bei allen Instrumenten: Forex, Gold, Indizes, Krypto und Aktien.
 
 </details>
 
@@ -269,7 +268,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.48.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.48.2):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
