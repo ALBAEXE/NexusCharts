@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.47.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.47.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.47.0 — Aufgeräumte Zeichnungen
+### 🆕 Neu in 1.47.1 — Alle Zeichnungen löschen
+
+- 🗑️ „Alle Zeichnungen löschen“ entfernt die Zeichnungen des Symbols nach einer Bestätigung endgültig, ohne Rückgängig-Schritte.
+
+### Vorher in 1.47.0 — Aufgeräumte Zeichnungen
 
 - 🔎 Zeichenfenster mit Suche: Tippe zwei Buchstaben und finde das Werkzeug.
 - 🏷️ Kategorien oben (Alle, Favoriten, Trend, Messen, Formen, Notizen) immer sichtbar: Tippe eine an und sieh nur diese.
@@ -77,11 +81,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🧭 Die Anleitung oben beim Lineal zählt wieder die richtigen Schritte (1 von 4 … 4 von 4).
 
-### Vorher in 1.46.0 — Lineal und Lieblingszeichnungen
+<details>
+<summary>Vorher in 1.46.0 — Lineal und Lieblingszeichnungen</summary>
 
 - 📏 Neues **Lineal**: Tippe zwei Punkte an und sieh Preisänderung und %, Ticks und Pips, Balken, Zeit und Volumen. Grün bei Anstieg, rot bei Rückgang; es verschwindet beim nächsten Tippen.
 - ⭐ **Favoriten** in Zeichnungen: Halte ein Werkzeug gedrückt, um es oben anzuheften.
 - 🧭 Ticks und Pips zusammen bei allen Instrumenten: Forex, Gold, Indizes, Krypto und Aktien.
+
+</details>
 
 <details>
 <summary>Vorher in 1.45.2 — Präzise Deckkraft</summary>
@@ -98,15 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎨 Kleinere Farbpalette und kleineres Menü für Stärke/Stil: Der Chart bleibt rundherum sichtbar.
 - 📍 Die Palette öffnet sich nicht mehr unter der unteren Leiste.
 - ● Saubere Punkte für offene Marktsitzungen, ohne abgeschnittenen Schein.
-
-</details>
-
-<details>
-<summary>Vorher in 1.45.0 — Farben und Löschen von Zeichnungen</summary>
-
-- 🎨 Volle Farbpalette für Zeichnungen: Grautöne, 10 Farben mit je 6 Abstufungen, eigene Farben und Deckkraft von 0 bis 100 %.
-- 🗑️ Der Papierkorb löscht die Zeichnung endgültig, ohne einen Rückgängig-Schritt hinzuzufügen.
-- 📏 Aufgeräumtes Menü für Stärke und Stil; die •••-Taste der Zeichenleiste wurde entfernt.
 
 </details>
 
@@ -158,7 +156,7 @@ Werden für jedes Symbol automatisch gespeichert.
 | Formen | Pinsel · Pfeil · Rechteck · Pfad · Ellipse |
 | Anmerkungen | Text · Notiz |
 
-Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe aus einer **vollen Farbpalette mit Deckkraft**, **Linienstärke und Stil** zu ändern oder sie zu löschen. Der Papierkorb löscht die Zeichnung endgültig; die Taste **Rückgängig** nimmt bis zu 30 Änderungen an den verbleibenden Zeichnungen zurück.
+Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe aus einer **vollen Farbpalette mit Deckkraft**, **Linienstärke und Stil** zu ändern oder sie zu löschen. Der Papierkorb löscht die Zeichnung endgültig; die Taste **Rückgängig** nimmt bis zu 30 Änderungen an den verbleibenden Zeichnungen zurück. Auch „Alle Zeichnungen löschen“ entfernt sie nach einer Bestätigung endgültig.
 
 Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips, Balken, Zeit und Volumen und verschwindet beim nächsten Tippen. Halte ein Werkzeug gedrückt, um es zu den **Favoriten** oben im Zeichenfenster hinzuzufügen. Oben findest du außerdem die **Suche** und die **Kategorien** (Alle, Favoriten, Trend, Messen, Formen, Notizen).
 
@@ -272,7 +270,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.47.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.47.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.47.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.47.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.47.0 — Disegni in ordine
+### 🆕 Novità della 1.47.1 — Elimina tutti i disegni
+
+- 🗑️ «Elimina tutti i disegni» cancella per sempre i disegni dello strumento, senza lasciare passi di Annulla, dopo una conferma.
+
+### In precedenza, nella 1.47.0 — Disegni in ordine
 
 - 🔎 Finestra dei Disegni con ricerca: scrivi due lettere e trovi lo strumento.
 - 🏷️ Categorie in alto (Tutti, Preferiti, Trend, Misura, Figure, Note) sempre visibili: tocchi e vedi solo quelle.
@@ -77,11 +81,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🧭 La guida in alto del Righello conta di nuovo i passaggi giusti (1 di 4 … 4 di 4).
 
-### In precedenza, nella 1.46.0 — Righello e disegni preferiti
+<details>
+<summary>In precedenza, nella 1.46.0 — Righello e disegni preferiti</summary>
 
 - 📏 Nuovo **Righello**: tocca due punti e vedi differenza di prezzo e %, tick e pip, barre, tempo e volume. Verde se sale, rosso se scende; sparisce al tocco successivo.
 - ⭐ **Preferiti** nei Disegni: tieni premuto uno strumento per metterlo in cima.
 - 🧭 Tick e pip insieme su tutti gli strumenti: Forex, oro, indici, crypto e azioni.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.45.2 — Opacità precisa</summary>
@@ -98,15 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎨 Tavolozza dei colori e menu di spessore/stile più piccoli: il grafico resta visibile intorno.
 - 📍 La tavolozza non si apre più sotto la barra in basso.
 - ● Pallini delle sessioni aperte più puliti, senza l'alone tagliato.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.45.0 — Colori ed eliminazione dei disegni</summary>
-
-- 🎨 Tavolozza completa per i disegni: grigi, 10 colori con 6 sfumature ciascuno, colori tuoi e opacità da 0 a 100%.
-- 🗑️ Il cestino elimina il disegno per sempre, senza aggiungere un passo di Annulla.
-- 📏 Menu di spessore e stile più ordinato; il tasto ••• della barra del disegno è stato tolto.
 
 </details>
 
@@ -157,7 +155,7 @@ Salvati in automatico per ogni simbolo.
 | Figure | Pennello · Freccia · Rettangolo · Percorso · Ellisse |
 | Annotazioni | Testo · Nota |
 
-Seleziona un disegno per spostarlo, cambiargli colore da una **tavolozza completa con opacità**, **spessore e stile**, o eliminarlo. Il cestino elimina il disegno per sempre; il pulsante **Annulla** torna indietro fino a 30 modifiche sui disegni che restano.
+Seleziona un disegno per spostarlo, cambiargli colore da una **tavolozza completa con opacità**, **spessore e stile**, o eliminarlo. Il cestino elimina il disegno per sempre; il pulsante **Annulla** torna indietro fino a 30 modifiche sui disegni che restano. Anche «Elimina tutti i disegni» li cancella per sempre, dopo una conferma.
 
 Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pip, barre, tempo e volume, e sparisce al tocco successivo. Tieni premuto uno strumento per aggiungerlo ai **Preferiti**, in cima alla finestra dei disegni. In alto trovi la **ricerca** e le **categorie** (Tutti, Preferiti, Trend, Misura, Figure, Note).
 
@@ -271,7 +269,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.47.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.47.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

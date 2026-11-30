@@ -1,4 +1,4 @@
-const VERSION='1.47.0';
+const VERSION='1.47.1';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -11453,7 +11453,7 @@ ${B}#d3cpop button.on::after{content:"";position:absolute;inset:-4px;border-radi
       shItem(s,t('tools'),{on:function(){closeSheet();dSel=null;setMode('idle');openDrawTools()}});
       shEl(s,'sh-sep','');
       shItem(s,t('del'),{danger:true,on:function(){closeSheet();drawings=drawings.filter(function(x){return x!==d});dSel=null;dSave();setMode('idle')}});
-      shItem(s,t('delall')+' ('+cur+')',{danger:true,on:function(){drawings=[];dSel=null;dSave();setMode('idle');closeSheet()}});
+      shItem(s,t('delall')+' ('+cur+')',{danger:true,on:function(){nxDelAll(closeSheet)}});
     });
   }
   function toggleColors(btn){
@@ -12345,6 +12345,8 @@ ${B}#d3cpop button.on::after{content:"";position:absolute;inset:-4px;border-radi
     while(out.length&&out[out.length-1]===now)out.pop();
     STK[k]=out;
   };
+  /* 1.47.1: «Elimina tutti i disegni» svuota anche i passi di Annulla del simbolo */
+  window.NXUndoClear=function(){var k=key();mute=true;setTimeout(function(){mute=false},0);STK[k]=[]};
   function undo(){
     var k=key(),s=STK[k];if(!s||!s.length)return;
     var prev=s.pop();
@@ -16666,7 +16668,7 @@ function rult(k,n){const L=RUL_T[lang]||RUL_T.it;const s=L[k]!=null?L[k]:RUL_T.i
         if(!fv.length){const tp=document.createElement('div');tp.className='dttip';tp.textContent=dtt('tip');list.appendChild(tp)}
       }else if(cat==='fav'){list.appendChild(gridOf(fv))}
       else{const g=DTOOLS.find(x=>x.sec===cat)||DTOOLS[0];list.appendChild(gridOf(g.items))}
-      if(drawings.some(d=>d&&d.type!=='ruler')){shEl(list,'sh-sep','');shItem(list,t('delall')+' ('+cur+')',{danger:true,on:()=>{drawings=[];dSel=null;dSave();setMode('idle');closeHub()}})}
+      if(drawings.some(d=>d&&d.type!=='ruler')){shEl(list,'sh-sep','');shItem(list,t('delall')+' ('+cur+')',{danger:true,on:()=>nxDelAll(closeHub)})}
     }
     inp.addEventListener('input',()=>{q=inp.value.trim();xb.hidden=!q;paint()});
     xb.onclick=e=>{e.preventDefault();q='';inp.value='';xb.hidden=true;paint();inp.focus()};
@@ -16675,3 +16677,12 @@ function rult(k,n){const L=RUL_T[lang]||RUL_T.it;const s=L[k]!=null?L[k]:RUL_T.i
     if(!cats.querySelector('.on'))return;setTimeout(()=>{const o=cats.querySelector('.on');if(o)cats.scrollLeft=Math.max(0,o.offsetLeft-18)},0);
   };
 })();
+
+/* 1.47.1: elimina tutti i disegni del simbolo, per sempre: chiede conferma e non lascia passi di Annulla */
+var DELALL_T={it:'Tutti i disegni di {s} verranno eliminati per sempre. Non si può annullare.',en:'All drawings on {s} will be deleted for good. This can\u2019t be undone.',es:'Todos los dibujos de {s} se eliminarán para siempre. No se puede deshacer.',fr:'Tous les dessins de {s} seront supprimés définitivement. Impossible d\u2019annuler.',de:'Alle Zeichnungen auf {s} werden endgültig gelöscht. Das lässt sich nicht rückgängig machen.'};
+function nxDelAll(done){
+  const go=()=>{try{if(window.NXUndoClear)NXUndoClear()}catch(e){}drawings=[];dSel=null;dTemp=null;window.__nxRuler=null;dSave();try{setMode('idle')}catch(e){}
+    try{const cp=document.getElementById('d3cpop');if(cp)cp.hidden=true}catch(e){}try{if(typeof dFrame==='function')dFrame()}catch(e){}if(done)done()};
+  const txt=(DELALL_T[lang]||DELALL_T.it).replace('{s}',cur);
+  try{nxAsk(txt,{title:t('delall'),ok:scdt('del'),red:true}).then(ok=>{if(ok)go()})}catch(e){go()}
+}

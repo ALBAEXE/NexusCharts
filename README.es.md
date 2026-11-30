@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.47.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.47.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.47.0 — Dibujos ordenados
+### 🆕 Novedades de la 1.47.1 — Eliminar todos los dibujos
+
+- 🗑️ «Eliminar todos los dibujos» borra para siempre los dibujos del símbolo, sin dejar pasos de Deshacer, tras una confirmación.
+
+### Anteriormente, en la 1.47.0 — Dibujos ordenados
 
 - 🔎 Ventana de Dibujos con búsqueda: escribe dos letras y encuentras la herramienta.
 - 🏷️ Categorías arriba (Todos, Favoritos, Tendencia, Medición, Formas, Notas) siempre visibles: toca una y ves solo esas.
@@ -77,11 +81,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🧭 La guía superior de la Regla vuelve a contar bien los pasos (1 de 4 … 4 de 4).
 
-### Anteriormente, en la 1.46.0 — Regla y dibujos favoritos
+<details>
+<summary>Anteriormente, en la 1.46.0 — Regla y dibujos favoritos</summary>
 
 - 📏 Nueva **Regla**: toca dos puntos y ve la diferencia de precio y %, ticks y pips, barras, tiempo y volumen. Verde si sube, rojo si baja; desaparece al siguiente toque.
 - ⭐ **Favoritos** en Dibujos: mantén pulsada una herramienta para ponerla arriba.
 - 🧭 Ticks y pips juntos en todos los instrumentos: Forex, oro, índices, cripto y acciones.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.45.2 — Opacidad precisa</summary>
@@ -98,15 +105,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎨 Paleta de colores y menú de grosor/estilo más pequeños: el gráfico sigue visible alrededor.
 - 📍 La paleta ya no se abre bajo la barra inferior.
 - ● Puntos de las sesiones abiertas más limpios, sin el halo cortado.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.45.0 — Colores y borrado de dibujos</summary>
-
-- 🎨 Paleta completa para los dibujos: grises, 10 colores con 6 tonos cada uno, tus propios colores y opacidad de 0 a 100%.
-- 🗑️ La papelera elimina el dibujo para siempre, sin añadir un paso de Deshacer.
-- 📏 Menú de grosor y estilo más ordenado; se quitó el botón ••• de la barra del dibujo.
 
 </details>
 
@@ -157,7 +155,7 @@ Se guardan automáticamente para cada símbolo.
 | Formas | Pincel · Flecha · Rectángulo · Trayectoria · Elipse |
 | Anotaciones | Texto · Nota |
 
-Selecciona un dibujo para moverlo, cambiarle el color con una **paleta completa con opacidad**, **el grosor y el estilo**, o eliminarlo. La papelera elimina el dibujo para siempre; el botón **Deshacer** vuelve atrás hasta 30 cambios en los dibujos que quedan.
+Selecciona un dibujo para moverlo, cambiarle el color con una **paleta completa con opacidad**, **el grosor y el estilo**, o eliminarlo. La papelera elimina el dibujo para siempre; el botón **Deshacer** vuelve atrás hasta 30 cambios en los dibujos que quedan. «Eliminar todos los dibujos» también los borra para siempre, tras una confirmación.
 
 La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, barras, tiempo y volumen, y desaparece al siguiente toque. Mantén pulsada una herramienta para añadirla a **Favoritos**, arriba en la ventana de dibujos. Arriba también tienes la **búsqueda** y las **categorías** (Todos, Favoritos, Tendencia, Medición, Formas, Notas).
 
@@ -271,7 +269,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.47.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.47.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

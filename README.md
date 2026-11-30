@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.47.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.47.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.47.0 — Tidy drawings
+### 🆕 New in 1.47.1 — Delete all drawings
+
+- 🗑️ "Delete all drawings" removes the symbol's drawings for good, with no Undo steps left, after a confirmation.
+
+### Previously in 1.47.0 — Tidy drawings
 
 - 🔎 Drawings window with search: type two letters to find the tool.
 - 🏷️ Categories at the top (All, Favourites, Trend, Measure, Shapes, Notes) always visible: tap one to see only those.
@@ -77,11 +81,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🧭 The Ruler's top guide counts the right steps again (1 of 4 … 4 of 4).
 
-### Previously in 1.46.0 — Ruler and favourite drawings
+<details>
+<summary>Previously in 1.46.0 — Ruler and favourite drawings</summary>
 
 - 📏 New **Ruler**: tap two points to see price change and %, ticks and pips, bars, time and volume. Green when up, red when down; it disappears on the next tap.
 - ⭐ **Favourites** in Drawings: long-press a tool to pin it at the top.
 - 🧭 Ticks and pips together on every instrument: Forex, gold, indices, crypto and stocks.
+
+</details>
 
 <details>
 <summary>Previously in 1.45.2 — Precise opacity</summary>
@@ -98,15 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎨 Smaller colour palette and width/style menu: the chart stays visible around them.
 - 📍 The palette never opens under the bottom bar.
 - ● Cleaner dots for the open market sessions, without the cut glow.
-
-</details>
-
-<details>
-<summary>Previously in 1.45.0 — Drawing colours and delete</summary>
-
-- 🎨 Full colour palette for drawings: greys, 10 colours with 6 shades each, your own colours and opacity from 0 to 100%.
-- 🗑️ The trash can deletes the whole drawing for good, without adding an Undo step.
-- 📏 Tidier width and style menu; the ••• button on the drawing bar is gone.
 
 </details>
 
@@ -157,7 +155,7 @@ Saved automatically for each symbol.
 | Shapes | Brush · Arrow · Rectangle · Path · Ellipse |
 | Annotations | Text · Note |
 
-Select a drawing to move it, change its color from a **full palette with opacity**, its **line width and style**, or delete it. The trash can removes the drawing for good; the **Undo** button takes back up to 30 changes on the drawings you keep.
+Select a drawing to move it, change its color from a **full palette with opacity**, its **line width and style**, or delete it. The trash can removes the drawing for good; the **Undo** button takes back up to 30 changes on the drawings you keep. "Delete all drawings" also removes them for good, after a confirmation.
 
 The **Ruler** measures price change and %, ticks and pips, bars, time and volume between two points, and disappears on the next tap. Long-press a tool to add it to **Favourites**, at the top of the drawing tools. At the top you also find **search** and **categories** (All, Favourites, Trend, Measure, Shapes, Notes).
 
@@ -271,7 +269,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.47.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.47.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.
