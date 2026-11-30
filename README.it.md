@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.38.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.39.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.38.0 — Musica di sottofondo e nuove finestre
+### 🆕 Novità della 1.39.0 — Tipologie di grafico
+
+- 📊 Cinque nuovi tipi di grafico: candele vuote, colonne, linea con punti, linea a gradini e baseline (dieci in tutto).
+- ✨ La pagina Tipologia di grafico ha icone animate, due gruppi e una breve descrizione per ogni tipo.
+- 🌍 Le notifiche generali arrivano nella lingua dell'app di ogni telefono.
+
+### In precedenza, nella 1.38.0 — Musica di sottofondo e nuove finestre
 
 - 🎵 Musica chill di sottofondo facoltativa, creata dall'app mentre suona (niente download, sempre un po' diversa). Spenta di partenza: Profilo › Impostazioni › Musica, con il volume.
 - 🪟 Le conferme usano la finestra dell'app e gli avvisi compaiono come una piccola pillola in basso.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 👁️ Un'anteprima dal vivo in alto mostra subito ogni modifica.
 - 🧰 Le opzioni meno usate sono raccolte in «Avanzate» e ogni scheda ha il suo ripristino.
 
-### In precedenza, nella 1.36.1 — Correzione del pannello Sessioni
+<details>
+<summary>In precedenza, nella 1.36.1 — Correzione del pannello Sessioni</summary>
 
 - 🕒 Il segno «adesso» del pannello Sessioni ora sta esattamente sulla linea delle 24 ore.
 - 🟡 Le barre delle sovrapposizioni hanno la loro scritta: si capisce che sono le ore con due sessioni aperte insieme.
 - 🔔 Notifiche delle sessioni invariate.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.36.0 — Notifiche delle sessioni</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🧩 Profilo: tre riquadri che riempi tu — watchlist, alert attivi, range di oggi rispetto all'ADR, variazione del giorno, distanza dal massimo/minimo della settimana, orari del mercato, chiusura daily e weekly, prossima sessione, più mosso e forza del dollaro.
 - 🌍 Nuovo pannello Sessioni: Sydney, Tokyo, Londra e New York sulle 24 ore del tuo fuso orario, con sovrapposizioni e conti alla rovescia.
 - 👆 Tocca un riquadro per aprirlo, tienilo premuto per cambiarlo o toglierlo.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.34.0 — Mercato chiuso a colpo d'occhio</summary>
-
-- 🌙 A mercato chiuso l'etichetta del prezzo e la linea tratteggiata diventano grigie e il conto alla rovescia della candela sparisce.
-- 🔄 Quando il mercato riapre torna tutto come prima da solo; i mercati sempre aperti come le cripto non cambiano.
-- ⏪ Il Bar Replay non cambia.
 
 </details>
 

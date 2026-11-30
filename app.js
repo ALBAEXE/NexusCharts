@@ -1,4 +1,4 @@
-const VERSION='1.38.0';
+const VERSION='1.39.0';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -3460,7 +3460,7 @@ function pageOpen(b){
     const tx=document.createElement('span');tx.className='lytx';
     const t1=document.createElement('b');t1.textContent=l.name;tx.appendChild(t1);
     const t2=document.createElement('small');
-    const ty=l.cs&&l.cs.type?th(TN[l.cs.type]||'t_candles'):th('t_candles');
+    const ty=l.cs&&l.cs.type?tyName(l.cs.type):th('t_candles');
     const d=l.ts?new Date(l.ts).toLocaleDateString(LOC[lang]||'it-IT',{day:'2-digit',month:'short'}):'';
     t2.textContent=[l.sym,l.res,ty,nd+' '+(nd===1?lyt('draw1'):lyt('draws')),d].filter(Boolean).join(' · ');tx.appendChild(t2);
     card.appendChild(tx);
@@ -15736,4 +15736,133 @@ function nxAsk(text,o){
 /* se un avviso è partito un attimo prima di entrare nell'app, appena dentro diventa la pillola in basso */
 (function(){
   try{new MutationObserver(()=>{if(!document.body.classList.contains('inapp'))return;const el=$('msg');if(el&&el.textContent){const tx=el.textContent;el.textContent='';nxToast(tx)}}).observe(document.body,{attributes:true,attributeFilter:['class']})}catch(e){}
+})();
+/* ===== Tipologia di grafico 2.0 (1.39.0) =====
+   Icone animate come nel resto dell'Hub e 5 tipi nuovi: candele vuote, colonne, linea con punti, linea a gradini, baseline.
+   I colori seguono quelli scelti per le candele (Aspetto del grafico). */
+var TY_T={
+ it:{g1:'Candele e barre',g2:'Linee e aree',hollow:'Candele vuote',columns:'Colonne',linemk:'Linea con punti',step:'Linea a gradini',baseline:'Baseline',
+  d_candles:'Il classico: apertura, chiusura, massimo e minimo',d_hollow:'Vuote quando salgono, piene quando scendono',d_ha:'Medie che filtrano il rumore e mostrano il trend',d_bars:'Barre OHLC, con le tacche di apertura e chiusura',
+  d_line:'Solo il prezzo di chiusura',d_linemk:'Linea di chiusura con un punto su ogni candela',d_step:'La chiusura resta ferma fino alla candela dopo',d_area:'Linea di chiusura con area sfumata',d_baseline:'Verde sopra il livello di metà, rosso sotto',d_columns:'Una colonna per candela, colorata se sale o scende'},
+ en:{g1:'Candles and bars',g2:'Lines and areas',hollow:'Hollow candles',columns:'Columns',linemk:'Line with markers',step:'Step line',baseline:'Baseline',
+  d_candles:'The classic: open, close, high and low',d_hollow:'Hollow when rising, filled when falling',d_ha:'Averaged candles that filter noise and show the trend',d_bars:'OHLC bars with open and close ticks',
+  d_line:'Closing price only',d_linemk:'Closing line with a dot on every candle',d_step:'The close holds flat until the next candle',d_area:'Closing line with a shaded area',d_baseline:'Green above the middle level, red below',d_columns:'One column per candle, coloured by direction'},
+ es:{g1:'Velas y barras',g2:'Líneas y áreas',hollow:'Velas huecas',columns:'Columnas',linemk:'Línea con puntos',step:'Línea escalonada',baseline:'Línea base',
+  d_candles:'El clásico: apertura, cierre, máximo y mínimo',d_hollow:'Huecas cuando suben, llenas cuando bajan',d_ha:'Velas promediadas que filtran el ruido y muestran la tendencia',d_bars:'Barras OHLC con marcas de apertura y cierre',
+  d_line:'Solo el precio de cierre',d_linemk:'Línea de cierre con un punto en cada vela',d_step:'El cierre se mantiene hasta la vela siguiente',d_area:'Línea de cierre con área sombreada',d_baseline:'Verde por encima del nivel medio, rojo por debajo',d_columns:'Una columna por vela, coloreada según la dirección'},
+ fr:{g1:'Bougies et barres',g2:'Lignes et aires',hollow:'Bougies creuses',columns:'Colonnes',linemk:'Ligne avec points',step:'Ligne en escalier',baseline:'Ligne de base',
+  d_candles:'Le classique : ouverture, clôture, plus haut et plus bas',d_hollow:'Creuses quand elles montent, pleines quand elles baissent',d_ha:'Bougies lissées qui filtrent le bruit et montrent la tendance',d_bars:'Barres OHLC avec les traits d’ouverture et de clôture',
+  d_line:'Seulement le prix de clôture',d_linemk:'Ligne de clôture avec un point sur chaque bougie',d_step:'La clôture reste à plat jusqu’à la bougie suivante',d_area:'Ligne de clôture avec une aire dégradée',d_baseline:'Vert au-dessus du niveau médian, rouge en dessous',d_columns:'Une colonne par bougie, colorée selon la direction'},
+ de:{g1:'Kerzen und Balken',g2:'Linien und Flächen',hollow:'Hohle Kerzen',columns:'Säulen',linemk:'Linie mit Punkten',step:'Stufenlinie',baseline:'Basislinie',
+  d_candles:'Der Klassiker: Eröffnung, Schluss, Hoch und Tief',d_hollow:'Hohl beim Anstieg, gefüllt beim Fall',d_ha:'Geglättete Kerzen, die Rauschen filtern und den Trend zeigen',d_bars:'OHLC-Balken mit Eröffnungs- und Schlussstrich',
+  d_line:'Nur der Schlusskurs',d_linemk:'Schlusslinie mit einem Punkt pro Kerze',d_step:'Der Schluss bleibt bis zur nächsten Kerze waagrecht',d_area:'Schlusslinie mit schattierter Fläche',d_baseline:'Grün über der Mittellinie, rot darunter',d_columns:'Eine Säule pro Kerze, gefärbt nach Richtung'}
+};
+function tyt(k){const L=TY_T[lang]||TY_T.it;return L[k]!=null?L[k]:TY_T.it[k]}
+var TY_OLD={candles:'t_candles',bars:'t_bars',line:'t_line',area:'t_area',ha:'t_ha'};
+function tyName(k){return TY_OLD[k]?th(TY_OLD[k]):TY_T.it[k]?tyt(k):th('t_candles')}
+(function(){
+  const NEWT={hollow:1,columns:1,linemk:1,step:1,baseline:1};
+  const VAL={line:1,area:1,linemk:1,step:1,baseline:1,columns:1};
+  const isNew=()=>!!NEWT[CS.type];
+  /* chiusura della candela prima: serve a colorare candele vuote e colonne come su TradingView */
+  const PV={list:null,map:null};
+  const prevOf=b=>{
+    const L=PV.list||lastBars;if(!L||!L.length)return b.o;
+    if(PV.map===null||PV.mapFor!==L||PV.mapN!==L.length){PV.map=new Map();L.forEach((x,i)=>PV.map.set(x.t,i));PV.mapFor=L;PV.mapN=L.length}
+    const i=PV.map.get(b.t);return i>0?L[i-1].c:b.o;
+  };
+  const cols=()=>{const c=ccRes();return{u:c.body.u,d:c.body.d,U:hexA(c.body.u,100),D:hexA(c.body.d,100),Ua:hexA(c.body.u,c.body.o),Da:hexA(c.body.d,c.body.o)}};
+  let CC=null;
+  const oPt=ptOf;
+  ptOf=function(b){
+    const k=CS.type;
+    if(!NEWT[k])return oPt(b);
+    const time=toChart(b).time;
+    if(k==='columns'){const up=b.c>=prevOf(b);return{time,value:b.c,color:up?CC.Ua:CC.Da}}
+    if(VAL[k])return{time,value:b.c};
+    /* candele vuote: il colore dice se ha chiuso sopra o sotto la candela prima, il riempimento se ha chiuso sopra o sotto l'apertura */
+    const col=b.c>=prevOf(b)?CC.U:CC.D,hollow=b.c>=b.o;
+    return{time,open:b.o,high:b.h,low:b.l,close:b.c,color:hollow?'rgba(0,0,0,0)':col,borderColor:col,wickColor:col};
+  };
+  const baseLvl=list=>{
+    if(!list||!list.length)return 0;let hi=-Infinity,lo=Infinity;const n=Math.min(list.length,150);
+    for(let i=list.length-n;i<list.length;i++){const x=list[i];if(x.h>hi)hi=x.h;if(x.l<lo)lo=x.l}
+    return(hi+lo)/2;
+  };
+  const oSet=setSeriesData;
+  setSeriesData=function(list){
+    CC=cols();PV.list=list;PV.map=null;
+    if(CS.type==='baseline'){try{series.applyOptions({baseValue:{type:'price',price:baseLvl(list)}})}catch(e){}}
+    return oSet(list);
+  };
+  const oUpd=updSeries;
+  updSeries=function(list,ts){CC=CC||cols();PV.list=list;return oUpd(list,ts)};
+  const oMake=makeSeries;
+  makeSeries=function(){
+    const k=CS.type;if(!NEWT[k])return oMake();
+    CC=cols();
+    const blue=themeVar('--blue')||'#2962ff';
+    const base={lastValueVisible:false,priceLineVisible:CS.pline,priceLineStyle:1,priceLineWidth:1,priceLineColor:blue,priceFormat:pfDec()};
+    if(k==='hollow')return addS('Candlestick',Object.assign(base,{upColor:CC.U,downColor:CC.D,borderVisible:true,wickVisible:true,borderUpColor:CC.U,borderDownColor:CC.D,wickUpColor:CC.U,wickDownColor:CC.D}));
+    if(k==='columns')return addS('Histogram',Object.assign(base,{color:CC.Ua,base:0,autoscaleInfoProvider:()=>{
+      /* la scala segue le colonne visibili e non lo zero (le colonne partono dal fondo del grafico) */
+      try{const L=PV.list||lastBars,r=chart.timeScale().getVisibleLogicalRange();if(!L||!L.length||!r)return null;
+        let a=Math.max(0,Math.floor(r.from)),z=Math.min(L.length-1,Math.ceil(r.to)),lo=Infinity,hi=-Infinity;
+        for(let i=a;i<=z;i++){const v=L[i].c;if(v<lo)lo=v;if(v>hi)hi=v}
+        if(!isFinite(lo))return null;const pad=(hi-lo)*.15||Math.abs(hi)*.001||1;
+        return{priceRange:{minValue:lo-pad,maxValue:hi+pad*.3}}}catch(e){return null}}}));
+    if(k==='linemk')return addS('Line',Object.assign(base,{color:blue,lineWidth:2,pointMarkersVisible:true,pointMarkersRadius:2.5}));
+    if(k==='step')return addS('Line',Object.assign(base,{color:blue,lineWidth:2,lineType:1}));
+    return addS('Baseline',Object.assign(base,{baseValue:{type:'price',price:baseLvl(lastBars)},lineWidth:2,
+      topLineColor:CC.U,topFillColor1:hexA(CC.u,28),topFillColor2:hexA(CC.u,4),bottomLineColor:CC.D,bottomFillColor1:hexA(CC.d,4),bottomFillColor2:hexA(CC.d,28)}));
+  };
+    /* colori cambiati in «Aspetto del grafico»: i tipi nuovi si ridisegnano */
+  const oLive=ccLive;
+  ccLive=function(){oLive();if(isNew()&&series){try{rebuildSeries()}catch(e){}}};
+
+  /* ---- icone animate ---- */
+  const icon=k=>{
+    const c=ccRes(),U=c.body.u,D=c.body.d,B=themeVar('--blue')||'#2962ff';
+    if(k==='hollow')return'<svg viewBox="0 0 30 30"><g class="a1"><line x1="9" y1="4" x2="9" y2="25" stroke="'+U+'" stroke-width="1.6"/><rect x="5.5" y="8" width="7" height="12" rx="1.2" style="fill:var(--glasssel,#111)" stroke="'+U+'" stroke-width="1.6"/></g><g class="a2"><line x1="21" y1="5" x2="21" y2="25" stroke="'+D+'" stroke-width="1.6"/><rect x="17.5" y="10" width="7" height="10" rx="1.2" fill="'+D+'"/></g></svg>';
+    if(k==='columns')return'<svg viewBox="0 0 30 30"><rect class="c1" x="3" y="15" width="5" height="12" rx="1" fill="'+U+'"/><rect class="c2" x="9.5" y="11" width="5" height="16" rx="1" fill="'+U+'"/><rect class="c3" x="16" y="13" width="5" height="14" rx="1" fill="'+D+'"/><rect class="c4" x="22.5" y="7" width="5" height="20" rx="1" fill="'+U+'"/></svg>';
+    if(k==='linemk')return'<svg viewBox="0 0 30 30" fill="none" stroke="'+B+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l6-7 5 4 6-9 7 5"/><g fill="'+B+'" stroke="none"><circle cx="3" cy="21" r="2"/><circle cx="9" cy="14" r="2"/><circle cx="14" cy="18" r="2"/><circle cx="20" cy="9" r="2"/><circle cx="27" cy="14" r="2"/></g></svg>';
+    if(k==='step')return'<svg viewBox="0 0 30 30" fill="none" stroke="'+B+'" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h6v-7h5v4h6V9h7"/></svg>';
+    if(k==='baseline')return'<svg viewBox="0 0 30 30" fill="none" stroke-linecap="round" stroke-linejoin="round"><line class="bl" x1="2" y1="15" x2="28" y2="15" stroke="currentColor" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="2 2"/><path d="M3 20l5-3 4 2" stroke="'+D+'" stroke-width="2.2"/><path d="M12 19l3-8 5 2 7-6" stroke="'+U+'" stroke-width="2.2"/></svg>';
+    return typeIcon(k);
+  };
+  const st=document.createElement('style');
+  st.textContent=
+    '.tyrow .tytx{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1;text-align:left}.tyrow .tytx small{font-size:12.5px;line-height:1.3;color:var(--muted);white-space:normal}'+
+    '.tyic svg *{transform-box:fill-box}'+
+    '.tyic[data-k=candles] svg rect{transform-origin:center;animation:ncGrow 1.8s ease-in-out infinite}.tyic[data-k=candles] svg rect:nth-of-type(2){animation-delay:.9s}'+
+    '.tyic[data-k=hollow] svg .a1,.tyic[data-k=hollow] svg .a2{transform-origin:center bottom;animation:ncGrow 1.8s ease-in-out infinite}.tyic[data-k=hollow] svg .a2{animation-delay:.9s}'+
+    '.tyic[data-k=ha] svg rect{transform-origin:center bottom;animation:ncGrow 2.1s ease-in-out infinite}.tyic[data-k=ha] svg rect:nth-of-type(2){animation-delay:.35s}.tyic[data-k=ha] svg rect:nth-of-type(3){animation-delay:.7s}'+
+    '.tyic[data-k=bars] svg g{animation:ncUp 1.6s ease-in-out infinite}.tyic[data-k=bars] svg g:nth-of-type(2){animation-name:ncDown}'+
+    '.tyic[data-k=line] svg path{stroke-dasharray:36;--dl:36;animation:ncDraw 2.6s ease-in-out infinite}'+
+    '.tyic[data-k=linemk] svg path{stroke-dasharray:36;--dl:36;animation:ncDraw 2.6s ease-in-out infinite}.tyic[data-k=linemk] svg circle{transform-origin:center;animation:ncPulse 1.3s ease-in-out infinite}.tyic[data-k=linemk] svg circle:nth-of-type(even){animation-delay:.65s}'+
+    '.tyic[data-k=step] svg path{stroke-dasharray:46;--dl:46;animation:ncDraw 2.6s ease-in-out infinite}'+
+    '.tyic[data-k=area] svg path:first-of-type{animation:ncBreath 2.4s ease-in-out infinite}.tyic[data-k=area] svg path:last-of-type{stroke-dasharray:36;--dl:36;animation:ncDraw 2.6s ease-in-out infinite}'+
+    '.tyic[data-k=baseline] svg .bl{animation:ncFlow 1.2s linear infinite}.tyic[data-k=baseline] svg path{stroke-dasharray:22;--dl:22;animation:ncDraw 2.6s ease-in-out infinite}'+
+    '.tyic[data-k=columns] svg rect{transform-origin:center bottom;animation:ncGrow 1.8s ease-in-out infinite}.tyic[data-k=columns] svg .c2{animation-delay:.3s}.tyic[data-k=columns] svg .c3{animation-delay:.6s}.tyic[data-k=columns] svg .c4{animation-delay:.9s}'+
+    '@media (prefers-reduced-motion:reduce){.tyic svg,.tyic svg *{animation:none!important}}';
+  document.head.appendChild(st);
+  const GROUPS=[['g1',['candles','hollow','ha','bars','columns']],['g2',['line','linemk','step','area','baseline']]];
+  pageType=function(b){
+    GROUPS.forEach(([g,ks])=>{
+      shEl(b,'sh-l',tyt(g));
+      ks.forEach(k=>{
+        const ic=document.createElement('span');ic.className='tyic';ic.dataset.k=k;ic.innerHTML=icon(k);
+        const it=shItem(b,tyName(k),{left:ic,check:CS.type===k,on:()=>{if(CS.type===k)return;CS.type=k;saveCS();rebuildSeries();hubRender()}});
+        it.classList.add('tyrow');
+        const sp=ic.nextSibling;if(sp&&sp.tagName==='SPAN'){const nm=sp.textContent;sp.className='tytx';sp.textContent='';const bb=document.createElement('span');bb.textContent=nm;const sm=document.createElement('small');sm.textContent=tyt('d_'+k);sp.appendChild(bb);sp.appendChild(sm)}
+      });
+    });
+  };
+})();
+/* 1.39.0: se cambi lingua, il server lo sa subito (le notifiche generali arrivano tradotte nella lingua dell'app) */
+(function(){
+  try{const pl=NXAPP.onLang;NXAPP.onLang=function(k){try{pl&&pl(k)}catch(e){}
+    setTimeout(async()=>{try{if(await pushState()!=='on')return;const r=await swReady(),s=await r.pushManager.getSubscription();if(!s)return;
+      const ua=navigator.userAgent,dev=/iPhone/.test(ua)?'iPhone':/Android/.test(ua)?'Android':'Computer';
+      fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),lang,dev})}).catch(()=>{})}catch(e){}},900)}}catch(e){}
 })();

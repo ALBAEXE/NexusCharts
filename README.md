@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.38.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.39.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.38.0 — Background music and new dialogs
+### 🆕 New in 1.39.0 — Chart types
+
+- 📊 Five new chart types: hollow candles, columns, line with markers, step line and baseline (ten in total).
+- ✨ The Chart type page has animated icons, two groups and a short description for every type.
+- 🌍 General notifications now arrive in each phone's app language.
+
+### Previously in 1.38.0 — Background music and new dialogs
 
 - 🎵 Optional chill background music, created live by the app (no downloads, always slightly different). Off by default: Profile › Settings › Music, with volume.
 - 🪟 Confirmations use the app's own dialog, and notices appear as a small pill at the bottom.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 👁️ A live preview at the top shows every change immediately.
 - 🧰 Rarely used options are grouped under «Advanced», and each tab has its own reset.
 
-### Previously in 1.36.1 — Sessions panel fix
+<details>
+<summary>Previously in 1.36.1 — Sessions panel fix</summary>
 
 - 🕒 The "now" marker in the Sessions panel now sits exactly on the 24-hour line.
 - 🟡 The overlap bars are labelled, so it is clear that they show when two sessions are open together.
 - 🔔 Session notifications unchanged.
+
+</details>
 
 <details>
 <summary>Previously in 1.36.0 — Session notifications</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧩 Profile: three tiles you fill yourself — watchlist, active alerts, today's range vs ADR, daily change, weekly high/low distance, market hours, daily and weekly close, next session, top mover and dollar strength.
 - 🌍 New Sessions panel: Sydney, Tokyo, London and New York on a 24-hour line in your time zone, with overlaps and countdowns.
 - 👆 Tap a tile to open it, press and hold to change or remove it.
-
-</details>
-
-<details>
-<summary>Previously in 1.34.0 — Closed market look</summary>
-
-- 🌙 When the market is closed, the price label and the dotted price line turn grey and the candle countdown is hidden.
-- 🔄 Everything returns to normal by itself when the market reopens; always-open markets such as crypto stay unchanged.
-- ⏪ Bar Replay is not affected.
 
 </details>
 

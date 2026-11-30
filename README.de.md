@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.38.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.39.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.38.0 — Hintergrundmusik und neue Dialoge
+### 🆕 Neu in 1.39.0 — Chart-Typen
+
+- 📊 Fünf neue Chart-Typen: hohle Kerzen, Säulen, Linie mit Punkten, Stufenlinie und Basislinie (insgesamt zehn).
+- ✨ Die Seite Chart-Typ hat animierte Symbole, zwei Gruppen und eine kurze Beschreibung für jeden Typ.
+- 🌍 Allgemeine Mitteilungen kommen in der App-Sprache jedes Telefons an.
+
+### Vorher in 1.38.0 — Hintergrundmusik und neue Dialoge
 
 - 🎵 Optionale entspannte Hintergrundmusik, live von der App erzeugt (keine Downloads, immer etwas anders). Standardmäßig aus: Profil › Einstellungen › Musik, mit Lautstärke.
 - 🪟 Bestätigungen nutzen das App-eigene Fenster, Hinweise erscheinen als kleine Pille unten.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 👁️ Eine Live-Vorschau oben zeigt jede Änderung sofort.
 - 🧰 Selten genutzte Optionen liegen unter „Erweitert“, und jeder Tab hat einen eigenen Reset.
 
-### Vorher in 1.36.1 — Korrektur des Sitzungen-Panels
+<details>
+<summary>Vorher in 1.36.1 — Korrektur des Sitzungen-Panels</summary>
 
 - 🕒 Die „Jetzt“-Markierung im Sitzungen-Panel liegt jetzt genau auf der 24-Stunden-Linie.
 - 🟡 Die Überschneidungsbalken sind beschriftet: Man sieht, dass dort zwei Sitzungen gleichzeitig offen sind.
 - 🔔 Sitzungs-Mitteilungen unverändert.
+
+</details>
 
 <details>
 <summary>Vorher in 1.36.0 — Sitzungs-Mitteilungen</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🧩 Profil: drei Kacheln, die du selbst füllst — Watchlist, aktive Alarme, heutige Spanne im Vergleich zur ADR, Tagesänderung, Abstand zum Wochenhoch/-tief, Marktzeiten, Tages- und Wochenschluss, nächste Sitzung, größte Bewegung und Dollarstärke.
 - 🌍 Neues Sitzungen-Panel: Sydney, Tokio, London und New York auf einer 24-Stunden-Linie in deiner Zeitzone, mit Überschneidungen und Countdowns.
 - 👆 Tippe eine Kachel zum Öffnen, halte sie gedrückt, um sie zu ändern oder zu entfernen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.34.0 — Geschlossener Markt auf einen Blick</summary>
-
-- 🌙 Bei geschlossenem Markt werden das Preisetikett und die gestrichelte Preislinie grau, der Kerzen-Countdown verschwindet.
-- 🔄 Bei Marktöffnung wird alles von selbst wieder normal; immer offene Märkte wie Krypto bleiben unverändert.
-- ⏪ Bar Replay bleibt unverändert.
 
 </details>
 

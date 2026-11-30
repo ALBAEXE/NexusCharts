@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.38.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.39.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.38.0 — Musique de fond et nouvelles fenêtres
+### 🆕 Nouveautés de la 1.39.0 — Types de graphique
+
+- 📊 Cinq nouveaux types de graphique : bougies creuses, colonnes, ligne avec points, ligne en escalier et ligne de base (dix au total).
+- ✨ La page Type de graphique a des icônes animées, deux groupes et une courte description pour chaque type.
+- 🌍 Les notifications générales arrivent dans la langue de l'app de chaque téléphone.
+
+### Auparavant, dans la 1.38.0 — Musique de fond et nouvelles fenêtres
 
 - 🎵 Musique chill de fond facultative, créée par l'app pendant qu'elle joue (aucun téléchargement, toujours un peu différente). Désactivée au départ : Profil › Réglages › Musique, avec le volume.
 - 🪟 Les confirmations utilisent la fenêtre de l'app et les avis apparaissent comme une petite pastille en bas.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 👁️ Un aperçu en direct en haut affiche chaque modification immédiatement.
 - 🧰 Les options peu utilisées sont regroupées dans « Avancé » et chaque onglet a sa propre réinitialisation.
 
-### Auparavant, dans la 1.36.1 — Correction du panneau Séances
+<details>
+<summary>Auparavant, dans la 1.36.1 — Correction du panneau Séances</summary>
 
 - 🕒 Le repère « maintenant » du panneau Séances est désormais exactement sur la ligne de 24 heures.
 - 🟡 Les barres de chevauchement ont leur étiquette : on voit que ce sont les heures avec deux séances ouvertes en même temps.
 - 🔔 Notifications des séances inchangées.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.36.0 — Notifications des séances</summary>
@@ -100,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧩 Profil : trois cases que tu remplis — watchlist, alertes actives, range du jour par rapport à l'ADR, variation du jour, distance au plus haut/bas de la semaine, horaires du marché, clôture daily et weekly, prochaine séance, plus forte variation et force du dollar.
 - 🌍 Nouveau panneau Séances : Sydney, Tokyo, Londres et New York sur une ligne de 24 heures dans ton fuseau horaire, avec chevauchements et comptes à rebours.
 - 👆 Touche une case pour l'ouvrir, maintiens-la pour la changer ou la retirer.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.34.0 — Marché fermé en un coup d'œil</summary>
-
-- 🌙 Marché fermé : l'étiquette du prix et la ligne pointillée deviennent grises et le compte à rebours de la bougie disparaît.
-- 🔄 Tout redevient normal tout seul à la réouverture ; les marchés toujours ouverts comme les cryptos ne changent pas.
-- ⏪ Le Bar Replay ne change pas.
 
 </details>
 
