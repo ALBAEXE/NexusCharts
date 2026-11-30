@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.47.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.48.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.47.1 — Supprimer tous les dessins
+### 🆕 Nouveautés de la 1.48.0 — Plein écran
+
+- ⛶ Nouveau **Plein écran** dans le Hub du graphique : il ne reste que le graphique, sans barres en bas.
+- ✖️ Un X en haut à droite remet tout comme avant.
+- 🖐️ Déplacement, zoom et réticule fonctionnent aussi en plein écran.
+
+### Auparavant, dans la 1.47.1 — Supprimer tous les dessins
 
 - 🗑️ « Supprimer tous les dessins » efface définitivement les dessins du symbole, sans laisser d'étapes d'Annuler, après une confirmation.
 
@@ -77,9 +83,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🏷️ Catégories en haut (Tous, Favoris, Tendance, Mesure, Formes, Notes) toujours visibles : touche-en une pour ne voir qu'elle.
 - 🧩 Cases plus compactes, 4 par ligne, avec les favoris en haut.
 
-### Auparavant, dans la 1.46.1 — Guide de la Règle
+<details>
+<summary>Auparavant, dans la 1.46.1 — Guide de la Règle</summary>
 
 - 🧭 Le guide en haut de la Règle compte de nouveau les bonnes étapes (1 sur 4 … 4 sur 4).
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.46.0 — Règle et dessins favoris</summary>
@@ -96,15 +105,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎚️ Tous les curseurs d'opacité avancent de 1 % et vont en douceur jusqu'à 0 % et 100 %.
 - ⌨️ Touche le pourcentage à côté d'un curseur pour saisir la valeur exacte.
 - ➕ Le « + » des couleurs perso des dessins est centré.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.45.1 — Palette compacte</summary>
-
-- 🎨 Palette de couleurs et menu épaisseur/style plus petits : le graphique reste visible autour.
-- 📍 La palette ne s'ouvre plus sous la barre du bas.
-- ● Points des séances ouvertes plus nets, sans le halo coupé.
 
 </details>
 
@@ -174,7 +174,7 @@ La **Règle** mesure entre deux points l'écart de prix et en %, ticks et pips, 
 | Section | Ce qu'elle fait |
 |---|---|
 | **Mises en page** | Nouveau · Enregistrer · Ouvrir tes configurations de graphique |
-| **Graphique** | Type de graphique · Apparence du graphique · Détails du symbole |
+| **Graphique** | Type de graphique · Apparence du graphique · Détails du symbole · Plein écran |
 | **Analyse** | Comparer · Bar Replay · Alertes · Techniques · Éditeur de scripts |
 | **Techniques** | Jauge achat/vente à partir des oscillateurs et des moyennes mobiles |
 | **Partager** | Photo ou courte vidéo animée (originale ou verticale 9:16, 6 ou 11 secondes) |
@@ -269,7 +269,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.47.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.48.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -339,7 +339,7 @@ Pas encore : ils restent sur l'appareil où tu les as créés.
 | ✅ | Actions : Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, avec les horaires de Bourse |
 | ✅ | Des années d'historique des bougies (depuis 2011–2012) pour l'or, l'argent, le pétrole, les indices et l'EURUSD |
 | ✅ | Tableau de bord personnel, séances de marché et notifications des séances |
-| ✅ | 10 types de graphique, Apparence du graphique, unités de temps favorites et personnalisées |
+| ✅ | 10 types de graphique, Apparence du graphique, unités de temps favorites et personnalisées, plein écran |
 | ✅ | Partage en photo ou vidéo, notifications dans ta langue |
 | ✅ | Règle, dessins favoris, recherche et catégories des dessins |
 | 🔜 | Des années d'historique pour les autres paires Forex |

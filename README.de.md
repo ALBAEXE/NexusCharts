@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.47.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.48.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.47.1 — Alle Zeichnungen löschen
+### 🆕 Neu in 1.48.0 — Vollbild
+
+- ⛶ Neues **Vollbild** im Chart-Hub: Nur der Chart bleibt, ohne Leisten unten.
+- ✖️ Ein X oben rechts stellt alles wieder her.
+- 🖐️ Verschieben, Zoom und Fadenkreuz funktionieren auch im Vollbild.
+
+### Vorher in 1.47.1 — Alle Zeichnungen löschen
 
 - 🗑️ „Alle Zeichnungen löschen“ entfernt die Zeichnungen des Symbols nach einer Bestätigung endgültig, ohne Rückgängig-Schritte.
 
@@ -77,9 +83,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🏷️ Kategorien oben (Alle, Favoriten, Trend, Messen, Formen, Notizen) immer sichtbar: Tippe eine an und sieh nur diese.
 - 🧩 Kompaktere Kacheln, 4 pro Reihe, mit den Favoriten oben.
 
-### Vorher in 1.46.1 — Lineal-Anleitung
+<details>
+<summary>Vorher in 1.46.1 — Lineal-Anleitung</summary>
 
 - 🧭 Die Anleitung oben beim Lineal zählt wieder die richtigen Schritte (1 von 4 … 4 von 4).
+
+</details>
 
 <details>
 <summary>Vorher in 1.46.0 — Lineal und Lieblingszeichnungen</summary>
@@ -96,15 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎚️ Alle Deckkraft-Regler bewegen sich in 1-%-Schritten und erreichen 0 % und 100 % flüssig.
 - ⌨️ Tippe auf den Prozentwert neben einem Regler, um den genauen Wert einzugeben.
 - ➕ Das „+“ für eigene Zeichenfarben ist zentriert.
-
-</details>
-
-<details>
-<summary>Vorher in 1.45.1 — Kompakte Farbpalette</summary>
-
-- 🎨 Kleinere Farbpalette und kleineres Menü für Stärke/Stil: Der Chart bleibt rundherum sichtbar.
-- 📍 Die Palette öffnet sich nicht mehr unter der unteren Leiste.
-- ● Saubere Punkte für offene Marktsitzungen, ohne abgeschnittenen Schein.
 
 </details>
 
@@ -175,7 +175,7 @@ Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips,
 | Bereich | Was er macht |
 |---|---|
 | **Layouts** | Neu · Speichern · Öffnen deiner gespeicherten Chart-Einstellungen |
-| **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails |
+| **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails · Vollbild |
 | **Analyse** | Vergleichen · Bar Replay · Alarme · Technische Analyse · Skript-Editor |
 | **Technische Analyse** | Kauf-/Verkaufsanzeige aus Oszillatoren und gleitenden Durchschnitten |
 | **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16, 6 oder 11 Sekunden) |
@@ -270,7 +270,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.47.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.48.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -341,7 +341,7 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Aktien: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, mit Börsenzeiten |
 | ✅ | Jahre an Kerzenhistorie (ab 2011–2012) für Gold, Silber, Öl, Indizes und EURUSD |
 | ✅ | Persönliches Dashboard, Marktsitzungen und Sitzungs-Mitteilungen |
-| ✅ | 10 Chart-Typen, Chart-Darstellung, favorisierte und eigene Zeiteinheiten |
+| ✅ | 10 Chart-Typen, Chart-Darstellung, favorisierte und eigene Zeiteinheiten, Vollbild |
 | ✅ | Teilen als Foto oder Video, Mitteilungen in deiner Sprache |
 | ✅ | Lineal, Lieblingszeichnungen, Suche und Kategorien der Zeichnungen |
 | 🔜 | Jahre an Historie für die übrigen Forex-Paare |

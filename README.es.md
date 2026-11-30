@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.47.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.48.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.47.1 — Eliminar todos los dibujos
+### 🆕 Novedades de la 1.48.0 — Pantalla completa
+
+- ⛶ Nueva **Pantalla completa** en el Hub del gráfico: solo queda el gráfico, sin barras abajo.
+- ✖️ Una X arriba a la derecha lo deja todo como estaba.
+- 🖐️ Desplazamiento, zoom y cruz siguen funcionando en pantalla completa.
+
+### Anteriormente, en la 1.47.1 — Eliminar todos los dibujos
 
 - 🗑️ «Eliminar todos los dibujos» borra para siempre los dibujos del símbolo, sin dejar pasos de Deshacer, tras una confirmación.
 
@@ -77,9 +83,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🏷️ Categorías arriba (Todos, Favoritos, Tendencia, Medición, Formas, Notas) siempre visibles: toca una y ves solo esas.
 - 🧩 Recuadros más compactos, 4 por fila, con los favoritos arriba.
 
-### Anteriormente, en la 1.46.1 — Guía de la Regla
+<details>
+<summary>Anteriormente, en la 1.46.1 — Guía de la Regla</summary>
 
 - 🧭 La guía superior de la Regla vuelve a contar bien los pasos (1 de 4 … 4 de 4).
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.46.0 — Regla y dibujos favoritos</summary>
@@ -96,15 +105,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎚️ Todos los controles de opacidad se mueven de 1% en 1% y llegan con suavidad a 0% y 100%.
 - ⌨️ Toca el porcentaje junto a un control para escribir el valor exacto.
 - ➕ El «+» de los colores propios de los dibujos está centrado.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.45.1 — Paleta compacta</summary>
-
-- 🎨 Paleta de colores y menú de grosor/estilo más pequeños: el gráfico sigue visible alrededor.
-- 📍 La paleta ya no se abre bajo la barra inferior.
-- ● Puntos de las sesiones abiertas más limpios, sin el halo cortado.
 
 </details>
 
@@ -174,7 +174,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 | Sección | Qué hace |
 |---|---|
 | **Diseños** | Nuevo · Guardar · Abrir tus configuraciones del gráfico |
-| **Gráfico** | Tipo de gráfico · Aspecto del gráfico · Detalles del símbolo |
+| **Gráfico** | Tipo de gráfico · Aspecto del gráfico · Detalles del símbolo · Pantalla completa |
 | **Análisis** | Comparar · Bar Replay · Alertas · Técnicos · Editor de scripts |
 | **Técnicos** | Indicador de compra/venta a partir de osciladores y medias móviles |
 | **Compartir** | Foto o vídeo animado corto (original o vertical 9:16, 6 u 11 segundos) |
@@ -269,7 +269,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.47.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.48.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -339,7 +339,7 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Acciones: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, con horario de Bolsa |
 | ✅ | Años de historial de velas (desde 2011–2012) para oro, plata, petróleo, índices y EURUSD |
 | ✅ | Panel personal, sesiones de mercado y notificaciones de sesiones |
-| ✅ | 10 tipos de gráfico, Aspecto del gráfico, temporalidades favoritas y personalizadas |
+| ✅ | 10 tipos de gráfico, Aspecto del gráfico, temporalidades favoritas y personalizadas, pantalla completa |
 | ✅ | Compartir como foto o vídeo, notificaciones en tu idioma |
 | ✅ | Regla, dibujos favoritos, búsqueda y categorías de dibujos |
 | 🔜 | Años de historial para los demás pares de Forex |

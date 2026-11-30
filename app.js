@@ -1,4 +1,4 @@
-const VERSION='1.47.1';
+const VERSION='1.48.0';
 /* tema salvato sul telefono: scuro (predefinito) o bianco */
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}
 
@@ -16686,3 +16686,40 @@ function nxDelAll(done){
   const txt=(DELALL_T[lang]||DELALL_T.it).replace('{s}',cur);
   try{nxAsk(txt,{title:t('delall'),ok:scdt('del'),red:true}).then(ok=>{if(ok)go()})}catch(e){go()}
 }
+/* ===== Schermo intero (1.48.0): solo il grafico, X per tornare com'eri ===== */
+var FS_T={it:{name:'Schermo intero',exit:'Esci dallo schermo intero'},en:{name:'Full screen',exit:'Exit full screen'},es:{name:'Pantalla completa',exit:'Salir de pantalla completa'},fr:{name:'Plein écran',exit:'Quitter le plein écran'},de:{name:'Vollbild',exit:'Vollbild beenden'}};
+function fst(k){return (FS_T[lang]||FS_T.it)[k]}
+(function(){
+  HIC.full='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path class="c1" d="M4 9V4h5"/><path class="c2" d="M20 9V4h-5"/><path class="c3" d="M4 15v5h5"/><path class="c4" d="M20 15v5h-5"/></svg>';
+  HCOL.full='#34d399';
+  const st=document.createElement('style');
+  st.textContent=
+   'body.nxfull #chbar,body.nxfull #tabbar,body.nxfull #d3guide{display:none!important}'+
+   'body.nxfull #chartbox{top:0!important;bottom:0!important;height:auto!important}'+
+   'body.nxfull #legend{top:calc(env(safe-area-inset-top,0px) + 8px)!important}'+
+   '#nxfsx{position:fixed;z-index:40;top:calc(env(safe-area-inset-top,0px) + 10px);right:calc(env(safe-area-inset-right,0px) + 12px);width:40px;height:40px;border-radius:50%;display:none;align-items:center;justify-content:center;padding:0;'+
+     'background:color-mix(in srgb,var(--bg) 72%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid color-mix(in srgb,var(--fg) 22%,transparent);color:var(--fg);box-shadow:0 4px 14px rgba(0,0,0,.25)}'+
+   '#nxfsx svg{width:18px;height:18px}body.nxfull #nxfsx{display:flex;animation:nxfsIn .32s cubic-bezier(.2,.8,.2,1) both}'+
+   '@keyframes nxfsIn{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}'+
+   'body.nxfull #chartbox{animation:nxfsGrow .3s ease both}@keyframes nxfsGrow{from{opacity:.6}to{opacity:1}}'+
+   '.htile[data-k=full] .hic svg .c1{animation:nxfsC1 2.4s ease-in-out infinite}.htile[data-k=full] .hic svg .c2{animation:nxfsC2 2.4s ease-in-out infinite}.htile[data-k=full] .hic svg .c3{animation:nxfsC3 2.4s ease-in-out infinite}.htile[data-k=full] .hic svg .c4{animation:nxfsC4 2.4s ease-in-out infinite}'+
+   '@keyframes nxfsC1{50%{transform:translate(-1.2px,-1.2px)}}@keyframes nxfsC2{50%{transform:translate(1.2px,-1.2px)}}@keyframes nxfsC3{50%{transform:translate(-1.2px,1.2px)}}@keyframes nxfsC4{50%{transform:translate(1.2px,1.2px)}}'+
+   '@media (prefers-reduced-motion:reduce){.htile[data-k=full] .hic svg path{animation:none!important}}';
+  document.head.appendChild(st);
+  const x=document.createElement('button');x.id='nxfsx';x.type='button';
+  x.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  document.body.appendChild(x);
+  const kick=()=>{[0,60,260].forEach(ms=>setTimeout(()=>{try{window.dispatchEvent(new Event('resize'))}catch(e){}},ms))};
+  window.nxFullOn=function(){if(document.body.classList.contains('nxfull'))return;try{if(typeof tab!=='undefined'&&tab!=='ch')showTab('ch')}catch(e){}
+    try{closeHub()}catch(e){}document.body.classList.add('nxfull');x.setAttribute('aria-label',fst('exit'));try{haptic()}catch(e){}kick()};
+  window.nxFullOff=function(){if(!document.body.classList.contains('nxfull'))return;document.body.classList.remove('nxfull');try{haptic()}catch(e){}kick()};
+  x.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();nxFullOff()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')nxFullOff()});
+  /* se si cambia schermata, si esce */
+  try{const o=showTab;showTab=function(t2){if(t2!=='ch')nxFullOff();return o.apply(this,arguments)}}catch(e){}
+  /* voce nel Hub del grafico, sezione Grafico */
+  const oR=hubRoot;
+  hubRoot=function(b){oR(b);const ref=b.querySelector('.htile[data-k=det]')||b.querySelector('.htile[data-k=set]');if(!ref)return;
+    const t2=document.createElement('button');t2.className='htile';t2.dataset.k='full';t2.innerHTML='<i class="hic">'+HIC.full+'</i><span></span>';t2.lastChild.textContent=fst('name');
+    try{icTint(t2,HCOL.full)}catch(e){}t2.onclick=()=>nxFullOn();ref.parentNode.insertBefore(t2,ref.nextSibling)};
+})();

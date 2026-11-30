@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.47.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.48.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.47.1 — Delete all drawings
+### 🆕 New in 1.48.0 — Full screen
+
+- ⛶ New **Full screen** in the Chart hub: only the chart stays, with no bars at the bottom.
+- ✖️ An X at the top right brings everything back as it was.
+- 🖐️ Panning, zoom and crosshair keep working in full screen.
+
+### Previously in 1.47.1 — Delete all drawings
 
 - 🗑️ "Delete all drawings" removes the symbol's drawings for good, with no Undo steps left, after a confirmation.
 
@@ -77,9 +83,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🏷️ Categories at the top (All, Favourites, Trend, Measure, Shapes, Notes) always visible: tap one to see only those.
 - 🧩 More compact tiles, 4 per row, with favourites at the top.
 
-### Previously in 1.46.1 — Ruler guide
+<details>
+<summary>Previously in 1.46.1 — Ruler guide</summary>
 
 - 🧭 The Ruler's top guide counts the right steps again (1 of 4 … 4 of 4).
+
+</details>
 
 <details>
 <summary>Previously in 1.46.0 — Ruler and favourite drawings</summary>
@@ -96,15 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎚️ Every opacity slider moves 1% at a time and reaches 0% and 100% smoothly.
 - ⌨️ Tap the percentage next to a slider to type the exact value.
 - ➕ The "+" for custom drawing colours is centred.
-
-</details>
-
-<details>
-<summary>Previously in 1.45.1 — Compact palette</summary>
-
-- 🎨 Smaller colour palette and width/style menu: the chart stays visible around them.
-- 📍 The palette never opens under the bottom bar.
-- ● Cleaner dots for the open market sessions, without the cut glow.
 
 </details>
 
@@ -174,7 +174,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 | Section | What it does |
 |---|---|
 | **Layouts** | New · Save · Open your saved chart setups |
-| **Chart** | Chart type · Chart appearance · Symbol details |
+| **Chart** | Chart type · Chart appearance · Symbol details · Full screen |
 | **Analysis** | Compare · Bar Replay · Alerts · Technicals · Script editor |
 | **Technicals** | Buy/sell gauge from oscillators and moving averages |
 | **Share** | Photo or short animated video (original or vertical 9:16, 6 or 11 seconds) |
@@ -269,7 +269,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.47.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.48.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -339,7 +339,7 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Stocks: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, with exchange hours |
 | ✅ | Years of candle history (from 2011–2012) for gold, silver, oil, indices and EURUSD |
 | ✅ | Personal dashboard, market sessions and session notifications |
-| ✅ | 10 chart types, Chart appearance, favourite and custom timeframes |
+| ✅ | 10 chart types, Chart appearance, favourite and custom timeframes, full screen |
 | ✅ | Share as photo or video, notifications in your language |
 | ✅ | Ruler, favourite drawings, drawing search and categories |
 | 🔜 | Years of history for the other Forex pairs |

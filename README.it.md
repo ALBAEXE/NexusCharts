@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.47.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.48.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.47.1 — Elimina tutti i disegni
+### 🆕 Novità della 1.48.0 — Schermo intero
+
+- ⛶ Nuovo **Schermo intero** nel Hub del grafico: resta solo il grafico, senza barre in basso.
+- ✖️ Una X in alto a destra riporta tutto com'era.
+- 🖐️ Grafico, zoom e mirino funzionano come sempre anche a schermo intero.
+
+### In precedenza, nella 1.47.1 — Elimina tutti i disegni
 
 - 🗑️ «Elimina tutti i disegni» cancella per sempre i disegni dello strumento, senza lasciare passi di Annulla, dopo una conferma.
 
@@ -77,9 +83,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🏷️ Categorie in alto (Tutti, Preferiti, Trend, Misura, Figure, Note) sempre visibili: tocchi e vedi solo quelle.
 - 🧩 Riquadri più compatti, 4 per riga, con i preferiti in cima.
 
-### In precedenza, nella 1.46.1 — Guida del Righello
+<details>
+<summary>In precedenza, nella 1.46.1 — Guida del Righello</summary>
 
 - 🧭 La guida in alto del Righello conta di nuovo i passaggi giusti (1 di 4 … 4 di 4).
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.46.0 — Righello e disegni preferiti</summary>
@@ -96,15 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎚️ Tutte le leve dell'opacità si muovono di 1% alla volta e arrivano fluide fino a 0% e 100%.
 - ⌨️ Tocca la percentuale accanto a una leva per scrivere il valore esatto.
 - ➕ Il «+» per i colori tuoi dei disegni è centrato.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.45.1 — Tavolozza compatta</summary>
-
-- 🎨 Tavolozza dei colori e menu di spessore/stile più piccoli: il grafico resta visibile intorno.
-- 📍 La tavolozza non si apre più sotto la barra in basso.
-- ● Pallini delle sessioni aperte più puliti, senza l'alone tagliato.
 
 </details>
 
@@ -174,7 +174,7 @@ Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pi
 | Sezione | Cosa fa |
 |---|---|
 | **Layout** | Nuovo · Salva · Apri le tue configurazioni del grafico |
-| **Grafico** | Tipologia di grafico · Aspetto del grafico · Dettagli simbolo |
+| **Grafico** | Tipologia di grafico · Aspetto del grafico · Dettagli simbolo · Schermo intero |
 | **Analisi** | Confronta · Bar Replay · Alert · Tecnici · Editor script |
 | **Tecnici** | Indicatore compra/vendi da oscillatori e medie mobili |
 | **Condividi** | Foto o breve video animato (originale o verticale 9:16, 6 o 11 secondi) |
@@ -269,7 +269,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.47.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.48.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -339,7 +339,7 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Azioni: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, con gli orari di Borsa |
 | ✅ | Anni di storico delle candele (dal 2011–2012) per oro, argento, petrolio, indici ed EURUSD |
 | ✅ | Cruscotto personale, sessioni di mercato e notifiche delle sessioni |
-| ✅ | 10 tipi di grafico, Aspetto del grafico, timeframe preferiti e personalizzati |
+| ✅ | 10 tipi di grafico, Aspetto del grafico, timeframe preferiti e personalizzati, schermo intero |
 | ✅ | Condivisione come foto o video, notifiche nella tua lingua |
 | ✅ | Righello, disegni preferiti, ricerca e categorie dei disegni |
 | 🔜 | Anni di storico per le altre coppie Forex |
