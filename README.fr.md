@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.2-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.49.1 — Réticule verrouillé
+### 🆕 Nouveautés de la 1.49.2 — Rotation et favoris
+
+- 🔄 Après avoir tourné le téléphone, les touchers et le graphique redeviennent précis tout de suite (y compris le X du plein écran).
+- ⭐ Dans Dessins, la section Favoris est toujours là et, vide, explique comment en ajouter.
+- ➕ Le « + » du réticule propose seulement les alertes et la copie du prix.
+
+### Auparavant, dans la 1.49.1 — Réticule verrouillé
 
 - 🎯 Après un appui long, le réticule reste affiché : glisser le déplace, un toucher l'éteint.
 
@@ -77,10 +83,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🖐️ Mêmes bougies, mêmes gestes et même fluidité qu'avant, avec un code entièrement à nous.
 - 🏷️ Sur l'échelle des prix, les étiquettes des indicateurs ne se recouvrent plus.
 
-### Auparavant, dans la 1.48.2 — Dates dans ta langue
+<details>
+<summary>Auparavant, dans la 1.48.2 — Dates dans ta langue</summary>
 
 - 📅 L'axe du temps et le réticule du graphique affichent mois et dates dans la langue de l'app.
 - 🕐 En journalier, hebdomadaire et mensuel, le réticule affiche seulement la date, sans l'heure.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.48.1 — Démarrage plus fiable</summary>
@@ -96,13 +105,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⛶ Nouveau **Plein écran** dans le Hub du graphique : il ne reste que le graphique, sans barres en bas.
 - ✖️ Un X en haut à droite remet tout comme avant.
 - 🖐️ Déplacement, zoom et réticule fonctionnent aussi en plein écran.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.47.1 — Supprimer tous les dessins</summary>
-
-- 🗑️ « Supprimer tous les dessins » efface définitivement les dessins du symbole, sans laisser d'étapes d'Annuler, après une confirmation.
 
 </details>
 
@@ -267,7 +269,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.2) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

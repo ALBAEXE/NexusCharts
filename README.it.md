@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.49.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.49.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.49.1 — Mirino agganciato
+### 🆕 Novità della 1.49.2 — Rotazione e preferiti
+
+- 🔄 Dopo aver girato il telefono, tocchi e grafico tornano subito precisi (anche la X dello schermo intero).
+- ⭐ Nei Disegni la sezione Preferiti c'è sempre e, se è vuota, spiega come aggiungerli.
+- ➕ Il «+» del mirino offre solo alert e copia del prezzo.
+
+### In precedenza, nella 1.49.1 — Mirino agganciato
 
 - 🎯 Dopo la pressione lunga il mirino resta acceso: trascinando il dito si sposta il mirino, un tocco lo spegne.
 
@@ -77,10 +83,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🖐️ Stesse candele, stessi gesti e stessa fluidità di prima, con il codice tutto nostro.
 - 🏷️ Sulla scala dei prezzi le etichette degli indicatori non si coprono più.
 
-### In precedenza, nella 1.48.2 — Date nella tua lingua
+<details>
+<summary>In precedenza, nella 1.48.2 — Date nella tua lingua</summary>
 
 - 📅 Asse del tempo e mirino del grafico mostrano mesi e date nella lingua dell'app.
 - 🕐 Su giornaliero, settimanale e mensile il mirino mostra solo la data, senza ora.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.48.1 — Avvio più affidabile</summary>
@@ -96,13 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⛶ Nuovo **Schermo intero** nel Hub del grafico: resta solo il grafico, senza barre in basso.
 - ✖️ Una X in alto a destra riporta tutto com'era.
 - 🖐️ Grafico, zoom e mirino funzionano come sempre anche a schermo intero.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.47.1 — Elimina tutti i disegni</summary>
-
-- 🗑️ «Elimina tutti i disegni» cancella per sempre i disegni dello strumento, senza lasciare passi di Annulla, dopo una conferma.
 
 </details>
 
@@ -267,7 +269,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.49.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.49.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

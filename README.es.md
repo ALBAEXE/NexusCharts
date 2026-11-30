@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.49.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.49.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.49.1 — Cruz fijada
+### 🆕 Novedades de la 1.49.2 — Rotación y favoritos
+
+- 🔄 Tras girar el teléfono, los toques y el gráfico vuelven a ser precisos al instante (también la X de pantalla completa).
+- ⭐ En Dibujos la sección Favoritos siempre está y, si está vacía, explica cómo añadirlos.
+- ➕ El «+» de la cruz ofrece solo alertas y copiar el precio.
+
+### Anteriormente, en la 1.49.1 — Cruz fijada
 
 - 🎯 Tras una pulsación larga la cruz sigue activa: al arrastrar se mueve la cruz y un toque la apaga.
 
@@ -77,10 +83,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🖐️ Mismas velas, mismos gestos y la misma fluidez de antes, con código totalmente nuestro.
 - 🏷️ En la escala de precios las etiquetas de los indicadores ya no se tapan.
 
-### Anteriormente, en la 1.48.2 — Fechas en tu idioma
+<details>
+<summary>Anteriormente, en la 1.48.2 — Fechas en tu idioma</summary>
 
 - 📅 El eje del tiempo y la cruz del gráfico muestran meses y fechas en el idioma de la app.
 - 🕐 En diario, semanal y mensual la cruz muestra solo la fecha, sin la hora.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.48.1 — Inicio más fiable</summary>
@@ -96,13 +105,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⛶ Nueva **Pantalla completa** en el Hub del gráfico: solo queda el gráfico, sin barras abajo.
 - ✖️ Una X arriba a la derecha lo deja todo como estaba.
 - 🖐️ Desplazamiento, zoom y cruz siguen funcionando en pantalla completa.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.47.1 — Eliminar todos los dibujos</summary>
-
-- 🗑️ «Eliminar todos los dibujos» borra para siempre los dibujos del símbolo, sin dejar pasos de Deshacer, tras una confirmación.
 
 </details>
 
@@ -267,7 +269,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.49.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.49.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

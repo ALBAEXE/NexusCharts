@@ -585,6 +585,8 @@ class Chart{
     const HS=()=>this._o.handleScroll||{},HC=()=>this._o.handleScale||{};
     const down=e=>{
       if(e.pointerType==='mouse'&&e.button!==0)return;
+      /* un dito nuovo che inizia un gesto: si dimenticano dita rimaste appese (iPhone le perde girando lo schermo) */
+      if(e.isPrimary&&P.size){P.clear();G=null;clearTimeout(this._lp)}
       const q=this._pt(e);P.set(e.pointerId,{x:q.x,y:q.y,sx:q.x,sy:q.y,type:e.pointerType});
       try{el.setPointerCapture(e.pointerId)}catch(_){}
       this._stopKin();
@@ -665,6 +667,8 @@ class Chart{
       if(used){e.preventDefault();this._dirty(true)}
     },{passive:false});
     el.addEventListener('contextmenu',e=>e.preventDefault());
+    const reset=()=>{P.clear();G=null;clearTimeout(this._lp);this._stopKin()};
+    window.addEventListener('orientationchange',reset);window.addEventListener('nxrot',reset);document.addEventListener('visibilitychange',reset);window.addEventListener('blur',reset);
   }
 }
 
@@ -672,7 +676,7 @@ class Chart{
 const NX={
   createChart:(el,o)=>{if(typeof el==='string')el=document.getElementById(el);return new Chart(el,o)},
   createChartEx:(el,b,o)=>NX.createChart(el,o),
-  version:()=>'nexus-engine 1.0.1',
+  version:()=>'nexus-engine 1.0.2',
   isBusinessDay:t=>!!(t&&typeof t==='object'&&'year' in t),isUTCTimestamp:t=>typeof t==='number',
   LineStyle,LineType,CrosshairMode,PriceScaleMode,ColorType,TickMarkType,LastPriceAnimationMode,PriceLineSource,MismatchDirection,
   CandlestickSeries:DEF.CandlestickSeries,BarSeries:DEF.BarSeries,LineSeries:DEF.LineSeries,AreaSeries:DEF.AreaSeries,HistogramSeries:DEF.HistogramSeries,BaselineSeries:DEF.BaselineSeries,
