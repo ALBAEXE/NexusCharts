@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.49.2 — Rotation and favourites
+### 🆕 New in 1.49.3 — Copyright
+
+- ©️ The app and the chart engine carry "Copyright (c) 2026 NexusCharts. All rights reserved."
+- 📦 The published chart engine is lighter.
+
+### Previously in 1.49.2 — Rotation and favourites
 
 - 🔄 After rotating the phone, taps and the chart are accurate again right away (including the full-screen X).
 - ⭐ In Drawings the Favourites section is always there and, when empty, explains how to add them.
@@ -77,11 +82,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🎯 After a long press the crosshair stays on: dragging moves the crosshair, a tap turns it off.
 
-### Previously in 1.49.0 — NexusCharts chart engine
+<details>
+<summary>Previously in 1.49.0 — NexusCharts chart engine</summary>
 
 - ⚙️ The chart is now drawn by **NexusCharts Engine**, the chart engine written for NexusCharts.
 - 🖐️ Same candles, same gestures and same smoothness as before, with code that is all our own.
 - 🏷️ Indicator labels on the price scale no longer cover each other.
+
+</details>
 
 <details>
 <summary>Previously in 1.48.2 — Dates in your language</summary>
@@ -96,15 +104,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🔁 If the connection drops while opening, the app retries by itself; if that isn't enough, a "Try again" button appears.
 - 🖐️ More stable chart when using several fingers on the price scale.
-
-</details>
-
-<details>
-<summary>Previously in 1.48.0 — Full screen</summary>
-
-- ⛶ New **Full screen** in the Chart hub: only the chart stays, with no bars at the bottom.
-- ✖️ An X at the top right brings everything back as it was.
-- 🖐️ Panning, zoom and crosshair keep working in full screen.
 
 </details>
 
@@ -269,7 +268,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.

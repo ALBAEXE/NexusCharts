@@ -1,11 +1,7 @@
-# v1.49.2 — Rotation and favourites
-### Fixed
-- After rotating the phone (landscape and back), the page is reset so taps land where they are shown again; the full-screen X works right away.
-- The chart engine forgets touches left hanging by a rotation, an app switch or a new gesture, so pan and zoom behave normally.
-
+# v1.49.3 — Copyright
 ### Changed
-- Drawings: the Favourites section and category are always shown; when empty they explain how to add favourites.
-- Crosshair "+" menu: only "Add alert" and "Copy price" (the horizontal line stays in Drawings).
+- The app and NexusCharts Engine now start with "Copyright (c) 2026 NexusCharts. All rights reserved."
+- The published chart engine no longer contains internal comments, so it is smaller.
 
 ### Documentation
-- README updated in 5 languages: new in 1.49.2.
+- README updated in 5 languages: new in 1.49.3.

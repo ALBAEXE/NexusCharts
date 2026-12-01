@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.3-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.49.2 — Rotation et favoris
+### 🆕 Nouveautés de la 1.49.3 — Copyright
+
+- ©️ L'app et le moteur graphique portent « Copyright (c) 2026 NexusCharts. Tous droits réservés ».
+- 📦 Le moteur graphique publié est plus léger.
+
+### Auparavant, dans la 1.49.2 — Rotation et favoris
 
 - 🔄 Après avoir tourné le téléphone, les touchers et le graphique redeviennent précis tout de suite (y compris le X du plein écran).
 - ⭐ Dans Dessins, la section Favoris est toujours là et, vide, explique comment en ajouter.
@@ -77,11 +82,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🎯 Après un appui long, le réticule reste affiché : glisser le déplace, un toucher l'éteint.
 
-### Auparavant, dans la 1.49.0 — Moteur graphique NexusCharts
+<details>
+<summary>Auparavant, dans la 1.49.0 — Moteur graphique NexusCharts</summary>
 
 - ⚙️ Le graphique est désormais dessiné par **NexusCharts Engine**, le moteur graphique écrit pour NexusCharts.
 - 🖐️ Mêmes bougies, mêmes gestes et même fluidité qu'avant, avec un code entièrement à nous.
 - 🏷️ Sur l'échelle des prix, les étiquettes des indicateurs ne se recouvrent plus.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.48.2 — Dates dans ta langue</summary>
@@ -96,15 +104,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔁 Si la connexion coupe à l'ouverture, l'app réessaie toute seule ; sinon, un bouton « Réessayer » apparaît.
 - 🖐️ Graphique plus stable avec plusieurs doigts sur l'échelle des prix.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.48.0 — Plein écran</summary>
-
-- ⛶ Nouveau **Plein écran** dans le Hub du graphique : il ne reste que le graphique, sans barres en bas.
-- ✖️ Un X en haut à droite remet tout comme avant.
-- 🖐️ Déplacement, zoom et réticule fonctionnent aussi en plein écran.
 
 </details>
 
@@ -269,7 +268,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.2) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.3) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.49.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.49.2 — Drehen und Favoriten
+### 🆕 Neu in 1.49.3 — Copyright
+
+- ©️ App und Chart-Engine tragen „Copyright (c) 2026 NexusCharts. Alle Rechte vorbehalten.“
+- 📦 Die veröffentlichte Chart-Engine ist leichter.
+
+### Vorher in 1.49.2 — Drehen und Favoriten
 
 - 🔄 Nach dem Drehen des Telefons sind Tippen und Chart sofort wieder genau (auch das X im Vollbild).
 - ⭐ In Zeichnungen ist der Bereich Favoriten immer da und erklärt, wenn leer, wie man sie hinzufügt.
@@ -77,11 +82,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🎯 Nach langem Drücken bleibt das Fadenkreuz an: Ziehen bewegt das Fadenkreuz, ein Tippen schaltet es aus.
 
-### Vorher in 1.49.0 — NexusCharts-Chart-Engine
+<details>
+<summary>Vorher in 1.49.0 — NexusCharts-Chart-Engine</summary>
 
 - ⚙️ Der Chart wird jetzt von **NexusCharts Engine** gezeichnet, der für NexusCharts geschriebenen Chart-Engine.
 - 🖐️ Gleiche Kerzen, gleiche Gesten und gleiche Flüssigkeit wie vorher, mit komplett eigenem Code.
 - 🏷️ Auf der Preisskala überdecken sich die Indikator-Etiketten nicht mehr.
+
+</details>
 
 <details>
 <summary>Vorher in 1.48.2 — Datum in deiner Sprache</summary>
@@ -96,15 +104,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🔁 Bricht die Verbindung beim Öffnen ab, versucht es die App selbst erneut; reicht das nicht, erscheint „Erneut versuchen“.
 - 🖐️ Stabilerer Chart, wenn mehrere Finger auf der Preisskala sind.
-
-</details>
-
-<details>
-<summary>Vorher in 1.48.0 — Vollbild</summary>
-
-- ⛶ Neues **Vollbild** im Chart-Hub: Nur der Chart bleibt, ohne Leisten unten.
-- ✖️ Ein X oben rechts stellt alles wieder her.
-- 🖐️ Verschieben, Zoom und Fadenkreuz funktionieren auch im Vollbild.
 
 </details>
 
@@ -270,7 +269,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.49.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.49.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
