@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.49.5-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.49.6-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.49.5 — Copyright en la app
+### 🆕 Novedades de la 1.49.6 — Explicación de los diseños
+
+- 📝 La página Guardar del Hub explica con precisión qué guarda un diseño, indicadores incluidos, y cuándo se actualiza.
+
+### Anteriormente, en la 1.49.5 — Copyright en la app
 
 - ©️ Al final del Perfil y en Legal › Créditos: «© 2026 NexusCharts. Todos los derechos reservados.», en todos los idiomas.
 
@@ -75,10 +79,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🔒 El motor gráfico publicado es ilegible y más ligero: el código de NexusCharts está más protegido.
 
-### Anteriormente, en la 1.49.3 — Copyright
+<details>
+<summary>Anteriormente, en la 1.49.3 — Copyright</summary>
 
 - ©️ La app y el motor gráfico indican «Copyright (c) 2026 NexusCharts. Todos los derechos reservados».
 - 📦 El motor gráfico publicado es más ligero.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.49.2 — Rotación y favoritos</summary>
@@ -93,15 +100,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.49.1 — Cruz fijada</summary>
 
 - 🎯 Tras una pulsación larga la cruz sigue activa: al arrastrar se mueve la cruz y un toque la apaga.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.49.0 — Motor gráfico NexusCharts</summary>
-
-- ⚙️ El gráfico ahora lo dibuja **NexusCharts Engine**, el motor gráfico creado para NexusCharts.
-- 🖐️ Mismas velas, mismos gestos y la misma fluidez de antes, con código totalmente nuestro.
-- 🏷️ En la escala de precios las etiquetas de los indicadores ya no se tapan.
 
 </details>
 
@@ -266,7 +264,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.49.5):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.49.6):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

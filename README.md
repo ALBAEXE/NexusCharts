@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.5-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.6-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.49.5 — Copyright in the app
+### 🆕 New in 1.49.6 — Layout explanation
+
+- 📝 The hub's Save page now explains exactly what a layout saves, indicators included, and when it is updated.
+
+### Previously in 1.49.5 — Copyright in the app
 
 - ©️ At the bottom of Profile and in Legal › Credits: "© 2026 NexusCharts. All rights reserved.", in every language.
 
@@ -75,10 +79,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🔒 The published chart engine is unreadable and lighter: NexusCharts code is better protected.
 
-### Previously in 1.49.3 — Copyright
+<details>
+<summary>Previously in 1.49.3 — Copyright</summary>
 
 - ©️ The app and the chart engine carry "Copyright (c) 2026 NexusCharts. All rights reserved."
 - 📦 The published chart engine is lighter.
+
+</details>
 
 <details>
 <summary>Previously in 1.49.2 — Rotation and favourites</summary>
@@ -93,15 +100,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.49.1 — Locked crosshair</summary>
 
 - 🎯 After a long press the crosshair stays on: dragging moves the crosshair, a tap turns it off.
-
-</details>
-
-<details>
-<summary>Previously in 1.49.0 — NexusCharts chart engine</summary>
-
-- ⚙️ The chart is now drawn by **NexusCharts Engine**, the chart engine written for NexusCharts.
-- 🖐️ Same candles, same gestures and same smoothness as before, with code that is all our own.
-- 🏷️ Indicator labels on the price scale no longer cover each other.
 
 </details>
 
@@ -266,7 +264,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.5):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.6):
 
 - **First number**: big changes.
 - **Middle number**: new features.

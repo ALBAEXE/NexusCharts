@@ -1,6 +1,6 @@
-# v1.49.5 — Copyright in the app
-### Added
-- "© 2026 NexusCharts. All rights reserved." at the bottom of the Profile (under the version) and as the first line of Legal › Credits, translated in all 5 languages.
+# v1.49.6 — Layout explanation
+### Fixed
+- Chart hub › Save: the description now lists exactly what a layout saves (symbol, timeframe, chart type, Chart appearance, drawings of every symbol, indicators with their settings, comparison and zoom) and explains when the active layout is updated. The old text wrongly said indicators were not saved yet.
 
 ### Documentation
-- README updated in 5 languages: new in 1.49.5.
+- README updated in 5 languages: new in 1.49.6.
