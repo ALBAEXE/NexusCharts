@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.50.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.49.6 — Layout explanation
+### 🆕 New in 1.50.0 — Multi-chart
+
+- 🪟 Hub › Chart › **Multi-chart**: two charts one above the other on your phone, each with its own symbol and timeframe. 3 and 4 charts will come with the computer and iPad version.
+- 🎯 The top chart is the active one (gold border); the one below updates live, with countdown, linked crosshair and watermark.
+- ⇅ One tap swaps the two charts: each chart keeps its own indicators.
+
+### Previously in 1.49.6 — Layout explanation
 
 - 📝 The hub's Save page now explains exactly what a layout saves, indicators included, and when it is updated.
 
@@ -75,9 +81,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - ©️ At the bottom of Profile and in Legal › Credits: "© 2026 NexusCharts. All rights reserved.", in every language.
 
-### Previously in 1.49.4 — Protected engine
+<details>
+<summary>Previously in 1.49.4 — Protected engine</summary>
 
 - 🔒 The published chart engine is unreadable and lighter: NexusCharts code is better protected.
+
+</details>
 
 <details>
 <summary>Previously in 1.49.3 — Copyright</summary>
@@ -93,13 +102,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔄 After rotating the phone, taps and the chart are accurate again right away (including the full-screen X).
 - ⭐ In Drawings the Favourites section is always there and, when empty, explains how to add them.
 - ➕ The crosshair "+" now offers only alerts and copying the price.
-
-</details>
-
-<details>
-<summary>Previously in 1.49.1 — Locked crosshair</summary>
-
-- 🎯 After a long press the crosshair stays on: dragging moves the crosshair, a tap turns it off.
 
 </details>
 
@@ -123,6 +125,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - **Timeframe window:** tap the timeframe for every timeframe; press and hold it on the chart for the wheel of your favourites
 - **Crosshair** with price and time labels and a **"+" button** for quick alerts
 - **Compare** a second symbol in percentage mode
+- **Multi-chart:** two charts one above the other, each with its own symbol, timeframe and indicators, linked crosshair and one-tap swap
 - Pinch to zoom, drag to scroll, share the chart as a **photo or short video**
 
 ### 📈 Indicators
@@ -169,7 +172,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 | Section | What it does |
 |---|---|
 | **Layouts** | New · Save · Open your saved chart setups |
-| **Chart** | Chart type · Chart appearance · Symbol details · Full screen |
+| **Chart** | Chart type · Chart appearance · Symbol details · Full screen · Multi-chart |
 | **Analysis** | Compare · Bar Replay · Alerts · Technicals · Script editor |
 | **Technicals** | Buy/sell gauge from oscillators and moving averages |
 | **Share** | Photo or short animated video (original or vertical 9:16, 6 or 11 seconds) |
@@ -264,7 +267,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.6):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.50.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -338,6 +341,8 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Share as photo or video, notifications in your language |
 | ✅ | Ruler, favourite drawings, drawing search and categories |
 | ✅ | Our own chart engine: NexusCharts Engine |
+| ✅ | Multi-chart on the phone: 2 charts with linked crosshair |
+| 🔜 | Indicators and drawings on the second chart too; 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
 | 💡 | Sync between devices |

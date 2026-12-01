@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.50.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.49.6 — Explication des mises en page
+### 🆕 Nouveautés de la 1.50.0 — Multi-graphique
+
+- 🪟 Hub › Graphique › **Multi-graphique** : deux graphiques l'un au-dessus de l'autre sur le téléphone, chacun avec son symbole et son unité de temps. 3 et 4 graphiques arriveront avec la version pour ordinateur et iPad.
+- 🎯 Le graphique du haut est l'actif (bordure dorée) ; celui du bas se met à jour en direct, avec compte à rebours, réticule lié et filigrane.
+- ⇅ Un toucher échange les deux graphiques : chaque graphique garde ses indicateurs.
+
+### Auparavant, dans la 1.49.6 — Explication des mises en page
 
 - 📝 La page Enregistrer du Hub explique précisément ce qu'enregistre une mise en page, indicateurs compris, et quand elle est mise à jour.
 
@@ -75,9 +81,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - ©️ En bas du Profil et dans Mentions légales › Crédits : « © 2026 NexusCharts. Tous droits réservés. », dans toutes les langues.
 
-### Auparavant, dans la 1.49.4 — Moteur protégé
+<details>
+<summary>Auparavant, dans la 1.49.4 — Moteur protégé</summary>
 
 - 🔒 Le moteur graphique publié est illisible et plus léger : le code de NexusCharts est mieux protégé.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.49.3 — Copyright</summary>
@@ -93,13 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔄 Après avoir tourné le téléphone, les touchers et le graphique redeviennent précis tout de suite (y compris le X du plein écran).
 - ⭐ Dans Dessins, la section Favoris est toujours là et, vide, explique comment en ajouter.
 - ➕ Le « + » du réticule propose seulement les alertes et la copie du prix.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.49.1 — Réticule verrouillé</summary>
-
-- 🎯 Après un appui long, le réticule reste affiché : glisser le déplace, un toucher l'éteint.
 
 </details>
 
@@ -123,6 +125,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - **Fenêtre des unités de temps :** touche l'unité pour les voir toutes ; maintiens-la sur le graphique pour la roue de tes favoris
 - **Réticule** avec étiquettes de prix et d'heure et **bouton « + »** pour créer des alertes rapides
 - **Compare** un second symbole en pourcentage
+- **Multi-graphique :** deux graphiques l'un au-dessus de l'autre, chacun avec son symbole, son unité de temps et ses indicateurs, réticule lié et échange en un toucher
 - Pince pour zoomer, glisse pour défiler, partage le graphique en **photo ou courte vidéo**
 
 ### 📈 Indicateurs
@@ -169,7 +172,7 @@ La **Règle** mesure entre deux points l'écart de prix et en %, ticks et pips, 
 | Section | Ce qu'elle fait |
 |---|---|
 | **Mises en page** | Nouveau · Enregistrer · Ouvrir tes configurations de graphique |
-| **Graphique** | Type de graphique · Apparence du graphique · Détails du symbole · Plein écran |
+| **Graphique** | Type de graphique · Apparence du graphique · Détails du symbole · Plein écran · Multi-graphique |
 | **Analyse** | Comparer · Bar Replay · Alertes · Techniques · Éditeur de scripts |
 | **Techniques** | Jauge achat/vente à partir des oscillateurs et des moyennes mobiles |
 | **Partager** | Photo ou courte vidéo animée (originale ou verticale 9:16, 6 ou 11 secondes) |
@@ -264,7 +267,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.49.6) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.50.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -338,6 +341,8 @@ Pas encore : ils restent sur l'appareil où tu les as créés.
 | ✅ | Partage en photo ou vidéo, notifications dans ta langue |
 | ✅ | Règle, dessins favoris, recherche et catégories des dessins |
 | ✅ | Notre propre moteur graphique : NexusCharts Engine |
+| ✅ | Multi-graphique sur le téléphone : 2 graphiques avec réticule lié |
+| 🔜 | Indicateurs et dessins aussi sur le second graphique ; 3 et 4 graphiques sur ordinateur et iPad |
 | 🔜 | Des années d'historique pour les autres paires Forex |
 | 🔜 | Version complète pour ordinateur |
 | 💡 | Synchronisation entre appareils |

@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.49.6-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.50.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.49.6 — Explicación de los diseños
+### 🆕 Novedades de la 1.50.0 — Multigráfico
+
+- 🪟 Hub › Gráfico › **Multigráfico**: dos gráficos uno encima del otro en el móvil, cada uno con su símbolo y temporalidad. 3 y 4 gráficos llegarán con la versión para ordenador e iPad.
+- 🎯 El gráfico de arriba es el activo (borde dorado); el de abajo se actualiza en directo, con cuenta atrás, cruz enlazada y marca de agua.
+- ⇅ Un toque intercambia los dos gráficos: cada gráfico conserva sus indicadores.
+
+### Anteriormente, en la 1.49.6 — Explicación de los diseños
 
 - 📝 La página Guardar del Hub explica con precisión qué guarda un diseño, indicadores incluidos, y cuándo se actualiza.
 
@@ -75,9 +81,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - ©️ Al final del Perfil y en Legal › Créditos: «© 2026 NexusCharts. Todos los derechos reservados.», en todos los idiomas.
 
-### Anteriormente, en la 1.49.4 — Motor protegido
+<details>
+<summary>Anteriormente, en la 1.49.4 — Motor protegido</summary>
 
 - 🔒 El motor gráfico publicado es ilegible y más ligero: el código de NexusCharts está más protegido.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.49.3 — Copyright</summary>
@@ -93,13 +102,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔄 Tras girar el teléfono, los toques y el gráfico vuelven a ser precisos al instante (también la X de pantalla completa).
 - ⭐ En Dibujos la sección Favoritos siempre está y, si está vacía, explica cómo añadirlos.
 - ➕ El «+» de la cruz ofrece solo alertas y copiar el precio.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.49.1 — Cruz fijada</summary>
-
-- 🎯 Tras una pulsación larga la cruz sigue activa: al arrastrar se mueve la cruz y un toque la apaga.
 
 </details>
 
@@ -123,6 +125,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - **Ventana de temporalidades:** toca la temporalidad para verlas todas; mantenla pulsada en el gráfico para la rueda de tus favoritas
 - **Retícula** con etiquetas de precio y hora y **botón "+"** para crear alertas rápidas
 - **Compara** un segundo símbolo en porcentaje
+- **Multigráfico:** dos gráficos uno encima del otro, cada uno con su símbolo, temporalidad e indicadores, cruz enlazada e intercambio con un toque
 - Pellizca para hacer zoom, arrastra para desplazarte, comparte el gráfico como **foto o vídeo corto**
 
 ### 📈 Indicadores
@@ -169,7 +172,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 | Sección | Qué hace |
 |---|---|
 | **Diseños** | Nuevo · Guardar · Abrir tus configuraciones del gráfico |
-| **Gráfico** | Tipo de gráfico · Aspecto del gráfico · Detalles del símbolo · Pantalla completa |
+| **Gráfico** | Tipo de gráfico · Aspecto del gráfico · Detalles del símbolo · Pantalla completa · Multigráfico |
 | **Análisis** | Comparar · Bar Replay · Alertas · Técnicos · Editor de scripts |
 | **Técnicos** | Indicador de compra/venta a partir de osciladores y medias móviles |
 | **Compartir** | Foto o vídeo animado corto (original o vertical 9:16, 6 u 11 segundos) |
@@ -264,7 +267,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.49.6):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.50.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -338,6 +341,8 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Compartir como foto o vídeo, notificaciones en tu idioma |
 | ✅ | Regla, dibujos favoritos, búsqueda y categorías de dibujos |
 | ✅ | Motor gráfico propio: NexusCharts Engine |
+| ✅ | Multigráfico en el móvil: 2 gráficos con cruz enlazada |
+| 🔜 | Indicadores y dibujos también en el segundo gráfico; 3 y 4 gráficos en ordenador e iPad |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
 | 💡 | Sincronización entre dispositivos |

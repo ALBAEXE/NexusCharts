@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.49.6'
+const VERSION='1.50.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}const LOGO_SRC='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22240%22 height=%22240%22 viewBox=%22-180 -180 3888 3864%22%3E%3Cg transform=%22translate%280.000000,3504.000000%29 scale%280.100000,-0.100000%29%22 fill=%22%23ffffff%22 stroke=%22none%22%3E %3Cpath d=%22M33213 33005 c-56 -24 -222 -168 -430 -372 -111 -109 -244 -235 -296 -281 -52 -45 -188 -175 -303 -287 -115 -113 -261 -256 -324 -317 -63 -61 -196 -195 -295 -298 -99 -102 -211 -212 -250 -244 -38 -32 -118 -106 -176 -165 -58 -58 -134 -133 -170 -166 -35 -33 -122 -123 -194 -199 -71 -76 -156 -164 -189 -195 -32 -31 -129 -124 -215 -207 -86 -84 -174 -167 -196 -185 -53 -44 -610 -599 -639 -636 -24 -32 -534 -533 -740 -728 -75 -71 -159 -159 -186 -194 -45 -58 -239 -250 -695 -685 -98 -94 -197 -191 -219 -216 -22 -25 -79 -83 -126 -131 -47 -47 -128 -130 -181 -185 -53 -54 -173 -173 -268 -264 -311 -299 -970 -963 -1045 -1053 -26 -32 -76 -81 -109 -108 -136 -112 -365 -333 -497 -481 -41 -45 -106 -112 -145 -148 -38 -36 -171 -166 -295 -290 -124 -124 -251 -243 -282 -265 -31 -22 -66 -54 -78 -72 -18 -27 -109 -120 -302 -308 -17 -16 -78 -80 -137 -141 -58 -61 -160 -163 -226 -227 -66 -64 -154 -152 -195 -196 -41 -44 -122 -120 -179 -168 -57 -48 -117 -108 -133 -133 -17 -25 -37 -50 -45 -56 -59 -49 -345 -325 -627 -608 -228 -228 -355 -348 -388 -366 -34 -19 -62 -45 -86 -82 -54 -79 -795 -828 -861 -870 -15 -10 -49 -45 -75 -78 -26 -32 -80 -89 -120 -125 -40 -36 -88 -86 -106 -111 -19 -25 -66 -71 -105 -103 -38 -33 -93 -83 -122 -112 -119 -123 -804 -801 -1004 -995 -118 -115 -243 -241 -276 -280 -34 -39 -76 -83 -94 -98 -42 -34 -461 -438 -544 -524 -33 -34 -111 -113 -172 -176 -62 -62 -113 -118 -113 -123 0 -5 -35 -39 -77 -75 -121 -101 -531 -506 -580 -573 -24 -33 -63 -75 -86 -93 -23 -18 -148 -137 -277 -263 -129 -127 -238 -233 -243 -237 -4 -4 -38 -39 -75 -77 -62 -65 -144 -138 -341 -304 -170 -142 -373 -282 -471 -322 -30 -12 -89 -42 -130 -66 -86 -49 -251 -108 -360 -129 -41 -8 -113 -23 -160 -33 -47 -11 -119 -27 -160 -36 -169 -38 -647 -64 -822 -46 -214 23 -471 70 -608 111 -246 74 -343 104 -400 126 -36 13 -92 29 -125 36 -33 6 -107 31 -165 56 -58 24 -172 71 -255 104 -155 62 -371 166 -532 256 -177 99 -508 333 -784 554 -64 51 -163 130 -220 175 -110 88 -161 130 -354 294 -149 128 -995 958 -1102 1082 -43 50 -123 140 -178 200 -55 59 -119 137 -142 171 -22 35 -67 85 -98 112 -31 27 -69 70 -85 96 -16 26 -62 84 -102 128 -88 99 -167 204 -245 328 -120 192 -191 299 -220 332 -16 19 -96 134 -178 255 -81 121 -173 252 -205 291 -31 39 -76 105 -101 148 -24 42 -70 114 -102 159 -33 45 -69 103 -83 128 -13 26 -61 105 -107 175 -47 71 -118 194 -159 274 -41 80 -100 185 -131 233 -31 48 -69 115 -83 149 -14 33 -36 77 -49 97 -39 62 -233 485 -317 691 -44 107 -94 231 -113 275 -18 44 -52 132 -75 195 -23 63 -64 165 -90 227 -27 62 -56 140 -65 175 -9 35 -49 167 -90 293 -40 127 -79 259 -85 295 -6 35 -31 143 -55 240 -24 96 -53 227 -65 290 -12 63 -33 168 -47 233 -53 249 -77 1000 -44 1432 7 106 16 150 45 237 20 59 36 117 36 130 0 30 79 205 112 249 14 19 55 102 90 185 51 118 85 178 159 285 111 159 195 246 343 354 241 177 299 204 721 333 183 56 439 109 573 118 48 3 146 12 217 20 174 20 664 23 865 6 85 -7 207 -17 270 -22 229 -17 332 -30 426 -55 53 -14 108 -25 123 -25 44 0 232 -30 311 -50 41 -11 134 -26 205 -34 104 -12 159 -25 277 -65 80 -28 177 -55 215 -61 37 -6 104 -22 148 -35 44 -13 105 -29 135 -36 30 -6 79 -22 107 -35 29 -12 92 -30 140 -39 114 -21 174 -40 248 -80 33 -18 116 -50 185 -70 69 -20 184 -57 257 -81 73 -24 137 -44 143 -44 5 0 54 -20 109 -45 54 -24 136 -53 180 -65 45 -11 149 -50 231 -85 82 -36 154 -65 160 -65 31 0 174 -58 249 -101 47 -27 89 -49 94 -49 28 0 324 -127 397 -170 47 -28 103 -55 125 -61 51 -13 218 -90 415 -189 85 -43 192 -92 237 -108 46 -17 120 -53 166 -81 45 -27 139 -78 207 -112 69 -35 163 -86 210 -115 47 -28 146 -82 220 -119 74 -37 153 -80 175 -95 22 -15 74 -43 115 -63 41 -19 116 -60 165 -91 50 -31 121 -73 158 -93 38 -21 117 -68 175 -106 59 -37 132 -79 162 -93 30 -14 123 -70 205 -124 83 -54 236 -152 340 -220 105 -67 208 -134 230 -150 97 -70 175 -120 235 -152 36 -20 128 -80 205 -135 77 -55 230 -162 340 -238 110 -76 232 -162 270 -190 39 -28 88 -62 110 -76 46 -27 158 -110 195 -144 14 -12 39 -30 55 -38 27 -14 72 -47 250 -187 31 -25 88 -65 125 -90 109 -72 199 -141 265 -201 34 -31 82 -69 106 -85 48 -30 146 -110 194 -157 16 -16 50 -43 75 -60 25 -17 65 -47 90 -65 54 -41 147 -88 156 -79 17 17 -60 109 -213 250 -93 86 -190 181 -216 211 -27 31 -81 81 -120 111 -40 30 -103 82 -142 115 -38 33 -113 93 -165 134 -52 40 -125 100 -161 132 -84 75 -271 222 -358 283 -37 25 -94 67 -127 93 -32 26 -117 90 -189 143 -71 52 -151 112 -176 133 -25 20 -101 78 -169 127 -67 50 -164 123 -214 163 -50 40 -123 99 -162 130 -86 69 -505 382 -583 435 -30 21 -71 53 -91 70 -19 18 -64 49 -100 70 -36 21 -94 60 -130 87 -36 27 -110 79 -165 116 -55 36 -119 82 -142 101 -23 18 -68 45 -100 59 -32 14 -77 43 -100 65 -23 21 -72 52 -110 69 -37 17 -86 48 -108 70 -22 21 -77 59 -123 84 -46 25 -100 58 -120 74 -20 16 -80 53 -132 82 -52 29 -122 72 -156 95 -33 24 -98 62 -145 86 -46 23 -113 61 -149 84 -36 23 -108 62 -160 87 -52 24 -115 62 -140 83 -72 61 -171 122 -252 154 -41 16 -96 42 -124 58 -27 16 -87 49 -134 72 -47 24 -110 60 -140 80 -101 68 -197 120 -271 147 -74 26 -149 64 -224 114 -46 30 -185 96 -295 138 -42 17 -104 48 -139 70 -34 23 -83 48 -109 58 -26 9 -103 43 -172 76 -126 61 -217 99 -344 145 -38 14 -114 47 -169 74 -56 27 -132 59 -171 70 -38 12 -93 34 -120 49 -28 16 -75 35 -105 44 -30 9 -78 29 -107 45 -28 17 -90 40 -136 51 -45 12 -112 34 -148 50 -65 27 -141 54 -360 125 -63 20 -145 50 -182 66 -36 16 -99 36 -140 44 -40 9 -129 33 -198 54 -207 64 -382 110 -553 146 -317 66 -403 86 -492 114 -59 19 -125 31 -190 36 -55 3 -147 15 -205 26 -67 13 -189 23 -340 30 -129 5 -320 14 -425 20 -132 7 -219 7 -285 0 -52 -6 -168 -11 -258 -11 -288 0 -731 -60 -895 -120 -29 -10 -70 -22 -92 -26 -71 -12 -376 -133 -500 -198 -66 -35 -136 -69 -156 -75 -20 -6 -74 -42 -120 -79 -46 -38 -111 -86 -144 -107 -68 -43 -267 -217 -335 -292 -68 -75 -122 -142 -165 -203 -22 -30 -63 -89 -92 -130 -30 -41 -67 -103 -83 -137 -16 -34 -48 -90 -70 -124 -22 -34 -40 -66 -40 -71 0 -5 -24 -62 -54 -126 -33 -70 -75 -189 -106 -297 -29 -99 -61 -201 -71 -227 -40 -102 -119 -637 -119 -808 0 -30 -7 -109 -15 -175 -17 -138 -19 -264 -5 -385 5 -47 18 -242 29 -433 11 -191 22 -351 25 -355 2 -4 11 -52 20 -107 9 -55 27 -161 40 -235 14 -74 34 -197 46 -272 11 -75 32 -169 45 -208 13 -40 38 -138 56 -218 17 -81 44 -187 59 -237 16 -49 45 -151 65 -225 20 -74 47 -166 60 -205 13 -38 29 -90 35 -115 6 -25 30 -92 52 -150 22 -58 82 -229 133 -380 51 -152 110 -306 130 -342 20 -37 52 -115 71 -173 18 -57 46 -124 60 -147 15 -23 39 -78 54 -122 31 -92 130 -311 167 -370 29 -45 65 -128 118 -269 34 -93 247 -523 285 -577 10 -14 50 -90 90 -170 40 -80 80 -156 90 -170 10 -14 58 -101 107 -195 49 -93 109 -199 132 -235 23 -36 63 -108 87 -160 25 -52 60 -117 78 -145 60 -90 156 -253 276 -465 29 -52 65 -111 80 -130 14 -19 77 -120 140 -225 62 -104 134 -221 160 -260 25 -38 76 -117 114 -175 97 -152 141 -217 191 -285 24 -33 84 -118 132 -190 48 -71 110 -161 139 -200 28 -38 59 -84 68 -102 18 -36 103 -152 145 -198 16 -16 58 -77 96 -135 37 -58 81 -123 97 -145 16 -22 58 -83 93 -135 36 -52 82 -117 102 -145 20 -27 62 -84 92 -125 30 -41 80 -106 112 -145 31 -38 69 -94 84 -124 32 -64 83 -144 141 -221 60 -80 198 -290 213 -325 7 -16 39 -68 70 -115 67 -100 104 -163 144 -244 15 -33 50 -92 77 -133 27 -41 54 -91 61 -111 6 -20 24 -62 39 -92 16 -31 40 -94 54 -140 14 -47 34 -99 44 -115 11 -17 33 -71 50 -120 17 -50 55 -160 85 -245 171 -484 176 -503 212 -800 8 -74 22 -182 30 -240 37 -262 8 -686 -67 -969 -17 -64 -41 -154 -53 -201 -12 -47 -43 -130 -68 -185 -25 -55 -53 -131 -62 -170 -10 -46 -32 -97 -64 -150 -27 -44 -88 -160 -135 -258 -48 -99 -103 -200 -122 -225 -19 -26 -98 -141 -174 -257 -76 -115 -161 -237 -189 -270 -28 -33 -79 -96 -113 -140 -34 -44 -79 -98 -99 -120 -20 -22 -49 -60 -64 -85 -15 -25 -53 -72 -85 -105 -31 -33 -71 -85 -89 -116 -17 -30 -66 -96 -108 -145 -43 -49 -104 -127 -136 -172 -32 -46 -79 -107 -105 -136 -26 -29 -76 -88 -112 -132 -95 -115 -288 -323 -414 -448 -61 -60 -120 -122 -131 -137 -40 -53 -171 -206 -250 -289 -44 -47 -100 -111 -124 -143 -24 -32 -66 -76 -93 -98 -27 -23 -71 -71 -99 -108 -27 -36 -107 -124 -177 -196 -70 -71 -146 -155 -168 -185 -23 -30 -94 -106 -159 -169 -65 -63 -154 -162 -198 -220 -44 -58 -114 -142 -156 -187 -42 -44 -119 -131 -171 -194 -52 -63 -121 -141 -152 -175 -32 -34 -70 -80 -85 -103 -16 -22 -52 -59 -81 -80 -29 -22 -83 -75 -119 -118 -37 -44 -134 -148 -217 -231 -83 -84 -207 -214 -276 -290 -69 -75 -169 -179 -222 -230 -53 -52 -143 -151 -200 -220 -57 -70 -138 -165 -181 -212 -43 -47 -108 -123 -144 -168 -37 -46 -70 -83 -74 -83 -4 0 -45 -46 -92 -103 -46 -56 -133 -151 -193 -212 -60 -60 -139 -144 -175 -185 -36 -41 -107 -116 -157 -167 -50 -51 -109 -116 -131 -145 -32 -43 -121 -136 -255 -268 -122 -120 -482 -496 -572 -597 -64 -73 -139 -147 -165 -164 -27 -17 -71 -55 -98 -85 -27 -30 -114 -116 -192 -191 -142 -136 -211 -211 -280 -304 -35 -49 -446 -480 -527 -554 -24 -22 -63 -60 -86 -84 -22 -24 -71 -73 -107 -110 -37 -36 -81 -86 -98 -110 -17 -24 -67 -80 -110 -125 -225 -229 -291 -301 -312 -341 -27 -51 -19 -72 22 -56 48 19 279 227 554 499 44 43 96 89 115 102 19 12 73 61 120 109 47 47 183 181 303 296 120 116 280 272 355 349 333 337 461 464 507 501 40 32 369 360 670 666 28 29 141 138 251 243 315 299 373 355 468 454 50 52 144 146 210 211 67 65 246 244 398 397 265 267 499 495 600 584 25 22 65 69 87 103 22 34 63 80 91 101 28 21 80 72 117 113 37 41 121 125 187 186 67 61 195 181 285 266 90 86 170 160 177 164 8 5 33 32 55 60 52 65 381 399 658 667 116 113 293 288 393 390 101 102 244 245 320 319 76 73 172 175 214 226 41 52 80 95 85 97 33 11 403 355 477 443 27 33 97 106 153 161 229 224 631 621 929 917 173 172 374 369 446 437 71 69 176 172 231 230 55 58 143 146 194 195 52 50 112 111 135 135 22 25 164 164 315 309 151 146 355 347 454 447 102 103 205 197 237 217 37 23 69 55 92 89 20 29 225 242 457 473 231 231 427 427 435 435 106 108 379 382 440 441 43 42 102 101 129 130 28 30 120 119 204 199 84 80 183 177 220 215 131 139 563 555 660 635 29 25 66 63 81 85 40 56 185 204 470 475 135 129 259 252 275 274 32 44 247 261 305 309 19 16 80 72 135 125 55 53 143 138 195 187 52 50 136 137 186 195 50 58 137 148 193 200 57 52 216 208 354 346 139 138 304 294 367 348 63 53 167 142 230 196 125 108 263 198 408 266 51 24 108 55 125 68 18 14 73 39 122 57 50 17 97 35 106 39 8 5 53 16 100 25 46 9 150 32 230 50 177 42 227 49 489 71 308 25 591 8 825 -49 237 -59 389 -101 525 -146 80 -26 199 -65 265 -86 119 -38 266 -93 380 -142 33 -14 91 -39 129 -55 104 -43 400 -193 486 -246 234 -143 444 -297 861 -633 79 -63 176 -140 214 -170 39 -29 97 -79 131 -109 33 -30 126 -112 205 -182 183 -161 825 -799 989 -982 193 -216 278 -315 310 -360 15 -23 56 -68 90 -101 34 -33 76 -80 93 -105 29 -42 48 -65 179 -216 30 -34 101 -135 158 -224 58 -89 141 -212 185 -273 43 -62 110 -159 148 -217 38 -58 82 -123 98 -145 16 -22 66 -92 109 -155 44 -63 105 -149 136 -190 31 -41 68 -100 84 -130 15 -30 46 -78 69 -105 22 -27 57 -79 76 -115 20 -36 50 -87 68 -113 91 -136 121 -185 165 -274 27 -54 55 -116 62 -137 7 -22 41 -80 75 -130 34 -50 80 -129 102 -176 22 -47 66 -128 97 -179 31 -52 56 -99 56 -104 0 -13 88 -213 147 -332 30 -60 79 -177 109 -260 30 -82 72 -188 93 -235 22 -47 47 -110 57 -140 9 -30 32 -89 49 -130 61 -140 165 -444 195 -570 6 -25 18 -63 26 -85 17 -43 77 -283 88 -350 4 -22 20 -87 36 -145 38 -135 130 -620 130 -685 0 -27 6 -115 14 -195 14 -137 20 -360 20 -705 1 -227 -17 -391 -57 -541 -19 -71 -39 -150 -45 -175 -20 -83 -52 -155 -87 -197 -20 -22 -51 -78 -69 -124 -98 -239 -83 -212 -249 -448 -69 -99 -206 -225 -357 -329 -155 -106 -273 -169 -378 -200 -40 -12 -94 -31 -120 -42 -72 -31 -439 -126 -575 -148 -286 -48 -927 -76 -1152 -52 -49 5 -162 13 -250 16 -88 4 -185 13 -215 20 -30 8 -98 16 -150 19 -62 3 -130 15 -195 34 -55 16 -140 32 -190 36 -49 4 -137 18 -195 31 -58 13 -152 29 -210 34 -101 10 -215 39 -365 93 -38 14 -108 33 -155 43 -136 27 -278 64 -370 97 -47 16 -125 39 -175 49 -49 11 -133 37 -185 58 -52 21 -189 68 -305 105 -224 71 -438 148 -495 176 -19 10 -84 32 -143 49 -59 17 -135 45 -168 61 -33 17 -130 55 -217 85 -96 34 -177 69 -209 91 -34 24 -111 56 -223 94 -124 42 -188 69 -237 102 -38 25 -95 56 -128 70 -122 51 -172 71 -234 94 -35 14 -94 42 -131 64 -60 37 -185 95 -360 169 -36 16 -108 53 -160 83 -53 31 -139 77 -190 103 -52 26 -140 75 -195 108 -55 33 -161 90 -235 127 -192 95 -365 189 -435 236 -33 23 -103 65 -155 94 -52 29 -107 61 -122 72 -15 10 -87 52 -161 92 -74 41 -226 134 -338 208 -112 74 -239 154 -283 178 -43 23 -149 93 -235 155 -86 62 -176 121 -201 132 -25 11 -111 67 -191 124 -216 154 -417 295 -480 337 -110 72 -205 139 -322 226 -65 48 -148 107 -185 131 -37 24 -93 66 -126 94 -32 27 -90 71 -128 98 -38 26 -94 67 -126 90 -31 23 -104 76 -162 117 -58 41 -116 86 -130 101 -14 15 -45 41 -70 58 -25 17 -74 55 -110 85 -194 159 -257 206 -304 228 -28 13 -69 41 -91 64 -39 40 -75 52 -75 25 0 -15 67 -85 81 -85 5 0 20 -20 34 -44 14 -25 61 -75 103 -113 42 -37 138 -127 214 -200 75 -72 160 -150 190 -172 29 -23 94 -77 143 -120 50 -44 124 -103 165 -132 41 -29 102 -78 135 -109 63 -61 127 -111 470 -369 116 -87 231 -175 256 -197 49 -41 68 -55 295 -219 77 -56 194 -147 260 -202 65 -55 171 -135 234 -177 63 -43 129 -90 145 -105 82 -75 304 -239 485 -360 58 -38 137 -94 176 -125 39 -30 109 -78 155 -107 46 -28 104 -66 129 -84 25 -18 73 -47 108 -63 35 -17 78 -44 97 -60 18 -17 62 -45 96 -63 34 -19 85 -54 113 -80 28 -25 76 -59 106 -74 30 -15 89 -51 130 -79 41 -29 113 -74 160 -101 47 -27 110 -66 141 -86 31 -21 100 -61 155 -90 54 -29 117 -65 139 -79 22 -15 87 -50 145 -78 58 -28 132 -73 165 -99 65 -53 227 -148 315 -184 30 -13 71 -33 91 -45 19 -12 69 -39 110 -59 40 -21 92 -50 114 -65 75 -52 239 -137 308 -159 37 -13 89 -37 115 -55 63 -43 327 -180 377 -196 22 -7 83 -35 135 -61 144 -74 404 -192 503 -229 49 -17 141 -56 205 -86 64 -30 160 -70 213 -89 54 -19 115 -42 136 -53 21 -11 63 -27 93 -37 30 -9 87 -35 126 -56 40 -22 107 -48 151 -59 43 -11 136 -44 205 -75 69 -30 157 -61 195 -69 77 -17 134 -36 279 -94 55 -22 129 -46 163 -52 35 -6 99 -25 143 -41 44 -16 120 -38 169 -49 49 -10 126 -31 171 -45 71 -23 326 -80 588 -132 41 -8 111 -26 155 -39 48 -15 137 -31 225 -39 80 -8 163 -19 185 -24 82 -20 218 -31 488 -41 153 -5 306 -14 341 -20 44 -7 94 -7 162 1 55 6 187 12 294 14 213 3 235 5 485 40 94 13 195 27 225 31 30 3 66 11 80 16 14 5 116 36 228 69 111 32 231 73 265 90 34 18 87 40 117 51 30 10 71 29 90 41 19 13 82 46 140 74 58 28 130 73 160 99 30 26 80 63 110 82 30 19 73 51 96 71 22 20 64 54 93 76 67 52 305 304 327 347 9 18 24 41 33 51 25 29 106 162 162 267 28 52 66 122 84 155 56 99 131 282 170 415 84 285 96 332 124 475 28 143 39 232 61 465 6 58 17 173 26 257 17 154 15 326 -5 523 -5 47 -14 195 -21 330 -7 135 -18 279 -26 320 -32 170 -44 243 -68 400 -14 91 -30 201 -35 245 -6 44 -30 148 -54 230 -25 83 -48 168 -51 190 -4 22 -36 150 -71 285 -66 249 -154 528 -264 835 -34 94 -82 231 -107 305 -25 74 -65 176 -90 225 -24 50 -58 131 -75 180 -17 50 -45 117 -63 150 -18 33 -41 85 -51 115 -27 81 -77 197 -155 355 -38 77 -85 178 -104 225 -72 180 -117 279 -172 380 -31 58 -89 168 -128 245 -40 77 -97 183 -126 235 -29 52 -65 117 -78 145 -13 27 -37 68 -52 90 -15 22 -48 83 -72 135 -25 52 -76 148 -114 212 -38 65 -98 170 -134 235 -36 64 -88 153 -116 198 -109 169 -122 192 -147 248 -14 31 -48 90 -76 130 -27 39 -74 116 -105 171 -31 54 -78 130 -104 170 -27 39 -63 98 -82 131 -18 33 -56 94 -84 136 -28 42 -73 113 -101 158 -45 74 -101 154 -175 251 -15 19 -67 94 -115 165 -49 72 -108 157 -132 190 -24 33 -73 105 -109 160 -36 55 -79 114 -94 130 -16 17 -76 102 -134 190 -58 88 -120 180 -138 205 -18 25 -49 70 -70 100 -20 30 -53 75 -72 100 -20 25 -59 79 -88 120 -28 41 -75 103 -104 136 -28 34 -64 84 -80 110 -78 137 -132 220 -214 334 -49 69 -108 160 -130 202 -22 42 -59 100 -81 128 -50 63 -108 160 -154 258 -20 41 -46 88 -59 105 -32 42 -176 349 -176 375 0 6 -16 43 -35 83 -19 41 -35 83 -35 95 0 12 -40 131 -90 263 -49 133 -105 294 -125 359 -19 65 -39 131 -45 146 -15 39 -68 373 -80 501 -6 61 -15 137 -20 170 -10 68 3 469 20 580 19 127 31 189 55 275 12 47 37 139 55 205 17 66 53 167 80 225 26 58 53 128 60 157 6 29 26 76 44 105 17 29 81 154 142 278 61 124 135 257 163 295 28 39 86 122 128 185 94 142 212 299 338 450 53 63 112 140 132 170 20 30 57 78 83 105 25 28 66 79 90 115 24 36 71 99 105 140 34 41 97 122 140 180 87 118 133 173 255 311 47 53 130 146 185 208 55 63 150 161 210 220 61 59 132 136 158 171 80 109 151 190 200 228 25 20 71 71 102 112 30 41 88 107 128 145 39 39 108 113 152 165 44 52 127 145 185 206 58 61 141 152 185 202 44 51 105 112 137 136 35 28 70 67 93 107 38 66 71 106 264 317 69 76 157 178 197 227 78 98 248 275 263 275 5 0 38 35 73 78 35 42 166 183 292 312 125 129 256 269 289 310 34 41 107 120 162 175 55 55 143 149 195 209 52 60 127 143 165 185 39 42 81 92 95 111 13 19 51 65 84 101 34 36 111 121 171 189 61 68 151 166 202 219 251 262 402 426 436 474 20 28 105 120 187 202 346 346 540 546 621 640 96 111 126 141 182 177 21 14 96 86 166 160 71 73 154 154 186 178 31 24 70 64 87 89 17 25 52 69 77 97 205 229 290 319 451 477 247 244 253 250 345 356 77 89 163 182 363 393 82 85 122 144 122 178 0 13 -8 12 -47 -5z%22/%3E %3C/g%3E%3C/svg%3E'
 const LG={x:240,y:515,s:240}
 const HOLD_MS=1100
@@ -11301,6 +11301,8 @@ e0.status=503
 throw e0}}catch(e){if(e&&e.message==='nexus only')throw e}if(p.indexOf('/trade/history?')===0&&!usable()){try{var q2=new URLSearchParams(p.split('?')[1]),id2=+q2.get('tradableInstrumentId')
 for(var j2=0;j2<INST.length;j2++)if(+INST[j2].tid===id2&&symOf(INST[j2].name)){srcIs('tl')
 break}}catch(e){}}return oA.apply(this,arguments)}}catch(e){}function live(){return!!(S.ws&&S.ws.readyState===1&&Date.now()-S.wsOk<5e3&&Date.now()>S.off)}S.live=live
+window.NXNY={kind:nyKind,day:nyTDay,h4:ny4ms}
+window.NXLIVE=function(n){try{return live()&&!!S.last[symOf(n)]}catch(e){return false}}
 function open(){if(S.ws||document.hidden||!usable())return
 var c=cred()
 if(!c)return
@@ -11336,7 +11338,7 @@ open()}}))
 setInterval((function(){if(!S.ws)open()}),5e3)
 function sub(){if(!S.ws||S.ws.readyState!==1)return
 var want=[]
-try{(cur?[cur]:[]).concat(WATCH).forEach((function(n){var s=symOf(n)
+try{(cur?[cur]:[]).concat(window.MC&&MC.sym&&MC.sym()||[]).concat(WATCH).forEach((function(n){var s=symOf(n)
 if(s&&want.indexOf(s)<0)want.push(s)}))}catch(e){}want=want.slice(0,40)
 var k=want.join(',')
 if(k===S.subKey)return
@@ -11355,7 +11357,7 @@ if(q){q.last=px
 q.t=x.ts
 try{document.querySelectorAll('#wl .row').forEach((function(r){if(r.dataset.n===name)fillQuote(r,name)}))}catch(e){}}if(q&&name===cur){try{renderLegend()
 renderMini()
-tint()}catch(e){}}if(name!==cur){try{checkAlerts(name,px)}catch(e){}continue}if(!series||!lastBars.length||window.RP&&RP.on)continue
+tint()}catch(e){}}try{if(window.MC&&MC.onPx)MC.onPx(name,px,x.ts)}catch(e){}if(name!==cur){try{checkAlerts(name,px)}catch(e){}continue}if(!series||!lastBars.length||window.RP&&RP.on)continue
 try{var L=lastBars[lastBars.length-1],sec=SECS[res]*1e3,ch=[]
 if(tfIsSec(res)){var nb=secBuild(name,TF_PLAN[res].n,L.t)
 nb.forEach((function(b){if(b.t===L.t){L.h=Math.max(L.h,b.h)
@@ -15437,3 +15439,299 @@ if(now!==last){last=now
 burst()}}))
 try{const vv=window.visualViewport
 if(vv)vv.addEventListener('scroll',(()=>{if(vv.offsetTop||vv.pageTop)fix()}))}catch(e){}})()
+var MC_T={it:{inds:'%n indicatori in pausa: tornano attivi quando questo grafico va in alto',name:'Multi-grafico',one:'1 grafico',two:'2 grafici',three:'3 grafici',four:'4 grafici',two_d:'Uno sopra l’altro',soon:'Presto',later:'3 e 4 grafici arriveranno con la versione per computer e iPad.',note:'Il grafico in alto è quello attivo: disegni, indicatori e alert lavorano lì. Quello sotto ha strumento e timeframe suoi e segue il mirino. Tocca ⇅ per scambiarli: ogni grafico porta con sé i suoi indicatori.',swap:'Scambia i grafici',pick:'Strumento e timeframe',tf:'Timeframe',sym:'Strumento',search:'Cerca uno strumento',none:'Nessuno strumento trovato'},en:{inds:'%n indicators paused: they come back when this chart moves to the top',name:'Multi-chart',one:'1 chart',two:'2 charts',three:'3 charts',four:'4 charts',two_d:'One above the other',soon:'Soon',later:'3 and 4 charts will come with the computer and iPad version.',note:'The top chart is the active one: drawings, indicators and alerts work there. The one below has its own symbol and timeframe and follows the crosshair. Tap ⇅ to swap them: each chart keeps its own indicators.',swap:'Swap charts',pick:'Symbol and timeframe',tf:'Timeframe',sym:'Symbol',search:'Search a symbol',none:'No symbol found'},es:{inds:'%n indicadores en pausa: vuelven cuando este gráfico pasa arriba',name:'Multigráfico',one:'1 gráfico',two:'2 gráficos',three:'3 gráficos',four:'4 gráficos',two_d:'Uno encima del otro',soon:'Pronto',later:'3 y 4 gráficos llegarán con la versión para ordenador e iPad.',note:'El gráfico de arriba es el activo: dibujos, indicadores y alertas funcionan ahí. El de abajo tiene su propio símbolo y temporalidad y sigue la cruz. Toca ⇅ para intercambiarlos: cada gráfico conserva sus indicadores.',swap:'Intercambiar gráficos',pick:'Símbolo y temporalidad',tf:'Temporalidad',sym:'Símbolo',search:'Buscar un símbolo',none:'No se encontró ningún símbolo'},fr:{inds:'%n indicateurs en pause : ils reviennent quand ce graphique passe en haut',name:'Multi-graphique',one:'1 graphique',two:'2 graphiques',three:'3 graphiques',four:'4 graphiques',two_d:'L’un au-dessus de l’autre',soon:'Bientôt',later:'3 et 4 graphiques arriveront avec la version pour ordinateur et iPad.',note:'Le graphique du haut est l’actif : dessins, indicateurs et alertes y fonctionnent. Celui du bas a son propre symbole et sa propre unité de temps et suit le réticule. Touche ⇅ pour les échanger : chaque graphique garde ses indicateurs.',swap:'Échanger les graphiques',pick:'Symbole et unité de temps',tf:'Unité de temps',sym:'Symbole',search:'Chercher un symbole',none:'Aucun symbole trouvé'},de:{inds:'%n Indikatoren pausiert: Sie kehren zurück, wenn dieser Chart nach oben wechselt',name:'Multi-Chart',one:'1 Chart',two:'2 Charts',three:'3 Charts',four:'4 Charts',two_d:'Übereinander',soon:'Bald',later:'3 und 4 Charts kommen mit der Version für Computer und iPad.',note:'Der obere Chart ist der aktive: Zeichnungen, Indikatoren und Alarme wirken dort. Der untere hat eigenes Symbol und eigene Zeiteinheit und folgt dem Fadenkreuz. Tippe auf ⇅, um sie zu tauschen: Jeder Chart behält seine Indikatoren.',swap:'Charts tauschen',pick:'Symbol und Zeiteinheit',tf:'Zeiteinheit',sym:'Symbol',search:'Symbol suchen',none:'Kein Symbol gefunden'}}
+function mct(k){return(MC_T[lang]||MC_T.it)[k]}var MC=function(){const KEY='tc_multi'
+let cfg={n:1,s2:null}
+try{const j=JSON.parse(localStorage.getItem(KEY)||'null')
+if(j&&(j.n===1||j.n===2))cfg=j}catch(e){}const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(cfg))}catch(e){}}
+let box=null,ch=null,se=null,bars=[],busy=false,timer=0,want='',dec2=2,syncing=false
+HIC.multi='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect class="m1" x="4" y="3.5" width="16" height="7.5" rx="2"/><rect class="m2" x="4" y="13" width="16" height="7.5" rx="2"/></svg>'
+HCOL.multi='#d9a441'
+const st=document.createElement('style')
+st.textContent='body.mc2 #chartbox{bottom:calc(var(--chb) + (100% - var(--chb) - env(safe-area-inset-top,0px) - 4px)/2 + 3px)}'+'body.mc2 #chartbox::after{content:"";position:absolute;inset:0;border:1.5px solid color-mix(in srgb,var(--gold) 80%,transparent);border-radius:12px;pointer-events:none;z-index:6}'+'#mc2{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 4px + (100% - var(--chb) - env(safe-area-inset-top,0px) - 4px)/2 + 3px);bottom:var(--chb);display:none;border-radius:12px;overflow:hidden;border:1px solid color-mix(in srgb,var(--fg) 12%,transparent)}'+'body.mc2 #mc2{display:block}body.nxfull #mc2,body.nxfull #chartbox::after{display:none!important}'+'#mc2 .mcc{position:absolute;inset:0}'+'#mc2 .mcwm{position:absolute;left:12px;bottom:36px;height:42px;display:flex;align-items:center;z-index:3;cursor:pointer;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}#mc2 .mcwm[hidden]{display:none}'+'#mc2 .mcwm img{width:40px;height:40px;filter:var(--logo);opacity:.92;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}#mc2 .mcwm.open img{transform:rotate(-12deg) scale(1.04)}'+'#mc2 .mcwm .tx{overflow:hidden;max-width:0;transition:max-width .6s cubic-bezier(.2,.8,.2,1)}#mc2 .mcwm .tx b{display:block;padding:0 4px 0 7px;font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--fg);opacity:.92;white-space:nowrap;transform:translateX(-105%);transition:transform .6s cubic-bezier(.2,.8,.2,1)}'+'#mc2 .mcwm.open .tx{max-width:190px}#mc2 .mcwm.open .tx b{transform:none}'+'#mc2 .mctag{position:absolute;right:0;z-index:4;background:var(--blue);color:#fff;font-size:13px;line-height:1.3;padding:3px 7px 4px;border-radius:3px;font-variant-numeric:tabular-nums;pointer-events:none;transform:translateY(-11px);box-sizing:border-box}'+'#mc2 .mctag.off{background:#8e8e93}#mc2 .mctag.off .cd{display:none}'+'#mc2 .mchd{position:absolute;left:8px;top:8px;right:74px;z-index:5;display:flex;align-items:center;gap:6px;pointer-events:none}'+'#mc2 .mcpill{pointer-events:auto;display:flex;align-items:center;gap:6px;height:30px;padding:0 10px 0 4px;border-radius:999px;border:1px solid color-mix(in srgb,var(--fg) 16%,transparent);background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--fg);font:600 12.5px -apple-system,system-ui,sans-serif;white-space:nowrap;max-width:100%}'+'#mc2 .mcpill{flex:0 1 auto;min-width:0;width:auto!important}#mc2 .mcsw{width:30px!important}#mc2 .mcpill .sy{overflow:hidden;text-overflow:ellipsis}#mc2 .mcpill .tf{color:var(--gold)}#mc2 .mcpx{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:var(--fg);opacity:.85;white-space:nowrap;font-variant-numeric:tabular-nums}#mc2 .mcpx b{font-weight:500}'+'#mc2 .mcsw{pointer-events:auto;flex:0 0 30px;width:30px;height:30px;border-radius:50%;border:1px solid color-mix(in srgb,var(--fg) 16%,transparent);background:color-mix(in srgb,var(--bg) 82%,transparent);color:var(--fg);display:flex;align-items:center;justify-content:center;padding:0}'+'#mc2 .mcsw svg{width:15px;height:15px}'+'.mcopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:6px 18px}'+'.mcopt{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px 12px;border-radius:16px;border:1px solid var(--line,#2a2a2a);background:transparent;color:var(--fg);font:500 13px -apple-system,system-ui,sans-serif}'+'.mcopt.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}.mcopt.dim>.mcgrid,.mcopt.dim>span:not(.mcbadge){opacity:.5}'+'.mcopt small{font-size:11px;color:var(--muted)}.mcopt .mcbadge{position:absolute;top:8px;right:8px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);border-radius:999px;padding:2px 7px}'+'.mcgrid{display:grid;gap:3px;width:46px;height:34px}.mcgrid i{border:1.5px solid currentColor;border-radius:3px}.mcopt.on .mcgrid i{border-color:var(--gold)}'+'.htile[data-k=multi] .hic svg .m1{animation:mcA 2.6s ease-in-out infinite}.htile[data-k=multi] .hic svg .m2{animation:mcB 2.6s ease-in-out infinite}'+'@keyframes mcA{50%{transform:translateY(-.8px)}}@keyframes mcB{50%{transform:translateY(.8px)}}@media (prefers-reduced-motion:reduce){.htile[data-k=multi] .hic svg rect{animation:none!important}}'+'.mcnote{margin:6px 18px 4px;font-size:12.5px;line-height:1.4;color:var(--muted)}'
+document.head.appendChild(st)
+function s2(){const def={sym:cur,res:res==='1H'?'4H':'1H'}
+const s=cfg.s2&&BYN[cfg.s2.sym]&&SECS[cfg.s2.res]?cfg.s2:def
+cfg.s2=s
+return s}function mount(){if(box)return
+const scr=document.getElementById('ch-screen')
+if(!scr||!window.NexusEngine)return
+box=document.createElement('div')
+box.id='mc2'
+box.innerHTML='<div class="mctag" hidden><div class="px"></div><div class="cd"></div></div><div class="mcc"></div><div class="mchd"><button type="button" class="mcpill"><span class="ico"></span><span class="sy"></span><span class="tf"></span><span class="ni" hidden></span></button><span class="mcpx"></span></div>'
+const sw=document.createElement('button')
+sw.type='button'
+sw.className='mcsw'
+sw.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v16M4 8l4-4 4 4M16 20V4M12 16l4 4 4-4"/></svg>'
+const hd=box.querySelector('.mchd')
+hd.insertBefore(sw,hd.firstChild)
+const wm=document.createElement('div')
+wm.className='mcwm'
+wm.setAttribute('role','button')
+wm.setAttribute('aria-label','NexusCharts')
+const im=document.createElement('img')
+im.alt=''
+im.src=LOGO_SRC
+wm.appendChild(im)
+const tx=document.createElement('span')
+tx.className='tx'
+const tb=document.createElement('b')
+tb.textContent='NexusCharts'
+tx.appendChild(tb)
+wm.appendChild(tx)
+box.appendChild(wm)
+try{if(localStorage.getItem('tc_wmtx2')==='1')wm.classList.add('open')}catch(e){}wm.addEventListener('click',(e=>{e.stopPropagation()
+const o=wm.classList.toggle('open')
+try{haptic()}catch(_){}try{localStorage.setItem('tc_wmtx2',o?'1':'0')}catch(_){}}))
+scr.appendChild(box)
+ch=NexusEngine.createChart(box.querySelector('.mcc'),Object.assign({autoSize:true},chartOpts()))
+se=ch.addSeries(NexusEngine.CandlestickSeries,{})
+restyle()
+box.querySelector('.mcpill').onclick=()=>{try{haptic()}catch(e){}pick()}
+sw.onclick=()=>{try{haptic()}catch(e){}swap()}
+try{chart.subscribeCrosshairMove(sync)}catch(e){}ch.subscribeCrosshairMove((p=>{if(cfg.n!==2||syncing)return
+syncing=true
+try{if(!p||p.time==null){chart.clearCrosshairPosition()
+return}const T=lastBars.map((b=>toChart(b).time))
+let lo=0,hi=T.length-1,k=-1
+while(lo<=hi){const m=lo+hi>>1
+if(T[m]<=p.time){k=m
+lo=m+1}else hi=m-1}let vr=null
+try{vr=chart.timeScale().getVisibleLogicalRange()}catch(e){}if(k<0||vr&&(k<vr.from-.5||k>vr.to+.5)){chart.clearCrosshairPosition()
+return}let pr=lastBars[k].c
+if(s2().sym===cur&&p.point){try{const v=se.coordinateToPrice(p.point.y)
+if(v!=null&&isFinite(v))pr=v}catch(e){}}chart.setCrosshairPosition(pr,T[k],series)}catch(e){}finally{syncing=false}}))}function restyle(){if(!ch)return
+try{ch.applyOptions(chartOpts())}catch(e){}try{const w=box&&box.querySelector('.mcwm')
+if(w)w.hidden=!(window.CS?CS.wm!==false:true)}catch(e){}try{const ud=upDn()
+se.applyOptions({upColor:ud[0],downColor:ud[1],borderVisible:false,wickUpColor:ud[0],wickDownColor:ud[1],lastValueVisible:false,priceLineVisible:true,priceLineStyle:2,priceLineWidth:1,priceFormat:{type:'custom',minMove:Math.pow(10,-dec2),formatter:p=>fmt(p,dec2)}})}catch(e){}}function head(){if(!box)return
+const s=s2(),it=BYN[s.sym]
+const ic=box.querySelector('.ico')
+ic.innerHTML=''
+if(it){try{ic.appendChild(iconEl(it,22))}catch(e){}}box.querySelector('.sy').textContent=s.sym
+box.querySelector('.tf').textContent=s.res
+const ni=Array.isArray(cfg.ind2)?cfg.ind2.length:0,ib=box.querySelector('.ni')
+ib.hidden=!ni
+ib.textContent='ƒx '+ni
+ib.setAttribute('aria-label',mct('inds').replace('%n',ni))
+box.querySelector('.mcsw').setAttribute('aria-label',mct('swap'))
+box.querySelector('.mcpill').setAttribute('aria-label',mct('pick'))
+const last=bars[bars.length-1],px=box.querySelector('.mcpx')
+px.textContent=''
+if(last){const q=QUOTE[s.sym]
+if(q&&q.prev){const d=last.c-q.prev,pc=d/q.prev*100
+const b=document.createElement('b')
+b.textContent=fmtSigned(pc,2)+'%'
+b.style.color=d>=0?themeVar('--up')||'#22ab94':themeVar('--down')||'#f23645'
+px.appendChild(b)}}}let seq=0,fullKey=''
+async function load(full){const s=s2(),it=BYN[s.sym]
+if(!it||!se)return
+const key=s.sym+'|'+s.res
+if(!full&&(busy||fullKey!==key||!bars.length))return
+const my=++seq
+busy=true
+if(full){fullKey=''
+bars=[]
+try{se.setData([])}catch(e){}}try{const to=Date.now(),from=full?to-(DAYS[s.res]||30)*864e5:to-Math.max(6e5,(SECS[s.res]||60)*1e3*5)
+const b=await barsFor(it,s.res,from,to)
+if(my!==seq||key!==s2().sym+'|'+s2().res||!b.length)return
+if(full){bars=b
+fullKey=key
+dec2=decOf(b.slice(-200).flatMap((x=>[x.o,x.h,x.l,x.c])))
+restyle()
+se.setData(b.map(toChart))
+try{ch.priceScale('right').applyOptions({autoScale:true})}catch(e){}try{ch.timeScale().scrollToRealTime()}catch(e){}}else{const m=new Map(bars.map((x=>[x.t,x])))
+b.forEach((x=>m.set(x.t,x)))
+bars=[...m.values()].sort(((a,c)=>a.t-c.t)).slice(-5e3)
+b.forEach((x=>{try{se.update(toChart(x))}catch(e){}}))}head()
+tag()}catch(e){}finally{if(my===seq)busy=false}}let lastPoll=0
+function loop(){clearInterval(timer)
+timer=setInterval((()=>{if(cfg.n!==2||document.hidden||!box)return
+if(typeof tab!=='undefined'&&tab!=='ch')return
+tag()
+const lv=window.NXLIVE&&NXLIVE(s2().sym),gap=lv?1e4:typeof TICK!=='undefined'?TICK.gap:1e3
+if(Date.now()-lastPoll<gap-50)return
+lastPoll=Date.now()
+load(false)}),1e3)}let pend=null,raf=0
+function onPx(name,px,ts){if(cfg.n!==2||!se||!bars.length||name!==s2().sym||fullKey!==name+'|'+s2().res||!isFinite(px))return
+const L=bars[bars.length-1],r=s2().res,sec=(SECS[r]||60)*1e3
+ts=ts||Date.now()
+let k=null
+try{const NY=window.NXNY
+if(r==='1D'&&NY&&NY.kind(name))k=NY.day(ts)
+else if(r==='4H'&&NY&&NY.kind(name))k=NY.h4(ts)
+else if(ts>=L.t&&ts<L.t+sec)k=L.t
+else if(TF_NATIVE[r]&&r!=='1D'&&ts>=L.t+sec)k=Math.floor(ts/sec)*sec}catch(e){k=ts>=L.t&&ts<L.t+sec?L.t:null}if(k==null||k<L.t)return
+if(k===L.t){L.c=px
+if(px>L.h)L.h=px
+if(px<L.l)L.l=px
+pend=L}else{const b={t:k,o:px,h:px,l:px,c:px,v:0}
+bars.push(b)
+if(bars.length>5e3)bars.shift()
+pend=b}if(!raf)raf=requestAnimationFrame((()=>{raf=0
+const b=pend
+pend=null
+if(!b)return
+try{se.update(toChart(b))}catch(e){}head()
+tag()}))}function tag(){if(!box)return
+const g=box.querySelector('.mctag'),L=bars[bars.length-1]
+if(!L||cfg.n!==2){g.hidden=true
+return}let open=true
+try{open=mktOpen(s2().sym)}catch(e){}g.classList.toggle('off',!open)
+g.querySelector('.px').textContent=fmt(L.c,dec2)
+const sec=SECS[s2().res]||60
+let n=Math.max(0,Math.floor((L.t+sec*1e3-Date.now())/1e3))
+const hh=Math.floor(n/3600),mm=Math.floor(n%3600/60),ss=n%60,p=x=>String(x).padStart(2,'0')
+const cd=g.querySelector('.cd')
+cd.hidden=!(window.CS?CS.cd:true)
+cd.textContent=(hh?p(hh)+':':'')+p(mm)+':'+p(ss)}function tagPos(){requestAnimationFrame(tagPos)
+if(!box||cfg.n!==2||!se)return
+const g=box.querySelector('.mctag'),L=bars[bars.length-1]
+if(!L||document.hidden){g.hidden=true
+return}let y=null
+try{y=se.priceToCoordinate(L.c)}catch(e){}if(y==null||y<0||y>box.clientHeight-28){g.hidden=true
+return}g.hidden=false
+g.style.top=y+'px'
+try{g.style.minWidth=ch.priceScale('right').width()+'px'}catch(e){}}function sync(p){if(!ch||cfg.n!==2||syncing)return
+syncing=true
+try{sync0(p)}finally{syncing=false}}let lastXh=null
+function sync0(p){try{if(!p||p.time==null){ch.clearCrosshairPosition()
+return}const T=bars.map((b=>toChart(b).time))
+let lo=0,hi=T.length-1,k=-1
+while(lo<=hi){const m=lo+hi>>1
+if(T[m]<=p.time){k=m
+lo=m+1}else hi=m-1}let vr=null
+try{vr=ch.timeScale().getVisibleLogicalRange()}catch(e){}if(k<0||vr&&(k<vr.from-.5||k>vr.to+.5)){ch.clearCrosshairPosition()
+return}let pr=bars[k].c
+if(s2().sym===cur&&p.point&&!p.paneIndex){try{const v=series.coordinateToPrice(p.point.y)
+if(v!=null&&isFinite(v))pr=v}catch(e){}}ch.setCrosshairPosition(pr,T[k],se)
+lastXh=pr}catch(e){}}function apply(){document.body.classList.toggle('mc2',cfg.n===2)
+if(cfg.n===2){mount()
+if(!box)return
+head()
+load(true)
+loop()
+if(!tagPos.on){tagPos.on=1
+tagPos()}}else{clearInterval(timer)
+try{ch&&ch.clearCrosshairPosition()}catch(e){}}[0,80,300].forEach((ms=>setTimeout((()=>{try{window.dispatchEvent(new Event('resize'))}catch(e){}}),ms)))}function setN(n){if(n===cfg.n)return
+cfg.n=n
+save()
+apply()}function indSwap(){if(typeof IND==='undefined')return
+try{indSave()}catch(e){}let top=[]
+try{top=JSON.parse(JSON.stringify(lsGet('tc_ind',[])))}catch(e){top=[]}const bot=Array.isArray(cfg.ind2)?cfg.ind2:[]
+cfg.ind2=top
+try{IND.forEach((x=>indClearSeries(x.uid)))}catch(e){}IND=JSON.parse(JSON.stringify(bot))
+try{IR.clear()}catch(e){}try{indSave()
+indRender()
+indSchedule(true)}catch(e){}}function swap(){const s=s2(),a={sym:cur,res}
+cfg.s2=a
+indSwap()
+save()
+load(true)
+head()
+const okSym=BYN[s.sym]
+if(okSym&&s.sym!==cur)setCur(s.sym)
+if(SECS[s.res]&&s.res!==res)setRes(s.res)}function pick(){openSheet((sh=>{const s=s2()
+shEl(sh,'sh-l',mct('tf'))
+const chips=document.createElement('div')
+chips.className='chips'
+let tfs=[]
+try{tfs=typeof tfList==='function'?tfList():Object.keys(SECS)}catch(e){tfs=Object.keys(SECS)}if(tfs.indexOf(s.res)<0)tfs=[s.res].concat(tfs)
+tfs.forEach((k=>{if(!SECS[k])return
+const b=document.createElement('button')
+b.className='chip'+(k===s.res?' on':'')
+b.textContent=k
+b.onclick=()=>{cfg.s2={sym:s.sym,res:k}
+save()
+closeSheet()
+load(true)
+head()}
+chips.appendChild(b)}))
+sh.appendChild(chips)
+shEl(sh,'sh-l',mct('sym'))
+const q=document.createElement('input')
+q.type='search'
+q.className='hinput'
+q.placeholder=mct('search')
+q.autocomplete='off'
+q.setAttribute('autocapitalize','characters')
+sh.appendChild(q)
+const list=document.createElement('div')
+sh.appendChild(list)
+const nn=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')
+const draw=()=>{list.innerHTML=''
+const k=nn(q.value)
+let L=k?INST.filter((x=>nn(x.name).includes(k)||nn(x.desc).includes(k))):WATCH.map((n=>BYN[n])).filter(Boolean).concat(INST.filter((x=>!WATCH.includes(x.name))))
+L=L.slice(0,60)
+if(!L.length){shEl(list,'sh-note',mct('none'))
+return}L.forEach((it=>shItem(list,it.name,{left:iconEl(it,30),check:it.name===s.sym,on:()=>{cfg.s2={sym:it.name,res:s.res}
+save()
+closeSheet()
+load(true)
+head()}})))}
+q.addEventListener('input',draw)
+draw()}))}function page(b){const g=document.createElement('div')
+g.className='mcopts'
+const opt=(n,lab,sub,cells,cols,soon)=>{const x=document.createElement('button')
+x.type='button'
+x.className='mcopt'+(cfg.n===n?' on':'')+(soon?' dim':'')
+const gr=document.createElement('span')
+gr.className='mcgrid'
+gr.style.gridTemplateColumns='repeat('+cols+',minmax(0,1fr))'
+for(let i=0;i<cells;i++)gr.appendChild(document.createElement('i'))
+const l=document.createElement('span')
+l.textContent=lab
+x.appendChild(gr)
+x.appendChild(l)
+if(sub){const s=document.createElement('small')
+s.textContent=sub
+x.appendChild(s)}if(soon){const bd=document.createElement('span')
+bd.className='mcbadge'
+bd.textContent=mct('soon')
+x.appendChild(bd)}x.onclick=()=>{try{haptic()}catch(e){}if(soon){try{nxToast(mct('later'))}catch(e){msg(mct('later'))}return}setN(n)
+closeHub()}
+g.appendChild(x)}
+opt(1,mct('one'),'',1,1)
+opt(2,mct('two'),mct('two_d'),2,1)
+opt(3,mct('three'),'',3,2,true)
+opt(4,mct('four'),'',4,2,true)
+b.appendChild(g)
+const nt=document.createElement('div')
+nt.className='mcnote'
+nt.textContent=mct('note')
+b.appendChild(nt)
+const n2=document.createElement('div')
+n2.className='mcnote'
+n2.textContent=mct('later')
+b.appendChild(n2)}const oR=hubRoot
+hubRoot=function(b){oR(b)
+const ref=b.querySelector('.htile[data-k=full]')||b.querySelector('.htile[data-k=det]')
+if(!ref)return
+const t2=document.createElement('button')
+t2.className='htile'
+t2.dataset.k='multi'
+t2.innerHTML='<i class="hic">'+HIC.multi+'</i><span></span>'
+t2.lastChild.textContent=mct('name')
+try{icTint(t2,HCOL.multi)}catch(e){}t2.onclick=()=>hubPage(mct('name'),page)
+ref.parentNode.insertBefore(t2,ref)}
+try{const o=applyCanvas
+applyCanvas=function(){const r=o.apply(this,arguments)
+try{restyle()}catch(e){}return r}}catch(e){}try{const o=applyCS
+applyCS=function(){const r=o.apply(this,arguments)
+try{restyle()}catch(e){}return r}}catch(e){}try{const oT=setTheme
+setTheme=function(){const r=oT.apply(this,arguments)
+try{restyle()
+head()}catch(e){}return r}}catch(e){}try{const oL=applyLang
+applyLang=function(){const r=oL.apply(this,arguments)
+try{head()
+ch&&ch.applyOptions(chartOpts())}catch(e){}return r}}catch(e){}try{const oS=lySnap
+lySnap=function(){const s=oS.apply(this,arguments)
+s.mc={n:cfg.n,s2:cfg.s2,ind2:JSON.parse(JSON.stringify(cfg.ind2||[]))}
+return s}}catch(e){}try{const oA=lyApply
+lyApply=function(l){const r=oA.apply(this,arguments)
+try{if(l&&l.mc){cfg={n:l.mc.n===2?2:1,s2:l.mc.s2||null,ind2:Array.isArray(l.mc.ind2)?JSON.parse(JSON.stringify(l.mc.ind2)):[]}
+save()
+setTimeout((()=>{apply()
+head()}),350)}}catch(e){}return r}}catch(e){}(function wait(n){if(typeof chart!=='undefined'&&chart&&window.NexusEngine&&document.getElementById('ch-screen')){if(cfg.n===2)apply()
+return}if(n<200)setTimeout((()=>wait(n+1)),150)})(0)
+document.addEventListener('visibilitychange',(()=>{if(!document.hidden&&cfg.n===2)load(false)}))
+return{get n(){return cfg.n},setN,swap,cfg:()=>cfg,reload:()=>load(true),onPx,sym:()=>cfg.n===2&&cfg.s2?[cfg.s2.sym]:[],dbg:()=>({lastXh,n:bars.length,fullKey,seq,busy,y:(()=>{try{return Math.round(se.priceToCoordinate(bars[bars.length-1].c))}catch(e){return null}})(),h:box&&box.clientHeight,noAuto:()=>{try{ch.priceScale('right').applyOptions({autoScale:false})}catch(e){}},data:(()=>{try{return se.data().length}catch(e){return-1}})()})}}()

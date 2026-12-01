@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.49.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.50.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.49.6 — Layout-Erklärung
+### 🆕 Neu in 1.50.0 — Multi-Chart
+
+- 🪟 Hub › Chart › **Multi-Chart**: zwei Charts übereinander auf dem Handy, jeder mit eigenem Symbol und eigener Zeiteinheit. 3 und 4 Charts kommen mit der Version für Computer und iPad.
+- 🎯 Der obere Chart ist der aktive (goldener Rahmen); der untere aktualisiert sich live, mit Countdown, verbundenem Fadenkreuz und Wasserzeichen.
+- ⇅ Ein Tippen tauscht die beiden Charts: Jeder Chart behält seine Indikatoren.
+
+### Vorher in 1.49.6 — Layout-Erklärung
 
 - 📝 Die Seite Speichern im Hub erklärt genau, was ein Layout speichert, Indikatoren inklusive, und wann es aktualisiert wird.
 
@@ -75,9 +81,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - ©️ Unten im Profil und unter Rechtliches › Danksagungen: „© 2026 NexusCharts. Alle Rechte vorbehalten.“, in allen Sprachen.
 
-### Vorher in 1.49.4 — Geschützte Engine
+<details>
+<summary>Vorher in 1.49.4 — Geschützte Engine</summary>
 
 - 🔒 Die veröffentlichte Chart-Engine ist unlesbar und leichter: der Code von NexusCharts ist besser geschützt.
+
+</details>
 
 <details>
 <summary>Vorher in 1.49.3 — Copyright</summary>
@@ -93,13 +102,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔄 Nach dem Drehen des Telefons sind Tippen und Chart sofort wieder genau (auch das X im Vollbild).
 - ⭐ In Zeichnungen ist der Bereich Favoriten immer da und erklärt, wenn leer, wie man sie hinzufügt.
 - ➕ Das „+“ des Fadenkreuzes bietet nur noch Alarme und Preis kopieren.
-
-</details>
-
-<details>
-<summary>Vorher in 1.49.1 — Fixiertes Fadenkreuz</summary>
-
-- 🎯 Nach langem Drücken bleibt das Fadenkreuz an: Ziehen bewegt das Fadenkreuz, ein Tippen schaltet es aus.
 
 </details>
 
@@ -123,6 +125,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - **Zeiteinheiten-Fenster:** tippe auf die Zeiteinheit für alle; halte sie im Chart gedrückt für das Rad deiner Favoriten
 - **Fadenkreuz** mit Preis- und Zeitangabe und einer **„+“-Taste** für schnelle Alarme
 - **Vergleiche** ein zweites Symbol in Prozent
+- **Multi-Chart:** zwei Charts übereinander, jeder mit eigenem Symbol, eigener Zeiteinheit und eigenen Indikatoren, verbundenem Fadenkreuz und Tausch mit einem Tippen
 - Mit zwei Fingern zoomen, ziehen zum Scrollen, den Chart als **Foto oder kurzes Video** teilen
 
 ### 📈 Indikatoren
@@ -170,7 +173,7 @@ Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips,
 | Bereich | Was er macht |
 |---|---|
 | **Layouts** | Neu · Speichern · Öffnen deiner gespeicherten Chart-Einstellungen |
-| **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails · Vollbild |
+| **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails · Vollbild · Multi-Chart |
 | **Analyse** | Vergleichen · Bar Replay · Alarme · Technische Analyse · Skript-Editor |
 | **Technische Analyse** | Kauf-/Verkaufsanzeige aus Oszillatoren und gleitenden Durchschnitten |
 | **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16, 6 oder 11 Sekunden) |
@@ -265,7 +268,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.49.6):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.50.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -340,6 +343,8 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Teilen als Foto oder Video, Mitteilungen in deiner Sprache |
 | ✅ | Lineal, Lieblingszeichnungen, Suche und Kategorien der Zeichnungen |
 | ✅ | Eigene Chart-Engine: NexusCharts Engine |
+| ✅ | Multi-Chart auf dem Handy: 2 Charts mit verbundenem Fadenkreuz |
+| 🔜 | Indikatoren und Zeichnungen auch im zweiten Chart; 3 und 4 Charts auf Computer und iPad |
 | 🔜 | Jahre an Historie für die übrigen Forex-Paare |
 | 🔜 | Volle Computer-Version |
 | 💡 | Synchronisierung zwischen Geräten |
