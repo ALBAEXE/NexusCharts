@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.49.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.49.4-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.49.3 — Copyright
+### 🆕 New in 1.49.4 — Protected engine
+
+- 🔒 The published chart engine is unreadable and lighter: NexusCharts code is better protected.
+
+### Previously in 1.49.3 — Copyright
 
 - ©️ The app and the chart engine carry "Copyright (c) 2026 NexusCharts. All rights reserved."
 - 📦 The published chart engine is lighter.
@@ -78,9 +82,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⭐ In Drawings the Favourites section is always there and, when empty, explains how to add them.
 - ➕ The crosshair "+" now offers only alerts and copying the price.
 
-### Previously in 1.49.1 — Locked crosshair
+<details>
+<summary>Previously in 1.49.1 — Locked crosshair</summary>
 
 - 🎯 After a long press the crosshair stays on: dragging moves the crosshair, a tap turns it off.
+
+</details>
 
 <details>
 <summary>Previously in 1.49.0 — NexusCharts chart engine</summary>
@@ -96,14 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📅 The chart's time axis and crosshair show months and dates in the app's language.
 - 🕐 On daily, weekly and monthly charts the crosshair shows only the date, without the time.
-
-</details>
-
-<details>
-<summary>Previously in 1.48.1 — More reliable start</summary>
-
-- 🔁 If the connection drops while opening, the app retries by itself; if that isn't enough, a "Try again" button appears.
-- 🖐️ More stable chart when using several fingers on the price scale.
 
 </details>
 
@@ -268,7 +267,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.3):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.49.4):
 
 - **First number**: big changes.
 - **Middle number**: new features.
