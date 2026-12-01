@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.50.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.51.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.50.0 — Multi-Chart
+### 🆕 Neu in 1.51.0 — Indikatoren im zweiten Chart
+
+- 📈 Indikatoren funktionieren jetzt auch im unteren Chart: Linien, Signale, Zonen, Beschriftungen und Bereiche wie RSI und MACD, genau wie oben und live aktualisiert.
+- ⇅ Beim Tauschen der Charts behält jeder Chart seine aktiven Indikatoren.
+
+### Vorher in 1.50.0 — Multi-Chart
 
 - 🪟 Hub › Chart › **Multi-Chart**: zwei Charts übereinander auf dem Handy, jeder mit eigenem Symbol und eigener Zeiteinheit. 3 und 4 Charts kommen mit der Version für Computer und iPad.
 - 🎯 Der obere Chart ist der aktive (goldener Rahmen); der untere aktualisiert sich live, mit Countdown, verbundenem Fadenkreuz und Wasserzeichen.
@@ -77,9 +82,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📝 Die Seite Speichern im Hub erklärt genau, was ein Layout speichert, Indikatoren inklusive, und wann es aktualisiert wird.
 
-### Vorher in 1.49.5 — Copyright in der App
+<details>
+<summary>Vorher in 1.49.5 — Copyright in der App</summary>
 
 - ©️ Unten im Profil und unter Rechtliches › Danksagungen: „© 2026 NexusCharts. Alle Rechte vorbehalten.“, in allen Sprachen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.49.4 — Geschützte Engine</summary>
@@ -93,15 +101,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - ©️ App und Chart-Engine tragen „Copyright (c) 2026 NexusCharts. Alle Rechte vorbehalten.“
 - 📦 Die veröffentlichte Chart-Engine ist leichter.
-
-</details>
-
-<details>
-<summary>Vorher in 1.49.2 — Drehen und Favoriten</summary>
-
-- 🔄 Nach dem Drehen des Telefons sind Tippen und Chart sofort wieder genau (auch das X im Vollbild).
-- ⭐ In Zeichnungen ist der Bereich Favoriten immer da und erklärt, wenn leer, wie man sie hinzufügt.
-- ➕ Das „+“ des Fadenkreuzes bietet nur noch Alarme und Preis kopieren.
 
 </details>
 
@@ -268,7 +267,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.50.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.51.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -344,7 +343,8 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Lineal, Lieblingszeichnungen, Suche und Kategorien der Zeichnungen |
 | ✅ | Eigene Chart-Engine: NexusCharts Engine |
 | ✅ | Multi-Chart auf dem Handy: 2 Charts mit verbundenem Fadenkreuz |
-| 🔜 | Indikatoren und Zeichnungen auch im zweiten Chart; 3 und 4 Charts auf Computer und iPad |
+| ✅ | Indikatoren auch im zweiten Chart |
+| 🔜 | Zeichnungen auch im zweiten Chart; 3 und 4 Charts auf Computer und iPad |
 | 🔜 | Jahre an Historie für die übrigen Forex-Paare |
 | 🔜 | Volle Computer-Version |
 | 💡 | Synchronisierung zwischen Geräten |

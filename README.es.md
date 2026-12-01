@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.50.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.51.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.50.0 — Multigráfico
+### 🆕 Novedades de la 1.51.0 — Indicadores en el segundo gráfico
+
+- 📈 Los indicadores ya funcionan también en el gráfico de abajo: líneas, señales, zonas, etiquetas y paneles como RSI y MACD, idénticos a los de arriba y actualizados en directo.
+- ⇅ Al intercambiar los gráficos, cada gráfico conserva sus indicadores activos.
+
+### Anteriormente, en la 1.50.0 — Multigráfico
 
 - 🪟 Hub › Gráfico › **Multigráfico**: dos gráficos uno encima del otro en el móvil, cada uno con su símbolo y temporalidad. 3 y 4 gráficos llegarán con la versión para ordenador e iPad.
 - 🎯 El gráfico de arriba es el activo (borde dorado); el de abajo se actualiza en directo, con cuenta atrás, cruz enlazada y marca de agua.
@@ -77,9 +82,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📝 La página Guardar del Hub explica con precisión qué guarda un diseño, indicadores incluidos, y cuándo se actualiza.
 
-### Anteriormente, en la 1.49.5 — Copyright en la app
+<details>
+<summary>Anteriormente, en la 1.49.5 — Copyright en la app</summary>
 
 - ©️ Al final del Perfil y en Legal › Créditos: «© 2026 NexusCharts. Todos los derechos reservados.», en todos los idiomas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.49.4 — Motor protegido</summary>
@@ -93,15 +101,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - ©️ La app y el motor gráfico indican «Copyright (c) 2026 NexusCharts. Todos los derechos reservados».
 - 📦 El motor gráfico publicado es más ligero.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.49.2 — Rotación y favoritos</summary>
-
-- 🔄 Tras girar el teléfono, los toques y el gráfico vuelven a ser precisos al instante (también la X de pantalla completa).
-- ⭐ En Dibujos la sección Favoritos siempre está y, si está vacía, explica cómo añadirlos.
-- ➕ El «+» de la cruz ofrece solo alertas y copiar el precio.
 
 </details>
 
@@ -267,7 +266,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.50.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.51.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -342,7 +341,8 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Regla, dibujos favoritos, búsqueda y categorías de dibujos |
 | ✅ | Motor gráfico propio: NexusCharts Engine |
 | ✅ | Multigráfico en el móvil: 2 gráficos con cruz enlazada |
-| 🔜 | Indicadores y dibujos también en el segundo gráfico; 3 y 4 gráficos en ordenador e iPad |
+| ✅ | Indicadores también en el segundo gráfico |
+| 🔜 | Dibujos también en el segundo gráfico; 3 y 4 gráficos en ordenador e iPad |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
 | 💡 | Sincronización entre dispositivos |

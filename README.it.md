@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.50.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.51.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.50.0 — Multi-grafico
+### 🆕 Novità della 1.51.0 — Indicatori nel secondo grafico
+
+- 📈 Gli indicatori funzionano anche nel grafico sotto: linee, segnali, zone, etichette e riquadri come RSI e MACD, identici a quelli in alto e aggiornati dal vivo.
+- ⇅ Scambiando i grafici, ogni grafico porta con sé i suoi indicatori accesi.
+
+### In precedenza, nella 1.50.0 — Multi-grafico
 
 - 🪟 Hub › Grafico › **Multi-grafico**: due grafici uno sopra l'altro sul telefono, ognuno con il suo strumento e timeframe. 3 e 4 grafici arriveranno con la versione per computer e iPad.
 - 🎯 Il grafico in alto è quello attivo (bordo dorato); quello sotto si aggiorna dal vivo, con conto alla rovescia, mirino collegato e filigrana.
@@ -77,9 +82,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📝 La pagina Salva del Hub spiega con precisione cosa salva un layout, indicatori compresi, e quando si aggiorna.
 
-### In precedenza, nella 1.49.5 — Copyright nell'app
+<details>
+<summary>In precedenza, nella 1.49.5 — Copyright nell'app</summary>
 
 - ©️ In fondo al Profilo e in Note legali › Crediti: «© 2026 NexusCharts. Tutti i diritti riservati.», in tutte le lingue.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.49.4 — Motore protetto</summary>
@@ -93,15 +101,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - ©️ App e motore grafico riportano «Copyright (c) 2026 NexusCharts. Tutti i diritti riservati».
 - 📦 Il motore grafico pubblicato è più leggero.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.49.2 — Rotazione e preferiti</summary>
-
-- 🔄 Dopo aver girato il telefono, tocchi e grafico tornano subito precisi (anche la X dello schermo intero).
-- ⭐ Nei Disegni la sezione Preferiti c'è sempre e, se è vuota, spiega come aggiungerli.
-- ➕ Il «+» del mirino offre solo alert e copia del prezzo.
 
 </details>
 
@@ -267,7 +266,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.50.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.51.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -342,7 +341,8 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Righello, disegni preferiti, ricerca e categorie dei disegni |
 | ✅ | Motore grafico tutto nostro: NexusCharts Engine |
 | ✅ | Multi-grafico sul telefono: 2 grafici con mirino collegato |
-| 🔜 | Indicatori e disegni anche nel secondo grafico; 3 e 4 grafici su computer e iPad |
+| ✅ | Indicatori anche nel secondo grafico |
+| 🔜 | Disegni anche nel secondo grafico; 3 e 4 grafici su computer e iPad |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |
 | 💡 | Sincronizzazione tra dispositivi |

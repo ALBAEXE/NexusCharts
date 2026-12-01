@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.50.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.51.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.50.0 — Multi-chart
+### 🆕 New in 1.51.0 — Indicators on the second chart
+
+- 📈 Indicators now work on the bottom chart too: lines, signals, zones, labels and panes like RSI and MACD, identical to the top chart and updated live.
+- ⇅ When you swap the charts, each chart keeps its indicators running.
+
+### Previously in 1.50.0 — Multi-chart
 
 - 🪟 Hub › Chart › **Multi-chart**: two charts one above the other on your phone, each with its own symbol and timeframe. 3 and 4 charts will come with the computer and iPad version.
 - 🎯 The top chart is the active one (gold border); the one below updates live, with countdown, linked crosshair and watermark.
@@ -77,9 +82,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📝 The hub's Save page now explains exactly what a layout saves, indicators included, and when it is updated.
 
-### Previously in 1.49.5 — Copyright in the app
+<details>
+<summary>Previously in 1.49.5 — Copyright in the app</summary>
 
 - ©️ At the bottom of Profile and in Legal › Credits: "© 2026 NexusCharts. All rights reserved.", in every language.
+
+</details>
 
 <details>
 <summary>Previously in 1.49.4 — Protected engine</summary>
@@ -93,15 +101,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - ©️ The app and the chart engine carry "Copyright (c) 2026 NexusCharts. All rights reserved."
 - 📦 The published chart engine is lighter.
-
-</details>
-
-<details>
-<summary>Previously in 1.49.2 — Rotation and favourites</summary>
-
-- 🔄 After rotating the phone, taps and the chart are accurate again right away (including the full-screen X).
-- ⭐ In Drawings the Favourites section is always there and, when empty, explains how to add them.
-- ➕ The crosshair "+" now offers only alerts and copying the price.
 
 </details>
 
@@ -267,7 +266,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.50.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.51.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -342,7 +341,8 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Ruler, favourite drawings, drawing search and categories |
 | ✅ | Our own chart engine: NexusCharts Engine |
 | ✅ | Multi-chart on the phone: 2 charts with linked crosshair |
-| 🔜 | Indicators and drawings on the second chart too; 3 and 4 charts on computer and iPad |
+| ✅ | Indicators on the second chart too |
+| 🔜 | Drawings on the second chart too; 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
 | 💡 | Sync between devices |
