@@ -1,6 +1,6 @@
-# v1.49.4 — Protected engine
-### Changed
-- NexusCharts Engine 1.0.4 is published in a compact form with internal names replaced, so it is smaller and much harder to read. Behaviour is unchanged.
+# v1.49.5 — Copyright in the app
+### Added
+- "© 2026 NexusCharts. All rights reserved." at the bottom of the Profile (under the version) and as the first line of Legal › Credits, translated in all 5 languages.
 
 ### Documentation
-- README updated in 5 languages: new in 1.49.4.
+- README updated in 5 languages: new in 1.49.5.
