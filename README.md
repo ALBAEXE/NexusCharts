@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.53.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.53.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.53.0 — Indicator preview
+### 🆕 New in 1.53.1 — Scroll bar
+
+- ↕️ A clearly visible light grey scroll bar in every menu and long list; on the indicator pages it runs in its own lane, without covering the rows.
+- 🗂️ The library categories stay pinned to the top while you scroll.
+
+### Previously in 1.53.0 — Indicator preview
 
 - 👁️ Tap an indicator (your scripts too) to see its preview: a small live chart with the symbol you are watching, what it does and how to read it, and a button to add it.
 - 🗂️ A tidier library: categories (Averages, Bands, Trend, Oscillators, Volatility, Volume, Levels), short name first and a "+" to add right away.
@@ -79,10 +84,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🖐️ With 2 charts, the top chart takes the whole screen while you draw, then the 2 charts come back.
 - 🎚️ Every slider in the app now reaches the end; the bottom chart legend follows the arrow and the legend settings.
 
-### Previously in 1.51.0 — Indicators on the second chart
+<details>
+<summary>Previously in 1.51.0 — Indicators on the second chart</summary>
 
 - 📈 Indicators now work on the bottom chart too: lines, signals, zones, labels and panes like RSI and MACD, identical to the top chart and updated live.
 - ⇅ When you swap the charts, each chart keeps its indicators running.
+
+</details>
 
 <details>
 <summary>Previously in 1.50.0 — Multi-chart</summary>
@@ -97,13 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.49.6 — Layout explanation</summary>
 
 - 📝 The hub's Save page now explains exactly what a layout saves, indicators included, and when it is updated.
-
-</details>
-
-<details>
-<summary>Previously in 1.49.5 — Copyright in the app</summary>
-
-- ©️ At the bottom of Profile and in Legal › Credits: "© 2026 NexusCharts. All rights reserved.", in every language.
 
 </details>
 
@@ -270,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.53.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.53.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.

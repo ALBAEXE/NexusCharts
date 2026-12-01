@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.53.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.53.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.53.0 — Indikator-Vorschau
+### 🆕 Neu in 1.53.1 — Scrollleiste
+
+- ↕️ Gut sichtbare hellgraue Scrollleiste in allen Menüs und langen Listen; auf den Indikatorseiten läuft sie in einer eigenen Spur, ohne die Zeilen zu verdecken.
+- 🗂️ Die Kategorien der Bibliothek bleiben beim Scrollen oben fixiert.
+
+### Vorher in 1.53.0 — Indikator-Vorschau
 
 - 👁️ Tippe auf einen Indikator (auch deine Skripte), um die Vorschau zu sehen: ein kleiner echter Chart mit dem aktuellen Instrument, was er macht und wie man ihn liest, und ein Knopf zum Hinzufügen.
 - 🗂️ Aufgeräumte Bibliothek: Kategorien (Durchschnitte, Bänder, Trend, Oszillatoren, Volatilität, Volumen, Niveaus), kurzer Name vorn und „+“ zum sofortigen Hinzufügen.
@@ -79,10 +84,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🖐️ Mit 2 Charts nimmt der obere Chart beim Zeichnen den ganzen Bildschirm ein, danach kommen die 2 Charts zurück.
 - 🎚️ Alle Schieberegler der App gehen jetzt bis zum Ende; die Legende des unteren Charts folgt dem Pfeil und den Legenden-Einstellungen.
 
-### Vorher in 1.51.0 — Indikatoren im zweiten Chart
+<details>
+<summary>Vorher in 1.51.0 — Indikatoren im zweiten Chart</summary>
 
 - 📈 Indikatoren funktionieren jetzt auch im unteren Chart: Linien, Signale, Zonen, Beschriftungen und Bereiche wie RSI und MACD, genau wie oben und live aktualisiert.
 - ⇅ Beim Tauschen der Charts behält jeder Chart seine aktiven Indikatoren.
+
+</details>
 
 <details>
 <summary>Vorher in 1.50.0 — Multi-Chart</summary>
@@ -97,13 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.49.6 — Layout-Erklärung</summary>
 
 - 📝 Die Seite Speichern im Hub erklärt genau, was ein Layout speichert, Indikatoren inklusive, und wann es aktualisiert wird.
-
-</details>
-
-<details>
-<summary>Vorher in 1.49.5 — Copyright in der App</summary>
-
-- ©️ Unten im Profil und unter Rechtliches › Danksagungen: „© 2026 NexusCharts. Alle Rechte vorbehalten.“, in allen Sprachen.
 
 </details>
 
@@ -271,7 +272,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.53.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.53.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

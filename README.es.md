@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.53.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.53.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.53.0 — Vista previa de los indicadores
+### 🆕 Novedades de la 1.53.1 — Barra de desplazamiento
+
+- ↕️ Barra de desplazamiento gris claro bien visible en todos los menús y listas largas; en las páginas de indicadores va por su propio carril, sin tapar las filas.
+- 🗂️ Las categorías de la biblioteca se quedan fijas arriba mientras desplazas.
+
+### Anteriormente, en la 1.53.0 — Vista previa de los indicadores
 
 - 👁️ Toca un indicador (también tus scripts) para ver su vista previa: un pequeño gráfico real con el instrumento que miras, qué hace y cómo se lee, y el botón para añadirlo.
 - 🗂️ Biblioteca más ordenada: categorías (Medias, Bandas, Tendencia, Osciladores, Volatilidad, Volumen, Niveles), nombre corto destacado y «+» para añadir al momento.
@@ -79,10 +84,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🖐️ Con 2 gráficos, mientras dibujas el gráfico de arriba ocupa toda la pantalla y luego vuelven los 2 gráficos.
 - 🎚️ Todos los deslizadores de la app llegan hasta el final; la leyenda del gráfico de abajo sigue la flecha y los ajustes de la leyenda.
 
-### Anteriormente, en la 1.51.0 — Indicadores en el segundo gráfico
+<details>
+<summary>Anteriormente, en la 1.51.0 — Indicadores en el segundo gráfico</summary>
 
 - 📈 Los indicadores ya funcionan también en el gráfico de abajo: líneas, señales, zonas, etiquetas y paneles como RSI y MACD, idénticos a los de arriba y actualizados en directo.
 - ⇅ Al intercambiar los gráficos, cada gráfico conserva sus indicadores activos.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.50.0 — Multigráfico</summary>
@@ -97,13 +105,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.49.6 — Explicación de los diseños</summary>
 
 - 📝 La página Guardar del Hub explica con precisión qué guarda un diseño, indicadores incluidos, y cuándo se actualiza.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.49.5 — Copyright en la app</summary>
-
-- ©️ Al final del Perfil y en Legal › Créditos: «© 2026 NexusCharts. Todos los derechos reservados.», en todos los idiomas.
 
 </details>
 
@@ -270,7 +271,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.53.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.53.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
