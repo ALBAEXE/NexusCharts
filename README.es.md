@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.53.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.54.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.53.1 — Barra de desplazamiento
+### 🆕 Novedades de la 1.54.0 — Nuevos tipos de gráfico
+
+- 🧱 8 nuevos tipos de gráfico, 18 en total: Velas de volumen, Máximo-mínimo, Área HLC y el nuevo grupo «Basados en el precio» con Renko, Line Break, Kagi, Punto y figura y Rango.
+- ⚙️ Ajustes para los tipos basados en el precio: caja automática (ATR) o fija, inversión del Punto y figura, líneas del Line Break.
+- 📐 Indicadores, señales, cursor y dibujos trabajan sobre los ladrillos y columnas mostrados.
+
+### Anteriormente, en la 1.53.1 — Barra de desplazamiento
 
 - ↕️ Barra de desplazamiento gris claro bien visible en todos los menús y listas largas; en las páginas de indicadores va por su propio carril, sin tapar las filas.
 - 🗂️ Las categorías de la biblioteca se quedan fijas arriba mientras desplazas.
@@ -78,11 +84,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🗂️ Biblioteca más ordenada: categorías (Medias, Bandas, Tendencia, Osciladores, Volatilidad, Volumen, Niveles), nombre corto destacado y «+» para añadir al momento.
 - 📖 Explicación sencilla de los 83 indicadores, en 5 idiomas.
 
-### Anteriormente, en la 1.52.0 — Dibujos en el segundo gráfico
+<details>
+<summary>Anteriormente, en la 1.52.0 — Dibujos en el segundo gráfico</summary>
 
 - ✏️ El gráfico de abajo muestra también los dibujos de su símbolo; con el mismo símbolo arriba y abajo, lo que dibujas aparece enseguida abajo.
 - 🖐️ Con 2 gráficos, mientras dibujas el gráfico de arriba ocupa toda la pantalla y luego vuelven los 2 gráficos.
 - 🎚️ Todos los deslizadores de la app llegan hasta el final; la leyenda del gráfico de abajo sigue la flecha y los ajustes de la leyenda.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.51.0 — Indicadores en el segundo gráfico</summary>
@@ -101,13 +110,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 </details>
 
-<details>
-<summary>Anteriormente, en la 1.49.6 — Explicación de los diseños</summary>
-
-- 📝 La página Guardar del Hub explica con precisión qué guarda un diseño, indicadores incluidos, y cuándo se actualiza.
-
-</details>
-
 ---
 
 ## 🚀 Funciones
@@ -123,7 +125,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 ### 📊 Gráfico
 - Gráfico a pantalla completa con **actualización en vivo** y **cuenta atrás** de la vela
 - **Temporalidades:** minutos 1m · 3m · 5m · 15m · 30m · 45m — horas 1H · 2H · 3H · 4H — días 1D · 1W · 1M · 3M · 6M · 12M — además de tus **temporalidades personalizadas** (p. ej. 7m, 90m, 2D) y **favoritas**
-- **Tipos de gráfico:** Velas · Velas huecas · Heikin Ashi · Barras · Columnas · Línea · Línea con puntos · Línea escalonada · Área · Línea base
+- **Tipos de gráfico (18):** Velas · Velas huecas · Heikin Ashi · Barras · Columnas · Velas de volumen · Máximo-mínimo · Línea · Línea con puntos · Línea escalonada · Área · Área HLC · Línea base · y basados en el precio: Renko · Line Break · Kagi · Punto y figura · Rango (caja ATR o fija)
 - **Aspecto del gráfico:** velas, fondo, cuadrícula y leyenda en una sola página con vista previa en directo
 - **Ventana de temporalidades:** toca la temporalidad para verlas todas; mantenla pulsada en el gráfico para la rueda de tus favoritas
 - **Retícula** con etiquetas de precio y hora y **botón "+"** para crear alertas rápidas
@@ -271,7 +273,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.53.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.54.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -341,7 +343,7 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Acciones: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, con horario de Bolsa |
 | ✅ | Años de historial de velas (desde 2011–2012) para oro, plata, petróleo, índices y EURUSD |
 | ✅ | Panel personal, sesiones de mercado y notificaciones de sesiones |
-| ✅ | 10 tipos de gráfico, Aspecto del gráfico, temporalidades favoritas y personalizadas, pantalla completa |
+| ✅ | 18 tipos de gráfico (también Renko, Line Break, Kagi, Punto y figura, Rango), Aspecto del gráfico, temporalidades favoritas y personalizadas, pantalla completa |
 | ✅ | Compartir como foto o vídeo, notificaciones en tu idioma |
 | ✅ | Regla, dibujos favoritos, búsqueda y categorías de dibujos |
 | ✅ | Motor gráfico propio: NexusCharts Engine |

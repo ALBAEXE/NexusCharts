@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.53.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.54.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.53.1 — Scrollleiste
+### 🆕 Neu in 1.54.0 — Neue Chart-Typen
+
+- 🧱 8 neue Chart-Typen, insgesamt 18: Volumenkerzen, Hoch-Tief, HLC-Fläche und die neue Gruppe „Preisbasiert“ mit Renko, Line Break, Kagi, Point & Figure und Range.
+- ⚙️ Einstellungen für die preisbasierten Typen: automatische (ATR) oder feste Boxgröße, Umkehr beim Point & Figure, Linien beim Line Break.
+- 📐 Indikatoren, Signale, Fadenkreuz und Zeichnungen arbeiten auf den angezeigten Bausteinen und Spalten.
+
+### Vorher in 1.53.1 — Scrollleiste
 
 - ↕️ Gut sichtbare hellgraue Scrollleiste in allen Menüs und langen Listen; auf den Indikatorseiten läuft sie in einer eigenen Spur, ohne die Zeilen zu verdecken.
 - 🗂️ Die Kategorien der Bibliothek bleiben beim Scrollen oben fixiert.
@@ -78,11 +84,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🗂️ Aufgeräumte Bibliothek: Kategorien (Durchschnitte, Bänder, Trend, Oszillatoren, Volatilität, Volumen, Niveaus), kurzer Name vorn und „+“ zum sofortigen Hinzufügen.
 - 📖 Eine einfache Erklärung aller 83 Indikatoren, in 5 Sprachen.
 
-### Vorher in 1.52.0 — Zeichnungen im zweiten Chart
+<details>
+<summary>Vorher in 1.52.0 — Zeichnungen im zweiten Chart</summary>
 
 - ✏️ Der untere Chart zeigt jetzt auch die Zeichnungen seines Symbols; mit demselben Symbol oben und unten erscheint, was du zeichnest, sofort auch unten.
 - 🖐️ Mit 2 Charts nimmt der obere Chart beim Zeichnen den ganzen Bildschirm ein, danach kommen die 2 Charts zurück.
 - 🎚️ Alle Schieberegler der App gehen jetzt bis zum Ende; die Legende des unteren Charts folgt dem Pfeil und den Legenden-Einstellungen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.51.0 — Indikatoren im zweiten Chart</summary>
@@ -101,13 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 </details>
 
-<details>
-<summary>Vorher in 1.49.6 — Layout-Erklärung</summary>
-
-- 📝 Die Seite Speichern im Hub erklärt genau, was ein Layout speichert, Indikatoren inklusive, und wann es aktualisiert wird.
-
-</details>
-
 ---
 
 ## 🚀 Funktionen
@@ -123,7 +125,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 ### 📊 Chart
 - Vollbild-Chart mit **Live-Aktualisierung** und **Countdown** der Kerze
 - **Zeiteinheiten:** Minuten 1m · 3m · 5m · 15m · 30m · 45m — Stunden 1H · 2H · 3H · 4H — Tage 1D · 1W · 1M · 3M · 6M · 12M — dazu deine **eigenen Zeiteinheiten** (z. B. 7m, 90m, 2D) und **Favoriten**
-- **Chart-Typen:** Kerzen · Hohle Kerzen · Heikin Ashi · Balken · Säulen · Linie · Linie mit Punkten · Stufenlinie · Fläche · Basislinie
+- **Chart-Typen (18):** Kerzen · Hohle Kerzen · Heikin Ashi · Balken · Säulen · Volumenkerzen · Hoch-Tief · Linie · Linie mit Punkten · Stufenlinie · Fläche · HLC-Fläche · Basislinie · und preisbasiert: Renko · Line Break · Kagi · Point & Figure · Range (ATR- oder feste Box)
 - **Chart-Darstellung:** Kerzen, Hintergrund, Raster und Legende auf einer Seite mit Live-Vorschau
 - **Zeiteinheiten-Fenster:** tippe auf die Zeiteinheit für alle; halte sie im Chart gedrückt für das Rad deiner Favoriten
 - **Fadenkreuz** mit Preis- und Zeitangabe und einer **„+“-Taste** für schnelle Alarme
@@ -272,7 +274,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.53.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.54.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -343,7 +345,7 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Aktien: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, mit Börsenzeiten |
 | ✅ | Jahre an Kerzenhistorie (ab 2011–2012) für Gold, Silber, Öl, Indizes und EURUSD |
 | ✅ | Persönliches Dashboard, Marktsitzungen und Sitzungs-Mitteilungen |
-| ✅ | 10 Chart-Typen, Chart-Darstellung, favorisierte und eigene Zeiteinheiten, Vollbild |
+| ✅ | 18 Chart-Typen (auch Renko, Line Break, Kagi, Point & Figure, Range), Chart-Darstellung, favorisierte und eigene Zeiteinheiten, Vollbild |
 | ✅ | Teilen als Foto oder Video, Mitteilungen in deiner Sprache |
 | ✅ | Lineal, Lieblingszeichnungen, Suche und Kategorien der Zeichnungen |
 | ✅ | Eigene Chart-Engine: NexusCharts Engine |

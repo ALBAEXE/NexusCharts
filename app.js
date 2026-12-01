@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.53.1'
+const VERSION='1.54.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}const LOGO_SRC='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22240%22 height=%22240%22 viewBox=%22-180 -180 3888 3864%22%3E%3Cg transform=%22translate%280.000000,3504.000000%29 scale%280.100000,-0.100000%29%22 fill=%22%23ffffff%22 stroke=%22none%22%3E %3Cpath d=%22M33213 33005 c-56 -24 -222 -168 -430 -372 -111 -109 -244 -235 -296 -281 -52 -45 -188 -175 -303 -287 -115 -113 -261 -256 -324 -317 -63 -61 -196 -195 -295 -298 -99 -102 -211 -212 -250 -244 -38 -32 -118 -106 -176 -165 -58 -58 -134 -133 -170 -166 -35 -33 -122 -123 -194 -199 -71 -76 -156 -164 -189 -195 -32 -31 -129 -124 -215 -207 -86 -84 -174 -167 -196 -185 -53 -44 -610 -599 -639 -636 -24 -32 -534 -533 -740 -728 -75 -71 -159 -159 -186 -194 -45 -58 -239 -250 -695 -685 -98 -94 -197 -191 -219 -216 -22 -25 -79 -83 -126 -131 -47 -47 -128 -130 -181 -185 -53 -54 -173 -173 -268 -264 -311 -299 -970 -963 -1045 -1053 -26 -32 -76 -81 -109 -108 -136 -112 -365 -333 -497 -481 -41 -45 -106 -112 -145 -148 -38 -36 -171 -166 -295 -290 -124 -124 -251 -243 -282 -265 -31 -22 -66 -54 -78 -72 -18 -27 -109 -120 -302 -308 -17 -16 -78 -80 -137 -141 -58 -61 -160 -163 -226 -227 -66 -64 -154 -152 -195 -196 -41 -44 -122 -120 -179 -168 -57 -48 -117 -108 -133 -133 -17 -25 -37 -50 -45 -56 -59 -49 -345 -325 -627 -608 -228 -228 -355 -348 -388 -366 -34 -19 -62 -45 -86 -82 -54 -79 -795 -828 -861 -870 -15 -10 -49 -45 -75 -78 -26 -32 -80 -89 -120 -125 -40 -36 -88 -86 -106 -111 -19 -25 -66 -71 -105 -103 -38 -33 -93 -83 -122 -112 -119 -123 -804 -801 -1004 -995 -118 -115 -243 -241 -276 -280 -34 -39 -76 -83 -94 -98 -42 -34 -461 -438 -544 -524 -33 -34 -111 -113 -172 -176 -62 -62 -113 -118 -113 -123 0 -5 -35 -39 -77 -75 -121 -101 -531 -506 -580 -573 -24 -33 -63 -75 -86 -93 -23 -18 -148 -137 -277 -263 -129 -127 -238 -233 -243 -237 -4 -4 -38 -39 -75 -77 -62 -65 -144 -138 -341 -304 -170 -142 -373 -282 -471 -322 -30 -12 -89 -42 -130 -66 -86 -49 -251 -108 -360 -129 -41 -8 -113 -23 -160 -33 -47 -11 -119 -27 -160 -36 -169 -38 -647 -64 -822 -46 -214 23 -471 70 -608 111 -246 74 -343 104 -400 126 -36 13 -92 29 -125 36 -33 6 -107 31 -165 56 -58 24 -172 71 -255 104 -155 62 -371 166 -532 256 -177 99 -508 333 -784 554 -64 51 -163 130 -220 175 -110 88 -161 130 -354 294 -149 128 -995 958 -1102 1082 -43 50 -123 140 -178 200 -55 59 -119 137 -142 171 -22 35 -67 85 -98 112 -31 27 -69 70 -85 96 -16 26 -62 84 -102 128 -88 99 -167 204 -245 328 -120 192 -191 299 -220 332 -16 19 -96 134 -178 255 -81 121 -173 252 -205 291 -31 39 -76 105 -101 148 -24 42 -70 114 -102 159 -33 45 -69 103 -83 128 -13 26 -61 105 -107 175 -47 71 -118 194 -159 274 -41 80 -100 185 -131 233 -31 48 -69 115 -83 149 -14 33 -36 77 -49 97 -39 62 -233 485 -317 691 -44 107 -94 231 -113 275 -18 44 -52 132 -75 195 -23 63 -64 165 -90 227 -27 62 -56 140 -65 175 -9 35 -49 167 -90 293 -40 127 -79 259 -85 295 -6 35 -31 143 -55 240 -24 96 -53 227 -65 290 -12 63 -33 168 -47 233 -53 249 -77 1000 -44 1432 7 106 16 150 45 237 20 59 36 117 36 130 0 30 79 205 112 249 14 19 55 102 90 185 51 118 85 178 159 285 111 159 195 246 343 354 241 177 299 204 721 333 183 56 439 109 573 118 48 3 146 12 217 20 174 20 664 23 865 6 85 -7 207 -17 270 -22 229 -17 332 -30 426 -55 53 -14 108 -25 123 -25 44 0 232 -30 311 -50 41 -11 134 -26 205 -34 104 -12 159 -25 277 -65 80 -28 177 -55 215 -61 37 -6 104 -22 148 -35 44 -13 105 -29 135 -36 30 -6 79 -22 107 -35 29 -12 92 -30 140 -39 114 -21 174 -40 248 -80 33 -18 116 -50 185 -70 69 -20 184 -57 257 -81 73 -24 137 -44 143 -44 5 0 54 -20 109 -45 54 -24 136 -53 180 -65 45 -11 149 -50 231 -85 82 -36 154 -65 160 -65 31 0 174 -58 249 -101 47 -27 89 -49 94 -49 28 0 324 -127 397 -170 47 -28 103 -55 125 -61 51 -13 218 -90 415 -189 85 -43 192 -92 237 -108 46 -17 120 -53 166 -81 45 -27 139 -78 207 -112 69 -35 163 -86 210 -115 47 -28 146 -82 220 -119 74 -37 153 -80 175 -95 22 -15 74 -43 115 -63 41 -19 116 -60 165 -91 50 -31 121 -73 158 -93 38 -21 117 -68 175 -106 59 -37 132 -79 162 -93 30 -14 123 -70 205 -124 83 -54 236 -152 340 -220 105 -67 208 -134 230 -150 97 -70 175 -120 235 -152 36 -20 128 -80 205 -135 77 -55 230 -162 340 -238 110 -76 232 -162 270 -190 39 -28 88 -62 110 -76 46 -27 158 -110 195 -144 14 -12 39 -30 55 -38 27 -14 72 -47 250 -187 31 -25 88 -65 125 -90 109 -72 199 -141 265 -201 34 -31 82 -69 106 -85 48 -30 146 -110 194 -157 16 -16 50 -43 75 -60 25 -17 65 -47 90 -65 54 -41 147 -88 156 -79 17 17 -60 109 -213 250 -93 86 -190 181 -216 211 -27 31 -81 81 -120 111 -40 30 -103 82 -142 115 -38 33 -113 93 -165 134 -52 40 -125 100 -161 132 -84 75 -271 222 -358 283 -37 25 -94 67 -127 93 -32 26 -117 90 -189 143 -71 52 -151 112 -176 133 -25 20 -101 78 -169 127 -67 50 -164 123 -214 163 -50 40 -123 99 -162 130 -86 69 -505 382 -583 435 -30 21 -71 53 -91 70 -19 18 -64 49 -100 70 -36 21 -94 60 -130 87 -36 27 -110 79 -165 116 -55 36 -119 82 -142 101 -23 18 -68 45 -100 59 -32 14 -77 43 -100 65 -23 21 -72 52 -110 69 -37 17 -86 48 -108 70 -22 21 -77 59 -123 84 -46 25 -100 58 -120 74 -20 16 -80 53 -132 82 -52 29 -122 72 -156 95 -33 24 -98 62 -145 86 -46 23 -113 61 -149 84 -36 23 -108 62 -160 87 -52 24 -115 62 -140 83 -72 61 -171 122 -252 154 -41 16 -96 42 -124 58 -27 16 -87 49 -134 72 -47 24 -110 60 -140 80 -101 68 -197 120 -271 147 -74 26 -149 64 -224 114 -46 30 -185 96 -295 138 -42 17 -104 48 -139 70 -34 23 -83 48 -109 58 -26 9 -103 43 -172 76 -126 61 -217 99 -344 145 -38 14 -114 47 -169 74 -56 27 -132 59 -171 70 -38 12 -93 34 -120 49 -28 16 -75 35 -105 44 -30 9 -78 29 -107 45 -28 17 -90 40 -136 51 -45 12 -112 34 -148 50 -65 27 -141 54 -360 125 -63 20 -145 50 -182 66 -36 16 -99 36 -140 44 -40 9 -129 33 -198 54 -207 64 -382 110 -553 146 -317 66 -403 86 -492 114 -59 19 -125 31 -190 36 -55 3 -147 15 -205 26 -67 13 -189 23 -340 30 -129 5 -320 14 -425 20 -132 7 -219 7 -285 0 -52 -6 -168 -11 -258 -11 -288 0 -731 -60 -895 -120 -29 -10 -70 -22 -92 -26 -71 -12 -376 -133 -500 -198 -66 -35 -136 -69 -156 -75 -20 -6 -74 -42 -120 -79 -46 -38 -111 -86 -144 -107 -68 -43 -267 -217 -335 -292 -68 -75 -122 -142 -165 -203 -22 -30 -63 -89 -92 -130 -30 -41 -67 -103 -83 -137 -16 -34 -48 -90 -70 -124 -22 -34 -40 -66 -40 -71 0 -5 -24 -62 -54 -126 -33 -70 -75 -189 -106 -297 -29 -99 -61 -201 -71 -227 -40 -102 -119 -637 -119 -808 0 -30 -7 -109 -15 -175 -17 -138 -19 -264 -5 -385 5 -47 18 -242 29 -433 11 -191 22 -351 25 -355 2 -4 11 -52 20 -107 9 -55 27 -161 40 -235 14 -74 34 -197 46 -272 11 -75 32 -169 45 -208 13 -40 38 -138 56 -218 17 -81 44 -187 59 -237 16 -49 45 -151 65 -225 20 -74 47 -166 60 -205 13 -38 29 -90 35 -115 6 -25 30 -92 52 -150 22 -58 82 -229 133 -380 51 -152 110 -306 130 -342 20 -37 52 -115 71 -173 18 -57 46 -124 60 -147 15 -23 39 -78 54 -122 31 -92 130 -311 167 -370 29 -45 65 -128 118 -269 34 -93 247 -523 285 -577 10 -14 50 -90 90 -170 40 -80 80 -156 90 -170 10 -14 58 -101 107 -195 49 -93 109 -199 132 -235 23 -36 63 -108 87 -160 25 -52 60 -117 78 -145 60 -90 156 -253 276 -465 29 -52 65 -111 80 -130 14 -19 77 -120 140 -225 62 -104 134 -221 160 -260 25 -38 76 -117 114 -175 97 -152 141 -217 191 -285 24 -33 84 -118 132 -190 48 -71 110 -161 139 -200 28 -38 59 -84 68 -102 18 -36 103 -152 145 -198 16 -16 58 -77 96 -135 37 -58 81 -123 97 -145 16 -22 58 -83 93 -135 36 -52 82 -117 102 -145 20 -27 62 -84 92 -125 30 -41 80 -106 112 -145 31 -38 69 -94 84 -124 32 -64 83 -144 141 -221 60 -80 198 -290 213 -325 7 -16 39 -68 70 -115 67 -100 104 -163 144 -244 15 -33 50 -92 77 -133 27 -41 54 -91 61 -111 6 -20 24 -62 39 -92 16 -31 40 -94 54 -140 14 -47 34 -99 44 -115 11 -17 33 -71 50 -120 17 -50 55 -160 85 -245 171 -484 176 -503 212 -800 8 -74 22 -182 30 -240 37 -262 8 -686 -67 -969 -17 -64 -41 -154 -53 -201 -12 -47 -43 -130 -68 -185 -25 -55 -53 -131 -62 -170 -10 -46 -32 -97 -64 -150 -27 -44 -88 -160 -135 -258 -48 -99 -103 -200 -122 -225 -19 -26 -98 -141 -174 -257 -76 -115 -161 -237 -189 -270 -28 -33 -79 -96 -113 -140 -34 -44 -79 -98 -99 -120 -20 -22 -49 -60 -64 -85 -15 -25 -53 -72 -85 -105 -31 -33 -71 -85 -89 -116 -17 -30 -66 -96 -108 -145 -43 -49 -104 -127 -136 -172 -32 -46 -79 -107 -105 -136 -26 -29 -76 -88 -112 -132 -95 -115 -288 -323 -414 -448 -61 -60 -120 -122 -131 -137 -40 -53 -171 -206 -250 -289 -44 -47 -100 -111 -124 -143 -24 -32 -66 -76 -93 -98 -27 -23 -71 -71 -99 -108 -27 -36 -107 -124 -177 -196 -70 -71 -146 -155 -168 -185 -23 -30 -94 -106 -159 -169 -65 -63 -154 -162 -198 -220 -44 -58 -114 -142 -156 -187 -42 -44 -119 -131 -171 -194 -52 -63 -121 -141 -152 -175 -32 -34 -70 -80 -85 -103 -16 -22 -52 -59 -81 -80 -29 -22 -83 -75 -119 -118 -37 -44 -134 -148 -217 -231 -83 -84 -207 -214 -276 -290 -69 -75 -169 -179 -222 -230 -53 -52 -143 -151 -200 -220 -57 -70 -138 -165 -181 -212 -43 -47 -108 -123 -144 -168 -37 -46 -70 -83 -74 -83 -4 0 -45 -46 -92 -103 -46 -56 -133 -151 -193 -212 -60 -60 -139 -144 -175 -185 -36 -41 -107 -116 -157 -167 -50 -51 -109 -116 -131 -145 -32 -43 -121 -136 -255 -268 -122 -120 -482 -496 -572 -597 -64 -73 -139 -147 -165 -164 -27 -17 -71 -55 -98 -85 -27 -30 -114 -116 -192 -191 -142 -136 -211 -211 -280 -304 -35 -49 -446 -480 -527 -554 -24 -22 -63 -60 -86 -84 -22 -24 -71 -73 -107 -110 -37 -36 -81 -86 -98 -110 -17 -24 -67 -80 -110 -125 -225 -229 -291 -301 -312 -341 -27 -51 -19 -72 22 -56 48 19 279 227 554 499 44 43 96 89 115 102 19 12 73 61 120 109 47 47 183 181 303 296 120 116 280 272 355 349 333 337 461 464 507 501 40 32 369 360 670 666 28 29 141 138 251 243 315 299 373 355 468 454 50 52 144 146 210 211 67 65 246 244 398 397 265 267 499 495 600 584 25 22 65 69 87 103 22 34 63 80 91 101 28 21 80 72 117 113 37 41 121 125 187 186 67 61 195 181 285 266 90 86 170 160 177 164 8 5 33 32 55 60 52 65 381 399 658 667 116 113 293 288 393 390 101 102 244 245 320 319 76 73 172 175 214 226 41 52 80 95 85 97 33 11 403 355 477 443 27 33 97 106 153 161 229 224 631 621 929 917 173 172 374 369 446 437 71 69 176 172 231 230 55 58 143 146 194 195 52 50 112 111 135 135 22 25 164 164 315 309 151 146 355 347 454 447 102 103 205 197 237 217 37 23 69 55 92 89 20 29 225 242 457 473 231 231 427 427 435 435 106 108 379 382 440 441 43 42 102 101 129 130 28 30 120 119 204 199 84 80 183 177 220 215 131 139 563 555 660 635 29 25 66 63 81 85 40 56 185 204 470 475 135 129 259 252 275 274 32 44 247 261 305 309 19 16 80 72 135 125 55 53 143 138 195 187 52 50 136 137 186 195 50 58 137 148 193 200 57 52 216 208 354 346 139 138 304 294 367 348 63 53 167 142 230 196 125 108 263 198 408 266 51 24 108 55 125 68 18 14 73 39 122 57 50 17 97 35 106 39 8 5 53 16 100 25 46 9 150 32 230 50 177 42 227 49 489 71 308 25 591 8 825 -49 237 -59 389 -101 525 -146 80 -26 199 -65 265 -86 119 -38 266 -93 380 -142 33 -14 91 -39 129 -55 104 -43 400 -193 486 -246 234 -143 444 -297 861 -633 79 -63 176 -140 214 -170 39 -29 97 -79 131 -109 33 -30 126 -112 205 -182 183 -161 825 -799 989 -982 193 -216 278 -315 310 -360 15 -23 56 -68 90 -101 34 -33 76 -80 93 -105 29 -42 48 -65 179 -216 30 -34 101 -135 158 -224 58 -89 141 -212 185 -273 43 -62 110 -159 148 -217 38 -58 82 -123 98 -145 16 -22 66 -92 109 -155 44 -63 105 -149 136 -190 31 -41 68 -100 84 -130 15 -30 46 -78 69 -105 22 -27 57 -79 76 -115 20 -36 50 -87 68 -113 91 -136 121 -185 165 -274 27 -54 55 -116 62 -137 7 -22 41 -80 75 -130 34 -50 80 -129 102 -176 22 -47 66 -128 97 -179 31 -52 56 -99 56 -104 0 -13 88 -213 147 -332 30 -60 79 -177 109 -260 30 -82 72 -188 93 -235 22 -47 47 -110 57 -140 9 -30 32 -89 49 -130 61 -140 165 -444 195 -570 6 -25 18 -63 26 -85 17 -43 77 -283 88 -350 4 -22 20 -87 36 -145 38 -135 130 -620 130 -685 0 -27 6 -115 14 -195 14 -137 20 -360 20 -705 1 -227 -17 -391 -57 -541 -19 -71 -39 -150 -45 -175 -20 -83 -52 -155 -87 -197 -20 -22 -51 -78 -69 -124 -98 -239 -83 -212 -249 -448 -69 -99 -206 -225 -357 -329 -155 -106 -273 -169 -378 -200 -40 -12 -94 -31 -120 -42 -72 -31 -439 -126 -575 -148 -286 -48 -927 -76 -1152 -52 -49 5 -162 13 -250 16 -88 4 -185 13 -215 20 -30 8 -98 16 -150 19 -62 3 -130 15 -195 34 -55 16 -140 32 -190 36 -49 4 -137 18 -195 31 -58 13 -152 29 -210 34 -101 10 -215 39 -365 93 -38 14 -108 33 -155 43 -136 27 -278 64 -370 97 -47 16 -125 39 -175 49 -49 11 -133 37 -185 58 -52 21 -189 68 -305 105 -224 71 -438 148 -495 176 -19 10 -84 32 -143 49 -59 17 -135 45 -168 61 -33 17 -130 55 -217 85 -96 34 -177 69 -209 91 -34 24 -111 56 -223 94 -124 42 -188 69 -237 102 -38 25 -95 56 -128 70 -122 51 -172 71 -234 94 -35 14 -94 42 -131 64 -60 37 -185 95 -360 169 -36 16 -108 53 -160 83 -53 31 -139 77 -190 103 -52 26 -140 75 -195 108 -55 33 -161 90 -235 127 -192 95 -365 189 -435 236 -33 23 -103 65 -155 94 -52 29 -107 61 -122 72 -15 10 -87 52 -161 92 -74 41 -226 134 -338 208 -112 74 -239 154 -283 178 -43 23 -149 93 -235 155 -86 62 -176 121 -201 132 -25 11 -111 67 -191 124 -216 154 -417 295 -480 337 -110 72 -205 139 -322 226 -65 48 -148 107 -185 131 -37 24 -93 66 -126 94 -32 27 -90 71 -128 98 -38 26 -94 67 -126 90 -31 23 -104 76 -162 117 -58 41 -116 86 -130 101 -14 15 -45 41 -70 58 -25 17 -74 55 -110 85 -194 159 -257 206 -304 228 -28 13 -69 41 -91 64 -39 40 -75 52 -75 25 0 -15 67 -85 81 -85 5 0 20 -20 34 -44 14 -25 61 -75 103 -113 42 -37 138 -127 214 -200 75 -72 160 -150 190 -172 29 -23 94 -77 143 -120 50 -44 124 -103 165 -132 41 -29 102 -78 135 -109 63 -61 127 -111 470 -369 116 -87 231 -175 256 -197 49 -41 68 -55 295 -219 77 -56 194 -147 260 -202 65 -55 171 -135 234 -177 63 -43 129 -90 145 -105 82 -75 304 -239 485 -360 58 -38 137 -94 176 -125 39 -30 109 -78 155 -107 46 -28 104 -66 129 -84 25 -18 73 -47 108 -63 35 -17 78 -44 97 -60 18 -17 62 -45 96 -63 34 -19 85 -54 113 -80 28 -25 76 -59 106 -74 30 -15 89 -51 130 -79 41 -29 113 -74 160 -101 47 -27 110 -66 141 -86 31 -21 100 -61 155 -90 54 -29 117 -65 139 -79 22 -15 87 -50 145 -78 58 -28 132 -73 165 -99 65 -53 227 -148 315 -184 30 -13 71 -33 91 -45 19 -12 69 -39 110 -59 40 -21 92 -50 114 -65 75 -52 239 -137 308 -159 37 -13 89 -37 115 -55 63 -43 327 -180 377 -196 22 -7 83 -35 135 -61 144 -74 404 -192 503 -229 49 -17 141 -56 205 -86 64 -30 160 -70 213 -89 54 -19 115 -42 136 -53 21 -11 63 -27 93 -37 30 -9 87 -35 126 -56 40 -22 107 -48 151 -59 43 -11 136 -44 205 -75 69 -30 157 -61 195 -69 77 -17 134 -36 279 -94 55 -22 129 -46 163 -52 35 -6 99 -25 143 -41 44 -16 120 -38 169 -49 49 -10 126 -31 171 -45 71 -23 326 -80 588 -132 41 -8 111 -26 155 -39 48 -15 137 -31 225 -39 80 -8 163 -19 185 -24 82 -20 218 -31 488 -41 153 -5 306 -14 341 -20 44 -7 94 -7 162 1 55 6 187 12 294 14 213 3 235 5 485 40 94 13 195 27 225 31 30 3 66 11 80 16 14 5 116 36 228 69 111 32 231 73 265 90 34 18 87 40 117 51 30 10 71 29 90 41 19 13 82 46 140 74 58 28 130 73 160 99 30 26 80 63 110 82 30 19 73 51 96 71 22 20 64 54 93 76 67 52 305 304 327 347 9 18 24 41 33 51 25 29 106 162 162 267 28 52 66 122 84 155 56 99 131 282 170 415 84 285 96 332 124 475 28 143 39 232 61 465 6 58 17 173 26 257 17 154 15 326 -5 523 -5 47 -14 195 -21 330 -7 135 -18 279 -26 320 -32 170 -44 243 -68 400 -14 91 -30 201 -35 245 -6 44 -30 148 -54 230 -25 83 -48 168 -51 190 -4 22 -36 150 -71 285 -66 249 -154 528 -264 835 -34 94 -82 231 -107 305 -25 74 -65 176 -90 225 -24 50 -58 131 -75 180 -17 50 -45 117 -63 150 -18 33 -41 85 -51 115 -27 81 -77 197 -155 355 -38 77 -85 178 -104 225 -72 180 -117 279 -172 380 -31 58 -89 168 -128 245 -40 77 -97 183 -126 235 -29 52 -65 117 -78 145 -13 27 -37 68 -52 90 -15 22 -48 83 -72 135 -25 52 -76 148 -114 212 -38 65 -98 170 -134 235 -36 64 -88 153 -116 198 -109 169 -122 192 -147 248 -14 31 -48 90 -76 130 -27 39 -74 116 -105 171 -31 54 -78 130 -104 170 -27 39 -63 98 -82 131 -18 33 -56 94 -84 136 -28 42 -73 113 -101 158 -45 74 -101 154 -175 251 -15 19 -67 94 -115 165 -49 72 -108 157 -132 190 -24 33 -73 105 -109 160 -36 55 -79 114 -94 130 -16 17 -76 102 -134 190 -58 88 -120 180 -138 205 -18 25 -49 70 -70 100 -20 30 -53 75 -72 100 -20 25 -59 79 -88 120 -28 41 -75 103 -104 136 -28 34 -64 84 -80 110 -78 137 -132 220 -214 334 -49 69 -108 160 -130 202 -22 42 -59 100 -81 128 -50 63 -108 160 -154 258 -20 41 -46 88 -59 105 -32 42 -176 349 -176 375 0 6 -16 43 -35 83 -19 41 -35 83 -35 95 0 12 -40 131 -90 263 -49 133 -105 294 -125 359 -19 65 -39 131 -45 146 -15 39 -68 373 -80 501 -6 61 -15 137 -20 170 -10 68 3 469 20 580 19 127 31 189 55 275 12 47 37 139 55 205 17 66 53 167 80 225 26 58 53 128 60 157 6 29 26 76 44 105 17 29 81 154 142 278 61 124 135 257 163 295 28 39 86 122 128 185 94 142 212 299 338 450 53 63 112 140 132 170 20 30 57 78 83 105 25 28 66 79 90 115 24 36 71 99 105 140 34 41 97 122 140 180 87 118 133 173 255 311 47 53 130 146 185 208 55 63 150 161 210 220 61 59 132 136 158 171 80 109 151 190 200 228 25 20 71 71 102 112 30 41 88 107 128 145 39 39 108 113 152 165 44 52 127 145 185 206 58 61 141 152 185 202 44 51 105 112 137 136 35 28 70 67 93 107 38 66 71 106 264 317 69 76 157 178 197 227 78 98 248 275 263 275 5 0 38 35 73 78 35 42 166 183 292 312 125 129 256 269 289 310 34 41 107 120 162 175 55 55 143 149 195 209 52 60 127 143 165 185 39 42 81 92 95 111 13 19 51 65 84 101 34 36 111 121 171 189 61 68 151 166 202 219 251 262 402 426 436 474 20 28 105 120 187 202 346 346 540 546 621 640 96 111 126 141 182 177 21 14 96 86 166 160 71 73 154 154 186 178 31 24 70 64 87 89 17 25 52 69 77 97 205 229 290 319 451 477 247 244 253 250 345 356 77 89 163 182 363 393 82 85 122 144 122 178 0 13 -8 12 -47 -5z%22/%3E %3C/g%3E%3C/svg%3E'
 const LG={x:240,y:515,s:240}
 const HOLD_MS=1100
@@ -586,7 +586,7 @@ function start(){if(!window.NexusEngine){let n=0
 const w=setInterval((()=>{if(window.NexusEngine){clearInterval(w)
 start()}else{if(n===15&&!document.getElementById('nxeng')&&!document.getElementById('nxeng2')){const sc=document.createElement('script')
 sc.id='nxeng2'
-sc.src=(/^admin\./.test(location.hostname)?'https://nexuscharts.app/':'')+'nexus-engine.js?v=1.0.4'
+sc.src=(/^admin\./.test(location.hostname)?'https://nexuscharts.app/':'')+'nexus-engine.js?v=1.0.5'
 document.head.appendChild(sc)}if(++n>200){clearInterval(w)
 msg(t('nolib'))}}}),100)
 return}if(!chart){try{chart=NexusEngine.createChart($('chart'),{autoSize:true,...chartOpts()})}catch(e){chartSolid=true
@@ -7531,7 +7531,7 @@ b.style.right=chart.priceScale('right').width()+8+'px'
 b.style.bottom=ts.height()+8+'px'}catch(e){}}
 const check=()=>{if(typeof chart==='undefined'||!chart)return
 let show=false
-try{const r=chart.timeScale().getVisibleLogicalRange(),last=(lastBars&&lastBars.length?lastBars.length:0)-1
+try{const r=chart.timeScale().getVisibleLogicalRange(),last=(window.DISP&&DISP.length?DISP.length:lastBars&&lastBars.length?lastBars.length:0)-1
 show=!!r&&last>0&&r.to<last-1}catch(e){}if(show!==on){on=show
 b.classList.toggle('on',on)
 if(on)place()}}
@@ -15634,9 +15634,10 @@ const PCV2={cv:null,el:null,sig:'',dirty:true,raf:0,drawn:false}
 let FUT2=0,inCtx=false
 function ind2(){if(!Array.isArray(cfg.ind2))cfg.ind2=[]
 return cfg.ind2}function ctx(fn){if(inCtx||!ch||!se)return
-const S={chart,series,lastBars,IND,IR,IS,cur,res,dec,PCV,indLegend,pcvDirty,indSave,nxRT,fut:window.__nxFut}
+const S={chart,series,lastBars,IND,IR,IS,cur,res,dec,PCV,indLegend,pcvDirty,indSave,nxRT,fut:window.__nxFut,disp:window.DISP}
 inCtx=true
 syncing=true
+window.DISP=null
 try{chart=ch
 series=se
 lastBars=bars
@@ -15668,6 +15669,7 @@ pcvDirty=S.pcvDirty
 indSave=S.indSave
 nxRT=S.nxRT
 window.__nxFut=S.fut
+window.DISP=S.disp
 inCtx=false
 syncing=false}}async function secFetch2(tf){const S2=s2()
 let symName=S2.sym,tfx=tf
@@ -16032,8 +16034,9 @@ mk('all',ipt('all'),'',rows.length)
 IPV_CORD.forEach((c=>{if(cnt[c])mk(c,ipt('c_'+c),IPV_ICO[c],cnt[c])}))
 b.insertBefore(bar,rows[0])
 apply()}catch(e){}}
-function withPv(P,fn){const S={chart,series,lastBars,IND,IR,IS,PCV,indLegend,pcvDirty,indSave,nxRT,fut:window.__nxFut}
-try{chart=P.ch
+function withPv(P,fn){const S={chart,series,lastBars,IND,IR,IS,PCV,indLegend,pcvDirty,indSave,nxRT,fut:window.__nxFut,disp:window.DISP}
+try{window.DISP=null
+chart=P.ch
 series=P.se
 lastBars=P.B
 IND=P.IND
@@ -16057,7 +16060,8 @@ indLegend=S.indLegend
 pcvDirty=S.pcvDirty
 indSave=S.indSave
 nxRT=S.nxRT
-window.__nxFut=S.fut}}async function secP(tf,B){let symName=cur,tfx=tf
+window.__nxFut=S.fut
+window.DISP=S.disp}}async function secP(tf,B){let symName=cur,tfx=tf
 const at=String(tf).indexOf('@')
 if(at>0){symName=String(tf).slice(0,at)
 tfx=String(tf).slice(at+1)
@@ -16195,3 +16199,297 @@ o.d.style.top=r.top+4+y+'px'
 o.d.classList.add('on')
 clearTimeout(o.t)
 o.t=setTimeout((()=>{o.d.classList.remove('on')}),900)}document.addEventListener('scroll',(e=>{try{show(e.target)}catch(_){}}),true)})()
+var TY2_T={it:{g3:'Basati sul prezzo',volc:'Candele del volume',hlca:'Area HLC',hilo:'Massimo-minimo',renko:'Renko',lbreak:'Line Break',kagi:'Kagi',pnf:'Point & Figure',rangeb:'Range',d_volc:'Candele larghe quanto il volume: le più grosse hanno avuto più scambi',d_hlca:'Massimo, minimo e chiusura con le aree tra loro',d_hilo:'Solo l’escursione della candela, dal minimo al massimo',d_renko:'Mattoni di grandezza fissa: un nuovo mattone solo quando il prezzo si muove di un box',d_lbreak:'Una nuova linea solo quando la chiusura supera le ultime linee',d_kagi:'Linea che cambia lato solo quando il prezzo si gira di una certa quantità',d_pnf:'Colonne di X quando sale e di O quando scende, a box fissi',d_rangeb:'Barre con la stessa escursione: una nuova quando il prezzo copre il range',sett:'Impostazioni',set:'Impostazioni dei grafici a prezzo',box:'Dimensione del box',auto:'Automatica (ATR)',fixed:'Fissa',atrlen:'Lunghezza ATR',rev:'Inversione (box)',lines:'Linee per l’inversione',note:'Il tempo non conta: ogni mattone o colonna si forma solo quando il prezzo si muove abbastanza. Indicatori e disegni si calcolano su questi.',now:'Box attuale'},en:{g3:'Price-based',volc:'Volume candles',hlca:'HLC area',hilo:'High-low',renko:'Renko',lbreak:'Line Break',kagi:'Kagi',pnf:'Point & Figure',rangeb:'Range',d_volc:'Candles as wide as their volume: the widest traded the most',d_hlca:'High, low and close with the areas between them',d_hilo:'Only the candle range, from low to high',d_renko:'Fixed-size bricks: a new brick only when price moves by one box',d_lbreak:'A new line only when the close beats the last lines',d_kagi:'A line that switches side only when price turns by a set amount',d_pnf:'Columns of X when rising and of O when falling, in fixed boxes',d_rangeb:'Bars with the same range: a new one when price covers the range',sett:'Settings',set:'Price-based chart settings',box:'Box size',auto:'Automatic (ATR)',fixed:'Fixed',atrlen:'ATR length',rev:'Reversal (boxes)',lines:'Lines for reversal',note:'Time does not matter: each brick or column forms only when price moves enough. Indicators and drawings are calculated on them.',now:'Current box'},es:{g3:'Basados en el precio',volc:'Velas de volumen',hlca:'Área HLC',hilo:'Máximo-mínimo',renko:'Renko',lbreak:'Line Break',kagi:'Kagi',pnf:'Punto y figura',rangeb:'Rango',d_volc:'Velas tan anchas como su volumen: las más anchas negociaron más',d_hlca:'Máximo, mínimo y cierre con las áreas entre ellos',d_hilo:'Solo el recorrido de la vela, del mínimo al máximo',d_renko:'Ladrillos de tamaño fijo: uno nuevo solo cuando el precio se mueve un box',d_lbreak:'Una línea nueva solo cuando el cierre supera las últimas líneas',d_kagi:'Línea que cambia de lado solo cuando el precio gira una cierta cantidad',d_pnf:'Columnas de X cuando sube y de O cuando baja, en boxes fijos',d_rangeb:'Barras con el mismo recorrido: una nueva cuando el precio cubre el rango',sett:'Ajustes',set:'Ajustes de los gráficos de precio',box:'Tamaño del box',auto:'Automático (ATR)',fixed:'Fijo',atrlen:'Longitud ATR',rev:'Reversión (boxes)',lines:'Líneas para la reversión',note:'El tiempo no cuenta: cada ladrillo o columna se forma solo cuando el precio se mueve lo suficiente. Indicadores y dibujos se calculan sobre ellos.',now:'Box actual'},fr:{g3:'Basés sur le prix',volc:'Bougies de volume',hlca:'Aire HLC',hilo:'Haut-bas',renko:'Renko',lbreak:'Line Break',kagi:'Kagi',pnf:'Point & Figure',rangeb:'Range',d_volc:'Bougies aussi larges que leur volume : les plus larges ont le plus échangé',d_hlca:'Plus haut, plus bas et clôture avec les aires entre eux',d_hilo:'Seulement l’amplitude de la bougie, du plus bas au plus haut',d_renko:'Briques de taille fixe : une nouvelle seulement quand le prix bouge d’un box',d_lbreak:'Une nouvelle ligne seulement quand la clôture dépasse les dernières lignes',d_kagi:'Une ligne qui change de côté seulement quand le prix se retourne d’une certaine quantité',d_pnf:'Colonnes de X à la hausse et de O à la baisse, en boxes fixes',d_rangeb:'Barres de même amplitude : une nouvelle quand le prix couvre le range',sett:'Réglages',set:'Réglages des graphiques de prix',box:'Taille du box',auto:'Automatique (ATR)',fixed:'Fixe',atrlen:'Longueur ATR',rev:'Retournement (boxes)',lines:'Lignes pour le retournement',note:'Le temps ne compte pas : chaque brique ou colonne se forme seulement quand le prix bouge assez. Indicateurs et dessins sont calculés dessus.',now:'Box actuel'},de:{g3:'Preisbasiert',volc:'Volumenkerzen',hlca:'HLC-Fläche',hilo:'Hoch-Tief',renko:'Renko',lbreak:'Line Break',kagi:'Kagi',pnf:'Point & Figure',rangeb:'Range',d_volc:'Kerzen so breit wie ihr Volumen: die breitesten hatten den meisten Umsatz',d_hlca:'Hoch, Tief und Schluss mit den Flächen dazwischen',d_hilo:'Nur die Spanne der Kerze, vom Tief zum Hoch',d_renko:'Bausteine fester Größe: ein neuer erst, wenn sich der Kurs um eine Box bewegt',d_lbreak:'Eine neue Linie erst, wenn der Schluss die letzten Linien übertrifft',d_kagi:'Eine Linie, die erst die Seite wechselt, wenn der Kurs um einen bestimmten Betrag dreht',d_pnf:'Spalten aus X beim Anstieg und O beim Fall, in festen Boxen',d_rangeb:'Balken mit gleicher Spanne: ein neuer, wenn der Kurs die Spanne abdeckt',sett:'Einstellungen',set:'Einstellungen der Preis-Charts',box:'Boxgröße',auto:'Automatisch (ATR)',fixed:'Fest',atrlen:'ATR-Länge',rev:'Umkehr (Boxen)',lines:'Linien für die Umkehr',note:'Die Zeit zählt nicht: Jeder Baustein oder jede Spalte entsteht erst, wenn sich der Kurs genug bewegt. Indikatoren und Zeichnungen werden darauf berechnet.',now:'Aktuelle Box'}}
+function ty2t(k){return(TY2_T[lang]||TY2_T.it)[k]||TY2_T.it[k]||k}var DISP=null;(function(){const BRICK={renko:1,lbreak:1,kagi:1,pnf:1,rangeb:1},TIMEK={volc:1,hlca:1,hilo:1}
+const isB=()=>!!BRICK[CS.type],isT=()=>!!TIMEK[CS.type]
+try{const oN=tyName
+tyName=function(k){return TY2_T.it[k]?ty2t(k):oN(k)}}catch(e){}try{const oT=tyt
+tyt=function(k){if(TY2_T.it[k]!=null)return ty2t(k)
+return oT(k)}}catch(e){}function bk(){if(!CS.bk||typeof CS.bk!=='object')CS.bk={}
+const c=CS.bk
+if(c.m!=='fix')c.m='atr'
+if(!(c.len>=2&&c.len<=200))c.len=14
+if(!(c.rev>=1&&c.rev<=10))c.rev=3
+if(!(c.lines>=2&&c.lines<=10))c.lines=3
+if(!(c.box>0))c.box=0
+return c}function atrOf(L,n){if(L.length<2)return 0
+let a=0,k=0
+for(let i=1;i<L.length;i++){const b=L[i],p=L[i-1].c,tr=Math.max(b.h-b.l,Math.abs(b.h-p),Math.abs(b.l-p))
+if(k<n){a+=tr
+k++
+if(k===n)a/=n}else a=(a*(n-1)+tr)/n}return k<n?a/Math.max(1,k):a}function boxOf(L){const c=bk(),tick=Math.pow(10,-(typeof dec==='number'?dec:2))
+let B=c.m==='fix'&&c.box>0?c.box:atrOf(L,c.len)
+if(!(B>0))B=tick*10
+B=Math.max(tick,Math.round(B/tick)*tick)
+return+B.toFixed(Math.min(10,(typeof dec==='number'?dec:2)+1))}const step=()=>Math.max(1,Math.min(59,(SECS[res]||60)-1))
+function stamp(out,t,k){if(k>=step())return false
+out.t=t+k*1e3
+return true}function renko(L,B){const out=[]
+if(!L.length)return out
+let base=Math.floor(L[0].c/B)*B,hi=base,lo=base,dir=0
+for(const b of L){const c=b.c
+let k=0
+for(let g=0;g<500;g++){let o=null,cl=null
+if(dir>=0&&c>=hi+B-1e-9||dir===-1&&c>=hi+B-1e-9){o=hi
+cl=hi+B
+lo=hi
+hi=hi+B
+dir=1}else if(dir<=0&&c<=lo-B+1e-9||dir===1&&c<=lo-B+1e-9){o=lo
+cl=lo-B
+hi=lo
+lo=lo-B
+dir=-1}else break
+const x={o,c:cl,h:Math.max(o,cl),l:Math.min(o,cl),v:b.v||0}
+if(stamp(x,b.t,k)){out.push(x)
+k++}}}return out}function lbreak(L,N){const out=[]
+if(!L.length)return out
+let i=0
+while(i<L.length&&L[i].c===L[i].o)i++
+if(i>=L.length)return out
+out.push({t:L[i].t,o:L[i].o,c:L[i].c,h:Math.max(L[i].o,L[i].c),l:Math.min(L[i].o,L[i].c),v:L[i].v||0})
+for(let j=i+1;j<L.length;j++){const b=L[j],c=b.c,last=out[out.length-1],up=last.c>last.o,R=out.slice(-N)
+let hiR=-Infinity,loR=Infinity
+R.forEach((x=>{hiR=Math.max(hiR,x.h)
+loR=Math.min(loR,x.l)}))
+let o=null
+if(up){if(c>last.c)o=last.c
+else if(c<loR)o=last.o}else{if(c<last.c)o=last.c
+else if(c>hiR)o=last.o}if(o!=null)out.push({t:b.t,o,c,h:Math.max(o,c),l:Math.min(o,c),v:b.v||0})}return out}function kagi(L,R){const pts=[]
+if(!L.length)return pts
+let dir=0,ext=L[0].c
+pts.push({t:L[0].t,v:ext})
+let sh=null,wa=null,yang=true
+const close=()=>{const p=pts[pts.length-1],q=pts[pts.length-2]
+if(!q)return
+if(p.v>q.v){if(sh!=null&&p.v>sh)yang=true
+sh=p.v}else{if(wa!=null&&p.v<wa)yang=false
+wa=p.v}p.y=yang}
+for(let i=1;i<L.length;i++){const b=L[i],c=b.c
+if(dir===0){if(Math.abs(c-ext)>=R){dir=c>ext?1:-1
+ext=c
+pts.push({t:b.t,v:c})}continue}if(dir===1){if(c>ext){ext=c
+pts[pts.length-1].v=c}else if(ext-c>=R){close()
+dir=-1
+ext=c
+pts.push({t:b.t,v:c})}}else{if(c<ext){ext=c
+pts[pts.length-1].v=c}else if(c-ext>=R){close()
+dir=1
+ext=c
+pts.push({t:b.t,v:c})}}}close()
+let y=true
+pts.forEach((p=>{if(p.y!=null)y=p.y
+p.y=y}))
+return pts.map((p=>({t:p.t,o:p.v,h:p.v,l:p.v,c:p.v,v:0,yang:p.y})))}function pnf(L,B,R){const cols=[]
+if(!L.length)return cols
+const fl=x=>Math.floor(x/B+1e-9)*B,ce=x=>Math.ceil(x/B-1e-9)*B
+let ref=fl(L[0].c),cur=null
+for(const b of L){const c=b.c
+if(!cur){if(c>=ref+B){cur={x:true,lo:ref,hi:fl(c),t:b.t}}else if(c<=ref-B){cur={x:false,hi:ref,lo:ce(c),t:b.t}}continue}if(cur.x){if(c>=cur.hi+B)cur.hi=fl(c)
+else if(c<=cur.hi-R*B){cols.push(cur)
+cur={x:false,hi:cur.hi-B,lo:ce(c),t:b.t}}}else{if(c<=cur.lo-B)cur.lo=ce(c)
+else if(c>=cur.lo+R*B){cols.push(cur)
+cur={x:true,lo:cur.lo+B,hi:fl(c),t:b.t}}}}if(cur)cols.push(cur)
+return cols.map((k=>{const lo=Math.min(k.lo,k.hi),hi=Math.max(k.lo,k.hi)
+return{t:k.t,o:k.x?lo:hi,c:k.x?hi:lo,h:hi,l:lo,v:0,pnf:{box:B,x:k.x}}}))}function rangeb(L,Rg){const out=[]
+let cb=null,k=0,tb=0
+const eps=Rg*1e-9
+const push=x=>{if(stamp(x,tb,k)){out.push(x)
+k++}}
+const feed=(p,vv)=>{if(!cb){cb={o:p,h:p,l:p,c:p,v:0}
+return}for(let g=0;g<500&&p>cb.l+Rg+eps;g++){const top=cb.l+Rg
+cb.h=top
+cb.c=top
+push(cb)
+cb={o:top,h:top,l:top,c:top,v:0}}for(let g=0;g<500&&p<cb.h-Rg-eps;g++){const bot=cb.h-Rg
+cb.l=bot
+cb.c=bot
+push(cb)
+cb={o:bot,h:bot,l:bot,c:bot,v:0}}if(p>cb.h)cb.h=p
+if(p<cb.l)cb.l=p
+cb.c=p
+cb.v+=vv}
+for(const b of L){tb=b.t
+k=0
+const v=(b.v||0)/4
+feed(b.o,v)
+if(b.c>=b.o){feed(b.l,v)
+feed(b.h,v)}else{feed(b.h,v)
+feed(b.l,v)}feed(b.c,v)
+if(cb&&cb.t==null){}}if(cb){const x=Object.assign({},cb)
+if(stamp(x,tb,k))out.push(x)}return out}const BOXC={k:'',B:0}
+function boxKey(){const c=bk()
+return cur+'|'+res+'|'+CS.type+'|'+c.m+'|'+c.len+'|'+c.box}function boxFix(L,fresh){const k=boxKey()
+if(fresh||BOXC.k!==k||!(BOXC.B>0)){BOXC.k=k
+BOXC.B=boxOf(L.length>1?L.slice(0,-1):L)}return BOXC.B}function build(L,fresh){const c=bk(),B=boxFix(L,fresh),k=CS.type
+let o=[]
+if(k==='renko')o=renko(L,B)
+else if(k==='lbreak')o=lbreak(L,c.lines)
+else if(k==='kagi')o=kagi(L,B)
+else if(k==='pnf')o=pnf(L,B,c.rev)
+else if(k==='rangeb')o=rangeb(L,B)
+const out=[]
+let last=-Infinity
+for(const x of o){if(x.t==null)continue
+const s=Math.floor(x.t/1e3)
+if(s<=last)continue
+last=s
+out.push(x)}out.box=B
+return out}let VOLREF=1
+function volRef(L){const v=L.slice(-400).map((b=>b.v||0)).filter((x=>x>0)).sort(((a,b)=>a-b))
+VOLREF=v.length?v[Math.floor(v.length*.95)]||v[v.length-1]:1}const UD=()=>{try{const c=ccRes()
+return[hexA(c.body.u,100),hexA(c.body.d,100),c.body.u,c.body.d]}catch(e){const u=upDn()
+return[u[0],u[1],u[0],u[1]]}}
+function pt(b){const k=CS.type,time=toChart(b).time
+if(k==='volc'){const w=VOLREF>0?Math.sqrt(Math.min(1,(b.v||0)/VOLREF)):1
+return{time,open:b.o,high:b.h,low:b.l,close:b.c,wk:Math.max(.12,w)}}if(k==='hilo'){const[U,D]=UD()
+return{time,open:b.l,high:b.h,low:b.l,close:b.h,color:b.c>=b.o?U:D,noWick:true}}if(k==='hlca')return{time,open:b.c,high:b.h,low:b.l,close:b.c}
+if(k==='kagi'){const[U,D]=UD()
+return{time,value:b.c,color:b.yang?U:D}}if(k==='pnf'){const[U,D]=UD()
+return{time,open:b.o,high:b.h,low:b.l,close:b.c,color:b.pnf.x?U:D,pnf:b.pnf}}return{time,open:b.o,high:b.h,low:b.l,close:b.c}}const oMake=makeSeries
+makeSeries=function(){const k=CS.type
+if(!isB()&&!isT())return oMake()
+const[U,D,u,d]=UD(),blue=themeVar('--blue')||'#2962ff'
+const base={lastValueVisible:false,priceLineVisible:CS.pline,priceLineStyle:1,priceLineWidth:1,priceLineColor:blue,priceFormat:pfDec()}
+if(k==='hlca')return addS('HLCArea',Object.assign(base,{highLineColor:U,lowLineColor:D,closeLineColor:blue,closeLineWidth:2,highFillColor:hexA(u,16),lowFillColor:hexA(d,16)}))
+if(k==='kagi')return addS('Line',Object.assign(base,{color:U,lineWidth:2,lineType:1}))
+return addS('Candlestick',Object.assign(base,{upColor:U,downColor:D,borderVisible:false,wickUpColor:U,wickDownColor:D,wickVisible:k!=='hilo'}))}
+let lastBuild=0,tmr=0,lastTy=CS.type
+const oSet=setSeriesData
+setSeriesData=function(list){if(isB()){DISP=build(list,true)
+try{series.setData(DISP.map(pt))}catch(e){}lastBuild=Date.now()
+bplSync()
+if(lastTy!==CS.type){lastTy=CS.type
+try{chart.timeScale().scrollToRealTime()}catch(e){}}return}if(lastTy!==CS.type&&BRICK[lastTy]){lastTy=CS.type
+DISP=null
+try{setTimeout((()=>{try{chart.timeScale().scrollToRealTime()}catch(e){}}),0)}catch(e){}}lastTy=CS.type
+DISP=null
+bplSync()
+if(isT()){if(CS.type==='volc')volRef(list)
+try{series.setData(list.map(pt))}catch(e){}return}return oSet(list)}
+const oUpd=updSeries
+updSeries=function(list,ts){if(isB()){const src=list
+const run=()=>{tmr=0
+try{const prevN=DISP?DISP.length:0
+DISP=build(src)
+series.setData(DISP.map(pt))
+lastBuild=Date.now()
+if(DISP.length!==prevN){try{indSchedule(true)}catch(e){}}}catch(e){}}
+const gap=Date.now()-lastBuild
+if(gap>=400)run()
+else if(!tmr)tmr=setTimeout(run,400-gap)
+bplSync()
+return}if(isT()){const set=new Set(ts)
+list.slice(-Math.max(ts.length+2,3)).forEach((b=>{if(set.has(b.t)){try{series.update(pt(b))}catch(e){}}}))
+return}return oUpd(list,ts)}
+try{const oLive=ccLive
+ccLive=function(){const r=oLive.apply(this,arguments)
+if((isB()||isT())&&series){try{rebuildSeries()}catch(e){}}return r}}catch(e){}let BPL=null,BPLs=null
+function bplSync(){try{if(!series)return
+const lb=lastBars[lastBars.length-1]
+if(!isB()||!DISP||!lb){if(BPL&&BPLs){try{BPLs.removePriceLine(BPL)}catch(e){}}BPL=null
+BPLs=null
+return}if(BPLs!==series){BPL=null
+BPLs=series}let o={}
+try{o=series.options()}catch(e){}if(o.priceLineVisible)try{series.applyOptions({priceLineVisible:false})}catch(e){}const col=o.priceLineColor||'#2962ff',on=CS.pline!==false
+if(!BPL)BPL=series.createPriceLine({price:lb.c,color:col,lineWidth:1,lineStyle:1,axisLabelVisible:false,lineVisible:on})
+else BPL.applyOptions({price:lb.c,color:col,lineVisible:on})}catch(e){}}window.bplSync=bplSync
+setInterval((()=>{if(isB())bplSync()}),1e3)
+try{const oO=ohlcShow
+ohlcShow=function(b){if(b&&DISP&&DISP.length&&isB()&&b===lastBars[lastBars.length-1])b=DISP[DISP.length-1]
+return oO.call(this,b)}}catch(e){}try{const oD=indData
+indData=function(){if(!DISP)return oD.apply(this,arguments)
+const S=lastBars
+lastBars=DISP
+try{return oD.apply(this,arguments)}finally{lastBars=S}}}catch(e){}try{const oB=btimes
+btimes=function(){if(!DISP)return oB.apply(this,arguments)
+const S=lastBars
+lastBars=DISP
+try{return oB.apply(this,arguments)}finally{lastBars=S}}}catch(e){}try{const oP=pcvDraw
+pcvDraw=function(){if(!DISP)return oP.apply(this,arguments)
+const S=lastBars
+lastBars=DISP
+try{return oP.apply(this,arguments)}finally{lastBars=S}}}catch(e){}try{const oX=xhBar
+xhBar=function(t){if(!DISP)return oX.apply(this,arguments)
+const S=lastBars
+lastBars=DISP
+try{return oX.apply(this,arguments)}finally{lastBars=S}}}catch(e){}try{const oS=indSig
+indSig=function(){const s=oS.apply(this,arguments)
+return DISP?s+'|d'+DISP.length+'|'+CS.type:s}}catch(e){}const ICO={volc:U=>'<svg viewBox="0 0 30 30"><g class="v1"><line x1="7" y1="5" x2="7" y2="25" stroke="'+U[0]+'" stroke-width="1.4"/><rect x="2.5" y="9" width="9" height="11" rx="1" fill="'+U[0]+'"/></g><g class="v2"><line x1="19.5" y1="8" x2="19.5" y2="26" stroke="'+U[1]+'" stroke-width="1.4"/><rect x="17.5" y="12" width="4" height="9" rx="1" fill="'+U[1]+'"/></g><g class="v3"><line x1="26" y1="6" x2="26" y2="22" stroke="'+U[0]+'" stroke-width="1.4"/><rect x="24" y="9" width="4" height="8" rx="1" fill="'+U[0]+'"/></g></svg>',hlca:U=>'<svg viewBox="0 0 30 30" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="a" d="M3 12l6-5 6 3 6-6 6 3v9l-6 3-6-4-6 5-6-3z" fill="'+U[0]+'" fill-opacity=".18" stroke="none"/><path d="M3 12l6-5 6 3 6-6 6 3" stroke="'+U[0]+'" stroke-width="1.4"/><path d="M3 21l6-3 6 4 6-5 6 3" stroke="'+U[1]+'" stroke-width="1.4"/><path class="c" d="M3 17l6-6 6 5 6-9 6 6" stroke="'+U[2]+'" stroke-width="2"/></svg>',hilo:U=>'<svg viewBox="0 0 30 30"><rect class="h1" x="4" y="7" width="5" height="14" rx="1" fill="'+U[0]+'"/><rect class="h2" x="12.5" y="11" width="5" height="13" rx="1" fill="'+U[1]+'"/><rect class="h3" x="21" y="4" width="5" height="15" rx="1" fill="'+U[0]+'"/></svg>',renko:U=>'<svg viewBox="0 0 30 30"><rect class="r1" x="2" y="20" width="6" height="6" rx=".8" fill="'+U[0]+'"/><rect class="r2" x="8.5" y="14" width="6" height="6" rx=".8" fill="'+U[0]+'"/><rect class="r3" x="15" y="8" width="6" height="6" rx=".8" fill="'+U[0]+'"/><rect class="r4" x="21.5" y="14" width="6" height="6" rx=".8" fill="'+U[1]+'"/></svg>',lbreak:U=>'<svg viewBox="0 0 30 30"><rect class="r1" x="2" y="17" width="6" height="9" rx=".8" fill="'+U[0]+'"/><rect class="r2" x="8.5" y="10" width="6" height="7" rx=".8" fill="'+U[0]+'"/><rect class="r3" x="15" y="4" width="6" height="6" rx=".8" fill="'+U[0]+'"/><rect class="r4" x="21.5" y="4" width="6" height="12" rx=".8" fill="'+U[1]+'"/></svg>',kagi:U=>'<svg viewBox="0 0 30 30" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="k" d="M3 24V14h5v6h5V6h5v10h5V9h4" stroke="'+U[0]+'" stroke-width="2.2"/><path d="M18 16h5V9" stroke="'+U[1]+'" stroke-width="1.6"/></svg>',pnf:U=>'<svg viewBox="0 0 30 30" fill="none" stroke-width="1.8" stroke-linecap="round"><g class="p1" stroke="'+U[0]+'"><path d="M3 20l5 5M8 20l-5 5M3 13l5 5M8 13l-5 5M3 6l5 5M8 6l-5 5"/></g><g class="p2" stroke="'+U[1]+'"><circle cx="15" cy="9.5" r="2.6"/><circle cx="15" cy="16.5" r="2.6"/></g><g class="p3" stroke="'+U[0]+'"><path d="M20 13l5 5M25 13l-5 5M20 6l5 5M25 6l-5 5"/></g></svg>',rangeb:U=>'<svg viewBox="0 0 30 30"><g class="r1"><line x1="5" y1="12" x2="5" y2="24" stroke="'+U[0]+'" stroke-width="1.4"/><rect x="2.5" y="14" width="5" height="8" rx="1" fill="'+U[0]+'"/></g><g class="r2"><line x1="12.5" y1="7" x2="12.5" y2="19" stroke="'+U[0]+'" stroke-width="1.4"/><rect x="10" y="9" width="5" height="8" rx="1" fill="'+U[0]+'"/></g><g class="r3"><line x1="20" y1="3" x2="20" y2="15" stroke="'+U[0]+'" stroke-width="1.4"/><rect x="17.5" y="5" width="5" height="8" rx="1" fill="'+U[0]+'"/></g><g class="r4"><line x1="27" y1="7" x2="27" y2="19" stroke="'+U[1]+'" stroke-width="1.4"/><rect x="24.5" y="9" width="5" height="8" rx="1" fill="'+U[1]+'"/></g></svg>'}
+const st=document.createElement('style')
+st.textContent='.tyic[data-k=volc] svg g{transform-origin:center;animation:ncGrow 1.9s ease-in-out infinite}.tyic[data-k=volc] svg .v2{animation-delay:.4s}.tyic[data-k=volc] svg .v3{animation-delay:.8s}'+'.tyic[data-k=hlca] svg .a{animation:ncBreath 2.4s ease-in-out infinite}.tyic[data-k=hlca] svg .c{stroke-dasharray:40;--dl:40;animation:ncDraw 2.6s ease-in-out infinite}'+'.tyic[data-k=hilo] svg rect{transform-origin:center;animation:ncGrow 1.8s ease-in-out infinite}.tyic[data-k=hilo] svg .h2{animation-delay:.3s}.tyic[data-k=hilo] svg .h3{animation-delay:.6s}'+'.tyic[data-k=renko] svg rect,.tyic[data-k=lbreak] svg rect,.tyic[data-k=rangeb] svg g{animation:ty2Pop 2.4s ease-in-out infinite;transform-origin:center}'+'.tyic svg .r2{animation-delay:.3s!important}.tyic svg .r3{animation-delay:.6s!important}.tyic svg .r4{animation-delay:.9s!important}'+'.tyic[data-k=kagi] svg .k{stroke-dasharray:70;--dl:70;animation:ncDraw 2.8s ease-in-out infinite}'+'.tyic[data-k=pnf] svg g{animation:ty2Pop 2.4s ease-in-out infinite;transform-origin:center}.tyic[data-k=pnf] svg .p2{animation-delay:.4s}.tyic[data-k=pnf] svg .p3{animation-delay:.8s}'+'@keyframes ty2Pop{0%,100%{opacity:.55}40%,60%{opacity:1}}'+'.ty2set{display:flex;flex-direction:column;gap:6px;margin:4px 0 2px}.ty2note{margin:8px 18px 4px;font-size:12.5px;line-height:1.4;color:var(--muted)}'+'.ty2ch{display:flex;flex-wrap:wrap;gap:6px;padding:4px 18px 8px}.ty2ch button{width:auto!important;min-width:44px;height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--line,#2a2a2a);background:transparent;color:var(--fg);font:600 13px -apple-system,system-ui,sans-serif}'+'.ty2ch button.on{background:var(--gold);border-color:var(--gold);color:#16120a}'+'.ty2box{display:flex;align-items:center;gap:10px;padding:4px 18px 8px}.ty2box input{flex:1;min-width:0;height:40px;border-radius:12px;border:1px solid var(--line,#2a2a2a);background:transparent;color:var(--fg);font:500 16px -apple-system,system-ui,sans-serif;padding:0 12px;font-variant-numeric:tabular-nums}'+'.ty2cur{padding:0 18px 6px;font-size:12.5px;color:var(--muted)}.ty2cur b{color:var(--fg);font-weight:600;font-variant-numeric:tabular-nums}'+'@media (prefers-reduced-motion:reduce){.tyic[data-k] svg *{animation:none!important}}'
+document.head.appendChild(st)
+function setPage(b){const c=bk()
+const ch=(lab,vals,get,setv,fmtv)=>{shEl(b,'sh-l',lab)
+const w=document.createElement('div')
+w.className='ty2ch'
+vals.forEach((v=>{const x=document.createElement('button')
+x.type='button'
+x.textContent=fmtv?fmtv(v):String(v)
+if(get()===v)x.classList.add('on')
+x.onclick=()=>{setv(v)
+saveCS()
+rebuildSeries()
+try{indSchedule(true)}catch(e){}hubRender()}
+w.appendChild(x)}))
+b.appendChild(w)}
+ch(ty2t('box'),['atr','fix'],(()=>c.m),(v=>{c.m=v
+if(v==='fix'&&!(c.box>0)){c.box=boxOf(lastBars)}}),(v=>v==='atr'?ty2t('auto'):ty2t('fixed')))
+if(c.m==='atr')ch(ty2t('atrlen'),[7,10,14,20,50],(()=>c.len),(v=>{c.len=v}))
+else{const w=document.createElement('div')
+w.className='ty2box'
+const i=document.createElement('input')
+i.type='text'
+i.inputMode='decimal'
+i.value=String(c.box)
+i.onchange=()=>{const v=parseFloat(String(i.value).replace(',','.'))
+if(v>0){c.box=v
+saveCS()
+rebuildSeries()
+try{indSchedule(true)}catch(e){}hubRender()}else i.value=String(c.box)}
+w.appendChild(i)
+b.appendChild(w)}if(CS.type==='pnf')ch(ty2t('rev'),[1,2,3,4,5],(()=>c.rev),(v=>{c.rev=v}))
+if(CS.type==='lbreak')ch(ty2t('lines'),[2,3,4,5],(()=>c.lines),(v=>{c.lines=v}))
+const cur=document.createElement('div')
+cur.className='ty2cur'
+const B=DISP&&DISP.box?DISP.box:boxOf(lastBars)
+cur.innerHTML=ty2t('now')+': <b></b>'
+cur.querySelector('b').textContent=fmt(B,dec)
+b.appendChild(cur)
+const nt=document.createElement('div')
+nt.className='ty2note'
+nt.textContent=ty2t('note')
+b.appendChild(nt)}const oPage=pageType
+pageType=function(b){oPage(b)
+try{const U=UD(),blue=themeVar('--blue')||'#2962ff',cols=[U[0],U[1],blue]
+const rows=[...b.querySelectorAll('.tyrow')]
+const mk=k=>{const ic=document.createElement('span')
+ic.className='tyic'
+ic.dataset.k=k
+ic.innerHTML=ICO[k](cols)
+const it=shItem(b,ty2t(k),{left:ic,check:CS.type===k,on:()=>{if(CS.type===k){if(BRICK[k])hubPage(ty2t('sett'),setPage)
+return}CS.type=k
+saveCS()
+rebuildSeries()
+try{indSchedule(true)}catch(e){}hubRender()}})
+it.classList.add('tyrow')
+const sp=ic.nextSibling
+if(sp&&sp.tagName==='SPAN'){const nm=sp.textContent
+sp.className='tytx'
+sp.textContent=''
+const bb=document.createElement('span')
+bb.textContent=nm
+const sm=document.createElement('small')
+sm.textContent=ty2t('d_'+k)
+sp.appendChild(bb)
+sp.appendChild(sm)}return it}
+const after=(key,el)=>{const r=rows.find((x=>x.querySelector('.tyic[data-k='+key+']')))
+if(r)r.after(el)
+else b.appendChild(el)}
+const v=mk('volc')
+after('columns',v)
+const h=mk('hilo')
+v.after(h)
+const a=mk('hlca')
+after('area',a)
+shEl(b,'sh-l',ty2t('g3'));['renko','lbreak','kagi','pnf','rangeb'].forEach((k=>mk(k)))
+if(BRICK[CS.type])shItem(b,ty2t('set'),{on:()=>hubPage(ty2t('sett'),setPage)})}catch(e){}}})()

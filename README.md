@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.53.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.54.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.53.1 — Scroll bar
+### 🆕 New in 1.54.0 — New chart types
+
+- 🧱 8 new chart types, 18 in total: Volume candles, High-low, HLC area and the new "Price-based" group with Renko, Line Break, Kagi, Point & Figure and Range.
+- ⚙️ Settings for the price-based types: automatic (ATR) or fixed box, Point & Figure reversal, Line Break lines.
+- 📐 Indicators, signals, crosshair and drawings work on the bricks and columns shown.
+
+### Previously in 1.53.1 — Scroll bar
 
 - ↕️ A clearly visible light grey scroll bar in every menu and long list; on the indicator pages it runs in its own lane, without covering the rows.
 - 🗂️ The library categories stay pinned to the top while you scroll.
@@ -78,11 +84,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🗂️ A tidier library: categories (Averages, Bands, Trend, Oscillators, Volatility, Volume, Levels), short name first and a "+" to add right away.
 - 📖 A simple explanation of all 83 indicators, in 5 languages.
 
-### Previously in 1.52.0 — Drawings on the second chart
+<details>
+<summary>Previously in 1.52.0 — Drawings on the second chart</summary>
 
 - ✏️ The bottom chart now shows the drawings of its symbol too; with the same symbol on both charts, what you draw appears below right away.
 - 🖐️ With 2 charts, the top chart takes the whole screen while you draw, then the 2 charts come back.
 - 🎚️ Every slider in the app now reaches the end; the bottom chart legend follows the arrow and the legend settings.
+
+</details>
 
 <details>
 <summary>Previously in 1.51.0 — Indicators on the second chart</summary>
@@ -101,13 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 </details>
 
-<details>
-<summary>Previously in 1.49.6 — Layout explanation</summary>
-
-- 📝 The hub's Save page now explains exactly what a layout saves, indicators included, and when it is updated.
-
-</details>
-
 ---
 
 ## 🚀 Features
@@ -123,7 +125,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 ### 📊 Chart
 - Full-screen chart with **live updates** and a candle **countdown**
 - **Timeframes:** minutes 1m · 3m · 5m · 15m · 30m · 45m — hours 1H · 2H · 3H · 4H — days 1D · 1W · 1M · 3M · 6M · 12M — plus your own **custom timeframes** (e.g. 7m, 90m, 2D) and **favourites**
-- **Chart types:** Candles · Hollow candles · Heikin Ashi · Bars · Columns · Line · Line with markers · Step line · Area · Baseline
+- **Chart types (18):** Candles · Hollow candles · Heikin Ashi · Bars · Columns · Volume candles · High-low · Line · Line with markers · Step line · Area · HLC area · Baseline · and price-based: Renko · Line Break · Kagi · Point & Figure · Range (ATR or fixed box)
 - **Chart appearance:** candles, background, grid and legend in one page with a live preview
 - **Timeframe window:** tap the timeframe for every timeframe; press and hold it on the chart for the wheel of your favourites
 - **Crosshair** with price and time labels and a **"+" button** for quick alerts
@@ -271,7 +273,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.53.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.54.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -341,7 +343,7 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Stocks: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, with exchange hours |
 | ✅ | Years of candle history (from 2011–2012) for gold, silver, oil, indices and EURUSD |
 | ✅ | Personal dashboard, market sessions and session notifications |
-| ✅ | 10 chart types, Chart appearance, favourite and custom timeframes, full screen |
+| ✅ | 18 chart types (including Renko, Line Break, Kagi, Point & Figure, Range), Chart appearance, favourite and custom timeframes, full screen |
 | ✅ | Share as photo or video, notifications in your language |
 | ✅ | Ruler, favourite drawings, drawing search and categories |
 | ✅ | Our own chart engine: NexusCharts Engine |

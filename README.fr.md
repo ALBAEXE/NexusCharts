@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.53.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.54.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.53.1 — Barre de défilement
+### 🆕 Nouveautés de la 1.54.0 — Nouveaux types de graphique
+
+- 🧱 8 nouveaux types de graphique, 18 au total : Bougies de volume, Haut-bas, Aire HLC et le nouveau groupe « Basés sur le prix » avec Renko, Line Break, Kagi, Point & Figure et Range.
+- ⚙️ Réglages des types basés sur le prix : box automatique (ATR) ou fixe, inversion du Point & Figure, lignes du Line Break.
+- 📐 Indicateurs, signaux, réticule et dessins travaillent sur les briques et colonnes affichées.
+
+### Auparavant, dans la 1.53.1 — Barre de défilement
 
 - ↕️ Une barre de défilement gris clair bien visible dans tous les menus et longues listes ; sur les pages des indicateurs elle a son propre couloir, sans couvrir les lignes.
 - 🗂️ Les catégories de la bibliothèque restent collées en haut pendant le défilement.
@@ -78,11 +84,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🗂️ Bibliothèque mieux rangée : catégories (Moyennes, Bandes, Tendance, Oscillateurs, Volatilité, Volume, Niveaux), nom court en avant et « + » pour ajouter tout de suite.
 - 📖 Une explication simple des 83 indicateurs, en 5 langues.
 
-### Auparavant, dans la 1.52.0 — Dessins sur le second graphique
+<details>
+<summary>Auparavant, dans la 1.52.0 — Dessins sur le second graphique</summary>
 
 - ✏️ Le graphique du bas affiche aussi les dessins de son symbole ; avec le même symbole en haut et en bas, ce que tu dessines apparaît tout de suite en bas.
 - 🖐️ Avec 2 graphiques, pendant que tu dessines le graphique du haut prend tout l'écran, puis les 2 graphiques reviennent.
 - 🎚️ Tous les curseurs de l'app vont jusqu'au bout ; la légende du graphique du bas suit la flèche et les réglages de la légende.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.51.0 — Indicateurs sur le second graphique</summary>
@@ -101,13 +110,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 </details>
 
-<details>
-<summary>Auparavant, dans la 1.49.6 — Explication des mises en page</summary>
-
-- 📝 La page Enregistrer du Hub explique précisément ce qu'enregistre une mise en page, indicateurs compris, et quand elle est mise à jour.
-
-</details>
-
 ---
 
 ## 🚀 Fonctions
@@ -123,7 +125,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 ### 📊 Graphique
 - Graphique plein écran avec **mise à jour en direct** et **compte à rebours** de la bougie
 - **Unités de temps :** minutes 1m · 3m · 5m · 15m · 30m · 45m — heures 1H · 2H · 3H · 4H — jours 1D · 1W · 1M · 3M · 6M · 12M — plus tes **unités personnalisées** (ex. 7m, 90m, 2D) et tes **favoris**
-- **Types de graphique :** Bougies · Bougies creuses · Heikin Ashi · Barres · Colonnes · Ligne · Ligne avec points · Ligne en escalier · Aire · Ligne de base
+- **Types de graphique (18) :** Bougies · Bougies creuses · Heikin Ashi · Barres · Colonnes · Bougies de volume · Haut-bas · Ligne · Ligne avec points · Ligne en escalier · Aire · Aire HLC · Ligne de base · et basés sur le prix : Renko · Line Break · Kagi · Point & Figure · Range (box ATR ou fixe)
 - **Apparence du graphique :** bougies, fond, grille et légende sur une seule page avec aperçu en direct
 - **Fenêtre des unités de temps :** touche l'unité pour les voir toutes ; maintiens-la sur le graphique pour la roue de tes favoris
 - **Réticule** avec étiquettes de prix et d'heure et **bouton « + »** pour créer des alertes rapides
@@ -271,7 +273,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.53.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.54.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -341,7 +343,7 @@ Pas encore : ils restent sur l'appareil où tu les as créés.
 | ✅ | Actions : Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, avec les horaires de Bourse |
 | ✅ | Des années d'historique des bougies (depuis 2011–2012) pour l'or, l'argent, le pétrole, les indices et l'EURUSD |
 | ✅ | Tableau de bord personnel, séances de marché et notifications des séances |
-| ✅ | 10 types de graphique, Apparence du graphique, unités de temps favorites et personnalisées, plein écran |
+| ✅ | 18 types de graphique (dont Renko, Line Break, Kagi, Point & Figure, Range), Apparence du graphique, unités de temps favorites et personnalisées, plein écran |
 | ✅ | Partage en photo ou vidéo, notifications dans ta langue |
 | ✅ | Règle, dessins favoris, recherche et catégories des dessins |
 | ✅ | Notre propre moteur graphique : NexusCharts Engine |
