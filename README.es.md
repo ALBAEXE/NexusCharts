@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.51.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.52.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.51.0 — Indicadores en el segundo gráfico
+### 🆕 Novedades de la 1.52.0 — Dibujos en el segundo gráfico
+
+- ✏️ El gráfico de abajo muestra también los dibujos de su símbolo; con el mismo símbolo arriba y abajo, lo que dibujas aparece enseguida abajo.
+- 🖐️ Con 2 gráficos, mientras dibujas el gráfico de arriba ocupa toda la pantalla y luego vuelven los 2 gráficos.
+- 🎚️ Todos los deslizadores de la app llegan hasta el final; la leyenda del gráfico de abajo sigue la flecha y los ajustes de la leyenda.
+
+### Anteriormente, en la 1.51.0 — Indicadores en el segundo gráfico
 
 - 📈 Los indicadores ya funcionan también en el gráfico de abajo: líneas, señales, zonas, etiquetas y paneles como RSI y MACD, idénticos a los de arriba y actualizados en directo.
 - ⇅ Al intercambiar los gráficos, cada gráfico conserva sus indicadores activos.
@@ -78,9 +84,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎯 El gráfico de arriba es el activo (borde dorado); el de abajo se actualiza en directo, con cuenta atrás, cruz enlazada y marca de agua.
 - ⇅ Un toque intercambia los dos gráficos: cada gráfico conserva sus indicadores.
 
-### Anteriormente, en la 1.49.6 — Explicación de los diseños
+<details>
+<summary>Anteriormente, en la 1.49.6 — Explicación de los diseños</summary>
 
 - 📝 La página Guardar del Hub explica con precisión qué guarda un diseño, indicadores incluidos, y cuándo se actualiza.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.49.5 — Copyright en la app</summary>
@@ -93,14 +102,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.49.4 — Motor protegido</summary>
 
 - 🔒 El motor gráfico publicado es ilegible y más ligero: el código de NexusCharts está más protegido.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.49.3 — Copyright</summary>
-
-- ©️ La app y el motor gráfico indican «Copyright (c) 2026 NexusCharts. Todos los derechos reservados».
-- 📦 El motor gráfico publicado es más ligero.
 
 </details>
 
@@ -124,7 +125,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - **Ventana de temporalidades:** toca la temporalidad para verlas todas; mantenla pulsada en el gráfico para la rueda de tus favoritas
 - **Retícula** con etiquetas de precio y hora y **botón "+"** para crear alertas rápidas
 - **Compara** un segundo símbolo en porcentaje
-- **Multigráfico:** dos gráficos uno encima del otro, cada uno con su símbolo, temporalidad e indicadores, cruz enlazada e intercambio con un toque
+- **Multigráfico:** dos gráficos uno encima del otro, cada uno con su símbolo, temporalidad, indicadores y dibujos, cruz enlazada e intercambio con un toque
 - Pellizca para hacer zoom, arrastra para desplazarte, comparte el gráfico como **foto o vídeo corto**
 
 ### 📈 Indicadores
@@ -266,7 +267,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.51.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.52.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -342,7 +343,8 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Motor gráfico propio: NexusCharts Engine |
 | ✅ | Multigráfico en el móvil: 2 gráficos con cruz enlazada |
 | ✅ | Indicadores también en el segundo gráfico |
-| 🔜 | Dibujos también en el segundo gráfico; 3 y 4 gráficos en ordenador e iPad |
+| ✅ | Indicadores y dibujos también en el segundo gráfico |
+| 🔜 | 3 y 4 gráficos en ordenador e iPad |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
 | 💡 | Sincronización entre dispositivos |

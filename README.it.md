@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.51.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.52.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.51.0 — Indicatori nel secondo grafico
+### 🆕 Novità della 1.52.0 — Disegni nel secondo grafico
+
+- ✏️ Il grafico sotto mostra anche i disegni del suo strumento; con lo stesso strumento sopra e sotto, ciò che disegni compare subito anche sotto.
+- 🖐️ Con 2 grafici, mentre disegni il grafico in alto prende tutto lo schermo e poi tornano i 2 grafici.
+- 🎚️ Tutte le leve dell'app arrivano fino in fondo; la legenda del grafico sotto segue la freccia e le impostazioni della legenda.
+
+### In precedenza, nella 1.51.0 — Indicatori nel secondo grafico
 
 - 📈 Gli indicatori funzionano anche nel grafico sotto: linee, segnali, zone, etichette e riquadri come RSI e MACD, identici a quelli in alto e aggiornati dal vivo.
 - ⇅ Scambiando i grafici, ogni grafico porta con sé i suoi indicatori accesi.
@@ -78,9 +84,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎯 Il grafico in alto è quello attivo (bordo dorato); quello sotto si aggiorna dal vivo, con conto alla rovescia, mirino collegato e filigrana.
 - ⇅ Un tocco scambia i due grafici: ogni grafico porta con sé i suoi indicatori.
 
-### In precedenza, nella 1.49.6 — Spiegazione dei layout
+<details>
+<summary>In precedenza, nella 1.49.6 — Spiegazione dei layout</summary>
 
 - 📝 La pagina Salva del Hub spiega con precisione cosa salva un layout, indicatori compresi, e quando si aggiorna.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.49.5 — Copyright nell'app</summary>
@@ -93,14 +102,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.49.4 — Motore protetto</summary>
 
 - 🔒 Il motore grafico pubblicato è illeggibile e più leggero: il codice di NexusCharts è più protetto.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.49.3 — Copyright</summary>
-
-- ©️ App e motore grafico riportano «Copyright (c) 2026 NexusCharts. Tutti i diritti riservati».
-- 📦 Il motore grafico pubblicato è più leggero.
 
 </details>
 
@@ -124,7 +125,7 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - **Finestra dei timeframe:** tocca il timeframe per vederli tutti; tienilo premuto sul grafico per la ruota dei tuoi preferiti
 - **Mirino** con etichette di prezzo e orario e **pulsante "+"** per creare alert al volo
 - **Confronta** un secondo simbolo in percentuale
-- **Multi-grafico:** due grafici uno sopra l'altro, ognuno con strumento, timeframe e indicatori suoi, mirino collegato e scambio con un tocco
+- **Multi-grafico:** due grafici uno sopra l'altro, ognuno con strumento, timeframe, indicatori e disegni suoi, mirino collegato e scambio con un tocco
 - Pizzica per lo zoom, trascina per scorrere, condividi il grafico come **foto o breve video**
 
 ### 📈 Indicatori
@@ -266,7 +267,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.51.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.52.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -342,7 +343,8 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Motore grafico tutto nostro: NexusCharts Engine |
 | ✅ | Multi-grafico sul telefono: 2 grafici con mirino collegato |
 | ✅ | Indicatori anche nel secondo grafico |
-| 🔜 | Disegni anche nel secondo grafico; 3 e 4 grafici su computer e iPad |
+| ✅ | Indicatori e disegni anche nel secondo grafico |
+| 🔜 | 3 e 4 grafici su computer e iPad |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |
 | 💡 | Sincronizzazione tra dispositivi |

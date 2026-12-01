@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.51.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.52.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.51.0 — Indicators on the second chart
+### 🆕 New in 1.52.0 — Drawings on the second chart
+
+- ✏️ The bottom chart now shows the drawings of its symbol too; with the same symbol on both charts, what you draw appears below right away.
+- 🖐️ With 2 charts, the top chart takes the whole screen while you draw, then the 2 charts come back.
+- 🎚️ Every slider in the app now reaches the end; the bottom chart legend follows the arrow and the legend settings.
+
+### Previously in 1.51.0 — Indicators on the second chart
 
 - 📈 Indicators now work on the bottom chart too: lines, signals, zones, labels and panes like RSI and MACD, identical to the top chart and updated live.
 - ⇅ When you swap the charts, each chart keeps its indicators running.
@@ -78,9 +84,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎯 The top chart is the active one (gold border); the one below updates live, with countdown, linked crosshair and watermark.
 - ⇅ One tap swaps the two charts: each chart keeps its own indicators.
 
-### Previously in 1.49.6 — Layout explanation
+<details>
+<summary>Previously in 1.49.6 — Layout explanation</summary>
 
 - 📝 The hub's Save page now explains exactly what a layout saves, indicators included, and when it is updated.
+
+</details>
 
 <details>
 <summary>Previously in 1.49.5 — Copyright in the app</summary>
@@ -93,14 +102,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.49.4 — Protected engine</summary>
 
 - 🔒 The published chart engine is unreadable and lighter: NexusCharts code is better protected.
-
-</details>
-
-<details>
-<summary>Previously in 1.49.3 — Copyright</summary>
-
-- ©️ The app and the chart engine carry "Copyright (c) 2026 NexusCharts. All rights reserved."
-- 📦 The published chart engine is lighter.
 
 </details>
 
@@ -124,7 +125,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - **Timeframe window:** tap the timeframe for every timeframe; press and hold it on the chart for the wheel of your favourites
 - **Crosshair** with price and time labels and a **"+" button** for quick alerts
 - **Compare** a second symbol in percentage mode
-- **Multi-chart:** two charts one above the other, each with its own symbol, timeframe and indicators, linked crosshair and one-tap swap
+- **Multi-chart:** two charts one above the other, each with its own symbol, timeframe, indicators and drawings, linked crosshair and one-tap swap
 - Pinch to zoom, drag to scroll, share the chart as a **photo or short video**
 
 ### 📈 Indicators
@@ -266,7 +267,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.51.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.52.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -342,7 +343,8 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Our own chart engine: NexusCharts Engine |
 | ✅ | Multi-chart on the phone: 2 charts with linked crosshair |
 | ✅ | Indicators on the second chart too |
-| 🔜 | Drawings on the second chart too; 3 and 4 charts on computer and iPad |
+| ✅ | Indicators and drawings on the second chart too |
+| 🔜 | 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
 | 💡 | Sync between devices |
