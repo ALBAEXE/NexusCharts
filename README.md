@@ -342,7 +342,6 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Ruler, favourite drawings, drawing search and categories |
 | ✅ | Our own chart engine: NexusCharts Engine |
 | ✅ | Multi-chart on the phone: 2 charts with linked crosshair |
-| ✅ | Indicators on the second chart too |
 | ✅ | Indicators and drawings on the second chart too |
 | 🔜 | 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |

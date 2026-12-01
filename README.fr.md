@@ -342,7 +342,6 @@ Pas encore : ils restent sur l'appareil où tu les as créés.
 | ✅ | Règle, dessins favoris, recherche et catégories des dessins |
 | ✅ | Notre propre moteur graphique : NexusCharts Engine |
 | ✅ | Multi-graphique sur le téléphone : 2 graphiques avec réticule lié |
-| ✅ | Indicateurs aussi sur le second graphique |
 | ✅ | Indicateurs et dessins aussi sur le second graphique |
 | 🔜 | 3 et 4 graphiques sur ordinateur et iPad |
 | 🔜 | Des années d'historique pour les autres paires Forex |

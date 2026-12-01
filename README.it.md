@@ -342,7 +342,6 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Righello, disegni preferiti, ricerca e categorie dei disegni |
 | ✅ | Motore grafico tutto nostro: NexusCharts Engine |
 | ✅ | Multi-grafico sul telefono: 2 grafici con mirino collegato |
-| ✅ | Indicatori anche nel secondo grafico |
 | ✅ | Indicatori e disegni anche nel secondo grafico |
 | 🔜 | 3 e 4 grafici su computer e iPad |
 | 🔜 | Anni di storico per le altre coppie Forex |

@@ -344,7 +344,6 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Lineal, Lieblingszeichnungen, Suche und Kategorien der Zeichnungen |
 | ✅ | Eigene Chart-Engine: NexusCharts Engine |
 | ✅ | Multi-Chart auf dem Handy: 2 Charts mit verbundenem Fadenkreuz |
-| ✅ | Indikatoren auch im zweiten Chart |
 | ✅ | Indikatoren und Zeichnungen auch im zweiten Chart |
 | 🔜 | 3 und 4 Charts auf Computer und iPad |
 | 🔜 | Jahre an Historie für die übrigen Forex-Paare |
