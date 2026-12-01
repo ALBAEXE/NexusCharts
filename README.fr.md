@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.52.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.53.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.52.0 — Dessins sur le second graphique
+### 🆕 Nouveautés de la 1.53.0 — Aperçu des indicateurs
+
+- 👁️ Touche un indicateur (tes scripts aussi) pour voir son aperçu : un petit graphique réel avec l'instrument que tu regardes, ce qu'il fait et comment le lire, et le bouton pour l'ajouter.
+- 🗂️ Bibliothèque mieux rangée : catégories (Moyennes, Bandes, Tendance, Oscillateurs, Volatilité, Volume, Niveaux), nom court en avant et « + » pour ajouter tout de suite.
+- 📖 Une explication simple des 83 indicateurs, en 5 langues.
+
+### Auparavant, dans la 1.52.0 — Dessins sur le second graphique
 
 - ✏️ Le graphique du bas affiche aussi les dessins de son symbole ; avec le même symbole en haut et en bas, ce que tu dessines apparaît tout de suite en bas.
 - 🖐️ Avec 2 graphiques, pendant que tu dessines le graphique du haut prend tout l'écran, puis les 2 graphiques reviennent.
@@ -78,11 +84,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📈 Les indicateurs fonctionnent aussi sur le graphique du bas : lignes, signaux, zones, étiquettes et panneaux comme RSI et MACD, identiques à ceux du haut et mis à jour en direct.
 - ⇅ En échangeant les graphiques, chaque graphique garde ses indicateurs actifs.
 
-### Auparavant, dans la 1.50.0 — Multi-graphique
+<details>
+<summary>Auparavant, dans la 1.50.0 — Multi-graphique</summary>
 
 - 🪟 Hub › Graphique › **Multi-graphique** : deux graphiques l'un au-dessus de l'autre sur le téléphone, chacun avec son symbole et son unité de temps. 3 et 4 graphiques arriveront avec la version pour ordinateur et iPad.
 - 🎯 Le graphique du haut est l'actif (bordure dorée) ; celui du bas se met à jour en direct, avec compte à rebours, réticule lié et filigrane.
 - ⇅ Un toucher échange les deux graphiques : chaque graphique garde ses indicateurs.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.49.6 — Explication des mises en page</summary>
@@ -95,13 +104,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.49.5 — Copyright dans l'app</summary>
 
 - ©️ En bas du Profil et dans Mentions légales › Crédits : « © 2026 NexusCharts. Tous droits réservés. », dans toutes les langues.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.49.4 — Moteur protégé</summary>
-
-- 🔒 Le moteur graphique publié est illisible et plus léger : le code de NexusCharts est mieux protégé.
 
 </details>
 
@@ -130,6 +132,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 ### 📈 Indicateurs
 - Écran **Indicateurs et métriques** avec recherche, **Favoris** (touche l'étoile) et **Mes scripts**
+- **Aperçu** de chaque indicateur et script avant de l'ajouter : mini graphique en direct, explication et « comment le lire » ; bibliothèque en catégories
 - **75 Techniques :** moyennes mobiles (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bandes et canaux (Bollinger, Keltner, Donchian, Enveloppes, Régression linéaire), tendance (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillateurs (RSI, Stoch RSI, Stochastique, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR et SVP) et niveaux (Pivot Points, ZigZag)
 - **8 Fondamentaux** (calculés à partir des prix) : plus haut/plus bas de la veille et de la semaine précédente, ouverture du jour, range moyen journalier, variation du jour %, volatilité historique, plus haut/plus bas sur 52 semaines, plus haut/plus bas de la session
 - **Légende compacte :** touche un indicateur pour l'**afficher/masquer**, ouvrir ses **réglages** ou le **retirer**
@@ -267,7 +270,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.52.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.53.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -343,6 +346,7 @@ Pas encore : ils restent sur l'appareil où tu les as créés.
 | ✅ | Notre propre moteur graphique : NexusCharts Engine |
 | ✅ | Multi-graphique sur le téléphone : 2 graphiques avec réticule lié |
 | ✅ | Indicateurs et dessins aussi sur le second graphique |
+| ✅ | Aperçu et explication de chaque indicateur |
 | 🔜 | 3 et 4 graphiques sur ordinateur et iPad |
 | 🔜 | Des années d'historique pour les autres paires Forex |
 | 🔜 | Version complète pour ordinateur |

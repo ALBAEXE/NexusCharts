@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.52.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.53.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.52.0 — Drawings on the second chart
+### 🆕 New in 1.53.0 — Indicator preview
+
+- 👁️ Tap an indicator (your scripts too) to see its preview: a small live chart with the symbol you are watching, what it does and how to read it, and a button to add it.
+- 🗂️ A tidier library: categories (Averages, Bands, Trend, Oscillators, Volatility, Volume, Levels), short name first and a "+" to add right away.
+- 📖 A simple explanation of all 83 indicators, in 5 languages.
+
+### Previously in 1.52.0 — Drawings on the second chart
 
 - ✏️ The bottom chart now shows the drawings of its symbol too; with the same symbol on both charts, what you draw appears below right away.
 - 🖐️ With 2 charts, the top chart takes the whole screen while you draw, then the 2 charts come back.
@@ -78,11 +84,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📈 Indicators now work on the bottom chart too: lines, signals, zones, labels and panes like RSI and MACD, identical to the top chart and updated live.
 - ⇅ When you swap the charts, each chart keeps its indicators running.
 
-### Previously in 1.50.0 — Multi-chart
+<details>
+<summary>Previously in 1.50.0 — Multi-chart</summary>
 
 - 🪟 Hub › Chart › **Multi-chart**: two charts one above the other on your phone, each with its own symbol and timeframe. 3 and 4 charts will come with the computer and iPad version.
 - 🎯 The top chart is the active one (gold border); the one below updates live, with countdown, linked crosshair and watermark.
 - ⇅ One tap swaps the two charts: each chart keeps its own indicators.
+
+</details>
 
 <details>
 <summary>Previously in 1.49.6 — Layout explanation</summary>
@@ -95,13 +104,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.49.5 — Copyright in the app</summary>
 
 - ©️ At the bottom of Profile and in Legal › Credits: "© 2026 NexusCharts. All rights reserved.", in every language.
-
-</details>
-
-<details>
-<summary>Previously in 1.49.4 — Protected engine</summary>
-
-- 🔒 The published chart engine is unreadable and lighter: NexusCharts code is better protected.
 
 </details>
 
@@ -130,6 +132,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 ### 📈 Indicators
 - **Indicators & metrics** screen with search, **Favorites** (tap the star) and **My scripts**
+- **Preview** of every indicator and script before adding it: live mini chart, explanation and "how to read it"; library split into categories
 - **75 Technicals:** moving averages (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bands and channels (Bollinger, Keltner, Donchian, Envelopes, Linear Regression), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillators (RSI, Stoch RSI, Stochastic, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR and SVP) and levels (Pivot Points, ZigZag)
 - **8 Fundamentals** (computed from prices): Previous Day High/Low, Previous Week High/Low, Daily Open, Average Daily Range, Daily Change %, Historical Volatility, 52-Week High/Low, Session High/Low
 - **Compact legend:** tap an indicator to **show/hide** it, open its **settings** or **remove** it
@@ -267,7 +270,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.52.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.53.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -343,6 +346,7 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Our own chart engine: NexusCharts Engine |
 | ✅ | Multi-chart on the phone: 2 charts with linked crosshair |
 | ✅ | Indicators and drawings on the second chart too |
+| ✅ | Preview and explanation of every indicator |
 | 🔜 | 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |

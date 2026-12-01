@@ -1,13 +1,12 @@
-# v1.52.0 — Drawings on the second chart
+# v1.53.0 — Indicator preview
 ### New
-- The bottom chart of the multi-chart view now shows the drawings of its symbol (trend lines, horizontal lines, rectangles, long/short positions, arrows, text…), drawn exactly like on the top chart. With the same symbol on both charts, a new or changed drawing appears below right away, on its own timeframe.
-- With 2 charts, the top chart takes the whole screen while you are drawing or editing a drawing, and the 2 charts come back when you finish.
-- The bottom chart legend follows the legend arrow and Chart appearance › Legend (titles, inputs, values, background).
+- Tapping an indicator in the library (or one of your own scripts) opens its preview: a small live chart with the symbol and timeframe you are watching, the indicator already calculated and drawn on it (including separate panes such as RSI or MACD), a short explanation of what it does and how to read it, and buttons to add it to the chart or remove it.
+- Every one of the 83 built-in indicators now has a plain-language explanation in 5 languages. For your own scripts, the comments at the top of the script are used as the description.
+- The library is tidier: category chips (Averages, Bands, Trend, Oscillators, Volatility, Volume, Levels) with counts, the short name shown first with the full name below, and a "+" button on every row to add an indicator right away.
 
 ### Changed
-- Every slider in the app is now drawn by the app itself, so the knob always reaches the end at 100%.
-- The daily change next to the bottom chart symbol has been removed (the price is already on the scale).
-- Chart appearance › Legend › Background: the label no longer wraps on narrow screens.
+- Indicators that use the visible part of the chart (such as Volume Profile Visible Range) are recalculated in the preview when you scroll or zoom it.
+- Dragging on the preview chart moves only the chart, not the whole sheet; the scroll bar no longer overlaps the favourite star.
 
 ### Documentation
-- README updated in 5 languages: new in 1.52.0, features and roadmap.
+- README updated in 5 languages: new in 1.53.0, indicator features and roadmap.

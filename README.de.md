@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.52.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.53.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.52.0 — Zeichnungen im zweiten Chart
+### 🆕 Neu in 1.53.0 — Indikator-Vorschau
+
+- 👁️ Tippe auf einen Indikator (auch deine Skripte), um die Vorschau zu sehen: ein kleiner echter Chart mit dem aktuellen Instrument, was er macht und wie man ihn liest, und ein Knopf zum Hinzufügen.
+- 🗂️ Aufgeräumte Bibliothek: Kategorien (Durchschnitte, Bänder, Trend, Oszillatoren, Volatilität, Volumen, Niveaus), kurzer Name vorn und „+“ zum sofortigen Hinzufügen.
+- 📖 Eine einfache Erklärung aller 83 Indikatoren, in 5 Sprachen.
+
+### Vorher in 1.52.0 — Zeichnungen im zweiten Chart
 
 - ✏️ Der untere Chart zeigt jetzt auch die Zeichnungen seines Symbols; mit demselben Symbol oben und unten erscheint, was du zeichnest, sofort auch unten.
 - 🖐️ Mit 2 Charts nimmt der obere Chart beim Zeichnen den ganzen Bildschirm ein, danach kommen die 2 Charts zurück.
@@ -78,11 +84,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📈 Indikatoren funktionieren jetzt auch im unteren Chart: Linien, Signale, Zonen, Beschriftungen und Bereiche wie RSI und MACD, genau wie oben und live aktualisiert.
 - ⇅ Beim Tauschen der Charts behält jeder Chart seine aktiven Indikatoren.
 
-### Vorher in 1.50.0 — Multi-Chart
+<details>
+<summary>Vorher in 1.50.0 — Multi-Chart</summary>
 
 - 🪟 Hub › Chart › **Multi-Chart**: zwei Charts übereinander auf dem Handy, jeder mit eigenem Symbol und eigener Zeiteinheit. 3 und 4 Charts kommen mit der Version für Computer und iPad.
 - 🎯 Der obere Chart ist der aktive (goldener Rahmen); der untere aktualisiert sich live, mit Countdown, verbundenem Fadenkreuz und Wasserzeichen.
 - ⇅ Ein Tippen tauscht die beiden Charts: Jeder Chart behält seine Indikatoren.
+
+</details>
 
 <details>
 <summary>Vorher in 1.49.6 — Layout-Erklärung</summary>
@@ -95,13 +104,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.49.5 — Copyright in der App</summary>
 
 - ©️ Unten im Profil und unter Rechtliches › Danksagungen: „© 2026 NexusCharts. Alle Rechte vorbehalten.“, in allen Sprachen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.49.4 — Geschützte Engine</summary>
-
-- 🔒 Die veröffentlichte Chart-Engine ist unlesbar und leichter: der Code von NexusCharts ist besser geschützt.
 
 </details>
 
@@ -130,6 +132,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 ### 📈 Indikatoren
 - Bildschirm **Indikatoren & Kennzahlen** mit Suche, **Favoriten** (tippe auf den Stern) und **Meine Skripte**
+- **Vorschau** jedes Indikators und Skripts vor dem Hinzufügen: Live-Minichart, Erklärung und „so liest man es“; Bibliothek in Kategorien
 - **75 technische:** gleitende Durchschnitte (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), Bänder und Kanäle (Bollinger, Keltner, Donchian, Envelopes, lineare Regression), Trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), Oszillatoren (RSI, Stoch RSI, Stochastik, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), Volumen (OBV, CMF, Klinger, A/D, Volume Profile VPVR und SVP) und Niveaus (Pivot Points, ZigZag)
 - **8 fundamentale** (aus den Preisen berechnet): Hoch/Tief des Vortags, Hoch/Tief der Vorwoche, Tageseröffnung, durchschnittliche Tagesspanne, Tagesveränderung %, historische Volatilität, 52-Wochen-Hoch/Tief, Hoch/Tief der Session
 - **Kompakte Legende:** tippe auf einen Indikator, um ihn **ein- oder auszublenden**, seine **Einstellungen** zu öffnen oder ihn zu **entfernen**
@@ -268,7 +271,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.52.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.53.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -345,6 +348,7 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Eigene Chart-Engine: NexusCharts Engine |
 | ✅ | Multi-Chart auf dem Handy: 2 Charts mit verbundenem Fadenkreuz |
 | ✅ | Indikatoren und Zeichnungen auch im zweiten Chart |
+| ✅ | Vorschau und Erklärung jedes Indikators |
 | 🔜 | 3 und 4 Charts auf Computer und iPad |
 | 🔜 | Jahre an Historie für die übrigen Forex-Paare |
 | 🔜 | Volle Computer-Version |

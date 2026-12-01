@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.52.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.53.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.52.0 — Disegni nel secondo grafico
+### 🆕 Novità della 1.53.0 — Anteprima degli indicatori
+
+- 👁️ Tocca un indicatore (anche i tuoi script) per vederne l'anteprima: un piccolo grafico vero con lo strumento che guardi, cosa fa e come si legge, e il bottone per aggiungerlo.
+- 🗂️ Libreria più ordinata: categorie (Medie, Bande, Trend, Oscillatori, Volatilità, Volume, Livelli), nome corto in evidenza e «+» per aggiungere subito.
+- 📖 Spiegazione semplice di tutti gli 83 indicatori, in 5 lingue.
+
+### In precedenza, nella 1.52.0 — Disegni nel secondo grafico
 
 - ✏️ Il grafico sotto mostra anche i disegni del suo strumento; con lo stesso strumento sopra e sotto, ciò che disegni compare subito anche sotto.
 - 🖐️ Con 2 grafici, mentre disegni il grafico in alto prende tutto lo schermo e poi tornano i 2 grafici.
@@ -78,11 +84,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📈 Gli indicatori funzionano anche nel grafico sotto: linee, segnali, zone, etichette e riquadri come RSI e MACD, identici a quelli in alto e aggiornati dal vivo.
 - ⇅ Scambiando i grafici, ogni grafico porta con sé i suoi indicatori accesi.
 
-### In precedenza, nella 1.50.0 — Multi-grafico
+<details>
+<summary>In precedenza, nella 1.50.0 — Multi-grafico</summary>
 
 - 🪟 Hub › Grafico › **Multi-grafico**: due grafici uno sopra l'altro sul telefono, ognuno con il suo strumento e timeframe. 3 e 4 grafici arriveranno con la versione per computer e iPad.
 - 🎯 Il grafico in alto è quello attivo (bordo dorato); quello sotto si aggiorna dal vivo, con conto alla rovescia, mirino collegato e filigrana.
 - ⇅ Un tocco scambia i due grafici: ogni grafico porta con sé i suoi indicatori.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.49.6 — Spiegazione dei layout</summary>
@@ -95,13 +104,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.49.5 — Copyright nell'app</summary>
 
 - ©️ In fondo al Profilo e in Note legali › Crediti: «© 2026 NexusCharts. Tutti i diritti riservati.», in tutte le lingue.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.49.4 — Motore protetto</summary>
-
-- 🔒 Il motore grafico pubblicato è illeggibile e più leggero: il codice di NexusCharts è più protetto.
 
 </details>
 
@@ -130,6 +132,7 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 ### 📈 Indicatori
 - Schermata **Indicatori e metriche** con ricerca, **Preferiti** (tocca la stellina) e **I miei script**
+- **Anteprima** di ogni indicatore e script prima di aggiungerlo: mini grafico dal vivo, spiegazione e «come si legge»; libreria divisa in categorie
 - **75 Tecnici:** medie mobili (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bande e canali (Bollinger, Keltner, Donchian, Envelopes, Regressione lineare), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillatori (RSI, Stoch RSI, Stocastico, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR e SVP) e livelli (Pivot Points, ZigZag)
 - **8 Fondamentali** (calcolati dai prezzi): massimo/minimo del giorno e della settimana precedente, apertura giornaliera, range medio giornaliero, variazione giornaliera %, volatilità storica, massimo/minimo a 52 settimane, massimo/minimo di sessione
 - **Legenda compatta:** tocca un indicatore per **mostrarlo/nasconderlo**, aprire le **impostazioni** o **toglierlo**
@@ -267,7 +270,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.52.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.53.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -343,6 +346,7 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Motore grafico tutto nostro: NexusCharts Engine |
 | ✅ | Multi-grafico sul telefono: 2 grafici con mirino collegato |
 | ✅ | Indicatori e disegni anche nel secondo grafico |
+| ✅ | Anteprima e spiegazione di ogni indicatore |
 | 🔜 | 3 e 4 grafici su computer e iPad |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |
