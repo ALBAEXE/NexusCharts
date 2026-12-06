@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.57.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.57.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.57.2 — About and support
+### 🆕 New in 1.57.3 — Tidier Profile
+
+- 🧭 Profile without duplicate items: **Refresh** and **Legal** are now in **About NexusCharts** (Check for updates also reloads the data).
+
+### Previously in 1.57.2 — About and support
 
 - ℹ️ Profile › **About NexusCharts**: animated logo, app and chart engine version, **Check for updates** and all the legal notes in order.
 - ✉️ The **support email** opens with the useful information already written (version, device, system, language, account, open chart); plus **Copy diagnostic information**.
@@ -77,11 +81,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📱 Active sessions: the iOS version is now correct on iOS 26 too (Safari reports a fixed old version; we now work it out correctly).
 
-### Previously in 1.57.0 — Active sessions
+<details>
+<summary>Previously in 1.57.0 — Active sessions</summary>
 
 - 🖥️ **Active sessions** (Settings › Account): see where you're signed in with your account (iPhone, Android or computer, app or browser, system, approximate city) and **sign out** one device or all the others. A signed-out device can sign in again whenever it wants.
 - 🔔 Notifications stay correctly linked to your account even when you open the app from the sign-in screen.
 - 📝 Privacy Policy and legal notes updated.
+
+</details>
 
 <details>
 <summary>Previously in 1.56.2 — Fixes</summary>
@@ -95,15 +102,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📨 "Report or suggest": while sending, the button shows "Sending report…", with or without a video.
 - 📝 Clearer note under the form and Privacy Policy: username and email tell us who the report is from.
-
-</details>
-
-<details>
-<summary>Previously in 1.56.0 — Reviews and video</summary>
-
-- ⭐ Profile › Community › **Leave a review**: tell others about NexusCharts on Trustpilot.
-- 🎬 In "Report or suggest" you can also attach **a video** (up to 3 minutes) besides photos, with a progress bar.
-- 👤 No need to type your contact any more: the message already comes with your account, so we know who it is from.
 
 </details>
 
@@ -190,7 +188,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 - Feedback form to report a problem or suggest an idea, with photos and video
 - **Leave a review** on Trustpilot
 - Social: Telegram channel, Instagram, TikTok, YouTube and X, opened straight in their apps
-- Refresh data, safe reset, sign out
+- Safe reset, sign out (updates and legal notes in About NexusCharts)
 
 ---
 
@@ -274,7 +272,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.57.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.57.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.

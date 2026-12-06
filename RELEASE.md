@@ -1,11 +1,6 @@
-# v1.57.2 — About and support
-### Added
-- Profile › About NexusCharts: animated logo, app and chart engine version, device code, "Check for updates" and all the legal notes in order. The version and copyright moved here from the bottom of the Profile.
-- The support email opens with a short block of useful information already written (app version, device type and system, language, account, open chart, device code, date), which can be edited before sending.
-- "Copy diagnostic information" in Legal › Contact.
-
+# v1.57.3 — Tidier Profile
 ### Changed
-- Privacy Policy updated in 5 languages (information block in support emails).
+- The Profile no longer has duplicate items: "Refresh" and "Legal" moved into "About NexusCharts". "Check for updates" there loads a new version if available, otherwise reloads the data.
 
 ### Documentation
 - README updated in 5 languages.

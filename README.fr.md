@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.57.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.57.3-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.57.2 — À propos et support
+### 🆕 Nouveautés de la 1.57.3 — Profil plus ordonné
+
+- 🧭 Profil sans doublons : **Actualiser** et **Mentions légales** sont maintenant dans **À propos de NexusCharts** (Rechercher des mises à jour recharge aussi les données).
+
+### Auparavant, dans la 1.57.2 — À propos et support
 
 - ℹ️ Profil › **À propos de NexusCharts** : logo animé, version de l'app et du moteur graphique, **Rechercher des mises à jour** et toutes les mentions légales en ordre.
 - ✉️ L'**e-mail au support** s'ouvre avec les informations utiles déjà écrites (version, appareil, système, langue, compte, graphique ouvert) ; en plus, **Copier les informations de diagnostic**.
@@ -77,11 +81,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📱 Sessions actives : la version d'iOS est maintenant correcte aussi sur iOS 26 (Safari indique une ancienne version figée ; nous la retrouvons désormais correctement).
 
-### Auparavant, dans la 1.57.0 — Sessions actives
+<details>
+<summary>Auparavant, dans la 1.57.0 — Sessions actives</summary>
 
 - 🖥️ **Sessions actives** (Réglages › Compte) : vois où tu es connecté avec ton compte (iPhone, Android ou ordinateur, app ou navigateur, système, ville approximative) et **déconnecte** un appareil ou tous les autres. L'appareil déconnecté peut se reconnecter quand il veut.
 - 🔔 Les notifications restent bien liées à ton compte même quand tu ouvres l'app depuis l'écran de connexion.
 - 📝 Politique de confidentialité et mentions légales mises à jour.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.56.2 — Corrections</summary>
@@ -95,15 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📨 « Signaler ou proposer » : pendant l'envoi, le bouton affiche « Envoi du signalement… », avec ou sans vidéo.
 - 📝 Note sous le formulaire et Politique de confidentialité plus claires : nom d'utilisateur et e-mail servent à savoir de qui vient le signalement.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.56.0 — Avis et vidéo</summary>
-
-- ⭐ Profil › Community › **Laisser un avis** : parle de NexusCharts sur Trustpilot.
-- 🎬 Dans « Signaler ou proposer » tu peux aussi joindre **une vidéo** (jusqu'à 3 minutes), en plus des photos, avec une barre de progression.
-- 👤 Plus besoin d'écrire ton contact : le message arrive avec ton compte, pour savoir de qui il vient.
 
 </details>
 
@@ -190,7 +188,7 @@ La **Règle** mesure entre deux points l'écart de prix et en %, ticks et pips, 
 - Formulaire pour signaler un problème ou proposer une idée, avec photos et vidéo
 - **Laisser un avis** sur Trustpilot
 - Réseaux sociaux : chaîne Telegram, Instagram, TikTok, YouTube et X, qui s'ouvrent directement dans leurs apps
-- Actualiser les données, réinitialisation sécurisée, déconnexion
+- Réinitialisation sécurisée, déconnexion (mises à jour et mentions légales dans À propos de NexusCharts)
 
 ---
 
@@ -274,7 +272,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.57.2) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.57.3) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

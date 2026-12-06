@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.57.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.57.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.57.2 — Über und Support
+### 🆕 Neu in 1.57.3 — Aufgeräumtes Profil
+
+- 🧭 Profil ohne doppelte Einträge: **Aktualisieren** und **Rechtliches** sind jetzt unter **Über NexusCharts** (Nach Updates suchen lädt auch die Daten neu).
+
+### Vorher in 1.57.2 — Über und Support
 
 - ℹ️ Profil › **Über NexusCharts**: animiertes Logo, Version der App und der Chart-Engine, **Nach Updates suchen** und alle rechtlichen Hinweise geordnet.
 - ✉️ Die **Support-E-Mail** öffnet sich mit den nützlichen Informationen schon ausgefüllt (Version, Gerät, System, Sprache, Konto, offener Chart); dazu **Diagnoseinformationen kopieren**.
@@ -77,11 +81,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📱 Aktive Sitzungen: die iOS-Version ist jetzt auch unter iOS 26 richtig (Safari meldet eine feste alte Version; wir ermitteln sie jetzt korrekt).
 
-### Vorher in 1.57.0 — Aktive Sitzungen
+<details>
+<summary>Vorher in 1.57.0 — Aktive Sitzungen</summary>
 
 - 🖥️ **Aktive Sitzungen** (Einstellungen › Konto): sieh, wo du mit deinem Konto angemeldet bist (iPhone, Android oder Computer, App oder Browser, System, ungefähre Stadt), und **melde** ein Gerät oder alle anderen **ab**. Ein abgemeldetes Gerät kann sich jederzeit wieder anmelden.
 - 🔔 Benachrichtigungen bleiben richtig mit deinem Konto verknüpft, auch wenn du die App vom Anmeldebildschirm aus öffnest.
 - 📝 Datenschutzerklärung und rechtliche Hinweise aktualisiert.
+
+</details>
 
 <details>
 <summary>Vorher in 1.56.2 — Korrekturen</summary>
@@ -95,15 +102,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📨 „Melden oder vorschlagen“: beim Senden zeigt der Knopf „Meldung wird gesendet…“, mit oder ohne Video.
 - 📝 Klarerer Hinweis unter dem Formular und in der Datenschutzerklärung: Benutzername und E-Mail zeigen, von wem die Meldung kommt.
-
-</details>
-
-<details>
-<summary>Vorher in 1.56.0 — Bewertungen und Video</summary>
-
-- ⭐ Profil › Community › **Bewertung schreiben**: erzähl auf Trustpilot von NexusCharts.
-- 🎬 Unter „Melden oder vorschlagen“ kannst du neben Fotos auch **ein Video** (bis 3 Minuten) anhängen, mit Fortschrittsbalken.
-- 👤 Du musst keinen Kontakt mehr eingeben: die Nachricht kommt mit deinem Konto, damit wir wissen, von wem sie kommt.
 
 </details>
 
@@ -191,7 +189,7 @@ Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips,
 - Formular, um ein Problem zu melden oder eine Idee vorzuschlagen, mit Fotos und Video
 - **Bewertung schreiben** auf Trustpilot
 - Soziale Netzwerke: Telegram-Kanal, Instagram, TikTok, YouTube und X, die sich direkt in ihren Apps öffnen
-- Daten aktualisieren, sicheres Zurücksetzen, Abmelden
+- Sicheres Zurücksetzen, Abmelden (Updates und Rechtliches unter Über NexusCharts)
 
 ---
 
@@ -275,7 +273,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.57.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.57.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

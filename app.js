@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.57.2'
+const VERSION='1.57.3'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -16991,15 +16991,14 @@ b.className='abupd'
 b.type='button'
 b.textContent=A('upd')
 w.appendChild(b)
-b.onclick=async function(){b.disabled=true
+b.onclick=async function(){if(b.disabled)return
+b.disabled=true
 b.textContent=A('chk')
-var v=null
-try{v=await remoteVersion()}catch(e){}if(!v){b.disabled=false
-b.textContent=A('upd')
-try{msg(A('off'))}catch(e){}return}if(v!==VERSION){try{msg(A('newv',{v}))}catch(e){}try{sessionStorage.setItem('noSplash','1')}catch(e){}try{if(series)saveSnap()}catch(e){}setTimeout((function(){location.reload()}),700)
-return}try{haptic()}catch(e){}b.disabled=false
-b.textContent=A('upd')
-try{msg('✓ '+A('latest'))}catch(e){}}
+try{if(typeof pfRefresh==='function')await pfRefresh(b)
+else{var v=await remoteVersion()
+if(v&&v!==VERSION){try{msg(A('newv',{v}))}catch(e){}setTimeout((function(){location.reload()}),700)
+return}msg('✓ '+A('latest'))}}catch(e){}b.disabled=false
+b.textContent=A('upd')}
 var L=lg(),lb=document.createElement('div')
 lb.className='pfl'
 lb.textContent=A('legal')
@@ -17042,4 +17041,11 @@ setTimeout((function(){p.classList.remove('pfout')}),400)}}}if(!PF.page&&p){PF.a
 if(!p.querySelector('.abrowp')){var lgr=[].slice.call(p.querySelectorAll('.pfrow')).filter((function(x){var s=x.querySelector('.pftx span')
 return s&&s.textContent===lg().title}))[0]
 if(lgr){var nr=pfRow(lgr.parentNode,IC,A('row'),A('rowsub'),(function(){pfGo('about')}),'chev abrowp','#8e8e93')
-lgr.parentNode.insertBefore(nr,lgr.nextSibling)}}}}catch(e){}return r}})()
+lgr.parentNode.insertBefore(nr,lgr.nextSibling)
+var rf=[].slice.call(p.querySelectorAll('.pfrow')).filter((function(x){var s=x.querySelector('.pftx span')
+return s&&typeof t==='function'&&s.textContent===t('refresh')}))[0]
+if(rf){var gg=rf.parentNode
+rf.remove()
+gg.appendChild(nr)}var og=lgr.parentNode
+lgr.remove()
+if(og&&!og.querySelector('.pfrow'))og.remove()}}}}catch(e){}return r}})()

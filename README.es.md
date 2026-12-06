@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.57.2-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.57.3-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.57.2 — Información y soporte
+### 🆕 Novedades de la 1.57.3 — Perfil más ordenado
+
+- 🧭 Perfil sin elementos duplicados: **Actualizar** y **Notas legales** ahora están en **Acerca de NexusCharts** (Buscar actualizaciones también recarga los datos).
+
+### Anteriormente, en la 1.57.2 — Información y soporte
 
 - ℹ️ Perfil › **Acerca de NexusCharts**: logo animado, versión de la app y del motor gráfico, **Buscar actualizaciones** y todas las notas legales en orden.
 - ✉️ El **correo al soporte** se abre con la información útil ya escrita (versión, dispositivo, sistema, idioma, cuenta, gráfico abierto); además, **Copiar la información de diagnóstico**.
@@ -77,11 +81,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📱 Sesiones activas: la versión de iOS ahora es la correcta también en iOS 26 (Safari comunica una versión antigua fija; ahora la obtenemos bien).
 
-### Anteriormente, en la 1.57.0 — Sesiones activas
+<details>
+<summary>Anteriormente, en la 1.57.0 — Sesiones activas</summary>
 
 - 🖥️ **Sesiones activas** (Ajustes › Cuenta): ves dónde tienes abierta tu cuenta (iPhone, Android u ordenador, app o navegador, sistema, ciudad aproximada) y puedes **cerrar la sesión** de un dispositivo o de todos los demás. El dispositivo desconectado puede volver a entrar cuando quiera.
 - 🔔 Las notificaciones siguen vinculadas a tu cuenta aunque abras la app desde la pantalla de acceso.
 - 📝 Política de Privacidad y notas legales actualizadas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.56.2 — Correcciones</summary>
@@ -95,15 +102,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📨 «Informar o proponer»: durante el envío el botón muestra «Enviando aviso…», con o sin vídeo.
 - 📝 Nota bajo el formulario y Política de privacidad más claras: usuario y correo sirven para saber de quién llega el aviso.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.56.0 — Reseñas y vídeo</summary>
-
-- ⭐ Perfil › Community › **Deja una reseña**: cuenta qué tal es NexusCharts en Trustpilot.
-- 🎬 En «Informar o proponer» también puedes adjuntar **un vídeo** (hasta 3 minutos), además de fotos, con barra de progreso.
-- 👤 Ya no hace falta escribir tu contacto: el mensaje llega con tu cuenta, para saber de quién llega.
 
 </details>
 
@@ -190,7 +188,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 - Formulario para avisar de un problema o proponer una idea, con fotos y vídeo
 - **Deja una reseña** en Trustpilot
 - Redes sociales: canal de Telegram, Instagram, TikTok, YouTube y X, que se abren directamente en sus apps
-- Actualizar datos, restablecimiento seguro, salir
+- Restablecimiento seguro, salir (actualizaciones y notas legales en Acerca de NexusCharts)
 
 ---
 
@@ -274,7 +272,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.57.2):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.57.3):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
