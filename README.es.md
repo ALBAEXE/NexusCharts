@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.58.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.58.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.58.1 — Bar Replay con fecha y pips en las posiciones
+### 🆕 Novedades de la 1.58.2 — Correcciones en Bar Replay y posiciones
+
+- ⏪ **Bar Replay › Elegir fecha**: tras el salto la escala de precios se adapta sola, así las velas de hace años se ven enseguida; la fecha en la línea muestra también el año.
+- 📐 **Posición larga/corta**: el Stop se queda siempre del lado de la pérdida y el Objetivo del de la ganancia; la entrada queda entre los dos, así el R/R siempre es correcto.
+
+### Anteriormente, en la 1.58.1 — Bar Replay con fecha y pips en las posiciones
 
 - ⏪ **Bar Replay › Elegir fecha**: toca la fecha en la línea azul, elige día y hora y el gráfico salta allí, en cualquier temporalidad. Mientras eliges el punto de partida el histórico sigue cargándose hacia la izquierda, y durante el replay las velas siguientes llegan solas.
 - 📐 Herramienta **Posición larga/corta**: Objetivo y Stop muestran también los pips y la relación riesgo/beneficio se escribe «R/R 1 : x»; las etiquetas se quedan siempre dentro del gráfico.
@@ -80,9 +85,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⚙️ **Ajustes** ahora solo contiene cosas de la app: apariencia, idioma, música y datos.
 - 📝 Política de Privacidad y notas legales: las rutas ahora son Perfil › Cuenta.
 
-### Anteriormente, en la 1.57.4 — Retoques
+<details>
+<summary>Anteriormente, en la 1.57.4 — Retoques</summary>
 
 - ✏️ Bajo **Ajustes** el Perfil indica lo que encuentras dentro: apariencia, idioma, música, cuenta y seguridad.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.57.3 — Perfil más ordenado</summary>
@@ -97,13 +105,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ℹ️ Perfil › **Acerca de NexusCharts**: logo animado, versión de la app y del motor gráfico, **Buscar actualizaciones** y todas las notas legales en orden.
 - ✉️ El **correo al soporte** se abre con la información útil ya escrita (versión, dispositivo, sistema, idioma, cuenta, gráfico abierto); además, **Copiar la información de diagnóstico**.
 - 📝 Política de Privacidad actualizada.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.57.1 — Correcciones</summary>
-
-- 📱 Sesiones activas: la versión de iOS ahora es la correcta también en iOS 26 (Safari comunica una versión antigua fija; ahora la obtenemos bien).
 
 </details>
 
@@ -275,7 +276,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.58.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.58.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

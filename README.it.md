@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.58.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.58.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.58.1 — Bar Replay con data e pip sulle posizioni
+### 🆕 Novità della 1.58.2 — Correzioni a Bar Replay e posizioni
+
+- ⏪ **Bar Replay › Scegli data**: dopo il salto la scala dei prezzi si adatta da sola, così le candele di anni fa si vedono subito; la data sulla linea mostra anche l'anno.
+- 📐 **Posizione long/short**: lo Stop resta sempre dal lato della perdita e il Target da quello del guadagno; l'ingresso resta tra i due, così il R/R è sempre giusto.
+
+### In precedenza, nella 1.58.1 — Bar Replay con data e pip sulle posizioni
 
 - ⏪ **Bar Replay › Scegli data**: tocca la data sulla linea blu, scegli giorno e ora e il grafico salta lì, su qualsiasi timeframe. Mentre scegli il punto di partenza lo storico continua a caricarsi verso sinistra, e durante il replay le candele successive arrivano da sole.
 - 📐 Strumento **Posizione long/short**: Target e Stop mostrano anche i pip e il rapporto rischio/rendimento è scritto «R/R 1 : x»; le etichette restano sempre dentro il grafico.
@@ -80,9 +85,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚙️ **Impostazioni** ora contiene solo le cose dell'app: aspetto, lingua, musica e dati.
 - 📝 Informativa Privacy e note legali: i percorsi ora sono Profilo › Account.
 
-### In precedenza, nella 1.57.4 — Ritocchi
+<details>
+<summary>In precedenza, nella 1.57.4 — Ritocchi</summary>
 
 - ✏️ Sotto **Impostazioni** il Profilo dice cosa trovi dentro: aspetto, lingua, musica, account e sicurezza.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.57.3 — Profilo più ordinato</summary>
@@ -97,13 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ℹ️ Profilo › **Informazioni su NexusCharts**: logo animato, versione dell'app e del motore grafico, **Cerca aggiornamenti** e tutte le note legali in ordine.
 - ✉️ L'**email al supporto** si apre con le informazioni utili già scritte (versione, dispositivo, sistema, lingua, account, grafico aperto); in più **Copia le informazioni diagnostiche**.
 - 📝 Informativa Privacy aggiornata.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.57.1 — Correzioni</summary>
-
-- 📱 Sessioni attive: la versione di iOS ora è quella giusta anche su iOS 26 (Safari comunica una versione vecchia fissa; adesso la ricaviamo correttamente).
 
 </details>
 
@@ -275,7 +276,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.58.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.58.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

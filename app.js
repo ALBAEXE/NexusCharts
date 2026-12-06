@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.58.1'
+const VERSION='1.58.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -1132,11 +1132,13 @@ c.fillStyle=themeVar('--bg')||'#000'
 c.fill()
 c.lineWidth=2
 c.strokeStyle=col
-c.stroke()}))}function dHandles(d){if(d.type==='long'||d.type==='short'){const g=posGeom(d)
+c.stroke()}))}function posMin(){return Math.pow(10,-(typeof dec!=='undefined'&&dec||2))}function dHandles(d){if(d.type==='long'||d.type==='short'){const g=posGeom(d)
 if(!g)return[]
-return[{x:g.x1,y:g.yE,set:q=>{const w=d.t2-d.pts[0].t
-d.pts[0]={t:q.t,p:q.p}
-d.t2=q.t+w}},{x:g.x1,y:g.yT,set:q=>{d.tp=q.p}},{x:g.x1,y:g.yS,set:q=>{d.sl=q.p}},{x:g.x2,y:g.yE,set:q=>{d.t2=q.t}}]}if(d.type==='brush')return[]
+return[{x:g.x1,y:g.yE,set:q=>{const w=d.t2-d.pts[0].t,m=posMin(),lo=Math.min(d.tp,d.sl)+m,hi=Math.max(d.tp,d.sl)-m
+d.pts[0]={t:q.t,p:lo<=hi?Math.max(lo,Math.min(hi,q.p)):d.pts[0].p}
+d.t2=q.t+w}},{x:g.x1,y:g.yT,set:q=>{const e=d.pts[0].p,m=posMin()
+d.tp=d.type==='long'?Math.max(e+m,q.p):Math.min(e-m,q.p)}},{x:g.x1,y:g.yS,set:q=>{const e=d.pts[0].p,m=posMin()
+d.sl=d.type==='long'?Math.min(e-m,q.p):Math.max(e+m,q.p)}},{x:g.x2,y:g.yE,set:q=>{d.t2=q.t}}]}if(d.type==='brush')return[]
 const out=[]
 d.pts.forEach(((q,i)=>{const P=px(q)
 if(P.x!=null&&P.y!=null)out.push({x:P.x,y:P.y,set:v=>{d.pts[i]={t:v.t,p:v.p}}})}))
@@ -1413,7 +1415,8 @@ F.style.width=Math.max(0,g.w-g.pw-g.x-3)+'px'
 F.style.height=g.h-th+'px'
 const b=RP.full[g.i]
 if(b&&RPG.t!==b.t){RPG.t=b.t
-$('rpdate').textContent=new Date(b.t).toLocaleString(LOC[lang]||'it-IT',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})
+const dy=new Date(b.t),oy=dy.getFullYear()!==(new Date).getFullYear()
+$('rpdate').textContent=dy.toLocaleString(LOC[lang]||'it-IT',oy?{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}:{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})
 haptic()}}function rpPickAt(x){const l=chart.timeScale().coordinateToLogical(x)
 if(l==null)return
 const n=RP.full.length
@@ -17131,8 +17134,8 @@ return}if(b[0].t>T+sec*2){try{msg(R('early',{d:new Date(b[0].t).toLocaleDateStri
 RP.full=b.slice()
 RP.idx=RP.full.length-1
 afterData.prev=null
-setSeriesData(lastBars)
-afterData()
+try{setDec(decOf(b.slice(-200).flatMap((function(x){return[x.o,x.h,x.l,x.c]}))))}catch(e){}setSeriesData(lastBars)
+try{refreshAlertLines()}catch(e){}try{chart.priceScale('right').applyOptions({autoScale:true})}catch(e){}afterData()
 var i=0
 while(i<b.length-1&&b[i].t<T)i++
 var ts=chart.timeScale(),r=ts.getVisibleLogicalRange(),wd=r?Math.max(30,r.to-r.from):120
