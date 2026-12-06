@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.57.1'
+const VERSION='1.57.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2993,7 +2993,8 @@ if(k==='privacy'&&window.nxOpenPrivacy){const LP={it:['Informativa Privacy compl
 const g=pfGroup(p,'')
 pfRow(g,PIC.shield||LIC.privacy[0],LP[0],LP[1],(()=>window.nxOpenPrivacy()),'chev',LIC.privacy[1])}if(k==='contact'){const g=pfGroup(p,'')
 pfRow(g,PIC.tg,lgsub('tg'),lgsub('tgsub'),(()=>lgOpen(TG_DIRECT)),'chev','#29a9eb')
-pfRow(g,PIC.mail,lgsub('mail'),SUPPORT_MAIL,(()=>lgOpen('mailto:'+SUPPORT_MAIL)),'chev','#a855f7')}}(function(){try{const st=document.createElement('style')
+pfRow(g,PIC.mail,lgsub('mail'),SUPPORT_MAIL,(()=>window.nxMailSupport?window.nxMailSupport():lgOpen('mailto:'+SUPPORT_MAIL)),'chev','#a855f7')
+if(window.nxDiagRow)window.nxDiagRow(g)}}(function(){try{const st=document.createElement('style')
 st.textContent='#pf-screen .lgtx{position:relative;margin:6px 0 14px;padding:18px 20px 18px 20px;border:1px solid var(--line);border-radius:26px}'+'#pf-screen .lgtxic{display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;margin-bottom:12px}'+'#pf-screen .lgtxic svg{width:20px;height:20px}'+'#pf-screen .lgtx p{margin:0 0 12px;font-size:15.5px;line-height:1.55;color:var(--fg)}'+'#pf-screen .lgtx p:last-child{margin-bottom:0}'
 document.head.appendChild(st)}catch(e){}})()
 var PAYLOGO={apple:"data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJBcnR3b3JrIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIxOSAyNSAxMzAgNTgiIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDE2NS41MjEwNyAxMDUuOTY1MSIKCSB4bWw6c3BhY2U9InByZXNlcnZlIj4KPGc+CgkKCQoJPGc+CgkJPGc+CgkJCTxwYXRoIGQ9Ik00NS4xODYyLDM1LjY0MDUzYzEuNDE3MjQtMS43NzI2NiwyLjM3ODk3LTQuMTUyODIsMi4xMjUzMi02LjU4NTA2Yy0yLjA3NDY0LDAuMTAzMTYtNC42MDYzNCwxLjM2ODcxLTYuMDcyMDcsMy4xNDI3NgoJCQkJYy0xLjMxNjA3LDEuNTE5Mi0yLjQ4MDksMy45OTkwMi0yLjE3NzIzLDYuMzI5M0M0MS4zOTExMSwzOC43Mjk1NCw0My43MTc4NSwzNy4zNjM0NSw0NS4xODYyLDM1LjY0MDUzIi8+CgkJCTxwYXRoIGQ9Ik00Ny4yODUwNiwzOC45ODI1MmMtMy4zODIxMS0wLjIwMTQ2LTYuMjU3NzMsMS45MTk1MS03Ljg3Mjg2LDEuOTE5NTFjLTEuNjE2MDIsMC00LjA4OTMxLTEuODE3OTktNi43NjQzOC0xLjc2ODk5CgkJCQljLTMuNDgxNzcsMC4wNTExNC02LjcxMjQ1LDIuMDE5NzYtOC40NzkzLDUuMTUwNzljLTMuNjM0MTEsNi4yNjM2LTAuOTU5MDQsMTUuNTU0NzEsMi41NzQ5NCwyMC42NTYwNgoJCQkJYzEuNzE2MTgsMi41MjM4LDMuNzg0NDcsNS4zMDI2OSw2LjUwOTc2LDUuMjAyODdjMi41NzQ5NC0wLjEwMTA0LDMuNTg0MjEtMS42NjczMiw2LjcxNDE2LTEuNjY3MzIKCQkJCWMzLjEyNzY1LDAsNC4wMzY3OSwxLjY2NzMyLDYuNzYyNTIsMS42MTY4MWMyLjgyNjY1LTAuMDUwNTQsNC41OTM4MS0yLjUyNTA2LDYuMzA5OTctNS4wNTEzMgoJCQkJYzEuOTY4NzgtMi44NzcsMi43NzQ3My01LjY1NDk4LDIuODI1NDItNS44MDc0OGMtMC4wNTA3LTAuMDUwNTEtNS40NTA1OC0yLjEyMjA0LTUuNTAwNjUtOC4zMzM1OAoJCQkJYy0wLjA1MDk4LTUuMjAxMDEsNC4yMzk1MS03LjY3NDksNC40NDE0NC03LjgyODMyQzUyLjM4MzIsMzkuNDg4MSw0OC41OTc1LDM5LjA4NDA0LDQ3LjI4NTA2LDM4Ljk4MjUyIi8+CgkJPC9nPgoJCTxnPgoJCQk8cGF0aCBkPSJNNzYuNzMzODUsMzEuOTQzODFjNy4zNTA5NiwwLDEyLjQ2OTcsNS4wNjcwOCwxMi40Njk3LDEyLjQ0NDM3YzAsNy40MDM2My01LjIyNDA3LDEyLjQ5NzA0LTEyLjY1NDAzLDEyLjQ5NzA0aC04LjEzODkyCgkJCQl2MTIuOTQzMThoLTUuODgwMzd2LTM3Ljg4NDZINzYuNzMzODV6IE02OC40MTA1OSw1MS45NDkzaDYuNzQ3MzJjNS4xMTk3NSwwLDguMDMzNi0yLjc1NjM2LDguMDMzNi03LjUzNDc5CgkJCQljMC00Ljc3NzkyLTIuOTEzODUtNy41MDg0NS04LjAwNzI3LTcuNTA4NDVoLTYuNzczNjVWNTEuOTQ5M3oiLz4KCQkJPHBhdGggZD0iTTkwLjczOTk3LDYxLjk3ODY0YzAtNC44MzExLDMuNzAxODItNy43OTc2MSwxMC4yNjU4My04LjE2NTI2bDcuNTYwNjEtMC40NDYxNHYtMi4xMjYzOQoJCQkJYzAtMy4wNzE4NS0yLjA3NDIzLTQuOTA5NTktNS41MzkwNS00LjkwOTU5Yy0zLjI4MjUxLDAtNS4zMzA0MSwxLjU3NDkyLTUuODI4NzEsNC4wNDMxM2gtNS4zNTU3NAoJCQkJYzAuMzE0OTktNC45ODg1OSw0LjU2Nzc3LTguNjY0MDcsMTEuMzk0MS04LjY2NDA3YzYuNjk0NjYsMCwxMC45NzM3NywzLjU0NDMyLDEwLjk3Mzc3LDkuMDgzODh2MTkuMDM0MjFoLTUuNDM0NzJ2LTQuNTQxOTQKCQkJCWgtMC4xMzA2NWMtMS42MDEyNSwzLjA3MTg1LTUuMDkzNDEsNS4wMTQ0MS04LjcxNjIzLDUuMDE0NDFDOTQuNTIwNzgsNzAuMzAwODgsOTAuNzM5OTcsNjYuOTQwMzgsOTAuNzM5OTcsNjEuOTc4NjR6CgkJCQkgTTEwOC41NjY0MSw1OS40ODQ2di0yLjE3OTA1bC02LjgsMC40MTk4MWMtMy4zODY4MywwLjIzNjQ5LTUuMzAzMDYsMS43MzI5MS01LjMwMzA2LDQuMDk1NzkKCQkJCWMwLDIuNDE1MDQsMS45OTUyMywzLjk5MDQ2LDUuMDQwNzUsMy45OTA0NkMxMDUuNDY4MjMsNjUuODExNjEsMTA4LjU2NjQxLDYzLjA4MTA4LDEwOC41NjY0MSw1OS40ODQ2eiIvPgoJCQk8cGF0aCBkPSJNMTE5LjM0MTY3LDc5Ljk4ODl2LTQuNTk0NmMwLjQxOTMsMC4xMDQ4MywxLjM2NDI1LDAuMTA0ODMsMS44MzcyMywwLjEwNDgzYzIuNjI1MiwwLDQuMDQzMTMtMS4xMDI0NSw0LjkwOTA4LTMuOTM3OAoJCQkJYzAtMC4wNTI2NywwLjQ5OTMxLTEuNjgwMjUsMC40OTkzMS0xLjcwNjU4bC05Ljk3NjE2LTI3LjY0NTYyaDYuMTQyNjhsNi45ODQzMiwyMi40NzM3MWgwLjEwNDMybDYuOTg0MzMtMjIuNDczNzFoNS45ODU3CgkJCQlsLTEwLjM0NDgzLDI5LjA2MzA0Yy0yLjM2MTg2LDYuNjk1MTctNS4wOTI0LDguODQ3ODktMTAuODE1NzcsOC44NDc4OUMxMjEuMTc4OTEsODAuMTIwMDYsMTE5Ljc2MDk4LDgwLjA2NzM5LDExOS4zNDE2Nyw3OS45ODg5CgkJCQl6Ii8+CgkJPC9nPgoJPC9nPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+Cjwvc3ZnPg==",google:"data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJHX1BheV9BY2NlcHRhbmNlX01hcmsiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiCgkgeD0iMHB4IiB5PSIwcHgiIHZpZXdCb3g9IjI3NiAyNTAgNTQyIDI1MCIgIHhtbDpzcGFjZT0icHJlc2VydmUiPgoKCjxnIGlkPSJHX1BheV9Mb2NrdXBfMV8iPgoJPGcgaWQ9IlBheV9UeXBlZmFjZV8zXyI+CgkJPHBhdGggaWQ9IkxldHRlcl9wXzNfIiBmaWxsPSIjM0M0MDQzIiBkPSJNNTI5LjMsMzg0LjJ2NjAuNWgtMTkuMlYyOTUuM0g1NjFjMTIuOSwwLDIzLjksNC4zLDMyLjksMTIuOQoJCQljOS4yLDguNiwxMy44LDE5LjEsMTMuOCwzMS41YzAsMTIuNy00LjYsMjMuMi0xMy44LDMxLjdjLTguOSw4LjUtMTkuOSwxMi43LTMyLjksMTIuN2gtMzEuN1YzODQuMnogTTUyOS4zLDMxMy43djUyLjFoMzIuMQoJCQljNy42LDAsMTQtMi42LDE5LTcuN2M1LjEtNS4xLDcuNy0xMS4zLDcuNy0xOC4zYzAtNi45LTIuNi0xMy03LjctMTguMWMtNS01LjMtMTEuMy03LjktMTktNy45aC0zMi4xVjMxMy43eiIvPgoJCTxwYXRoIGlkPSJMZXR0ZXJfYV8zXyIgZmlsbD0iIzNDNDA0MyIgZD0iTTY1Ny45LDMzOS4xYzE0LjIsMCwyNS40LDMuOCwzMy42LDExLjRjOC4yLDcuNiwxMi4zLDE4LDEyLjMsMzEuMnY2M2gtMTguM3YtMTQuMmgtMC44CgkJCWMtNy45LDExLjctMTguNSwxNy41LTMxLjcsMTcuNWMtMTEuMywwLTIwLjctMy4zLTI4LjMtMTBzLTExLjQtMTUtMTEuNC0yNWMwLTEwLjYsNC0xOSwxMi0yNS4yYzgtNi4zLDE4LjctOS40LDMyLTkuNAoJCQljMTEuNCwwLDIwLjgsMi4xLDI4LjEsNi4zdi00LjRjMC02LjctMi42LTEyLjMtNy45LTE3Yy01LjMtNC43LTExLjUtNy0xOC42LTdjLTEwLjcsMC0xOS4yLDQuNS0yNS40LDEzLjZsLTE2LjktMTAuNgoJCQlDNjI1LjksMzQ1LjgsNjM5LjcsMzM5LjEsNjU3LjksMzM5LjF6IE02MzMuMSw0MTMuM2MwLDUsMi4xLDkuMiw2LjQsMTIuNWM0LjIsMy4zLDkuMiw1LDE0LjksNWM4LjEsMCwxNS4zLTMsMjEuNi05CgkJCXM5LjUtMTMsOS41LTIxLjFjLTYtNC43LTE0LjMtNy4xLTI1LTcuMWMtNy44LDAtMTQuMywxLjktMTkuNSw1LjZDNjM1LjcsNDAzLjEsNjMzLjEsNDA3LjgsNjMzLjEsNDEzLjN6Ii8+CgkJPHBhdGggaWQ9IkxldHRlcl95XzNfIiBmaWxsPSIjM0M0MDQzIiBkPSJNODA4LjIsMzQyLjRsLTY0LDE0Ny4yaC0xOS44bDIzLjgtNTEuNUw3MDYsMzQyLjRoMjAuOWwzMC40LDczLjRoMC40bDI5LjYtNzMuNEg4MDguMnoiCgkJCS8+Cgk8L2c+Cgk8ZyBpZD0iR19NYXJrXzFfIj4KCQk8cGF0aCBpZD0iQmx1ZV81MDAiIGZpbGw9IiM0Mjg1RjQiIGQ9Ik00NTIuOTMsMzcyYzAtNi4yNi0wLjU2LTEyLjI1LTEuNi0xOC4wMWgtODAuNDh2MzNMNDE3LjIsMzg3CgkJCWMtMS44OCwxMC45OC03LjkzLDIwLjM0LTE3LjIsMjYuNTh2MjEuNDFoMjcuNTlDNDQzLjcsNDIwLjA4LDQ1Mi45MywzOTguMDQsNDUyLjkzLDM3MnoiLz4KCQk8cGF0aCBpZD0iR3JlZW5fNTAwXzFfIiBmaWxsPSIjMzRBODUzIiBkPSJNNDAwLjAxLDQxMy41OGMtNy42OCw1LjE4LTE3LjU3LDguMjEtMjkuMTQsOC4yMWMtMjIuMzUsMC00MS4zMS0xNS4wNi00OC4xLTM1LjM2CgkJCWgtMjguNDZ2MjIuMDhjMTQuMSwyNy45OCw0My4wOCw0Ny4xOCw3Ni41Niw0Ny4xOGMyMy4xNCwwLDQyLjU4LTcuNjEsNTYuNzMtMjAuNzFMNDAwLjAxLDQxMy41OHoiLz4KCQk8cGF0aCBpZD0iWWVsbG93XzUwMF8xXyIgZmlsbD0iI0ZBQkIwNSIgZD0iTTMyMC4wOSwzNzAuMDVjMC01LjcsMC45NS0xMS4yMSwyLjY4LTE2LjM5di0yMi4wOGgtMjguNDYKCQkJYy01LjgzLDExLjU3LTkuMTEsMjQuNjMtOS4xMSwzOC40N3MzLjI5LDI2LjksOS4xMSwzOC40N2wyOC40Ni0yMi4wOEMzMjEuMDQsMzgxLjI2LDMyMC4wOSwzNzUuNzUsMzIwLjA5LDM3MC4wNXoiLz4KCQk8cGF0aCBpZD0iUmVkXzUwMCIgZmlsbD0iI0U5NDIzNSIgZD0iTTM3MC44NywzMTguM2MxMi42MywwLDIzLjk0LDQuMzUsMzIuODcsMTIuODVsMjQuNDUtMjQuNDMKCQkJYy0xNC44NS0xMy44My0zNC4yMS0yMi4zMi01Ny4zMi0yMi4zMmMtMzMuNDcsMC02Mi40NiwxOS4yLTc2LjU2LDQ3LjE4bDI4LjQ2LDIyLjA4QzMyOS41NiwzMzMuMzYsMzQ4LjUyLDMxOC4zLDM3MC44NywzMTguM3oiLz4KCTwvZz4KPC9nPgo8L3N2Zz4=",visa:"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIC0xIDI1NiA4NSIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCI+CiAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgeDE9IjQ1Ljk3NDE5NjYlIiB5MT0iLTIuMDA2MTc0NjclIiB4Mj0iNTQuODc2ODcyNiUiIHkyPSIxMDAlIiBpZD0ibGluZWFyR3JhZGllbnQtMSI+CiAgICAgICAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiMyMjIzNTciIG9mZnNldD0iMCUiPgoKPC9zdG9wPgogICAgICAgICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMjU0QUE1IiBvZmZzZXQ9IjEwMCUiPgoKPC9zdG9wPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8L2RlZnM+CiAgICA8Zz4KICAgICAgICA8cGF0aCBkPSJNMTMyLjM5NzA5NCw1Ni4yMzk3NDU1IEMxMzIuMjUxMDM2LDQ0LjcyNDI4MDggMTQyLjY1OTU0LDM4LjI5Nzc1OTkgMTUwLjUwMDUxMSwzNC40NzcyMDg2IEMxNTguNTU2NzI0LDMwLjU1NjcyMzMgMTYxLjI2MjYyNywyOC4wNDMwMDA0IDE2MS4yMzE4NzgsMjQuNTM3NjI1MyBDMTYxLjE3MDM4LDE5LjE3MTk0MTYgMTU0LjgwNTM1NywxNi44MDQyNzYgMTQ4Ljg0Nzc1NywxNi43MTIwMjkzIEMxMzguNDU0NjI4LDE2LjU1MDU5NzUgMTMyLjQxMjQ2NywxOS41MTc4NjY4IDEyNy42MDc5NTIsMjEuNzYyNTM2OCBMMTIzLjg2NDI3Myw0LjI0MzM0ODc1IEMxMjguNjg0MTYzLDIuMDIxNzQwNDMgMTM3LjYwOTAzMywwLjA4NDU1OTQ4NiAxNDYuODY0NDUzLC03LjEwNTQyNzM2ZS0xNSBDMTY4LjU4ODU1MywtNy4xMDU0MjczNmUtMTUgMTgyLjgwMjIzNCwxMC43MjM2ODAyIDE4Mi44NzkxMDcsMjcuMzUxMTUwMSBDMTgyLjk2MzY2Niw0OC40NTI1ODU0IDE1My42OTA3MSw0OS42MjEwNDM4IDE1My44OTA1NzcsNTkuMDUzMjcgQzE1My45NTk3NjIsNjEuOTEyOTE4IDE1Ni42ODg3MjgsNjQuOTY0NzQ3IDE2Mi42NjkzODksNjUuNzQxMTU2NSBDMTY1LjYyODk3MSw2Ni4xMzMyMDUgMTczLjgwMDQ5Myw2Ni40MzMwMDcgMTgzLjA2MzYsNjIuMTY2NTk2NSBMMTg2LjY5OTY1OCw3OS4xMTY5MyBDMTgxLjcxODMzNSw4MC45MzExMTUgMTc1LjMxNDg3Niw4Mi42Njg0Mjg1IDE2Ny4zNDMyMjMsODIuNjY4NDI4NSBDMTQ2Ljg5NTIwMiw4Mi42Njg0Mjg1IDEzMi41MTI0MDIsNzEuNzk4NjkxIDEzMi4zOTcwOTQsNTYuMjM5NzQ1NSBNMjIxLjYzODEsODEuMjA3ODU1NSBDMjE3LjY3MTQ5MSw4MS4yMDc4NTU1IDIxNC4zMjc1NDgsNzguODk0MDAwNSAyMTIuODM2MjI2LDc1LjM0MjUwMiBMMTgxLjgwMjg5NCwxLjI0NTMzMDYxIEwyMDMuNTExNjIxLDEuMjQ1MzMwNjEgTDIwNy44MzE4NDIsMTMuMTgzNTkyNiBMMjM0LjM2MDQ1OSwxMy4xODM1OTI2IEwyMzYuODY2NDk0LDEuMjQ1MzMwNjEgTDI1NiwxLjI0NTMzMDYxIEwyMzkuMzAzMzQ1LDgxLjIwNzg1NTUgTDIyMS42MzgxLDgxLjIwNzg1NTUgTTIyNC42NzQ1NTQsNTkuNjA2NzUwNSBMMjMwLjkzOTY0MywyOS41ODA0NDU2IEwyMTMuNzgxNzU1LDI5LjU4MDQ0NTYgTDIyNC42NzQ1NTQsNTkuNjA2NzUwNSBNMTA2LjA3NjAzMSw4MS4yMDc4NTU1IEw4OC45NjQyNjY1LDEuMjQ1MzMwNjEgTDEwOS42NTA1OTEsMS4yNDUzMzA2MSBMMTI2Ljc1NDY2OSw4MS4yMDc4NTU1IEwxMDYuMDc2MDMxLDgxLjIwNzg1NTUgTTc1LjQ3MzE4NSw4MS4yMDc4NTU1IEw1My45NDEyNjUsMjYuNzgyMjk1MyBMNDUuMjMxNjM3Nyw3My4wNTkzOTYgQzQ0LjIwOTIzNjcsNzguMjI1MjExNSA0MC4xNzM0NDMxLDgxLjIwNzg1NTUgMzUuNjkxNzkwMyw4MS4yMDc4NTU1IEwwLjQ5MTk4MjQ2NCw4MS4yMDc4NTU1IEwwLDc4Ljg4NjMxMyBDNy4yMjU5OTI0NSw3Ny4zMTgxMTkgMTUuNDM1OTQ5OCw3NC43ODkwMjE1IDIwLjQwOTU4NSw3Mi4wODMxMTggQzIzLjQ1MzcyNjUsNzAuNDMwMzY0NSAyNC4zMjIzODMsNjguOTg1MTY2IDI1LjMyMTcyMjQsNjUuMDU2OTkzNSBMNDEuODE4NTA5NCwxLjI0NTMzMDYxIEw2My42ODA5OCwxLjI0NTMzMDYxIEw5Ny4xOTcyODU1LDgxLjIwNzg1NTUgTDc1LjQ3MzE4NSw4MS4yMDc4NTU1IiBmaWxsPSJ1cmwoI2xpbmVhckdyYWRpZW50LTEpIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjguMDAwMDAwLCA0MS4zMzQyMTQpIHNjYWxlKDEsIC0xKSB0cmFuc2xhdGUoLTEyOC4wMDAwMDAsIC00MS4zMzQyMTQpICI+Cgo8L3BhdGg+CiAgICA8L2c+Cjwvc3ZnPg==",mc:"data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJMYXllcl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIKCSB2aWV3Qm94PSIwIDAgMTUyLjQgMTA4IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCAxNTIuNCAxMDg7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDpub25lO30KCS5zdDF7ZmlsbDojRkY1RjAwO30KCS5zdDJ7ZmlsbDojRUIwMDFCO30KCS5zdDN7ZmlsbDojRjc5RTFCO30KPC9zdHlsZT4KPGc+Cgk8cmVjdCB5PSIwIiBjbGFzcz0ic3QwIiB3aWR0aD0iMTUyLjQiIGhlaWdodD0iMTA4Ii8+Cgk8Zz4KCQk8cmVjdCB4PSI2MC40IiB5PSIyNS43IiBjbGFzcz0ic3QxIiB3aWR0aD0iMzEuNSIgaGVpZ2h0PSI1Ni42Ii8+CgkJPHBhdGggY2xhc3M9InN0MiIgZD0iTTYyLjQsNTRjMC0xMSw1LjEtMjEuNSwxMy43LTI4LjNjLTE1LjYtMTIuMy0zOC4zLTkuNi01MC42LDYuMUMxMy4zLDQ3LjQsMTYsNzAsMzEuNyw4Mi4zCgkJCWMxMy4xLDEwLjMsMzEuNCwxMC4zLDQ0LjUsMEM2Ny41LDc1LjUsNjIuNCw2NSw2Mi40LDU0eiIvPgoJCTxwYXRoIGNsYXNzPSJzdDMiIGQ9Ik0xMzQuNCw1NGMwLDE5LjktMTYuMSwzNi0zNiwzNmMtOC4xLDAtMTUuOS0yLjctMjIuMi03LjdjMTUuNi0xMi4zLDE4LjMtMzQuOSw2LTUwLjZjLTEuOC0yLjItMy44LTQuMy02LTYKCQkJYzE1LjYtMTIuMywzOC4zLTkuNiw1MC41LDYuMUMxMzEuNywzOC4xLDEzNC40LDQ1LjksMTM0LjQsNTR6Ii8+Cgk8L2c+CjwvZz4KPC9zdmc+"}
@@ -16925,4 +16926,120 @@ var nr=pfRow(g,IC,S('row'),S('rowsub'),(function(){pfGo('sess')}),'chev ssrow','
 g.insertBefore(nr,pw.nextSibling)
 var pk=g.querySelector('.pkrow')
 if(pk&&pk.parentNode===g)g.insertBefore(nr,pk.nextSibling)}}}catch(e){}return r}
-var SPW={it:'Password',en:'Password',es:'Contraseña',fr:'Mot de passe',de:'Passwort'}})()
+var SPW={it:'Password',en:'Password',es:'Contraseña',fr:'Mot de passe',de:'Passwort'}})();(function(){var DT={it:{subj:'Supporto NexusCharts',ask:'Raccontaci cosa è successo:',head:'Informazioni per il supporto',app:'App',dev:'Dispositivo',sys:'Sistema',lang:'Lingua',acc:'Account',code:'Codice',guest:'Non hai fatto l’accesso',chart:'Grafico aperto',id:'Codice dispositivo',date:'Data',dark:'tema scuro',light:'tema chiaro',home:'App (schermata Home)',copy:'Copia le informazioni diagnostiche',copysub:'Da incollare in un messaggio al supporto',copied:'Informazioni copiate'},en:{subj:'NexusCharts support',ask:'Tell us what happened:',head:'Support information',app:'App',dev:'Device',sys:'System',lang:'Language',acc:'Account',code:'Code',guest:'Not signed in',chart:'Open chart',id:'Device code',date:'Date',dark:'dark theme',light:'light theme',home:'App (Home Screen)',copy:'Copy diagnostic information',copysub:'To paste into a message to support',copied:'Information copied'},es:{subj:'Soporte NexusCharts',ask:'Cuéntanos qué ha pasado:',head:'Información para el soporte',app:'App',dev:'Dispositivo',sys:'Sistema',lang:'Idioma',acc:'Cuenta',code:'Código',guest:'No has iniciado sesión',chart:'Gráfico abierto',id:'Código del dispositivo',date:'Fecha',dark:'tema oscuro',light:'tema claro',home:'App (pantalla de inicio)',copy:'Copiar la información de diagnóstico',copysub:'Para pegarla en un mensaje al soporte',copied:'Información copiada'},fr:{subj:'Support NexusCharts',ask:'Raconte-nous ce qui s’est passé :',head:'Informations pour le support',app:'App',dev:'Appareil',sys:'Système',lang:'Langue',acc:'Compte',code:'Code',guest:'Pas connecté',chart:'Graphique ouvert',id:'Code de l’appareil',date:'Date',dark:'thème sombre',light:'thème clair',home:'App (écran d’accueil)',copy:'Copier les informations de diagnostic',copysub:'À coller dans un message au support',copied:'Informations copiées'},de:{subj:'NexusCharts Support',ask:'Erzähl uns, was passiert ist:',head:'Informationen für den Support',app:'App',dev:'Gerät',sys:'System',lang:'Sprache',acc:'Konto',code:'Code',guest:'Nicht angemeldet',chart:'Offener Chart',id:'Gerätecode',date:'Datum',dark:'dunkles Design',light:'helles Design',home:'App (Home-Bildschirm)',copy:'Diagnoseinformationen kopieren',copysub:'Zum Einfügen in eine Nachricht an den Support',copied:'Informationen kopiert'}}
+var LN={it:'Italiano',en:'English',es:'Español',fr:'Français',de:'Deutsch'}
+function D(k){var L=DT[lang]||DT.it
+return L[k]||DT.it[k]||k}function loc(){return{it:'it-IT',en:'en-GB',es:'es-ES',fr:'fr-FR',de:'de-DE'}[lang]||'it-IT'}function info(){var d={}
+try{d=nxDevInfo()}catch(e){}var th='dark'
+try{th=document.documentElement.dataset.theme==='light'?'light':'dark'}catch(e){}var who=D('guest')
+try{var u=window.NXACCT&&NXACCT()
+if(u&&(u.username||window.NXAuth&&NXAuth.user())){var un=u.username||(NXAuth.user()||{}).username
+if(un)who='@'+un}else if(typeof FRIEND!=='undefined'&&FRIEND){var c=String(FRIEND)
+who=D('code')+' '+(c.length===8?c.slice(0,4)+'-'+c.slice(4):c)}}catch(e){}var ch=''
+try{if(typeof cur!=='undefined'&&cur)ch=cur+(typeof res!=='undefined'&&res?' · '+res:'')}catch(e){}var id=''
+try{id=String(devId()).slice(0,8)}catch(e){}var dt=''
+try{dt=(new Date).toLocaleString(loc(),{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}catch(e){dt=(new Date).toISOString()}var dev=[d.model||'',d.mode==='app'?D('home'):d.br||''].filter(Boolean).join(' · ')
+var L=[D('head'),D('app')+': NexusCharts '+(typeof VERSION!=='undefined'?VERSION:''),D('dev')+': '+(dev||'—'),D('sys')+': '+(d.os||'—'),D('lang')+': '+(LN[lang]||lang)+' · '+D(th),D('acc')+': '+who]
+if(ch)L.push(D('chart')+': '+ch)
+if(id)L.push(D('id')+': '+id)
+L.push(D('date')+': '+dt)
+return L.join('\n')}window.nxDiagText=info
+window.nxMailSupport=function(){var body=D('ask')+'\n\n\n\n—\n'+info()+'\n'
+lgOpen('mailto:'+SUPPORT_MAIL+'?subject='+encodeURIComponent(D('subj'))+'&body='+encodeURIComponent(body))}
+function copyText(t){var done=function(){try{haptic()}catch(e){}try{msg('✓ '+D('copied'))}catch(e){}}
+try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,(function(){fb()}))
+return}}catch(e){}fb()
+function fb(){try{var a=document.createElement('textarea')
+a.value=t
+a.setAttribute('readonly','')
+a.style.cssText='position:fixed;top:0;left:0;opacity:0'
+document.body.appendChild(a)
+a.select()
+a.setSelectionRange(0,t.length)
+document.execCommand('copy')
+a.remove()
+done()}catch(e){}}}var IC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="3.5" width="11" height="14" rx="2"/><path d="M15.5 20.5H7a2.5 2.5 0 0 1-2.5-2.5V7.5"/><path d="M10.5 8.5h5M10.5 11.5h5M10.5 14.5h3"/></svg>'
+window.nxDiagRow=function(g){try{pfRow(g,IC,D('copy'),D('copysub'),(function(){copyText(info())}),'','#8e8e93')}catch(e){}}})();(function(){var AT={it:{row:'Informazioni su NexusCharts',rowsub:'Versione, aggiornamenti e note legali',title:'Informazioni',ver:'Versione',eng:'Motore grafico',dev:'Codice dispositivo',upd:'Cerca aggiornamenti',chk:'Controllo…',latest:'Hai già l’ultima versione',newv:'Nuova versione {v}: la carico',off:'Nessuna connessione, riprova',legal:'Note legali',full:'Informativa Privacy completa',risk:'Il trading comporta un rischio di perdita. NexusCharts offre strumenti di analisi e informazioni, non consulenza sugli investimenti. I risultati passati non sono indicativi di quelli futuri.'},en:{row:'About NexusCharts',rowsub:'Version, updates and legal notes',title:'About',ver:'Version',eng:'Chart engine',dev:'Device code',upd:'Check for updates',chk:'Checking…',latest:'You already have the latest version',newv:'New version {v}: loading it',off:'No connection, try again',legal:'Legal',full:'Full Privacy Policy',risk:'Trading involves a risk of loss. NexusCharts provides analysis tools and information, not investment advice. Past results are not indicative of future results.'},es:{row:'Acerca de NexusCharts',rowsub:'Versión, actualizaciones y notas legales',title:'Acerca de',ver:'Versión',eng:'Motor gráfico',dev:'Código del dispositivo',upd:'Buscar actualizaciones',chk:'Comprobando…',latest:'Ya tienes la última versión',newv:'Nueva versión {v}: cargándola',off:'Sin conexión, inténtalo de nuevo',legal:'Notas legales',full:'Política de Privacidad completa',risk:'El trading conlleva riesgo de pérdida. NexusCharts ofrece herramientas de análisis e información, no asesoramiento de inversión. Los resultados pasados no indican resultados futuros.'},fr:{row:'À propos de NexusCharts',rowsub:'Version, mises à jour et mentions légales',title:'À propos',ver:'Version',eng:'Moteur graphique',dev:'Code de l’appareil',upd:'Rechercher des mises à jour',chk:'Vérification…',latest:'Tu as déjà la dernière version',newv:'Nouvelle version {v} : chargement',off:'Pas de connexion, réessaie',legal:'Mentions légales',full:'Politique de Confidentialité complète',risk:'Le trading comporte un risque de perte. NexusCharts fournit des outils d’analyse et des informations, pas des conseils en investissement. Les résultats passés ne préjugent pas des résultats futurs.'},de:{row:'Über NexusCharts',rowsub:'Version, Updates und rechtliche Hinweise',title:'Über',ver:'Version',eng:'Chart-Engine',dev:'Gerätecode',upd:'Nach Updates suchen',chk:'Wird geprüft…',latest:'Du hast bereits die neueste Version',newv:'Neue Version {v}: wird geladen',off:'Keine Verbindung, versuch es noch einmal',legal:'Rechtliches',full:'Vollständige Datenschutzerklärung',risk:'Trading ist mit einem Verlustrisiko verbunden. NexusCharts bietet Analysewerkzeuge und Informationen, keine Anlageberatung. Vergangene Ergebnisse sind kein Hinweis auf künftige Ergebnisse.'}}
+function A(k,o){var L=AT[lang]||AT.it,s=L[k]||AT.it[k]||k
+if(o)Object.keys(o).forEach((function(q){s=s.replace('{'+q+'}',o[q])}))
+return s}function LOGO(){var sv=''
+try{sv=decodeURIComponent(String(LOGO_SRC).replace(/^data:image\/svg\+xml,/,'')).replace(/fill="#ffffff"/g,'fill="currentColor"').replace(/ width="240" height="240"/,'')}catch(e){}return'<svg class="aborb" viewBox="0 0 200 200" aria-hidden="true"><g class="r1"><ellipse cx="100" cy="100" rx="92" ry="34" transform="rotate(-18 100 100)"/><circle class="sat" r="3.2"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto" path="M8,100 a92,34 0 1,0 184,0 a92,34 0 1,0 -184,0" /></circle></g><g class="r2"><ellipse cx="100" cy="100" rx="70" ry="22" transform="rotate(28 100 100)"/></g></svg>'+'<span class="abmark">'+sv+'</span>'}var IC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6v.2"/></svg>'
+try{var st=document.createElement('style')
+st.textContent='.abhero{display:flex;flex-direction:column;align-items:center;margin:4px 0 22px}.ablogo{position:relative;width:170px;height:150px;display:grid;place-items:center;color:var(--fg)}'+'.ablogo:before{content:"";position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%;background:radial-gradient(circle,rgba(201,169,92,.42),rgba(201,169,92,.12) 42%,transparent 70%);animation:abbreath 4.2s ease-in-out infinite}'+'.aborb{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.aborb ellipse{fill:none;stroke:color-mix(in srgb,var(--fg) 22%,transparent);stroke-width:1}.aborb .r2 ellipse{stroke-dasharray:2 5}'+'.aborb .r1{transform-origin:100px 100px;animation:abspin 38s linear infinite}.aborb .r2{transform-origin:100px 100px;animation:abspin 26s linear infinite reverse}.aborb .sat{fill:#c9a95c;filter:drop-shadow(0 0 4px rgba(201,169,92,.9))}'+'.abmark{position:relative;width:104px;height:104px;display:block;animation:abfloat 5.5s ease-in-out infinite;filter:drop-shadow(0 0 14px rgba(201,169,92,.35))}.abmark svg{width:100%;height:100%;display:block}'+'@keyframes abspin{to{transform:rotate(360deg)}}@keyframes abbreath{0%,100%{opacity:.7;transform:scale(.92)}50%{opacity:1;transform:scale(1.06)}}@keyframes abfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}'+'@media (prefers-reduced-motion:reduce){.ablogo:before,.aborb .r1,.aborb .r2,.abmark{animation:none}}'+'.abname{margin-top:6px;font-size:26px;font-weight:700;letter-spacing:-.01em}'+'.abcard{border:1px solid var(--line);border-radius:22px;overflow:hidden;margin:0 0 14px}.abrow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 18px;border-top:1px solid var(--line)}.abrow:first-child{border-top:0}'+'.abrow span{font-size:15px;flex:none}.abrow b{font-family:var(--d3m,ui-monospace,monospace);font-weight:500;font-size:13px;color:var(--muted);text-align:right;overflow-wrap:anywhere}'+'.abupd{width:100%;margin:2px 0 18px;font:inherit;font-size:16px;font-weight:600;padding:15px;border-radius:99px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 7%,transparent);color:var(--fg)}.abupd:disabled{opacity:.6}'+'.abrisk{font-size:12.5px;line-height:1.55;color:var(--muted);margin:14px 4px 6px}.abcopy{font-size:11px;letter-spacing:.06em;color:var(--muted);opacity:.8;text-align:center;margin:12px 0 26px}'
+document.head.appendChild(st)}catch(e){}function page(p){pfSub(p,A('title'))
+var w=document.createElement('div')
+w.style.padding='0 16px'
+p.appendChild(w)
+var h=document.createElement('div')
+h.className='abhero'
+h.innerHTML='<div class="ablogo">'+LOGO()+'</div><div class="abname">NexusCharts</div>'
+w.appendChild(h)
+var c=document.createElement('div')
+c.className='abcard'
+var ev=''
+try{ev=String(window.NexusEngine&&NexusEngine.version?NexusEngine.version():'').replace(/^nexus-engine\s*/,'')}catch(e){}var id=''
+try{id=String(devId()).slice(0,8)}catch(e){}[[A('ver'),typeof VERSION!=='undefined'?VERSION:''],[A('eng'),ev?'NexusCharts Engine '+ev:''],[A('dev'),id]].forEach((function(r){if(!r[1])return
+var d=document.createElement('div')
+d.className='abrow'
+d.innerHTML='<span></span><b></b>'
+d.firstChild.textContent=r[0]
+d.lastChild.textContent=r[1]
+c.appendChild(d)}))
+w.appendChild(c)
+var b=document.createElement('button')
+b.className='abupd'
+b.type='button'
+b.textContent=A('upd')
+w.appendChild(b)
+b.onclick=async function(){b.disabled=true
+b.textContent=A('chk')
+var v=null
+try{v=await remoteVersion()}catch(e){}if(!v){b.disabled=false
+b.textContent=A('upd')
+try{msg(A('off'))}catch(e){}return}if(v!==VERSION){try{msg(A('newv',{v}))}catch(e){}try{sessionStorage.setItem('noSplash','1')}catch(e){}try{if(series)saveSnap()}catch(e){}setTimeout((function(){location.reload()}),700)
+return}try{haptic()}catch(e){}b.disabled=false
+b.textContent=A('upd')
+try{msg('✓ '+A('latest'))}catch(e){}}
+var L=lg(),lb=document.createElement('div')
+lb.className='pfl'
+lb.textContent=A('legal')
+w.appendChild(lb)
+var g=document.createElement('div')
+g.className='pfg'
+w.appendChild(g)
+var ORD=['risk','terms','privacy','donate','credits','contact']
+L.s.slice().sort((function(a,b2){return(ORD.indexOf(a[0])+99)%99-(ORD.indexOf(b2[0])+99)%99})).forEach((function(s){var k=s[0]
+pfRow(g,LIC[k][0],s[1],lgsub(k),(function(){PF.page='legal'
+PF.lgSec=k
+PF.aboutBack=1
+renderProfile()
+p.classList.add('pfin')
+setTimeout((function(){p.classList.remove('pfin')}),400)}),'chev',LIC[k][1])}))
+if(window.nxOpenPrivacy)pfRow(g,PIC.shield||LIC.privacy[0],A('full'),'nexuscharts.app/privacy',(function(){window.nxOpenPrivacy()}),'chev',LIC.privacy[1])
+var rk=document.createElement('div')
+rk.className='abrisk'
+rk.textContent=A('risk')
+w.appendChild(rk)
+var cp=document.createElement('div')
+cp.className='abcopy'
+cp.textContent=typeof COPY_T!=='undefined'&&(COPY_T[lang]||COPY_T.it)||'© 2026 NexusCharts'
+w.appendChild(cp)}var oRP=renderProfile
+renderProfile=function(){var p=$('pf-screen')
+if(PF.page==='about'&&p){var stp=PF.keep?p.scrollTop:0
+PF.keep=false
+p.innerHTML=''
+page(p)
+p.scrollTop=stp
+return}var r=oRP.apply(this,arguments)
+try{if(PF.page==='legal'&&PF.aboutBack&&p){var bk=p.querySelector('.pfback')
+if(bk){bk.lastChild.textContent=A('title')
+bk.onclick=function(){PF.page='about'
+PF.lgSec=null
+PF.aboutBack=0
+renderProfile()
+p.classList.add('pfout')
+setTimeout((function(){p.classList.remove('pfout')}),400)}}}if(!PF.page&&p){PF.aboutBack=0;[].slice.call(p.querySelectorAll('.pfver,.pfcopy')).forEach((function(x){x.remove()}))
+if(!p.querySelector('.abrowp')){var lgr=[].slice.call(p.querySelectorAll('.pfrow')).filter((function(x){var s=x.querySelector('.pftx span')
+return s&&s.textContent===lg().title}))[0]
+if(lgr){var nr=pfRow(lgr.parentNode,IC,A('row'),A('rowsub'),(function(){pfGo('about')}),'chev abrowp','#8e8e93')
+lgr.parentNode.insertBefore(nr,lgr.nextSibling)}}}}catch(e){}return r}})()

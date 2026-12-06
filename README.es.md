@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.57.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.57.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.57.1 — Correcciones
+### 🆕 Novedades de la 1.57.2 — Información y soporte
+
+- ℹ️ Perfil › **Acerca de NexusCharts**: logo animado, versión de la app y del motor gráfico, **Buscar actualizaciones** y todas las notas legales en orden.
+- ✉️ El **correo al soporte** se abre con la información útil ya escrita (versión, dispositivo, sistema, idioma, cuenta, gráfico abierto); además, **Copiar la información de diagnóstico**.
+- 📝 Política de Privacidad actualizada.
+
+### Anteriormente, en la 1.57.1 — Correcciones
 
 - 📱 Sesiones activas: la versión de iOS ahora es la correcta también en iOS 26 (Safari comunica una versión antigua fija; ahora la obtenemos bien).
 
@@ -77,9 +83,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔔 Las notificaciones siguen vinculadas a tu cuenta aunque abras la app desde la pantalla de acceso.
 - 📝 Política de Privacidad y notas legales actualizadas.
 
-### Anteriormente, en la 1.56.2 — Correcciones
+<details>
+<summary>Anteriormente, en la 1.56.2 — Correcciones</summary>
 
 - 🔔 El estado de las notificaciones del dispositivo se comunica bien desde que abres la app y al momento cuando las activas o desactivas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.56.1 — Avisos más claros</summary>
@@ -95,13 +104,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⭐ Perfil › Community › **Deja una reseña**: cuenta qué tal es NexusCharts en Trustpilot.
 - 🎬 En «Informar o proponer» también puedes adjuntar **un vídeo** (hasta 3 minutos), además de fotos, con barra de progreso.
 - 👤 Ya no hace falta escribir tu contacto: el mensaje llega con tu cuenta, para saber de quién llega.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.55.4 — Mantenimiento</summary>
-
-- 🔧 Actualizaciones internas, sin cambios visibles en la app.
 
 </details>
 
@@ -182,7 +184,8 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 - Tema (oscuro/claro), idioma y notificaciones
 - **Panel personal:** tres recuadros a elegir (watchlist, alertas, ADR, variación, sesiones, cierres…) y el panel de sesiones de mercado
 - **Música de fondo** opcional, creada por la app
-- Acceso con **Face ID** mediante llave de acceso y versión de la app al final del Perfil
+- Acceso con **Face ID** mediante llave de acceso
+- **Acerca de NexusCharts**: versión, actualizaciones y notas legales
 - **Sesiones activas**: los dispositivos con tu cuenta abierta, con la opción de cerrarles la sesión
 - Formulario para avisar de un problema o proponer una idea, con fotos y vídeo
 - **Deja una reseña** en Trustpilot
@@ -271,7 +274,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.57.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.57.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
