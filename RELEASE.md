@@ -1,6 +1,6 @@
-# v1.57.3 — Tidier Profile
+# v1.57.4 — Touch-ups
 ### Changed
-- The Profile no longer has duplicate items: "Refresh" and "Legal" moved into "About NexusCharts". "Check for updates" there loads a new version if available, otherwise reloads the data.
+- The line under "Settings" in the Profile now lists what is inside: appearance, language, music, account and security (with a friend code: appearance, language, music and app data).
 
 ### Documentation
 - README updated in 5 languages.

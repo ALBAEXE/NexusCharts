@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.57.3'
+const VERSION='1.57.4'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17037,7 +17037,14 @@ PF.lgSec=null
 PF.aboutBack=0
 renderProfile()
 p.classList.add('pfout')
-setTimeout((function(){p.classList.remove('pfout')}),400)}}}if(!PF.page&&p){PF.aboutBack=0;[].slice.call(p.querySelectorAll('.pfver,.pfcopy')).forEach((function(x){x.remove()}))
+setTimeout((function(){p.classList.remove('pfout')}),400)}}}if(!PF.page&&p){PF.aboutBack=0
+try{var acc=window.NXACCT&&NXACCT()&&window.NXAuth&&NXAuth.token()
+var SS={it:'Aspetto, lingua, musica, account e sicurezza',en:'Appearance, language, music, account and security',es:'Apariencia, idioma, música, cuenta y seguridad',fr:'Apparence, langue, musique, compte et sécurité',de:'Aussehen, Sprache, Musik, Konto und Sicherheit'}
+var SC={it:'Aspetto, lingua, musica e dati dell’app',en:'Appearance, language, music and app data',es:'Apariencia, idioma, música y datos de la app',fr:'Apparence, langue, musique et données de l’app',de:'Aussehen, Sprache, Musik und App-Daten'}
+var srow=[].slice.call(p.querySelectorAll('.pfrow')).filter((function(x){var q=x.querySelector('.pftx span')
+return q&&typeof pt==='function'&&q.textContent===pt('settings')}))[0]
+var sm=srow&&srow.querySelector('.pftx small')
+if(sm)sm.textContent=(acc?SS:SC)[lang]||(acc?SS:SC).it}catch(e){}[].slice.call(p.querySelectorAll('.pfver,.pfcopy')).forEach((function(x){x.remove()}))
 if(!p.querySelector('.abrowp')){var lgr=[].slice.call(p.querySelectorAll('.pfrow')).filter((function(x){var s=x.querySelector('.pftx span')
 return s&&s.textContent===lg().title}))[0]
 if(lgr){var nr=pfRow(lgr.parentNode,IC,A('row'),A('rowsub'),(function(){pfGo('about')}),'chev abrowp','#8e8e93')

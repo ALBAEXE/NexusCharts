@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.57.3-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.57.4-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.57.3 — Profilo più ordinato
+### 🆕 Novità della 1.57.4 — Ritocchi
+
+- ✏️ Sotto **Impostazioni** il Profilo dice cosa trovi dentro: aspetto, lingua, musica, account e sicurezza.
+
+### In precedenza, nella 1.57.3 — Profilo più ordinato
 
 - 🧭 Profilo senza voci doppie: **Aggiorna** e **Note legali** ora stanno in **Informazioni su NexusCharts** (Cerca aggiornamenti ricarica anche i dati).
 
@@ -77,9 +81,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✉️ L'**email al supporto** si apre con le informazioni utili già scritte (versione, dispositivo, sistema, lingua, account, grafico aperto); in più **Copia le informazioni diagnostiche**.
 - 📝 Informativa Privacy aggiornata.
 
-### In precedenza, nella 1.57.1 — Correzioni
+<details>
+<summary>In precedenza, nella 1.57.1 — Correzioni</summary>
 
 - 📱 Sessioni attive: la versione di iOS ora è quella giusta anche su iOS 26 (Safari comunica una versione vecchia fissa; adesso la ricaviamo correttamente).
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.57.0 — Sessioni attive</summary>
@@ -94,14 +101,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.56.2 — Correzioni</summary>
 
 - 🔔 Lo stato delle notifiche del dispositivo viene comunicato correttamente fin dall'apertura dell'app e subito quando le accendi o le spegni.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.56.1 — Segnalazioni più chiare</summary>
-
-- 📨 «Segnala o proponi»: durante l'invio il bottone mostra «Invio segnalazione…», con o senza video.
-- 📝 Testo sotto il modulo e Informativa Privacy più chiari: username ed email servono a sapere da chi arriva la segnalazione.
 
 </details>
 
@@ -272,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.57.3):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.57.4):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
