@@ -76,7 +76,7 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - ⭐ Profilo › Community › **Lascia una recensione**: racconta com'è NexusCharts su Trustpilot.
 - 🎬 In «Segnala o proponi» puoi allegare anche **un video** (fino a 3 minuti), oltre alle foto, con la barra di avanzamento.
-- 👤 Non serve più scrivere il tuo contatto: il messaggio arriva già con il tuo account, così possiamo risponderti.
+- 👤 Non serve più scrivere il tuo contatto: il messaggio arriva già con il tuo account per sapere da chi arriva.
 
 ### In precedenza, nella 1.55.4 — Manutenzione
 

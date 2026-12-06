@@ -76,7 +76,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - ⭐ Perfil › Community › **Deja una reseña**: cuenta qué tal es NexusCharts en Trustpilot.
 - 🎬 En «Informar o proponer» también puedes adjuntar **un vídeo** (hasta 3 minutos), además de fotos, con barra de progreso.
-- 👤 Ya no hace falta escribir tu contacto: el mensaje llega con tu cuenta, así podemos responderte.
+- 👤 Ya no hace falta escribir tu contacto: el mensaje llega con tu cuenta, para saber de quién llega.
 
 ### Anteriormente, en la 1.55.4 — Mantenimiento
 

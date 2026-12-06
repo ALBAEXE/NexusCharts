@@ -76,7 +76,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - ⭐ Profil › Community › **Bewertung schreiben**: erzähl auf Trustpilot von NexusCharts.
 - 🎬 Unter „Melden oder vorschlagen“ kannst du neben Fotos auch **ein Video** (bis 3 Minuten) anhängen, mit Fortschrittsbalken.
-- 👤 Du musst keinen Kontakt mehr eingeben: die Nachricht kommt mit deinem Konto, damit wir antworten können.
+- 👤 Du musst keinen Kontakt mehr eingeben: die Nachricht kommt mit deinem Konto, damit wir wissen, von wem sie kommt.
 
 ### Vorher in 1.55.4 — Wartung
 

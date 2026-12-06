@@ -76,7 +76,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - ⭐ Profile › Community › **Leave a review**: tell others about NexusCharts on Trustpilot.
 - 🎬 In "Report or suggest" you can also attach **a video** (up to 3 minutes) besides photos, with a progress bar.
-- 👤 No need to type your contact any more: the message already comes with your account, so we can reply.
+- 👤 No need to type your contact any more: the message already comes with your account, so we know who it is from.
 
 ### Previously in 1.55.4 — Maintenance
 
