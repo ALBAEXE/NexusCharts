@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.55.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.4-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.55.3 — Maintenance
+### 🆕 Nouveautés de la 1.55.4 — Maintenance
+
+- 🔧 Mises à jour internes, aucun changement visible dans l'app.
+
+### Auparavant, dans la 1.55.3 — Maintenance
 
 - 🔧 Mises à jour internes, aucun changement visible dans l'app.
 
@@ -75,11 +79,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔧 Mises à jour internes, aucun changement visible dans l'app.
 
-### Auparavant, dans la 1.55.1 — Drapeaux et mentions légales
+<details>
+<summary>Auparavant, dans la 1.55.1 — Drapeaux et mentions légales</summary>
 
 - 🏳️ Nouveaux drapeaux ronds pour les paires Forex et les indices : ils remplissent tout le cercle et se reconnaissent tout de suite.
 - 📜 Mentions légales et Politique de Confidentialité mises à jour ; tout le juridique est maintenant dans Profil › Mentions légales, avec la Politique complète dans Confidentialité.
 - ↕️ Retour de la barre de défilement standard de l'appareil.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.55.0 — Ton compte sur tous tes appareils</summary>
@@ -97,14 +104,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧱 8 nouveaux types de graphique, 18 au total : Bougies de volume, Haut-bas, Aire HLC et le nouveau groupe « Basés sur le prix » avec Renko, Line Break, Kagi, Point & Figure et Range.
 - ⚙️ Réglages des types basés sur le prix : box automatique (ATR) ou fixe, inversion du Point & Figure, lignes du Line Break.
 - 📐 Indicateurs, signaux, réticule et dessins travaillent sur les briques et colonnes affichées.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.53.1 — Barre de défilement</summary>
-
-- ↕️ Une barre de défilement gris clair bien visible dans tous les menus et longues listes ; sur les pages des indicateurs elle a son propre couloir, sans couvrir les lignes.
-- 🗂️ Les catégories de la bibliothèque restent collées en haut pendant le défilement.
 
 </details>
 
@@ -271,7 +270,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.55.3) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.55.4) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.55.3-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.55.4-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.55.3 — Mantenimiento
+### 🆕 Novedades de la 1.55.4 — Mantenimiento
+
+- 🔧 Actualizaciones internas, sin cambios visibles en la app.
+
+### Anteriormente, en la 1.55.3 — Mantenimiento
 
 - 🔧 Actualizaciones internas, sin cambios visibles en la app.
 
@@ -75,11 +79,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🔧 Actualizaciones internas, sin cambios visibles en la app.
 
-### Anteriormente, en la 1.55.1 — Banderas y avisos legales
+<details>
+<summary>Anteriormente, en la 1.55.1 — Banderas y avisos legales</summary>
 
 - 🏳️ Nuevas banderas redondas para los pares de Forex y los índices: llenan todo el círculo y se reconocen al instante.
 - 📜 Avisos legales y Política de Privacidad actualizados; todo lo legal está ahora en Perfil › Avisos legales, con la Política completa dentro de Privacidad.
 - ↕️ Vuelve la barra de desplazamiento normal del dispositivo.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.55.0 — Tu cuenta en todos los dispositivos</summary>
@@ -97,14 +104,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧱 8 nuevos tipos de gráfico, 18 en total: Velas de volumen, Máximo-mínimo, Área HLC y el nuevo grupo «Basados en el precio» con Renko, Line Break, Kagi, Punto y figura y Rango.
 - ⚙️ Ajustes para los tipos basados en el precio: caja automática (ATR) o fija, inversión del Punto y figura, líneas del Line Break.
 - 📐 Indicadores, señales, cursor y dibujos trabajan sobre los ladrillos y columnas mostrados.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.53.1 — Barra de desplazamiento</summary>
-
-- ↕️ Barra de desplazamiento gris claro bien visible en todos los menús y listas largas; en las páginas de indicadores va por su propio carril, sin tapar las filas.
-- 🗂️ Las categorías de la biblioteca se quedan fijas arriba mientras desplazas.
 
 </details>
 
@@ -271,7 +270,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.55.3):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.55.4):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
