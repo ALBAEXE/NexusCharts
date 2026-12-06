@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.58.0'
+const VERSION='1.58.1'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -395,7 +395,11 @@ for(let y=0;y<4;y++)for(let x=0;x<4;x++)r+='<circle cx="'+(2.2+x*3.5+y%2*1.2).to
 return r},'🇪🇺':()=>{let r='<rect width="30" height="30" fill="#003399"/>'
 for(let i=0;i<12;i++){const a=i*Math.PI/6
 r+='<polygon points="'+rfStar(15+8.6*Math.cos(a),15+8.6*Math.sin(a),1.6)+'" fill="#ffcc00"/>'}return r},'🇬🇧':()=>'<svg viewBox="15 0 30 30" width="30" height="30" preserveAspectRatio="xMidYMid slice">'+RF_UJ+'</svg>','🇯🇵':()=>'<rect width="30" height="30" fill="#fff"/><circle cx="15" cy="15" r="7.2" fill="#bc002d"/>','🇨🇭':()=>'<rect width="30" height="30" fill="#d52b1e"/><rect x="12.5" y="6.5" width="5" height="17" fill="#fff"/><rect x="6.5" y="12.5" width="17" height="5" fill="#fff"/>','🇨🇦':()=>'<rect width="30" height="30" fill="#fff"/><rect width="7.5" height="30" fill="#d52b1e"/><rect x="22.5" width="7.5" height="30" fill="#d52b1e"/><polygon points="15,6.5 16.2,9 17.6,8.3 17.2,12 19.5,10 20.2,11.6 22.3,11.2 21.6,13.8 22.6,14.4 19.3,17.4 19.8,19 15.6,18.4 15.6,22.5 14.4,22.5 14.4,18.4 10.2,19 10.7,17.4 7.4,14.4 8.4,13.8 7.7,11.2 9.8,11.6 10.5,10 12.8,12 12.4,8.3 13.8,9" fill="#d52b1e"/>','🇦🇺':()=>'<rect width="30" height="30" fill="#012169"/><svg x="0" y="0" width="15" height="15" viewBox="15 0 30 30" preserveAspectRatio="xMidYMid slice">'+RF_UJ+'</svg><polygon points="'+rfStar(7.5,22.5,3.2,.45)+'" fill="#fff"/><polygon points="'+rfStar(22.5,7.5,1.7)+'" fill="#fff"/><polygon points="'+rfStar(18.4,14.5,1.7)+'" fill="#fff"/><polygon points="'+rfStar(26.2,13.2,1.7)+'" fill="#fff"/><polygon points="'+rfStar(22.5,24,1.9)+'" fill="#fff"/><polygon points="'+rfStar(24.6,18.3,1)+'" fill="#fff"/>','🇳🇿':()=>{let r='<rect width="30" height="30" fill="#012169"/><svg x="0" y="0" width="15" height="15" viewBox="15 0 30 30" preserveAspectRatio="xMidYMid slice">'+RF_UJ+'</svg>';[[22.5,7.5,1.9],[18.4,14.5,1.9],[26.2,13.4,1.7],[22.5,24,2.1]].forEach((a=>{r+='<polygon points="'+rfStar(a[0],a[1],a[2]+.8)+'" fill="#fff"/><polygon points="'+rfStar(a[0],a[1],a[2])+'" fill="#c8102e"/>'}))
-return r},'🇩🇪':()=>'<rect width="30" height="10" fill="#000"/><rect y="10" width="30" height="10" fill="#dd0000"/><rect y="20" width="30" height="10" fill="#ffce00"/>','🇫🇷':()=>'<rect width="10" height="30" fill="#002395"/><rect x="10" width="10" height="30" fill="#fff"/><rect x="20" width="10" height="30" fill="#ed2939"/>'}
+return r},'🇩🇪':()=>'<rect width="30" height="10" fill="#000"/><rect y="10" width="30" height="10" fill="#dd0000"/><rect y="20" width="30" height="10" fill="#ffce00"/>','🇫🇷':()=>'<rect width="10" height="30" fill="#002395"/><rect x="10" width="10" height="30" fill="#fff"/><rect x="20" width="10" height="30" fill="#ed2939"/>','🇮🇹':()=>'<rect width="10" height="30" fill="#009246"/><rect x="10" width="10" height="30" fill="#fff"/><rect x="20" width="10" height="30" fill="#ce2b37"/>','🇪🇸':()=>'<rect width="30" height="30" fill="#aa151b"/><rect y="7.5" width="30" height="15" fill="#f1bf00"/><rect x="7" y="11" width="4.6" height="8" rx="1.2" fill="#aa151b" opacity=".85"/>','🇸🇪':()=>'<rect width="30" height="30" fill="#006aa7"/><rect x="9" width="4.5" height="30" fill="#fecc02"/><rect y="12.75" width="30" height="4.5" fill="#fecc02"/>','🇳🇴':()=>'<rect width="30" height="30" fill="#ba0c2f"/><rect x="8" width="7" height="30" fill="#fff"/><rect y="11.5" width="30" height="7" fill="#fff"/><rect x="9.75" width="3.5" height="30" fill="#00205b"/><rect y="13.25" width="30" height="3.5" fill="#00205b"/>','🇩🇰':()=>'<rect width="30" height="30" fill="#c8102e"/><rect x="9" width="4.5" height="30" fill="#fff"/><rect y="12.75" width="30" height="4.5" fill="#fff"/>','🇵🇱':()=>'<rect width="30" height="15" fill="#fff"/><rect y="15" width="30" height="15" fill="#dc143c"/>','🇨🇿':()=>'<rect width="30" height="15" fill="#fff"/><rect y="15" width="30" height="15" fill="#d7141a"/><polygon points="0,0 16,15 0,30" fill="#11457e"/>','🇭🇺':()=>'<rect width="30" height="10" fill="#ce2939"/><rect y="10" width="30" height="10" fill="#fff"/><rect y="20" width="30" height="10" fill="#477050"/>','🇨🇳':()=>{let r='<rect width="30" height="30" fill="#ee1c25"/><polygon points="'+rfStar(9,10,4.6,.4)+'" fill="#ffde00"/>';[[15,5.2],[17.6,8],[17.6,12],[15,14.8]].forEach((a=>{r+='<polygon points="'+rfStar(a[0],a[1],1.5,.4)+'" fill="#ffde00"/>'}))
+return r},'🇭🇰':()=>{let r='<rect width="30" height="30" fill="#de2910"/>'
+for(let i=0;i<5;i++){const g=i*72-90,x=15+4.4*Math.cos(g*Math.PI/180),y=15+4.4*Math.sin(g*Math.PI/180)
+r+='<ellipse cx="'+x.toFixed(2)+'" cy="'+y.toFixed(2)+'" rx="2.7" ry="4.6" transform="rotate('+(g+90+18)+' '+x.toFixed(2)+' '+y.toFixed(2)+')" fill="#fff"/>'}return r+'<circle cx="15" cy="15" r="1.2" fill="#de2910"/>'},'🇸🇬':()=>{let r='<rect width="30" height="15" fill="#ef3340"/><rect y="15" width="30" height="15" fill="#fff"/><circle cx="8.6" cy="7.6" r="4.6" fill="#fff"/><circle cx="10.4" cy="7.6" r="4.4" fill="#ef3340"/>';[[13,4.6],[15.6,6.4],[14.6,9.4],[11.4,9.4],[10.4,6.4]].forEach((a=>{r+='<polygon points="'+rfStar(a[0],a[1],1.1,.4)+'" fill="#fff"/>'}))
+return r},'🇹🇷':()=>'<rect width="30" height="30" fill="#e30a17"/><circle cx="12.5" cy="15" r="6.6" fill="#fff"/><circle cx="14.2" cy="15" r="5.3" fill="#e30a17"/><polygon points="'+rfStar(20.4,15,2.6,.42)+'" fill="#fff" transform="rotate(-18 20.4 15)"/>','🇮🇱':()=>'<rect width="30" height="30" fill="#fff"/><rect y="4" width="30" height="3.6" fill="#0038b8"/><rect y="22.4" width="30" height="3.6" fill="#0038b8"/><polygon points="15,9.3 19.9,17.8 10.1,17.8" fill="none" stroke="#0038b8" stroke-width="1.3"/><polygon points="15,20.7 19.9,12.2 10.1,12.2" fill="none" stroke="#0038b8" stroke-width="1.3"/>','🇲🇽':()=>'<rect width="10" height="30" fill="#006847"/><rect x="10" width="10" height="30" fill="#fff"/><rect x="20" width="10" height="30" fill="#ce1126"/><circle cx="15" cy="15" r="3" fill="#8c6a2d"/><path d="M12.4,17.2 q2.6,1.8 5.2,0" stroke="#3b8a3a" stroke-width="1" fill="none"/>','🇿🇦':()=>'<rect width="30" height="15" fill="#e03c31"/><rect y="15" width="30" height="15" fill="#001489"/><path d="M0,0 L15,15 L0,30" fill="#fff"/><path d="M0,0 L15,15 L30,15" stroke="#fff" stroke-width="10" fill="none"/><path d="M0,30 L15,15" stroke="#fff" stroke-width="10"/><path d="M0,0 L15,15 L30,15 M15,15 L0,30" stroke="#007749" stroke-width="6" fill="none"/><polygon points="0,4.5 10.5,15 0,25.5" fill="#ffb612"/><polygon points="0,7.6 7.4,15 0,22.4" fill="#000"/>'}
 const RF_CACHE={}
 function rfSvg(e){const f=RF_SVG[e]
 if(!f)return''
@@ -1027,7 +1031,9 @@ c.fillText(txt,lx+6,y+.5)}function posGeom(d){const x1=X(d.pts[0].t),x2=X(d.t2),
 if([x1,x2,yE,yT,yS].some((v=>v==null)))return null
 return{x1,x2,yE,yT,yS}}function noteBox(c,d,P){c.font='500 13px -apple-system,system-ui,sans-serif'
 const lines=String(d.text||'').split('\n').slice(0,6),w=Math.min(220,Math.max(...lines.map((s=>c.measureText(s).width)))+16),h=lines.length*17+12
-return{x:P.x-w/2,y:P.y-18-h,w,h,lines}}function dRender(c,d,sel){const col=d.color||'#2962ff'
+return{x:P.x-w/2,y:P.y-18-h,w,h,lines}}function nxPip(name){let cat=''
+try{cat=info(BYN[name]).cat}catch(e){}const n=String(name||'').toUpperCase(),tk=Math.pow(10,-(typeof dec!=='undefined'&&dec||2))
+return cat==='fx'?/JPY/.test(n)?.01:1e-4:/^XAU/.test(n)?.1:/^XAG/.test(n)?.01:cat==='com'?.01:cat==='idx'||cat==='cry'?1:cat==='stk'?.01:tk*10}function pipWord(){return{it:'pip',en:'pips',es:'pips',fr:'pips',de:'Pips'}[lang]||'pip'}function dRender(c,d,sel){const col=d.color||'#2962ff'
 c.lineWidth=2
 c.strokeStyle=col
 c.fillStyle=col
@@ -1053,9 +1059,19 @@ line(c,{x:L,y:g.yS},{x:R,y:g.yS})
 c.strokeStyle=fgCol()
 line(c,{x:L,y:g.yE},{x:R,y:g.yE})
 const e=d.pts[0].p,dt=d.tp-e,ds=d.sl-e,rr=Math.abs(ds)?Math.abs(dt/ds):0,mid=(L+R)/2
-label(c,t('target')+': '+fmt(d.tp,dec)+'  ('+fmtSigned(dt,dec)+'  '+fmtSigned(dt/e*100,2)+'%)',mid,g.yT+(g.yT<g.yE?-13:13),up,'#fff','center')
-label(c,t('stop')+': '+fmt(d.sl,dec)+'  ('+fmtSigned(ds,dec)+'  '+fmtSigned(ds/e*100,2)+'%)',mid,g.yS+(g.yS>g.yE?13:-13),dn,'#fff','center')
-label(c,'R/R '+fmt(rr,2),mid,g.yE,themeVar('--surf2')||'#333',fgCol(),'center')}else{const P=d.pts.map(px)
+const pp=nxPip(cur),pipT=(Math.round(Math.abs(dt)/pp*10)/10).toLocaleString(lang),pipS=(Math.round(Math.abs(ds)/pp*10)/10).toLocaleString(lang),PW=pipWord()
+let pw2=0
+try{pw2=chart.timeScale().width()}catch(x){}const fitL=(vs,y,bg)=>{c.font='600 12px -apple-system,system-ui,sans-serif'
+const mx=(pw2||c.canvas.clientWidth||400)-8
+let tx=vs[vs.length-1]
+for(const v of vs){if(c.measureText(v).width+12<=mx){tx=v
+break}}const w2=c.measureText(tx).width+12
+const cx=Math.max(4+w2/2,Math.min((pw2||9999)-4-w2/2,mid))
+label(c,tx,cx,y,bg,'#fff','center')}
+const tS=(dt>=0?'+':'−')+pipT+' '+PW,sS=(ds>=0?'+':'−')+pipS+' '+PW
+fitL([t('target')+': '+fmt(d.tp,dec)+'  ('+fmtSigned(dt,dec)+' · '+tS+' · '+fmtSigned(dt/e*100,2)+'%)',t('target')+': '+fmt(d.tp,dec)+'  ('+tS+' · '+fmtSigned(dt/e*100,2)+'%)',fmt(d.tp,dec)+'  ('+tS+' · '+fmtSigned(dt/e*100,2)+'%)'],g.yT+(g.yT<g.yE?-13:13),up)
+fitL([t('stop')+': '+fmt(d.sl,dec)+'  ('+fmtSigned(ds,dec)+' · '+sS+' · '+fmtSigned(ds/e*100,2)+'%)',t('stop')+': '+fmt(d.sl,dec)+'  ('+sS+' · '+fmtSigned(ds/e*100,2)+'%)',fmt(d.sl,dec)+'  ('+sS+' · '+fmtSigned(ds/e*100,2)+'%)'],g.yS+(g.yS>g.yE?13:-13),dn)
+label(c,'R/R 1 : '+fmt(rr,2),mid,g.yE,themeVar('--surf2')||'#333',fgCol(),'center')}else{const P=d.pts.map(px)
 if(P.some((q=>q.x==null||q.y==null)))return
 switch(d.type){case'trend':line(c,P[0],P[1])
 break
@@ -8430,7 +8446,8 @@ if(x)bar.appendChild(x)}))
 if(tfIsSec(TE_TF)){const x=byTxt.get('1m')
 if(x)x.click()}}})()
 var HIST={busy:false,end:{}};(function(){const key=()=>cur+'|'+res
-async function older(){if(HIST.busy||!chart||!series||!lastBars.length||window.RP&&RP.on)return
+async function older(){const rpPicking=window.RP&&RP.on&&dMode==='pick'
+if(HIST.busy||!chart||!series||!lastBars.length||window.RP&&RP.on&&!rpPicking)return
 const k=key()
 if(HIST.end[k]&&lastBars[0].t<=HIST.end[k])return
 const it=BYN[cur]
@@ -8444,7 +8461,8 @@ if(!add.length){HIST.end[k]=first
 return}const ts=chart.timeScale(),r=ts.getVisibleLogicalRange()
 lastBars=add.concat(lastBars)
 HIST.keep=lastBars.length+100
-setSeriesData(lastBars)
+if(window.RP&&RP.on){RP.full=add.concat(RP.full||[])
+RP.idx=(RP.idx||0)+add.length}setSeriesData(lastBars)
 if(r)ts.setVisibleLogicalRange({from:r.from+add.length,to:r.to+add.length})
 afterData()}catch(e){}finally{HIST.busy=false}}const w=setInterval((()=>{if(!chart)return
 clearInterval(w)
@@ -9590,7 +9608,7 @@ b1.textContent=a[1]
 d.appendChild(s1)
 d.appendChild(b1)
 tl.appendChild(d)}))
-h.appendChild(tl)}(function(){var pf=document.getElementById('pf-screen')
+h.appendChild(tl)}window.nxPfHero=pfHero;(function(){var pf=document.getElementById('pf-screen')
 if(pf){new MutationObserver((function(){setTimeout(pfHero,0)})).observe(pf,{childList:true})
 pfHero()}else{var iv2=setInterval((function(){var q=document.getElementById('pf-screen')
 if(q){clearInterval(iv2)
@@ -17048,7 +17066,8 @@ PF.aboutBack=0
 renderProfile()
 p.classList.add('pfout')
 setTimeout((function(){p.classList.remove('pfout')}),400)}}}if(!PF.page&&p){PF.aboutBack=0
-try{var acc=window.NXACCT&&NXACCT()&&window.NXAuth&&NXAuth.token()
+try{if(window.nxPfHero)nxPfHero()
+if(window.nxPfDash)nxPfDash()}catch(e){}try{var acc=window.NXACCT&&NXACCT()&&window.NXAuth&&NXAuth.token()
 var SS={it:'Aspetto, lingua, musica, account e sicurezza',en:'Appearance, language, music, account and security',es:'Apariencia, idioma, música, cuenta y seguridad',fr:'Apparence, langue, musique, compte et sécurité',de:'Aussehen, Sprache, Musik, Konto und Sicherheit'}
 var SC={it:'Aspetto, lingua, musica e dati dell’app',en:'Appearance, language, music and app data',es:'Apariencia, idioma, música y datos de la app',fr:'Apparence, langue, musique et données de l’app',de:'Aussehen, Sprache, Musik und App-Daten'}
 var srow=[].slice.call(p.querySelectorAll('.pfrow')).filter((function(x){var q=x.querySelector('.pftx span')
@@ -17065,4 +17084,76 @@ if(rf){var gg=rf.parentNode
 rf.remove()
 gg.appendChild(nr)}var og=lgr.parentNode
 lgr.remove()
-if(og&&!og.querySelector('.pfrow'))og.remove()}}}}catch(e){}return r}})()
+if(og&&!og.querySelector('.pfrow'))og.remove()}}}}catch(e){}return r}})();(function(){var RT={it:{t:'Scegli data',s:'Il replay partirà dalla candela più vicina a questa data e ora.',go:'Vai',no:'Annulla',load:'Carico i dati…',none:'Nessun dato per questa data',early:'I dati di questo strumento iniziano dal {d}: parto da lì',hint:'Tocca la data per sceglierne un’altra'},en:{t:'Choose date',s:'The replay will start from the candle closest to this date and time.',go:'Go',no:'Cancel',load:'Loading data…',none:'No data for this date',early:'Data for this instrument starts on {d}: starting there',hint:'Tap the date to choose another'},es:{t:'Elegir fecha',s:'El replay empezará en la vela más cercana a esta fecha y hora.',go:'Ir',no:'Cancelar',load:'Cargando datos…',none:'No hay datos para esta fecha',early:'Los datos de este instrumento empiezan el {d}: empiezo ahí',hint:'Toca la fecha para elegir otra'},fr:{t:'Choisir une date',s:'Le replay partira de la bougie la plus proche de cette date et heure.',go:'Aller',no:'Annuler',load:'Chargement des données…',none:'Aucune donnée pour cette date',early:'Les données de cet instrument commencent le {d} : je pars de là',hint:'Touche la date pour en choisir une autre'},de:{t:'Datum wählen',s:'Der Replay startet bei der Kerze, die diesem Datum und dieser Uhrzeit am nächsten ist.',go:'Los',no:'Abbrechen',load:'Daten werden geladen…',none:'Keine Daten für dieses Datum',early:'Die Daten für dieses Instrument beginnen am {d}: ich starte dort',hint:'Tippe auf das Datum, um ein anderes zu wählen'}}
+function R(k,o){var L=RT[lang]||RT.it,s=L[k]||RT.it[k]
+if(o)Object.keys(o).forEach((function(q){s=s.replace('{'+q+'}',o[q])}))
+return s}function loc(){return typeof LOC!=='undefined'&&LOC[lang]||'it-IT'}var CAL='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:5px;vertical-align:-2px"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>'
+try{var st=document.createElement('style')
+st.textContent='#rpline #rpdate{pointer-events:auto;cursor:pointer}'+'#rpdsh{position:fixed;inset:0;z-index:9000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;transition:opacity .18s}#rpdsh.on{opacity:1}'+'#rpdsh .bx{width:100%;max-width:520px;background:var(--bg);border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom));transform:translateY(20px);transition:transform .2s}#rpdsh.on .bx{transform:none}'+'#rpdsh h3{margin:0 0 6px;font-size:20px;font-weight:700}#rpdsh p{margin:0 0 14px;font-size:13.5px;line-height:1.45;color:var(--muted)}'+'#rpdsh input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--fg);color-scheme:inherit;min-height:52px}'+'#rpdsh .bt{display:flex;gap:10px;margin-top:16px}#rpdsh .bt button{flex:1;font:inherit;font-size:16px;font-weight:600;padding:14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--fg)}#rpdsh .bt .go{background:#c9a95c;border-color:#c9a95c;color:#111}'
+document.head.appendChild(st)}catch(e){}function two(n){return String(n).padStart(2,'0')}function localVal(ms){var d=new Date(ms)
+return d.getFullYear()+'-'+two(d.getMonth()+1)+'-'+two(d.getDate())+'T'+two(d.getHours())+':'+two(d.getMinutes())}function openPicker(){if(!(window.RP&&RP.on&&dMode==='pick'))return
+var old=document.getElementById('rpdsh')
+if(old)old.remove()
+var cur0=RPG&&RPG.t||Date.now()
+var w=document.createElement('div')
+w.id='rpdsh'
+w.innerHTML='<div class="bx" role="dialog"><h3></h3><p></p><input type="datetime-local"><div class="bt"><button class="no" type="button"></button><button class="go" type="button"></button></div></div>'
+w.querySelector('h3').textContent=R('t')
+w.querySelector('p').textContent=R('s')
+var inp=w.querySelector('input')
+inp.min='2011-01-01T00:00'
+inp.max=localVal(Date.now())
+inp.value=localVal(cur0)
+w.querySelector('.no').textContent=R('no')
+w.querySelector('.go').textContent=R('go')
+var close=function(){w.classList.remove('on')
+setTimeout((function(){w.remove()}),200)}
+w.onclick=function(e){if(e.target===w)close()}
+w.querySelector('.no').onclick=close
+w.querySelector('.go').onclick=function(){var v=inp.value
+if(!v)return
+var T=new Date(v).getTime()
+if(!isFinite(T))return
+close()
+jump(Math.min(T,Date.now()))}
+document.body.appendChild(w)
+requestAnimationFrame((function(){w.classList.add('on')}))
+try{haptic()}catch(e){}}var BUSY=false
+async function jump(T){if(BUSY)return
+var it=BYN[cur]
+if(!it||!chart)return
+BUSY=true
+try{try{msg(R('load'))}catch(e){}var sec=(SECS[res]||60)*1e3,k=cur+'|'+res
+var b=await barsFor(it,res,T-sec*1500,Math.min(Date.now(),T+sec*15e3))
+if(!(window.RP&&RP.on&&dMode==='pick')||cur+'|'+res!==k)return
+if(!b||!b.length){msg(R('none'))
+return}if(b[0].t>T+sec*2){try{msg(R('early',{d:new Date(b[0].t).toLocaleDateString(loc(),{day:'numeric',month:'short',year:'numeric'})}))}catch(e){}}try{HIST.end={}}catch(e){}lastBars=b
+RP.full=b.slice()
+RP.idx=RP.full.length-1
+afterData.prev=null
+setSeriesData(lastBars)
+afterData()
+var i=0
+while(i<b.length-1&&b[i].t<T)i++
+var ts=chart.timeScale(),r=ts.getVisibleLogicalRange(),wd=r?Math.max(30,r.to-r.from):120
+ts.setVisibleLogicalRange({from:i-wd/2,to:i+wd/2})
+try{haptic()}catch(e){}}catch(e){try{msg(R('none'))}catch(e2){}}finally{BUSY=false}}window.nxRpJump=jump
+function wire(){var d=document.getElementById('rpdate')
+if(!d)return false
+if(d.__rpw)return true
+d.__rpw=1
+d.addEventListener('pointerdown',(function(e){e.stopPropagation()}),true)
+d.addEventListener('click',(function(e){e.preventDefault()
+e.stopPropagation()
+openPicker()}))
+new MutationObserver((function(){if(!d.querySelector('svg')&&d.textContent){var t0=d.textContent
+d.innerHTML=CAL
+d.appendChild(document.createTextNode(t0))}})).observe(d,{childList:true,characterData:true,subtree:true})
+return true}if(!wire()){var iv=setInterval((function(){if(wire())clearInterval(iv)}),400)}var MORE=false
+var oStep=rpStep
+rpStep=function(){try{if(RP.on&&RP.started&&!MORE&&RP.full.length&&RP.idx>=RP.full.length-30){var last=RP.full[RP.full.length-1].t,sec=(SECS[res]||60)*1e3
+if(last<Date.now()-sec*2){MORE=true
+var k=cur+'|'+res
+barsFor(BYN[cur],res,last+1,Math.min(Date.now(),last+sec*15e3)).then((function(b){if(cur+'|'+res!==k||!RP.on)return
+var add=(b||[]).filter((function(x){return x.t>last}))
+if(add.length)RP.full=RP.full.concat(add)})).catch((function(){})).finally((function(){MORE=false}))}}}catch(e){}return oStep.apply(this,arguments)}})()

@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.58.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.58.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.58.0 — Page Compte
+### 🆕 Nouveautés de la 1.58.1 — Bar Replay avec date et pips sur les positions
+
+- ⏪ **Bar Replay › Choisir une date** : touche la date sur la ligne bleue, choisis le jour et l'heure et le graphique y saute, sur n'importe quelle unité de temps. Pendant que tu choisis le point de départ, l'historique continue de se charger vers la gauche, et pendant le replay les bougies suivantes arrivent toutes seules.
+- 📐 Outil **Position longue/courte** : Objectif et Stop affichent aussi les pips et le ratio risque/rendement s'écrit « R/R 1 : x » ; les étiquettes restent toujours dans le graphique.
+- 🏳️ Nouveaux drapeaux ronds pour toutes les devises et tous les indices.
+- ✨ Profil : plus d'éclair à l'ouverture.
+
+### Auparavant, dans la 1.58.0 — Page Compte
 
 - 👤 Nouvelle entrée **Compte** dans le Profil, au-dessus des Réglages : ton nom d'utilisateur et ton e-mail, puis E-mail, Mot de passe, Face ID, **Sessions actives** et Supprimer le compte, tout au même endroit.
 - ⚙️ Les **Réglages** ne contiennent plus que les éléments de l'app : apparence, langue, musique et données.
@@ -77,9 +84,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - ✏️ Sous **Réglages**, le Profil indique ce que tu trouves à l'intérieur : apparence, langue, musique, compte et sécurité.
 
-### Auparavant, dans la 1.57.3 — Profil plus ordonné
+<details>
+<summary>Auparavant, dans la 1.57.3 — Profil plus ordonné</summary>
 
 - 🧭 Profil sans doublons : **Actualiser** et **Mentions légales** sont maintenant dans **À propos de NexusCharts** (Rechercher des mises à jour recharge aussi les données).
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.57.2 — À propos et support</summary>
@@ -94,15 +104,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.57.1 — Corrections</summary>
 
 - 📱 Sessions actives : la version d'iOS est maintenant correcte aussi sur iOS 26 (Safari indique une ancienne version figée ; nous la retrouvons désormais correctement).
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.57.0 — Sessions actives</summary>
-
-- 🖥️ **Sessions actives** (Profil › Compte) : vois où tu es connecté avec ton compte (iPhone, Android ou ordinateur, app ou navigateur, système, ville approximative) et **déconnecte** un appareil ou tous les autres. L'appareil déconnecté peut se reconnecter quand il veut.
-- 🔔 Les notifications restent bien liées à ton compte même quand tu ouvres l'app depuis l'écran de connexion.
-- 📝 Politique de confidentialité et mentions légales mises à jour.
 
 </details>
 
@@ -167,7 +168,7 @@ La **Règle** mesure entre deux points l'écart de prix et en %, ticks et pips, 
 - **Notifications des séances de marché :** ouverture et clôture de Sydney, Tokyo, Londres et New York, chacune peut être désactivée
 
 ### ⏪ Bar Replay
-- Place une **ligne guide** sur la bougie exacte que tu veux et démarre de là
+- Place une **ligne guide** sur la bougie exacte que tu veux et démarre de là, ou touche la date et **choisis le jour et l'heure** : le graphique y saute sur n'importe quelle unité de temps
 - Lecture de 1x à 10x ou bougie par bougie : parfait pour le backtest
 
 ### 🧭 Hub du graphique
@@ -274,7 +275,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.58.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.58.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

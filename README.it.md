@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.58.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.58.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.58.0 — Pagina Account
+### 🆕 Novità della 1.58.1 — Bar Replay con data e pip sulle posizioni
+
+- ⏪ **Bar Replay › Scegli data**: tocca la data sulla linea blu, scegli giorno e ora e il grafico salta lì, su qualsiasi timeframe. Mentre scegli il punto di partenza lo storico continua a caricarsi verso sinistra, e durante il replay le candele successive arrivano da sole.
+- 📐 Strumento **Posizione long/short**: Target e Stop mostrano anche i pip e il rapporto rischio/rendimento è scritto «R/R 1 : x»; le etichette restano sempre dentro il grafico.
+- 🏳️ Bandiere rotonde nuove per tutte le valute e gli indici.
+- ✨ Profilo: niente più lampo quando lo apri.
+
+### In precedenza, nella 1.58.0 — Pagina Account
 
 - 👤 Nuova voce **Account** nel Profilo, sopra Impostazioni: il tuo username ed email, poi Email, Password, Face ID, **Sessioni attive** ed Elimina account, tutto in un posto.
 - ⚙️ **Impostazioni** ora contiene solo le cose dell'app: aspetto, lingua, musica e dati.
@@ -77,9 +84,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - ✏️ Sotto **Impostazioni** il Profilo dice cosa trovi dentro: aspetto, lingua, musica, account e sicurezza.
 
-### In precedenza, nella 1.57.3 — Profilo più ordinato
+<details>
+<summary>In precedenza, nella 1.57.3 — Profilo più ordinato</summary>
 
 - 🧭 Profilo senza voci doppie: **Aggiorna** e **Note legali** ora stanno in **Informazioni su NexusCharts** (Cerca aggiornamenti ricarica anche i dati).
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.57.2 — Informazioni e supporto</summary>
@@ -94,15 +104,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.57.1 — Correzioni</summary>
 
 - 📱 Sessioni attive: la versione di iOS ora è quella giusta anche su iOS 26 (Safari comunica una versione vecchia fissa; adesso la ricaviamo correttamente).
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.57.0 — Sessioni attive</summary>
-
-- 🖥️ **Sessioni attive** (Profilo › Account): vedi dove sei dentro col tuo account (iPhone, Android o computer, app o browser, sistema, città approssimativa) e puoi **disconnettere** un dispositivo o tutti gli altri. Il dispositivo disconnesso può rientrare quando vuole.
-- 🔔 Le notifiche restano collegate correttamente al tuo account anche quando apri l'app dalla schermata di accesso.
-- 📝 Informativa Privacy e note legali aggiornate.
 
 </details>
 
@@ -167,7 +168,7 @@ Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pi
 - **Notifiche delle sessioni di mercato:** apertura e chiusura di Sydney, Tokyo, Londra e New York, ognuna si può spegnere
 
 ### ⏪ Bar Replay
-- Metti una **linea guida** sulla candela esatta che vuoi e parti da lì
+- Metti una **linea guida** sulla candela esatta che vuoi e parti da lì, oppure tocca la data e **scegli giorno e ora**: il grafico salta lì su qualsiasi timeframe
 - Riproduci da 1x a 10x o avanza una candela alla volta: perfetto per il backtest
 
 ### 🧭 Hub del grafico
@@ -274,7 +275,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.58.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.58.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

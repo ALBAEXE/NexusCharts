@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.58.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.58.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.58.0 — Página Cuenta
+### 🆕 Novedades de la 1.58.1 — Bar Replay con fecha y pips en las posiciones
+
+- ⏪ **Bar Replay › Elegir fecha**: toca la fecha en la línea azul, elige día y hora y el gráfico salta allí, en cualquier temporalidad. Mientras eliges el punto de partida el histórico sigue cargándose hacia la izquierda, y durante el replay las velas siguientes llegan solas.
+- 📐 Herramienta **Posición larga/corta**: Objetivo y Stop muestran también los pips y la relación riesgo/beneficio se escribe «R/R 1 : x»; las etiquetas se quedan siempre dentro del gráfico.
+- 🏳️ Nuevas banderas redondas para todas las divisas e índices.
+- ✨ Perfil: ya no hay destello al abrirlo.
+
+### Anteriormente, en la 1.58.0 — Página Cuenta
 
 - 👤 Nuevo apartado **Cuenta** en el Perfil, encima de Ajustes: tu usuario y correo, y después Correo, Contraseña, Face ID, **Sesiones activas** y Eliminar cuenta, todo en un sitio.
 - ⚙️ **Ajustes** ahora solo contiene cosas de la app: apariencia, idioma, música y datos.
@@ -77,9 +84,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - ✏️ Bajo **Ajustes** el Perfil indica lo que encuentras dentro: apariencia, idioma, música, cuenta y seguridad.
 
-### Anteriormente, en la 1.57.3 — Perfil más ordenado
+<details>
+<summary>Anteriormente, en la 1.57.3 — Perfil más ordenado</summary>
 
 - 🧭 Perfil sin elementos duplicados: **Actualizar** y **Notas legales** ahora están en **Acerca de NexusCharts** (Buscar actualizaciones también recarga los datos).
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.57.2 — Información y soporte</summary>
@@ -94,15 +104,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.57.1 — Correcciones</summary>
 
 - 📱 Sesiones activas: la versión de iOS ahora es la correcta también en iOS 26 (Safari comunica una versión antigua fija; ahora la obtenemos bien).
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.57.0 — Sesiones activas</summary>
-
-- 🖥️ **Sesiones activas** (Perfil › Cuenta): ves dónde tienes abierta tu cuenta (iPhone, Android u ordenador, app o navegador, sistema, ciudad aproximada) y puedes **cerrar la sesión** de un dispositivo o de todos los demás. El dispositivo desconectado puede volver a entrar cuando quiera.
-- 🔔 Las notificaciones siguen vinculadas a tu cuenta aunque abras la app desde la pantalla de acceso.
-- 📝 Política de Privacidad y notas legales actualizadas.
 
 </details>
 
@@ -167,7 +168,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 - **Notificaciones de las sesiones de mercado:** apertura y cierre de Sídney, Tokio, Londres y Nueva York, cada una se puede apagar
 
 ### ⏪ Bar Replay
-- Coloca una **línea guía** en la vela exacta que quieras y empieza desde ahí
+- Coloca una **línea guía** en la vela exacta que quieras y empieza desde ahí, o toca la fecha y **elige día y hora**: el gráfico salta allí en cualquier temporalidad
 - Reproduce de 1x a 10x o avanza vela a vela: perfecto para hacer backtesting
 
 ### 🧭 Centro del gráfico
@@ -274,7 +275,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.58.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.58.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

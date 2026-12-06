@@ -1,10 +1,15 @@
-# v1.58.0 — Account page
+# v1.58.1 — Bar Replay date picker and pips on positions
 ### Added
-- New "Account" item in the Profile, above Settings: username and email at the top, then Email, Password, Face ID, Active sessions and Delete account on one page.
+- Bar Replay: tap the date on the blue line to choose a day and time; the chart jumps there on any timeframe and the replay starts from the nearest candle.
+- Long/short position tool: Target and Stop labels also show pips; risk/reward is shown as "R/R 1 : x".
 
 ### Changed
-- Settings now only holds app items: appearance, language, music and data.
-- Privacy Policy and legal notes updated in 5 languages: account paths are now Profile › Account.
+- Bar Replay: history keeps loading to the left while choosing the starting point, and the next candles load automatically during the replay.
+- Position labels shrink to stay inside the chart on narrow screens.
+- Round flags for all remaining currencies and indices.
+
+### Fixed
+- Brief flash of old content when opening the Profile.
 
 ### Documentation
 - README updated in 5 languages.
