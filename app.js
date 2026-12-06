@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.57.0'
+const VERSION='1.57.1'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -16775,10 +16775,13 @@ else if(/Windows/.test(ua))model='PC Windows'
 else if(/Linux/.test(ua))model='PC Linux'
 else model='Computer'
 var m
-if(ios){m=ua.match(/OS (\d+)[_.](\d+)/)
-os=(ipad?'iPadOS ':'iOS ')+(m?m[1]+'.'+m[2]:'')
-if(!m&&/Macintosh/.test(ua)){m=ua.match(/Version\/(\d+)\.(\d+)/)
-os='iPadOS'+(m?' '+m[1]+'.'+m[2]:'')}}else if(m=ua.match(/Android (\d+(?:\.\d+)?)/))os='Android '+m[1]
+if(ios){m=ua.match(/OS (\d+)[_.](\d+)(?:[_.](\d+))?/)
+var vv=ua.match(/Version\/(\d+)(?:\.(\d+))?/)
+var frozen=!!(m&&+m[1]===18&&+m[2]>=6),nm=ipad?'iPadOS':'iOS'
+if(vv&&(frozen||!m||+vv[1]>=26))os=nm+' '+vv[1]+(vv[2]?'.'+vv[2]:'')
+else if(m&&!frozen)os=nm+' '+m[1]+'.'+m[2]
+else if(m&&frozen&&/CriOS|FxiOS|EdgiOS/.test(ua))os=nm+' '+m[1]+'.'+m[2]
+else os=nm}else if(m=ua.match(/Android (\d+(?:\.\d+)?)/))os='Android '+m[1]
 else if(/Mac OS X/.test(ua))os='macOS'
 else if(m=ua.match(/Windows NT (\d+\.\d+)/))os='Windows'+(m[1]==='10.0'?' 10/11':'')
 else if(/Linux/.test(ua))os='Linux'

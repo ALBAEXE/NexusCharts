@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.57.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.57.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.57.0 — Sessioni attive
+### 🆕 Novità della 1.57.1 — Correzioni
+
+- 📱 Sessioni attive: la versione di iOS ora è quella giusta anche su iOS 26 (Safari comunica una versione vecchia fissa; adesso la ricaviamo correttamente).
+
+### In precedenza, nella 1.57.0 — Sessioni attive
 
 - 🖥️ **Sessioni attive** (Impostazioni › Account): vedi dove sei dentro col tuo account (iPhone, Android o computer, app o browser, sistema, città approssimativa) e puoi **disconnettere** un dispositivo o tutti gli altri. Il dispositivo disconnesso può rientrare quando vuole.
 - 🔔 Le notifiche restano collegate correttamente al tuo account anche quando apri l'app dalla schermata di accesso.
@@ -77,10 +81,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔔 Lo stato delle notifiche del dispositivo viene comunicato correttamente fin dall'apertura dell'app e subito quando le accendi o le spegni.
 
-### In precedenza, nella 1.56.1 — Segnalazioni più chiare
+<details>
+<summary>In precedenza, nella 1.56.1 — Segnalazioni più chiare</summary>
 
 - 📨 «Segnala o proponi»: durante l'invio il bottone mostra «Invio segnalazione…», con o senza video.
 - 📝 Testo sotto il modulo e Informativa Privacy più chiari: username ed email servono a sapere da chi arriva la segnalazione.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.56.0 — Recensioni e video</summary>
@@ -93,13 +100,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 <details>
 <summary>In precedenza, nella 1.55.4 — Manutenzione</summary>
-
-- 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.55.3 — Manutenzione</summary>
 
 - 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
 
@@ -271,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.57.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.57.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
