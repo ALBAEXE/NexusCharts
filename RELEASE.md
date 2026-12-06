@@ -1,11 +1,8 @@
-# v1.56.0 — Reviews and video
-### Added
-- Profile › Community › "Leave a review": a card with animated stars that opens the NexusCharts page on Trustpilot. A gentle invitation appears at most twice, after several days of use, the same for everyone and with no rewards.
-- "Report or suggest": attach one video (up to 3 minutes, 90 MB) besides photos, with an upload progress bar.
-
+# v1.56.1 — Clearer reports
 ### Changed
-- The Telegram contact field was removed from "Report or suggest": the message already comes with your account, so we can reply.
-- Privacy Policy and legal notes updated in 5 languages (photos or video, account sent with messages).
+- "Report or suggest": while sending, the button shows "Sending report…" (with or without a video) and goes back to "Send" if sending fails.
+- The note under the form and the Privacy Policy now say that username and email are sent so we know who the report is from (5 languages).
+- Internal updates.
 
 ### Documentation
-- README updated in 5 languages: new in 1.56.0, Profile features.
+- README updated in 5 languages.

@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.56.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.56.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.56.0 — Avis et vidéo
+### 🆕 Nouveautés de la 1.56.1 — Signalements plus clairs
+
+- 📨 « Signaler ou proposer » : pendant l'envoi, le bouton affiche « Envoi du signalement… », avec ou sans vidéo.
+- 📝 Note sous le formulaire et Politique de confidentialité plus claires : nom d'utilisateur et e-mail servent à savoir de qui vient le signalement.
+
+### Auparavant, dans la 1.56.0 — Avis et vidéo
 
 - ⭐ Profil › Community › **Laisser un avis** : parle de NexusCharts sur Trustpilot.
 - 🎬 Dans « Signaler ou proposer » tu peux aussi joindre **une vidéo** (jusqu'à 3 minutes), en plus des photos, avec une barre de progression.
@@ -77,9 +82,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔧 Mises à jour internes, aucun changement visible dans l'app.
 
-### Auparavant, dans la 1.55.3 — Maintenance
+<details>
+<summary>Auparavant, dans la 1.55.3 — Maintenance</summary>
 
 - 🔧 Mises à jour internes, aucun changement visible dans l'app.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.55.2 — Maintenance</summary>
@@ -94,16 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🏳️ Nouveaux drapeaux ronds pour les paires Forex et les indices : ils remplissent tout le cercle et se reconnaissent tout de suite.
 - 📜 Mentions légales et Politique de Confidentialité mises à jour ; tout le juridique est maintenant dans Profil › Mentions légales, avec la Politique complète dans Confidentialité.
 - ↕️ Retour de la barre de défilement standard de l'appareil.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.55.0 — Ton compte sur tous tes appareils</summary>
-
-- ☁️ Watchlist, signaux, dessins, notes, indicateurs, scripts, mises en page, alertes et réglages du graphique sont enregistrés dans ton compte : connecte-toi depuis un iPhone, un Android ou un ordinateur et tu retrouves tout.
-- 🔄 Tu modifies quelque chose sur un appareil et c'est déjà sur les autres quand tu rouvres l'app. La langue, le thème et les notifications restent propres à chaque appareil.
-- 🚪 En te déconnectant, l'appareil se vide et tout reste en sécurité dans ton compte. Les comptes déjà créés envoient tout seuls ce qu'ils ont sur le téléphone.
-- 🗂️ La barre des catégories des indicateurs reste fixe pendant le défilement de la liste.
 
 </details>
 
@@ -271,7 +269,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.56.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.56.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

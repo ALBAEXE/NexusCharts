@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.56.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.56.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.56.0 — Reseñas y vídeo
+### 🆕 Novedades de la 1.56.1 — Avisos más claros
+
+- 📨 «Informar o proponer»: durante el envío el botón muestra «Enviando aviso…», con o sin vídeo.
+- 📝 Nota bajo el formulario y Política de privacidad más claras: usuario y correo sirven para saber de quién llega el aviso.
+
+### Anteriormente, en la 1.56.0 — Reseñas y vídeo
 
 - ⭐ Perfil › Community › **Deja una reseña**: cuenta qué tal es NexusCharts en Trustpilot.
 - 🎬 En «Informar o proponer» también puedes adjuntar **un vídeo** (hasta 3 minutos), además de fotos, con barra de progreso.
@@ -77,9 +82,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🔧 Actualizaciones internas, sin cambios visibles en la app.
 
-### Anteriormente, en la 1.55.3 — Mantenimiento
+<details>
+<summary>Anteriormente, en la 1.55.3 — Mantenimiento</summary>
 
 - 🔧 Actualizaciones internas, sin cambios visibles en la app.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.55.2 — Mantenimiento</summary>
@@ -94,16 +102,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🏳️ Nuevas banderas redondas para los pares de Forex y los índices: llenan todo el círculo y se reconocen al instante.
 - 📜 Avisos legales y Política de Privacidad actualizados; todo lo legal está ahora en Perfil › Avisos legales, con la Política completa dentro de Privacidad.
 - ↕️ Vuelve la barra de desplazamiento normal del dispositivo.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.55.0 — Tu cuenta en todos los dispositivos</summary>
-
-- ☁️ La watchlist, las señales, los dibujos, las notas, los indicadores, los scripts, los layouts, las alertas y los ajustes del gráfico se guardan en tu cuenta: entra desde iPhone, Android u ordenador y lo encuentras todo.
-- 🔄 Cambias algo en un dispositivo y ya está en los demás cuando vuelves a abrir la app. El idioma, el tema y las notificaciones siguen siendo distintos en cada dispositivo.
-- 🚪 Al cerrar sesión el dispositivo se vacía y todo queda a salvo en tu cuenta. Las cuentas ya creadas suben solas lo que tienen en el teléfono.
-- 🗂️ La barra de categorías de los indicadores se queda fija mientras desplazas la lista.
 
 </details>
 
@@ -271,7 +269,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.56.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.56.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

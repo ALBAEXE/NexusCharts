@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.56.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.56.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.56.0 — Recensioni e video
+### 🆕 Novità della 1.56.1 — Segnalazioni più chiare
+
+- 📨 «Segnala o proponi»: durante l'invio il bottone mostra «Invio segnalazione…», con o senza video.
+- 📝 Testo sotto il modulo e Informativa Privacy più chiari: username ed email servono a sapere da chi arriva la segnalazione.
+
+### In precedenza, nella 1.56.0 — Recensioni e video
 
 - ⭐ Profilo › Community › **Lascia una recensione**: racconta com'è NexusCharts su Trustpilot.
 - 🎬 In «Segnala o proponi» puoi allegare anche **un video** (fino a 3 minuti), oltre alle foto, con la barra di avanzamento.
@@ -77,9 +82,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
 
-### In precedenza, nella 1.55.3 — Manutenzione
+<details>
+<summary>In precedenza, nella 1.55.3 — Manutenzione</summary>
 
 - 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.55.2 — Manutenzione</summary>
@@ -94,16 +102,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🏳️ Bandiere rotonde nuove per le coppie Forex e gli indici: riempiono tutto il cerchio e si riconoscono subito.
 - 📜 Note legali e Informativa Privacy aggiornate; tutto il legale ora sta in Profilo › Note legali, con l'Informativa completa dentro Privacy.
 - ↕️ Torna la barra di scorrimento normale del dispositivo.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.55.0 — Il tuo account su ogni dispositivo</summary>
-
-- ☁️ Watchlist, segnali, disegni, note, indicatori, script, layout, alert e impostazioni del grafico sono salvati nel tuo account: entri da iPhone, Android o computer e ritrovi tutto.
-- 🔄 Cambi qualcosa su un dispositivo e lo trovi già sugli altri quando riapri l'app. Lingua, tema e notifiche restano diversi per ogni dispositivo.
-- 🚪 Uscendo dall'account il dispositivo si svuota e tutto resta al sicuro nell'account. Gli account già creati caricano da soli quello che hanno sul telefono.
-- 🗂️ La barra delle categorie degli indicatori resta ferma mentre scorri la lista.
 
 </details>
 
@@ -271,7 +269,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.56.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.56.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
