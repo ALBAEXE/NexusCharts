@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.54.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.55.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.54.0 — Nuevos tipos de gráfico
+### 🆕 Novedades de la 1.55.0 — Tu cuenta en todos los dispositivos
+
+- ☁️ La watchlist, las señales, los dibujos, las notas, los indicadores, los scripts, los layouts, las alertas y los ajustes del gráfico se guardan en tu cuenta: entra desde iPhone, Android u ordenador y lo encuentras todo.
+- 🔄 Cambias algo en un dispositivo y ya está en los demás cuando vuelves a abrir la app. El idioma, el tema y las notificaciones siguen siendo distintos en cada dispositivo.
+- 🚪 Al cerrar sesión el dispositivo se vacía y todo queda a salvo en tu cuenta. Las cuentas ya creadas suben solas lo que tienen en el teléfono.
+- 🗂️ La barra de categorías de los indicadores se queda fija mientras desplazas la lista.
+
+### Anteriormente, en la 1.54.0 — Nuevos tipos de gráfico
 
 - 🧱 8 nuevos tipos de gráfico, 18 en total: Velas de volumen, Máximo-mínimo, Área HLC y el nuevo grupo «Basados en el precio» con Renko, Line Break, Kagi, Punto y figura y Rango.
 - ⚙️ Ajustes para los tipos basados en el precio: caja automática (ATR) o fija, inversión del Punto y figura, líneas del Line Break.
@@ -78,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ↕️ Barra de desplazamiento gris claro bien visible en todos los menús y listas largas; en las páginas de indicadores va por su propio carril, sin tapar las filas.
 - 🗂️ Las categorías de la biblioteca se quedan fijas arriba mientras desplazas.
 
-### Anteriormente, en la 1.53.0 — Vista previa de los indicadores
+<details>
+<summary>Anteriormente, en la 1.53.0 — Vista previa de los indicadores</summary>
 
 - 👁️ Toca un indicador (también tus scripts) para ver su vista previa: un pequeño gráfico real con el instrumento que miras, qué hace y cómo se lee, y el botón para añadirlo.
 - 🗂️ Biblioteca más ordenada: categorías (Medias, Bandas, Tendencia, Osciladores, Volatilidad, Volumen, Niveles), nombre corto destacado y «+» para añadir al momento.
 - 📖 Explicación sencilla de los 83 indicadores, en 5 idiomas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.52.0 — Dibujos en el segundo gráfico</summary>
@@ -98,15 +108,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📈 Los indicadores ya funcionan también en el gráfico de abajo: líneas, señales, zonas, etiquetas y paneles como RSI y MACD, idénticos a los de arriba y actualizados en directo.
 - ⇅ Al intercambiar los gráficos, cada gráfico conserva sus indicadores activos.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.50.0 — Multigráfico</summary>
-
-- 🪟 Hub › Gráfico › **Multigráfico**: dos gráficos uno encima del otro en el móvil, cada uno con su símbolo y temporalidad. 3 y 4 gráficos llegarán con la versión para ordenador e iPad.
-- 🎯 El gráfico de arriba es el activo (borde dorado); el de abajo se actualiza en directo, con cuenta atrás, cruz enlazada y marca de agua.
-- ⇅ Un toque intercambia los dos gráficos: cada gráfico conserva sus indicadores.
 
 </details>
 
@@ -226,7 +227,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 2. Elige usuario, correo y contraseña, y confirma que tienes al menos 18 años y que has leído la Política de Privacidad.
 3. Escribe el código de 6 cifras que llega por correo y ya estás dentro.
 
-A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con tu usuario o correo y contraseña.
+A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con tu usuario o correo y contraseña: encontrarás tu watchlist, dibujos, indicadores, scripts, diseños y alertas.
 
 ¿Tienes un **código de amigo**? Toca **Entrar con un código** y escríbelo (formato `XXXX-XXXX`): funciona en un solo dispositivo.
 
@@ -253,7 +254,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 - 👤 Para la cuenta solo hacen falta **usuario, correo y contraseña**. Nunca vemos tu contraseña: en el servidor solo hay una huella cifrada.
 - 📜 Todos los detalles están en la **[Política de Privacidad](https://nexuscharts.app/privacy.html)**.
-- 📱 Dibujos, diseños, indicadores, scripts y ajustes se guardan **solo en tu dispositivo**.
+- ☁️ Con la cuenta, la watchlist, los dibujos, los diseños, los indicadores, los scripts, las alertas y los ajustes se guardan **en tu cuenta** y los encuentras en todos tus dispositivos; al cerrar sesión desaparecen del dispositivo. El idioma, el tema y las notificaciones se quedan en el dispositivo. Con el código de amigo todo se queda solo en el dispositivo.
 - 🙂 **Face ID** usa una llave de acceso: tu cara nunca sale del teléfono, el servidor solo recibe una firma.
 - 📡 El servidor de datos guarda solo precios de mercado: ninguna dirección IP ni datos personales.
 - 🔔 Si activas las notificaciones, tus alertas activas se guardan en el servidor solo para avisarte; borras la alerta y desaparece.
@@ -266,14 +267,14 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 ## 🏗️ Cómo está hecha
 
 - 🖥️ **La app** (lo que ves en pantalla) está en este repositorio y se publica como web app.
-- ⚙️ **El motor** funciona en Cloudflare: un **servidor de cuentas** (registro, acceso, correos), un **servidor de datos** que envía los precios en directo y guarda el historial de velas, y un servidor para los códigos de amigo y las alertas. Se gestionan aparte y no forman parte de este repositorio.
+- ⚙️ **El motor** funciona en Cloudflare: un **servidor de cuentas** (registro, acceso, correos y los datos de tu cuenta), un **servidor de datos** que envía los precios en directo y guarda el historial de velas, y un servidor para los códigos de amigo y las alertas. Se gestionan aparte y no forman parte de este repositorio.
 - 🔐 Las claves y contraseñas están solo en los ajustes cifrados del motor, nunca en el código.
 
 ---
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.54.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.55.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -320,7 +321,7 @@ No. Se actualiza sola cada vez que la abres.
 
 <details>
 <summary><b>¿Los dibujos e indicadores se sincronizan entre dispositivos?</b></summary>
-Todavía no: se quedan en el dispositivo donde los creaste.
+Sí, con la cuenta de NexusCharts: la watchlist, los dibujos, los indicadores, los scripts, los diseños y las alertas se guardan en tu cuenta y los encuentras en cada dispositivo desde el que entres.
 </details>
 
 ---
@@ -350,10 +351,10 @@ Todavía no: se quedan en el dispositivo donde los creaste.
 | ✅ | Multigráfico en el móvil: 2 gráficos con cruz enlazada |
 | ✅ | Indicadores y dibujos también en el segundo gráfico |
 | ✅ | Vista previa y explicación de cada indicador |
+| ✅ | Datos de la cuenta en todos los dispositivos |
 | 🔜 | 3 y 4 gráficos en ordenador e iPad |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
-| 💡 | Sincronización entre dispositivos |
 
 ---
 

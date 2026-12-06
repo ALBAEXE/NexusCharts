@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.54.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.55.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.54.0 — Nuovi tipi di grafico
+### 🆕 Novità della 1.55.0 — Il tuo account su ogni dispositivo
+
+- ☁️ Watchlist, segnali, disegni, note, indicatori, script, layout, alert e impostazioni del grafico sono salvati nel tuo account: entri da iPhone, Android o computer e ritrovi tutto.
+- 🔄 Cambi qualcosa su un dispositivo e lo trovi già sugli altri quando riapri l'app. Lingua, tema e notifiche restano diversi per ogni dispositivo.
+- 🚪 Uscendo dall'account il dispositivo si svuota e tutto resta al sicuro nell'account. Gli account già creati caricano da soli quello che hanno sul telefono.
+- 🗂️ La barra delle categorie degli indicatori resta ferma mentre scorri la lista.
+
+### In precedenza, nella 1.54.0 — Nuovi tipi di grafico
 
 - 🧱 8 nuovi tipi di grafico, 18 in tutto: Candele del volume, Massimo-minimo, Area HLC e il nuovo gruppo «Basati sul prezzo» con Renko, Line Break, Kagi, Point & Figure e Range.
 - ⚙️ Impostazioni per i tipi basati sul prezzo: box automatico (ATR) o fisso, inversione del Point & Figure, linee del Line Break.
@@ -78,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ↕️ Barra di scorrimento grigio chiaro ben visibile in tutti i menu e le liste lunghe; nelle pagine degli indicatori scorre in una corsia sua, senza coprire le righe.
 - 🗂️ Le categorie della libreria restano attaccate in cima mentre scorri.
 
-### In precedenza, nella 1.53.0 — Anteprima degli indicatori
+<details>
+<summary>In precedenza, nella 1.53.0 — Anteprima degli indicatori</summary>
 
 - 👁️ Tocca un indicatore (anche i tuoi script) per vederne l'anteprima: un piccolo grafico vero con lo strumento che guardi, cosa fa e come si legge, e il bottone per aggiungerlo.
 - 🗂️ Libreria più ordinata: categorie (Medie, Bande, Trend, Oscillatori, Volatilità, Volume, Livelli), nome corto in evidenza e «+» per aggiungere subito.
 - 📖 Spiegazione semplice di tutti gli 83 indicatori, in 5 lingue.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.52.0 — Disegni nel secondo grafico</summary>
@@ -98,15 +108,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📈 Gli indicatori funzionano anche nel grafico sotto: linee, segnali, zone, etichette e riquadri come RSI e MACD, identici a quelli in alto e aggiornati dal vivo.
 - ⇅ Scambiando i grafici, ogni grafico porta con sé i suoi indicatori accesi.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.50.0 — Multi-grafico</summary>
-
-- 🪟 Hub › Grafico › **Multi-grafico**: due grafici uno sopra l'altro sul telefono, ognuno con il suo strumento e timeframe. 3 e 4 grafici arriveranno con la versione per computer e iPad.
-- 🎯 Il grafico in alto è quello attivo (bordo dorato); quello sotto si aggiorna dal vivo, con conto alla rovescia, mirino collegato e filigrana.
-- ⇅ Un tocco scambia i due grafici: ogni grafico porta con sé i suoi indicatori.
 
 </details>
 
@@ -226,7 +227,7 @@ Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pi
 2. Scegli username, email e password, e conferma di avere almeno 18 anni e di aver letto l'Informativa Privacy.
 3. Inserisci il codice di 6 cifre che arriva per email e sei dentro.
 
-Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere con username o email e password.
+Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere con username o email e password: ritrovi watchlist, disegni, indicatori, script, layout e alert.
 
 Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX-XXXX`): funziona su un solo dispositivo.
 
@@ -253,7 +254,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 - 👤 Per l'account servono solo **username, email e password**. La password non la vediamo mai: sul server c'è solo una sua impronta cifrata.
 - 📜 Tutti i dettagli sono nell'**[Informativa Privacy](https://nexuscharts.app/privacy.html)**.
-- 📱 Disegni, layout, indicatori, script e impostazioni restano **solo sul tuo dispositivo**.
+- ☁️ Con l'account watchlist, disegni, layout, indicatori, script, alert e impostazioni sono salvati **nel tuo account** e li ritrovi su ogni dispositivo; quando esci spariscono dal dispositivo. Lingua, tema e notifiche restano sul dispositivo. Con il codice amico tutto resta solo sul dispositivo.
 - 🙂 **Face ID** usa una passkey: il tuo volto non lascia mai il telefono, al server arriva solo una firma.
 - 📡 Il server dati conserva solo i prezzi di mercato: nessun indirizzo IP e nessun dato personale.
 - 🔔 Se attivi le notifiche, i tuoi alert attivi vengono tenuti sul server solo per avvisarti; elimini l'alert e sparisce.
@@ -266,14 +267,14 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 ## 🏗️ Come è fatta
 
 - 🖥️ **L'app** (quello che vedi sullo schermo) sta in questo repository ed è pubblicata come web app.
-- ⚙️ **Il motore** gira su Cloudflare: un **server degli account** (registrazione, accesso, email), un **server dati** che manda i prezzi in diretta e conserva lo storico delle candele, e un server per i codici amico e gli alert. Sono gestiti a parte e non fanno parte di questo repository.
+- ⚙️ **Il motore** gira su Cloudflare: un **server degli account** (registrazione, accesso, email e i dati del tuo account), un **server dati** che manda i prezzi in diretta e conserva lo storico delle candele, e un server per i codici amico e gli alert. Sono gestiti a parte e non fanno parte di questo repository.
 - 🔐 Chiavi e password stanno solo nelle impostazioni cifrate del motore, mai nel codice.
 
 ---
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.54.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.55.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -320,7 +321,7 @@ No. Si aggiorna da sola ogni volta che la apri.
 
 <details>
 <summary><b>Disegni e indicatori si sincronizzano tra dispositivi?</b></summary>
-Non ancora: restano sul dispositivo dove li hai creati.
+Sì, con l'account NexusCharts: watchlist, disegni, indicatori, script, layout e alert sono salvati nel tuo account e li ritrovi su ogni dispositivo da cui entri.
 </details>
 
 ---
@@ -350,10 +351,10 @@ Non ancora: restano sul dispositivo dove li hai creati.
 | ✅ | Multi-grafico sul telefono: 2 grafici con mirino collegato |
 | ✅ | Indicatori e disegni anche nel secondo grafico |
 | ✅ | Anteprima e spiegazione di ogni indicatore |
+| ✅ | Dati dell'account su ogni dispositivo |
 | 🔜 | 3 e 4 grafici su computer e iPad |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |
-| 💡 | Sincronizzazione tra dispositivi |
 
 ---
 

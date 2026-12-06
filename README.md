@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.54.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.54.0 — New chart types
+### 🆕 New in 1.55.0 — Your account on every device
+
+- ☁️ Watchlists, signals, drawings, notes, indicators, scripts, layouts, alerts and chart settings are saved in your account: sign in from iPhone, Android or computer and find everything.
+- 🔄 Change something on one device and it's already on the others when you reopen the app. Language, theme and notifications stay separate for each device.
+- 🚪 Signing out clears the device and everything stays safe in your account. Existing accounts upload what they already have on the phone by themselves.
+- 🗂️ The indicator category bar stays still while you scroll the list.
+
+### Previously in 1.54.0 — New chart types
 
 - 🧱 8 new chart types, 18 in total: Volume candles, High-low, HLC area and the new "Price-based" group with Renko, Line Break, Kagi, Point & Figure and Range.
 - ⚙️ Settings for the price-based types: automatic (ATR) or fixed box, Point & Figure reversal, Line Break lines.
@@ -78,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ↕️ A clearly visible light grey scroll bar in every menu and long list; on the indicator pages it runs in its own lane, without covering the rows.
 - 🗂️ The library categories stay pinned to the top while you scroll.
 
-### Previously in 1.53.0 — Indicator preview
+<details>
+<summary>Previously in 1.53.0 — Indicator preview</summary>
 
 - 👁️ Tap an indicator (your scripts too) to see its preview: a small live chart with the symbol you are watching, what it does and how to read it, and a button to add it.
 - 🗂️ A tidier library: categories (Averages, Bands, Trend, Oscillators, Volatility, Volume, Levels), short name first and a "+" to add right away.
 - 📖 A simple explanation of all 83 indicators, in 5 languages.
+
+</details>
 
 <details>
 <summary>Previously in 1.52.0 — Drawings on the second chart</summary>
@@ -98,15 +108,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📈 Indicators now work on the bottom chart too: lines, signals, zones, labels and panes like RSI and MACD, identical to the top chart and updated live.
 - ⇅ When you swap the charts, each chart keeps its indicators running.
-
-</details>
-
-<details>
-<summary>Previously in 1.50.0 — Multi-chart</summary>
-
-- 🪟 Hub › Chart › **Multi-chart**: two charts one above the other on your phone, each with its own symbol and timeframe. 3 and 4 charts will come with the computer and iPad version.
-- 🎯 The top chart is the active one (gold border); the one below updates live, with countdown, linked crosshair and watermark.
-- ⇅ One tap swaps the two charts: each chart keeps its own indicators.
 
 </details>
 
@@ -226,7 +227,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 2. Pick a username, email and password, and confirm you are 18 or older and have read the Privacy Policy.
 3. Enter the 6-digit code sent by email and you're in.
 
-From then on the app signs you in by itself. On a new phone just sign in with your username or email and password.
+From then on the app signs you in by itself. On a new phone just sign in with your username or email and password: you'll find your watchlists, drawings, indicators, scripts, layouts and alerts.
 
 Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it works on one device only.
 
@@ -253,7 +254,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 - 👤 An account needs only a **username, email and password**. We never see your password: the server keeps only an encrypted fingerprint of it.
 - 📜 All the details are in the **[Privacy Policy](https://nexuscharts.app/privacy.html)**.
-- 📱 Drawings, layouts, indicators, scripts and settings are saved **only on your device**.
+- ☁️ With an account, watchlists, drawings, layouts, indicators, scripts, alerts and settings are saved **in your account** and you find them on every device; when you sign out they are removed from the device. Language, theme and notifications stay on the device. With a friend code everything stays only on the device.
 - 🙂 **Face ID** uses a passkey: your face never leaves your phone, the server only receives a signature.
 - 📡 The data server stores only market prices: no IP addresses and no personal data.
 - 🔔 If you turn on notifications, your active price alerts are kept on the server only to notify you; delete an alert and it's gone.
@@ -266,14 +267,14 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 ## 🏗️ How it's built
 
 - 🖥️ **The app** (what you see on your screen) lives in this repository and is published as a web app.
-- ⚙️ **The engine** runs on Cloudflare: an **account server** (sign-up, sign-in, emails), a **data server** that streams live prices and keeps the candle history, and a server for friend codes and alerts. They are managed separately and are not part of this repository.
+- ⚙️ **The engine** runs on Cloudflare: an **account server** (sign-up, sign-in, emails and your account data), a **data server** that streams live prices and keeps the candle history, and a server for friend codes and alerts. They are managed separately and are not part of this repository.
 - 🔐 Keys and passwords live only in the engine's encrypted settings, never in the code.
 
 ---
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.54.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.55.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -320,7 +321,7 @@ No. It updates itself every time you open it.
 
 <details>
 <summary><b>Do my drawings and indicators sync between devices?</b></summary>
-Not yet: they're saved on the device where you made them.
+Yes, with a NexusCharts account: watchlists, drawings, indicators, scripts, layouts and alerts are saved in your account and you find them on every device you sign in from.
 </details>
 
 ---
@@ -350,10 +351,10 @@ Not yet: they're saved on the device where you made them.
 | ✅ | Multi-chart on the phone: 2 charts with linked crosshair |
 | ✅ | Indicators and drawings on the second chart too |
 | ✅ | Preview and explanation of every indicator |
+| ✅ | Account data on every device |
 | 🔜 | 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
-| 💡 | Sync between devices |
 
 ---
 

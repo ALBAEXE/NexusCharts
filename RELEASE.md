@@ -1,11 +1,16 @@
-# v1.54.0 — New chart types
+# v1.55.0 — Your account on every device
 ### Added
-- 8 new chart types, 18 in total: Volume candles, High-low, HLC area and a new "Price-based" group with Renko, Line Break, Kagi, Point & Figure and Range.
-- Settings for the price-based types: automatic (ATR) or fixed box size, Point & Figure reversal and Line Break lines. Tap the selected type again to open them.
-- Indicators, signals, crosshair and drawings work on the bricks and columns shown; the dashed price line and the price label follow the real price.
+- Watchlists, signals, drawings, notes, indicators, scripts, layouts, alerts and chart settings are now saved in your NexusCharts account: sign in from any device and find everything.
+- Changes made on one device show up on the others when the app is reopened. Language, theme, notifications and music stay per device; the chart background follows each device's theme.
+- Signing out removes the account data from that device; it stays in the account. Existing accounts upload what is already on the phone the first time they open the new version.
+
+### Fixed
+- Sign out now happens only after confirming "Sign out?" (before, the session was closed as soon as the question appeared).
+- The indicator category bar stays still while the list scrolls, as in the watchlist.
 
 ### Changed
-- NexusCharts Engine 1.0.5.
+- Account deletion also clears the account data from the device; updated texts in 5 languages.
+- Privacy Policy updated in 5 languages.
 
 ### Documentation
-- README updated in 5 languages: new in 1.54.0, chart types, roadmap.
+- README updated in 5 languages: new in 1.55.0, privacy, FAQ, roadmap.

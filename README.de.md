@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.54.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.54.0 — Neue Chart-Typen
+### 🆕 Neu in 1.55.0 — Dein Konto auf jedem Gerät
+
+- ☁️ Watchlist, Signale, Zeichnungen, Notizen, Indikatoren, Skripte, Layouts, Alarme und Chart-Einstellungen werden in deinem Konto gespeichert: melde dich auf iPhone, Android oder Computer an und du findest alles wieder.
+- 🔄 Änderst du etwas auf einem Gerät, ist es auf den anderen schon da, wenn du die App wieder öffnest. Sprache, Design und Benachrichtigungen bleiben für jedes Gerät eigen.
+- 🚪 Beim Abmelden wird das Gerät geleert und alles bleibt sicher in deinem Konto. Bestehende Konten laden automatisch hoch, was sie schon auf dem Handy haben.
+- 🗂️ Die Kategorienleiste der Indikatoren bleibt beim Scrollen der Liste stehen.
+
+### Vorher in 1.54.0 — Neue Chart-Typen
 
 - 🧱 8 neue Chart-Typen, insgesamt 18: Volumenkerzen, Hoch-Tief, HLC-Fläche und die neue Gruppe „Preisbasiert“ mit Renko, Line Break, Kagi, Point & Figure und Range.
 - ⚙️ Einstellungen für die preisbasierten Typen: automatische (ATR) oder feste Boxgröße, Umkehr beim Point & Figure, Linien beim Line Break.
@@ -78,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ↕️ Gut sichtbare hellgraue Scrollleiste in allen Menüs und langen Listen; auf den Indikatorseiten läuft sie in einer eigenen Spur, ohne die Zeilen zu verdecken.
 - 🗂️ Die Kategorien der Bibliothek bleiben beim Scrollen oben fixiert.
 
-### Vorher in 1.53.0 — Indikator-Vorschau
+<details>
+<summary>Vorher in 1.53.0 — Indikator-Vorschau</summary>
 
 - 👁️ Tippe auf einen Indikator (auch deine Skripte), um die Vorschau zu sehen: ein kleiner echter Chart mit dem aktuellen Instrument, was er macht und wie man ihn liest, und ein Knopf zum Hinzufügen.
 - 🗂️ Aufgeräumte Bibliothek: Kategorien (Durchschnitte, Bänder, Trend, Oszillatoren, Volatilität, Volumen, Niveaus), kurzer Name vorn und „+“ zum sofortigen Hinzufügen.
 - 📖 Eine einfache Erklärung aller 83 Indikatoren, in 5 Sprachen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.52.0 — Zeichnungen im zweiten Chart</summary>
@@ -98,15 +108,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📈 Indikatoren funktionieren jetzt auch im unteren Chart: Linien, Signale, Zonen, Beschriftungen und Bereiche wie RSI und MACD, genau wie oben und live aktualisiert.
 - ⇅ Beim Tauschen der Charts behält jeder Chart seine aktiven Indikatoren.
-
-</details>
-
-<details>
-<summary>Vorher in 1.50.0 — Multi-Chart</summary>
-
-- 🪟 Hub › Chart › **Multi-Chart**: zwei Charts übereinander auf dem Handy, jeder mit eigenem Symbol und eigener Zeiteinheit. 3 und 4 Charts kommen mit der Version für Computer und iPad.
-- 🎯 Der obere Chart ist der aktive (goldener Rahmen); der untere aktualisiert sich live, mit Countdown, verbundenem Fadenkreuz und Wasserzeichen.
-- ⇅ Ein Tippen tauscht die beiden Charts: Jeder Chart behält seine Indikatoren.
 
 </details>
 
@@ -227,7 +228,7 @@ Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips,
 2. Wähle Benutzername, E-Mail und Passwort und bestätige, dass du mindestens 18 Jahre alt bist und die Datenschutzerklärung gelesen hast.
 3. Gib den 6-stelligen Code aus der E-Mail ein, und du bist drin.
 
-Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich einfach mit Benutzername oder E-Mail und Passwort an.
+Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich einfach mit Benutzername oder E-Mail und Passwort an: Watchlist, Zeichnungen, Indikatoren, Skripte, Layouts und Alarme sind alle wieder da.
 
 Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein (Format `XXXX-XXXX`): Er funktioniert auf nur einem Gerät.
 
@@ -254,7 +255,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 - 👤 Für ein Konto braucht es nur **Benutzername, E-Mail und Passwort**. Dein Passwort sehen wir nie: Auf dem Server liegt nur ein verschlüsselter Fingerabdruck davon.
 - 📜 Alle Details stehen in der **[Datenschutzerklärung](https://nexuscharts.app/privacy.html)**.
-- 📱 Zeichnungen, Layouts, Indikatoren, Skripte und Einstellungen werden **nur auf deinem Gerät** gespeichert.
+- ☁️ Mit einem Konto werden Watchlist, Zeichnungen, Layouts, Indikatoren, Skripte, Alarme und Einstellungen **in deinem Konto** gespeichert und du findest sie auf jedem Gerät; beim Abmelden werden sie vom Gerät entfernt. Sprache, Design und Benachrichtigungen bleiben auf dem Gerät. Mit einem Freundescode bleibt alles nur auf dem Gerät.
 - 🙂 **Face ID** nutzt einen Passkey: Dein Gesicht verlässt nie das Telefon, der Server erhält nur eine Signatur.
 - 📡 Der Datenserver speichert nur Marktpreise: keine IP-Adressen und keine persönlichen Daten.
 - 🔔 Wenn du Benachrichtigungen aktivierst, bleiben deine aktiven Preisalarme nur auf dem Server, um dich zu benachrichtigen; löschst du einen Alarm, ist er weg.
@@ -267,14 +268,14 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 ## 🏗️ Wie es gebaut ist
 
 - 🖥️ **Die App** (was du auf dem Bildschirm siehst) liegt in diesem Repository und wird als Web-App veröffentlicht.
-- ⚙️ **Die Engine** läuft auf Cloudflare: ein **Kontoserver** (Registrierung, Anmeldung, E-Mails), ein **Datenserver**, der die Live-Preise liefert und den Kerzenverlauf speichert, und ein Server für Freundescodes und Alarme. Sie werden getrennt verwaltet und sind nicht Teil dieses Repositorys.
+- ⚙️ **Die Engine** läuft auf Cloudflare: ein **Kontoserver** (Registrierung, Anmeldung, E-Mails und die Daten deines Kontos), ein **Datenserver**, der die Live-Preise liefert und den Kerzenverlauf speichert, und ein Server für Freundescodes und Alarme. Sie werden getrennt verwaltet und sind nicht Teil dieses Repositorys.
 - 🔐 Schlüssel und Passwörter liegen nur in den verschlüsselten Einstellungen der Engine, nie im Code.
 
 ---
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.54.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.55.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -321,7 +322,7 @@ Nein. Sie aktualisiert sich bei jedem Öffnen selbst.
 
 <details>
 <summary><b>Werden Zeichnungen und Indikatoren zwischen Geräten synchronisiert?</b></summary>
-Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
+Ja, mit einem NexusCharts-Konto: Watchlist, Zeichnungen, Indikatoren, Skripte, Layouts und Alarme werden in deinem Konto gespeichert und du findest sie auf jedem Gerät, mit dem du dich anmeldest.
 </details>
 
 ---
@@ -352,10 +353,10 @@ Noch nicht: sie werden auf dem Gerät gespeichert, auf dem du sie erstellt hast.
 | ✅ | Multi-Chart auf dem Handy: 2 Charts mit verbundenem Fadenkreuz |
 | ✅ | Indikatoren und Zeichnungen auch im zweiten Chart |
 | ✅ | Vorschau und Erklärung jedes Indikators |
+| ✅ | Kontodaten auf jedem Gerät |
 | 🔜 | 3 und 4 Charts auf Computer und iPad |
 | 🔜 | Jahre an Historie für die übrigen Forex-Paare |
 | 🔜 | Volle Computer-Version |
-| 💡 | Synchronisierung zwischen Geräten |
 
 ---
 
