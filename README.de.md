@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.55.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.55.0 — Dein Konto auf jedem Gerät
+### 🆕 Neu in 1.55.1 — Flaggen und Rechtliches
+
+- 🏳️ Neue runde Flaggen für Forex-Paare und Indizes: sie füllen den ganzen Kreis und sind sofort erkennbar.
+- 📜 Rechtliches und Datenschutzerklärung aktualisiert; alles Rechtliche ist jetzt unter Profil › Rechtliches, mit der vollständigen Erklärung unter Datenschutz.
+- ↕️ Die normale Scrollleiste des Geräts ist zurück.
+
+### Vorher in 1.55.0 — Dein Konto auf jedem Gerät
 
 - ☁️ Watchlist, Signale, Zeichnungen, Notizen, Indikatoren, Skripte, Layouts, Alarme und Chart-Einstellungen werden in deinem Konto gespeichert: melde dich auf iPhone, Android oder Computer an und du findest alles wieder.
 - 🔄 Änderst du etwas auf einem Gerät, ist es auf den anderen schon da, wenn du die App wieder öffnest. Sprache, Design und Benachrichtigungen bleiben für jedes Gerät eigen.
@@ -80,10 +86,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⚙️ Einstellungen für die preisbasierten Typen: automatische (ATR) oder feste Boxgröße, Umkehr beim Point & Figure, Linien beim Line Break.
 - 📐 Indikatoren, Signale, Fadenkreuz und Zeichnungen arbeiten auf den angezeigten Bausteinen und Spalten.
 
-### Vorher in 1.53.1 — Scrollleiste
+<details>
+<summary>Vorher in 1.53.1 — Scrollleiste</summary>
 
 - ↕️ Gut sichtbare hellgraue Scrollleiste in allen Menüs und langen Listen; auf den Indikatorseiten läuft sie in einer eigenen Spur, ohne die Zeilen zu verdecken.
 - 🗂️ Die Kategorien der Bibliothek bleiben beim Scrollen oben fixiert.
+
+</details>
 
 <details>
 <summary>Vorher in 1.53.0 — Indikator-Vorschau</summary>
@@ -100,14 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✏️ Der untere Chart zeigt jetzt auch die Zeichnungen seines Symbols; mit demselben Symbol oben und unten erscheint, was du zeichnest, sofort auch unten.
 - 🖐️ Mit 2 Charts nimmt der obere Chart beim Zeichnen den ganzen Bildschirm ein, danach kommen die 2 Charts zurück.
 - 🎚️ Alle Schieberegler der App gehen jetzt bis zum Ende; die Legende des unteren Charts folgt dem Pfeil und den Legenden-Einstellungen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.51.0 — Indikatoren im zweiten Chart</summary>
-
-- 📈 Indikatoren funktionieren jetzt auch im unteren Chart: Linien, Signale, Zonen, Beschriftungen und Bereiche wie RSI und MACD, genau wie oben und live aktualisiert.
-- ⇅ Beim Tauschen der Charts behält jeder Chart seine aktiven Indikatoren.
 
 </details>
 
@@ -275,7 +276,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.55.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.55.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

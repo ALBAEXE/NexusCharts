@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.55.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.55.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.55.0 — Il tuo account su ogni dispositivo
+### 🆕 Novità della 1.55.1 — Bandiere e note legali
+
+- 🏳️ Bandiere rotonde nuove per le coppie Forex e gli indici: riempiono tutto il cerchio e si riconoscono subito.
+- 📜 Note legali e Informativa Privacy aggiornate; tutto il legale ora sta in Profilo › Note legali, con l'Informativa completa dentro Privacy.
+- ↕️ Torna la barra di scorrimento normale del dispositivo.
+
+### In precedenza, nella 1.55.0 — Il tuo account su ogni dispositivo
 
 - ☁️ Watchlist, segnali, disegni, note, indicatori, script, layout, alert e impostazioni del grafico sono salvati nel tuo account: entri da iPhone, Android o computer e ritrovi tutto.
 - 🔄 Cambi qualcosa su un dispositivo e lo trovi già sugli altri quando riapri l'app. Lingua, tema e notifiche restano diversi per ogni dispositivo.
@@ -80,10 +86,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚙️ Impostazioni per i tipi basati sul prezzo: box automatico (ATR) o fisso, inversione del Point & Figure, linee del Line Break.
 - 📐 Indicatori, segnali, mirino e disegni lavorano sui mattoni e sulle colonne mostrati.
 
-### In precedenza, nella 1.53.1 — Barra di scorrimento
+<details>
+<summary>In precedenza, nella 1.53.1 — Barra di scorrimento</summary>
 
 - ↕️ Barra di scorrimento grigio chiaro ben visibile in tutti i menu e le liste lunghe; nelle pagine degli indicatori scorre in una corsia sua, senza coprire le righe.
 - 🗂️ Le categorie della libreria restano attaccate in cima mentre scorri.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.53.0 — Anteprima degli indicatori</summary>
@@ -100,14 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✏️ Il grafico sotto mostra anche i disegni del suo strumento; con lo stesso strumento sopra e sotto, ciò che disegni compare subito anche sotto.
 - 🖐️ Con 2 grafici, mentre disegni il grafico in alto prende tutto lo schermo e poi tornano i 2 grafici.
 - 🎚️ Tutte le leve dell'app arrivano fino in fondo; la legenda del grafico sotto segue la freccia e le impostazioni della legenda.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.51.0 — Indicatori nel secondo grafico</summary>
-
-- 📈 Gli indicatori funzionano anche nel grafico sotto: linee, segnali, zone, etichette e riquadri come RSI e MACD, identici a quelli in alto e aggiornati dal vivo.
-- ⇅ Scambiando i grafici, ogni grafico porta con sé i suoi indicatori accesi.
 
 </details>
 
@@ -274,7 +275,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.55.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.55.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

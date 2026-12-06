@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.55.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.55.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.55.0 — Tu cuenta en todos los dispositivos
+### 🆕 Novedades de la 1.55.1 — Banderas y avisos legales
+
+- 🏳️ Nuevas banderas redondas para los pares de Forex y los índices: llenan todo el círculo y se reconocen al instante.
+- 📜 Avisos legales y Política de Privacidad actualizados; todo lo legal está ahora en Perfil › Avisos legales, con la Política completa dentro de Privacidad.
+- ↕️ Vuelve la barra de desplazamiento normal del dispositivo.
+
+### Anteriormente, en la 1.55.0 — Tu cuenta en todos los dispositivos
 
 - ☁️ La watchlist, las señales, los dibujos, las notas, los indicadores, los scripts, los layouts, las alertas y los ajustes del gráfico se guardan en tu cuenta: entra desde iPhone, Android u ordenador y lo encuentras todo.
 - 🔄 Cambias algo en un dispositivo y ya está en los demás cuando vuelves a abrir la app. El idioma, el tema y las notificaciones siguen siendo distintos en cada dispositivo.
@@ -80,10 +86,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⚙️ Ajustes para los tipos basados en el precio: caja automática (ATR) o fija, inversión del Punto y figura, líneas del Line Break.
 - 📐 Indicadores, señales, cursor y dibujos trabajan sobre los ladrillos y columnas mostrados.
 
-### Anteriormente, en la 1.53.1 — Barra de desplazamiento
+<details>
+<summary>Anteriormente, en la 1.53.1 — Barra de desplazamiento</summary>
 
 - ↕️ Barra de desplazamiento gris claro bien visible en todos los menús y listas largas; en las páginas de indicadores va por su propio carril, sin tapar las filas.
 - 🗂️ Las categorías de la biblioteca se quedan fijas arriba mientras desplazas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.53.0 — Vista previa de los indicadores</summary>
@@ -100,14 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✏️ El gráfico de abajo muestra también los dibujos de su símbolo; con el mismo símbolo arriba y abajo, lo que dibujas aparece enseguida abajo.
 - 🖐️ Con 2 gráficos, mientras dibujas el gráfico de arriba ocupa toda la pantalla y luego vuelven los 2 gráficos.
 - 🎚️ Todos los deslizadores de la app llegan hasta el final; la leyenda del gráfico de abajo sigue la flecha y los ajustes de la leyenda.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.51.0 — Indicadores en el segundo gráfico</summary>
-
-- 📈 Los indicadores ya funcionan también en el gráfico de abajo: líneas, señales, zonas, etiquetas y paneles como RSI y MACD, idénticos a los de arriba y actualizados en directo.
-- ⇅ Al intercambiar los gráficos, cada gráfico conserva sus indicadores activos.
 
 </details>
 
@@ -274,7 +275,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.55.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.55.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

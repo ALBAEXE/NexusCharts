@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.55.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.55.0 — Ton compte sur tous tes appareils
+### 🆕 Nouveautés de la 1.55.1 — Drapeaux et mentions légales
+
+- 🏳️ Nouveaux drapeaux ronds pour les paires Forex et les indices : ils remplissent tout le cercle et se reconnaissent tout de suite.
+- 📜 Mentions légales et Politique de Confidentialité mises à jour ; tout le juridique est maintenant dans Profil › Mentions légales, avec la Politique complète dans Confidentialité.
+- ↕️ Retour de la barre de défilement standard de l'appareil.
+
+### Auparavant, dans la 1.55.0 — Ton compte sur tous tes appareils
 
 - ☁️ Watchlist, signaux, dessins, notes, indicateurs, scripts, mises en page, alertes et réglages du graphique sont enregistrés dans ton compte : connecte-toi depuis un iPhone, un Android ou un ordinateur et tu retrouves tout.
 - 🔄 Tu modifies quelque chose sur un appareil et c'est déjà sur les autres quand tu rouvres l'app. La langue, le thème et les notifications restent propres à chaque appareil.
@@ -80,10 +86,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⚙️ Réglages des types basés sur le prix : box automatique (ATR) ou fixe, inversion du Point & Figure, lignes du Line Break.
 - 📐 Indicateurs, signaux, réticule et dessins travaillent sur les briques et colonnes affichées.
 
-### Auparavant, dans la 1.53.1 — Barre de défilement
+<details>
+<summary>Auparavant, dans la 1.53.1 — Barre de défilement</summary>
 
 - ↕️ Une barre de défilement gris clair bien visible dans tous les menus et longues listes ; sur les pages des indicateurs elle a son propre couloir, sans couvrir les lignes.
 - 🗂️ Les catégories de la bibliothèque restent collées en haut pendant le défilement.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.53.0 — Aperçu des indicateurs</summary>
@@ -100,14 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ✏️ Le graphique du bas affiche aussi les dessins de son symbole ; avec le même symbole en haut et en bas, ce que tu dessines apparaît tout de suite en bas.
 - 🖐️ Avec 2 graphiques, pendant que tu dessines le graphique du haut prend tout l'écran, puis les 2 graphiques reviennent.
 - 🎚️ Tous les curseurs de l'app vont jusqu'au bout ; la légende du graphique du bas suit la flèche et les réglages de la légende.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.51.0 — Indicateurs sur le second graphique</summary>
-
-- 📈 Les indicateurs fonctionnent aussi sur le graphique du bas : lignes, signaux, zones, étiquettes et panneaux comme RSI et MACD, identiques à ceux du haut et mis à jour en direct.
-- ⇅ En échangeant les graphiques, chaque graphique garde ses indicateurs actifs.
 
 </details>
 
@@ -274,7 +275,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.55.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.55.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
