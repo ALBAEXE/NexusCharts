@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.58.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.58.3-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.58.2 — Corrections du Bar Replay et des positions
+### 🆕 Nouveautés de la 1.58.3 — Positions plus claires et retour fluide
+
+- 📐 **Position longue/courte** : le ratio s'écrit comme on le dit, risque : gain (ex. **R/R 2 : 7**), avec la valeur exacte (3,44).
+- 🎨 Couleurs de l'**Objectif** et du **Stop** modifiables avec la palette habituelle, opacité de la zone comprise.
+- ⏩ Le bouton pour revenir à la dernière bougie défile maintenant en douceur au lieu de sauter.
+
+### Auparavant, dans la 1.58.2 — Corrections du Bar Replay et des positions
 
 - ⏪ **Bar Replay › Choisir une date** : après le saut, l'échelle des prix s'adapte toute seule, les bougies d'il y a des années s'affichent tout de suite ; la date sur la ligne affiche aussi l'année.
 - 📐 **Position longue/courte** : le Stop reste toujours du côté de la perte et l'Objectif du côté du gain ; l'entrée reste entre les deux, le R/R est donc toujours juste.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🏳️ Nouveaux drapeaux ronds pour toutes les devises et tous les indices.
 - ✨ Profil : plus d'éclair à l'ouverture.
 
-### Auparavant, dans la 1.58.0 — Page Compte
+<details>
+<summary>Auparavant, dans la 1.58.0 — Page Compte</summary>
 
 - 👤 Nouvelle entrée **Compte** dans le Profil, au-dessus des Réglages : ton nom d'utilisateur et ton e-mail, puis E-mail, Mot de passe, Face ID, **Sessions actives** et Supprimer le compte, tout au même endroit.
 - ⚙️ Les **Réglages** ne contiennent plus que les éléments de l'app : apparence, langue, musique et données.
 - 📝 Politique de confidentialité et mentions légales : les chemins sont maintenant Profil › Compte.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.57.4 — Retouches</summary>
@@ -96,15 +105,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.57.3 — Profil plus ordonné</summary>
 
 - 🧭 Profil sans doublons : **Actualiser** et **Mentions légales** sont maintenant dans **À propos de NexusCharts** (Rechercher des mises à jour recharge aussi les données).
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.57.2 — À propos et support</summary>
-
-- ℹ️ Profil › **À propos de NexusCharts** : logo animé, version de l'app et du moteur graphique, **Rechercher des mises à jour** et toutes les mentions légales en ordre.
-- ✉️ L'**e-mail au support** s'ouvre avec les informations utiles déjà écrites (version, appareil, système, langue, compte, graphique ouvert) ; en plus, **Copier les informations de diagnostic**.
-- 📝 Politique de confidentialité mise à jour.
 
 </details>
 
@@ -276,7 +276,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.58.2) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.58.3) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

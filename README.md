@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.58.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.58.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.58.2 — Bar Replay and position fixes
+### 🆕 New in 1.58.3 — Clearer positions and smooth return
+
+- 📐 **Long/short position**: the ratio reads the way traders say it, risk : reward (e.g. **R/R 2 : 7**), together with the exact value (3.44).
+- 🎨 **Target** and **Stop** colours can be changed with the usual palette, including the zone opacity.
+- ⏩ The button that takes you back to the latest candle now scrolls smoothly instead of jumping.
+
+### Previously in 1.58.2 — Bar Replay and position fixes
 
 - ⏪ **Bar Replay › Choose date**: after the jump the price scale adapts by itself, so candles from years ago show up right away; the date on the line also shows the year.
 - 📐 **Long/short position**: the Stop always stays on the loss side and the Target on the profit side; the entry stays between them, so the R/R is always right.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🏳️ New round flags for all currencies and indices.
 - ✨ Profile: no more flash when you open it.
 
-### Previously in 1.58.0 — Account page
+<details>
+<summary>Previously in 1.58.0 — Account page</summary>
 
 - 👤 New **Account** item in the Profile, above Settings: your username and email, then Email, Password, Face ID, **Active sessions** and Delete account, all in one place.
 - ⚙️ **Settings** now only holds app things: appearance, language, music and data.
 - 📝 Privacy Policy and legal notes: paths are now Profile › Account.
+
+</details>
 
 <details>
 <summary>Previously in 1.57.4 — Touch-ups</summary>
@@ -96,15 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.57.3 — Tidier Profile</summary>
 
 - 🧭 Profile without duplicate items: **Refresh** and **Legal** are now in **About NexusCharts** (Check for updates also reloads the data).
-
-</details>
-
-<details>
-<summary>Previously in 1.57.2 — About and support</summary>
-
-- ℹ️ Profile › **About NexusCharts**: animated logo, app and chart engine version, **Check for updates** and all the legal notes in order.
-- ✉️ The **support email** opens with the useful information already written (version, device, system, language, account, open chart); plus **Copy diagnostic information**.
-- 📝 Privacy Policy updated.
 
 </details>
 
@@ -276,7 +276,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.58.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.58.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.
