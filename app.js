@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.56.1'
+const VERSION='1.56.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -3059,12 +3059,14 @@ if(!s)s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey
 const ua=navigator.userAgent,dev=/iPhone/.test(ua)?'iPhone':/iPad/.test(ua)?'iPad':/Android/.test(ua)?'Android':'Computer'
 const res=await fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),lang,dev})})
 if(!res.ok)throw new Error(res.status)
-try{localStorage.setItem('tc_push','1')}catch(e){}msg(nt('done'))
+try{localStorage.setItem('tc_push','1')}catch(e){}try{PRES.nt=1
+setTimeout((()=>presSend(false)),300)}catch(e){}msg(nt('done'))
 haptic()
 return true}catch(e){msg(nt('fail'))
 return false}}async function pushDisable(){try{const r=await swReady(),s=r&&await r.pushManager.getSubscription()
 if(s){await fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),off:true})}).catch((()=>{}))
-await s.unsubscribe()}try{localStorage.setItem('tc_push','0')}catch(e){}msg(nt('offdone'))}catch(e){}}setTimeout((async()=>{try{if(await pushState()!=='on')return
+await s.unsubscribe()}try{localStorage.setItem('tc_push','0')}catch(e){}try{PRES.nt=0
+setTimeout((()=>presSend(false)),300)}catch(e){}msg(nt('offdone'))}catch(e){}}setTimeout((async()=>{try{if(await pushState()!=='on')return
 const r=await swReady(),s=await r.pushManager.getSubscription()
 const ua=navigator.userAgent,dev=/iPhone/.test(ua)?'iPhone':/Android/.test(ua)?'Android':'Computer'
 fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),lang,dev})}).catch((()=>{}))}catch(e){}}),8e3)
@@ -8301,7 +8303,14 @@ const h={'Content-Type':'application/json'}
 if(FRIEND)h.Authorization='Bearer '+FRIEND
 Object.assign(h,acctH())
 PRES.last=Date.now()
-try{if(typeof pushState==='function')pushState().then((v=>{PRES.nt=v==='on'?1:0})).catch((()=>{}))}catch(e){}try{fetch(WORKER+'/hello',{method:'POST',headers:h,body:JSON.stringify({dev:devId(),plat:presPlat(),ver:VERSION,off:!!off,nt:PRES.nt?1:0}),keepalive:true,cache:'no-store'}).catch((()=>{}))}catch(e){}if(off&&navigator.sendBeacon){try{const b={dev:devId(),plat:presPlat(),ver:VERSION,off:true,nt:PRES.nt?1:0}
+const go=()=>{try{fetch(WORKER+'/hello',{method:'POST',headers:h,body:JSON.stringify({dev:devId(),plat:presPlat(),ver:VERSION,off:!!off,nt:PRES.nt?1:0}),keepalive:true,cache:'no-store'}).catch((()=>{}))}catch(e){}}
+let sent=false
+const once=()=>{if(!sent){sent=true
+go()}}
+try{if(typeof pushState==='function'){const q=pushState().then((v=>{PRES.nt=v==='on'?1:0})).catch((()=>{}))
+if(off)once()
+else{q.then(once)
+setTimeout(once,2500)}}else once()}catch(e){once()}if(off&&navigator.sendBeacon){try{const b={dev:devId(),plat:presPlat(),ver:VERSION,off:true,nt:PRES.nt?1:0}
 if(h.Authorization)b.code=h.Authorization.replace(/^Bearer\s+/,'')
 if(h['X-Account'])b.acct=h['X-Account']
 navigator.sendBeacon(WORKER+'/hello',new Blob([JSON.stringify(b)],{type:'text/plain'}))}catch(e){}}}setInterval((()=>{if(!document.hidden)presSend(false)}),15e3)

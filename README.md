@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.56.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.56.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.56.1 — Clearer reports
+### 🆕 New in 1.56.2 — Fixes
+
+- 🔔 The device's notification status is reported correctly from the moment the app opens, and right away when you turn notifications on or off.
+
+### Previously in 1.56.1 — Clearer reports
 
 - 📨 "Report or suggest": while sending, the button shows "Sending report…", with or without a video.
 - 📝 Clearer note under the form and Privacy Policy: username and email tell us who the report is from.
@@ -78,9 +82,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎬 In "Report or suggest" you can also attach **a video** (up to 3 minutes) besides photos, with a progress bar.
 - 👤 No need to type your contact any more: the message already comes with your account, so we know who it is from.
 
-### Previously in 1.55.4 — Maintenance
+<details>
+<summary>Previously in 1.55.4 — Maintenance</summary>
 
 - 🔧 Internal updates, no visible changes in the app.
+
+</details>
 
 <details>
 <summary>Previously in 1.55.3 — Maintenance</summary>
@@ -93,15 +100,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.55.2 — Maintenance</summary>
 
 - 🔧 Internal updates, no visible changes in the app.
-
-</details>
-
-<details>
-<summary>Previously in 1.55.1 — Flags and legal</summary>
-
-- 🏳️ New round flags for Forex pairs and indices: they fill the whole circle and are easy to recognise.
-- 📜 Legal and Privacy Policy updated; everything legal is now in Profile › Legal, with the full Policy inside Privacy.
-- ↕️ The device's standard scroll bar is back.
 
 </details>
 
@@ -269,7 +267,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.56.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.56.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.
