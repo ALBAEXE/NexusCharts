@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.58.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.58.4-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.58.3 — Clearer positions and smooth return
+### 🆕 New in 1.58.4 — Smarter return to the latest candle
+
+- ⏩ The button that takes you back to the latest candle also turns the **price scale back to automatic**, so the chart fits itself again; it also appears when the candles have moved off the screen above or below.
+
+### Previously in 1.58.3 — Clearer positions and smooth return
 
 - 📐 **Long/short position**: the ratio reads the way traders say it, risk : reward (e.g. **R/R 2 : 7**), together with the exact value (3.44).
 - 🎨 **Target** and **Stop** colours can be changed with the usual palette, including the zone opacity.
@@ -78,12 +82,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⏪ **Bar Replay › Choose date**: after the jump the price scale adapts by itself, so candles from years ago show up right away; the date on the line also shows the year.
 - 📐 **Long/short position**: the Stop always stays on the loss side and the Target on the profit side; the entry stays between them, so the R/R is always right.
 
-### Previously in 1.58.1 — Bar Replay date picker and pips on positions
+<details>
+<summary>Previously in 1.58.1 — Bar Replay date picker and pips on positions</summary>
 
 - ⏪ **Bar Replay › Choose date**: tap the date on the blue line, pick a day and time and the chart jumps there, on any timeframe. While you choose the starting point, history keeps loading to the left, and during the replay the next candles load by themselves.
 - 📐 **Long/short position** tool: Target and Stop also show pips and the risk/reward ratio reads “R/R 1 : x”; labels always stay inside the chart.
 - 🏳️ New round flags for all currencies and indices.
 - ✨ Profile: no more flash when you open it.
+
+</details>
 
 <details>
 <summary>Previously in 1.58.0 — Account page</summary>
@@ -98,13 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.57.4 — Touch-ups</summary>
 
 - ✏️ Under **Settings** the Profile now says what you'll find inside: appearance, language, music, account and security.
-
-</details>
-
-<details>
-<summary>Previously in 1.57.3 — Tidier Profile</summary>
-
-- 🧭 Profile without duplicate items: **Refresh** and **Legal** are now in **About NexusCharts** (Check for updates also reloads the data).
 
 </details>
 
@@ -276,7 +276,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.58.3):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.58.4):
 
 - **First number**: big changes.
 - **Middle number**: new features.

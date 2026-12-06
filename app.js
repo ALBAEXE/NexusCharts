@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.58.3'
+const VERSION='1.58.4'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -7787,12 +7787,14 @@ b.style.bottom=ts.height()+8+'px'}catch(e){}}
 const check=()=>{if(typeof chart==='undefined'||!chart)return
 let show=false
 try{const r=chart.timeScale().getVisibleLogicalRange(),last=(window.DISP&&DISP.length?DISP.length:lastBars&&lastBars.length?lastBars.length:0)-1
-show=!!r&&last>0&&r.to<last-1}catch(e){}if(show!==on){on=show
+show=!!r&&last>0&&r.to<last-1
+if(!show&&last>0&&typeof series!=='undefined'&&series){const A=window.DISP&&DISP.length?DISP:lastBars,lb=A[A.length-1],y=series.priceToCoordinate(lb.c),H=chart.panes()[0].getHeight()
+show=y==null||y<0||y>H}}catch(e){}if(show!==on){on=show
 b.classList.toggle('on',on)
 if(on)place()}}
 let anim=0
 const smoothRT=()=>{try{const ts=chart.timeScale(),from=ts.scrollPosition()
-nxRT()
+try{chart.priceScale('right').applyOptions({autoScale:true})}catch(e){}nxRT()
 const to=ts.scrollPosition()
 ts.scrollToPosition(from,false)
 if(!isFinite(from)||Math.abs(to-from)<1){nxRT()
