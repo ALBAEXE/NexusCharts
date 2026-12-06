@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.55.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.55.2 — Wartung
+### 🆕 Neu in 1.55.3 — Wartung
+
+- 🔧 Interne Updates; die Datenschutzerklärung nennt jetzt auch den Benachrichtigungsstatus des Geräts.
+
+### Vorher in 1.55.2 — Wartung
 
 - 🔧 Interne Updates, keine sichtbaren Änderungen in der App.
 
@@ -77,12 +81,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📜 Rechtliches und Datenschutzerklärung aktualisiert; alles Rechtliche ist jetzt unter Profil › Rechtliches, mit der vollständigen Erklärung unter Datenschutz.
 - ↕️ Die normale Scrollleiste des Geräts ist zurück.
 
-### Vorher in 1.55.0 — Dein Konto auf jedem Gerät
+<details>
+<summary>Vorher in 1.55.0 — Dein Konto auf jedem Gerät</summary>
 
 - ☁️ Watchlist, Signale, Zeichnungen, Notizen, Indikatoren, Skripte, Layouts, Alarme und Chart-Einstellungen werden in deinem Konto gespeichert: melde dich auf iPhone, Android oder Computer an und du findest alles wieder.
 - 🔄 Änderst du etwas auf einem Gerät, ist es auf den anderen schon da, wenn du die App wieder öffnest. Sprache, Design und Benachrichtigungen bleiben für jedes Gerät eigen.
 - 🚪 Beim Abmelden wird das Gerät geleert und alles bleibt sicher in deinem Konto. Bestehende Konten laden automatisch hoch, was sie schon auf dem Handy haben.
 - 🗂️ Die Kategorienleiste der Indikatoren bleibt beim Scrollen der Liste stehen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.54.0 — Neue Chart-Typen</summary>
@@ -98,15 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - ↕️ Gut sichtbare hellgraue Scrollleiste in allen Menüs und langen Listen; auf den Indikatorseiten läuft sie in einer eigenen Spur, ohne die Zeilen zu verdecken.
 - 🗂️ Die Kategorien der Bibliothek bleiben beim Scrollen oben fixiert.
-
-</details>
-
-<details>
-<summary>Vorher in 1.53.0 — Indikator-Vorschau</summary>
-
-- 👁️ Tippe auf einen Indikator (auch deine Skripte), um die Vorschau zu sehen: ein kleiner echter Chart mit dem aktuellen Instrument, was er macht und wie man ihn liest, und ein Knopf zum Hinzufügen.
-- 🗂️ Aufgeräumte Bibliothek: Kategorien (Durchschnitte, Bänder, Trend, Oszillatoren, Volatilität, Volumen, Niveaus), kurzer Name vorn und „+“ zum sofortigen Hinzufügen.
-- 📖 Eine einfache Erklärung aller 83 Indikatoren, in 5 Sprachen.
 
 </details>
 
@@ -274,7 +272,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.55.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.55.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

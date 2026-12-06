@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.55.2'
+const VERSION='1.55.3'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -8240,7 +8240,7 @@ const h={'Content-Type':'application/json'}
 if(FRIEND)h.Authorization='Bearer '+FRIEND
 Object.assign(h,acctH())
 PRES.last=Date.now()
-try{fetch(WORKER+'/hello',{method:'POST',headers:h,body:JSON.stringify({dev:devId(),plat:presPlat(),ver:VERSION,off:!!off}),keepalive:true,cache:'no-store'}).catch((()=>{}))}catch(e){}if(off&&navigator.sendBeacon){try{const b={dev:devId(),plat:presPlat(),ver:VERSION,off:true}
+try{if(typeof pushState==='function')pushState().then((v=>{PRES.nt=v==='on'?1:0})).catch((()=>{}))}catch(e){}try{fetch(WORKER+'/hello',{method:'POST',headers:h,body:JSON.stringify({dev:devId(),plat:presPlat(),ver:VERSION,off:!!off,nt:PRES.nt?1:0}),keepalive:true,cache:'no-store'}).catch((()=>{}))}catch(e){}if(off&&navigator.sendBeacon){try{const b={dev:devId(),plat:presPlat(),ver:VERSION,off:true,nt:PRES.nt?1:0}
 if(h.Authorization)b.code=h.Authorization.replace(/^Bearer\s+/,'')
 if(h['X-Account'])b.acct=h['X-Account']
 navigator.sendBeacon(WORKER+'/hello',new Blob([JSON.stringify(b)],{type:'text/plain'}))}catch(e){}}}setInterval((()=>{if(!document.hidden)presSend(false)}),15e3)

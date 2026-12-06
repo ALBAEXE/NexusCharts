@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.55.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.55.2 — Maintenance
+### 🆕 New in 1.55.3 — Maintenance
+
+- 🔧 Internal updates; the Privacy Policy now also lists the device's notification status.
+
+### Previously in 1.55.2 — Maintenance
 
 - 🔧 Internal updates, no visible changes in the app.
 
@@ -77,12 +81,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📜 Legal and Privacy Policy updated; everything legal is now in Profile › Legal, with the full Policy inside Privacy.
 - ↕️ The device's standard scroll bar is back.
 
-### Previously in 1.55.0 — Your account on every device
+<details>
+<summary>Previously in 1.55.0 — Your account on every device</summary>
 
 - ☁️ Watchlists, signals, drawings, notes, indicators, scripts, layouts, alerts and chart settings are saved in your account: sign in from iPhone, Android or computer and find everything.
 - 🔄 Change something on one device and it's already on the others when you reopen the app. Language, theme and notifications stay separate for each device.
 - 🚪 Signing out clears the device and everything stays safe in your account. Existing accounts upload what they already have on the phone by themselves.
 - 🗂️ The indicator category bar stays still while you scroll the list.
+
+</details>
 
 <details>
 <summary>Previously in 1.54.0 — New chart types</summary>
@@ -98,15 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - ↕️ A clearly visible light grey scroll bar in every menu and long list; on the indicator pages it runs in its own lane, without covering the rows.
 - 🗂️ The library categories stay pinned to the top while you scroll.
-
-</details>
-
-<details>
-<summary>Previously in 1.53.0 — Indicator preview</summary>
-
-- 👁️ Tap an indicator (your scripts too) to see its preview: a small live chart with the symbol you are watching, what it does and how to read it, and a button to add it.
-- 🗂️ A tidier library: categories (Averages, Bands, Trend, Oscillators, Volatility, Volume, Levels), short name first and a "+" to add right away.
-- 📖 A simple explanation of all 83 indicators, in 5 languages.
 
 </details>
 
@@ -273,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.55.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.55.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.
