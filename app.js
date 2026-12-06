@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.56.2'
+const VERSION='1.57.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2941,12 +2941,12 @@ for(var k in C){try{LEGAL[k].s.push(C[k])}catch(e){}}})();(function(){var T={it:
 for(var k in T){try{LEGAL[k].s.forEach((function(x){if(x[0]==='credits')x[2].splice(2,0,T[k])}))}catch(e){}}})();(function(){var T={it:['Per domande, richieste sui tuoi dati o segnalazioni puoi usare «Segnala o proponi», scriverci su Telegram o mandare un’email al supporto.','I canali ufficiali di NexusCharts sono solo questi.'],en:['For questions, data requests or reports you can use "Report or suggest", message us on Telegram or email support.','These are the only official NexusCharts channels.'],es:['Para preguntas, solicitudes sobre tus datos o avisos puedes usar «Informar o proponer», escribirnos por Telegram o enviar un correo al soporte.','Estos son los únicos canales oficiales de NexusCharts.'],fr:['Pour toute question, demande sur tes données ou signalement, utilise « Signaler ou proposer », écris-nous sur Telegram ou envoie un e-mail au support.','Ce sont les seuls canaux officiels de NexusCharts.'],de:['Für Fragen, Anfragen zu deinen Daten oder Meldungen nutze „Melden oder vorschlagen“, schreib uns auf Telegram oder sende eine E-Mail an den Support.','Das sind die einzigen offiziellen Kanäle von NexusCharts.']}
 for(var k in T){try{LEGAL[k].s.forEach((function(x){if(x[0]==='contact')x[2]=T[k]}))}catch(e){}}})();(function(){var T={it:"Se qualcosa si rompe nell’app, il dispositivo manda da solo un rapporto tecnico: messaggio d’errore, schermata, versione dell’app, tipo di dispositivo e browser. Niente nome, account o indirizzo IP; i rapporti si cancellano dopo 30 giorni.",en:"If something breaks in the app, your device automatically sends a technical report: error message, screen, app version, device type and browser. No name, account or IP address; reports are deleted after 30 days.",es:"Si algo falla en la app, el dispositivo envía automáticamente un informe técnico: mensaje de error, pantalla, versión de la app, tipo de dispositivo y navegador. Sin nombre, cuenta ni dirección IP; los informes se borran a los 30 días.",fr:"Si quelque chose ne fonctionne pas dans l’app, l’appareil envoie automatiquement un rapport technique : message d’erreur, écran, version de l’app, type d’appareil et navigateur. Ni nom, ni compte, ni adresse IP ; les rapports sont supprimés après 30 jours.",de:"Wenn in der App etwas kaputtgeht, sendet dein Gerät automatisch einen technischen Bericht: Fehlermeldung, Bildschirm, App-Version, Gerätetyp und Browser. Kein Name, kein Konto, keine IP-Adresse; die Berichte werden nach 30 Tagen gelöscht."}
 for(var k in T){try{LEGAL[k].s.forEach((function(x){if(x[0]==='privacy'){var i=x[2].findIndex((function(t){return/IP/.test(t)}))
-x[2].splice(i<0?x[2].length:i+1,0,T[k])}}))}catch(e){}}})();(function(){var T={it:{upd:"Ultimo aggiornamento: 6 dicembre 2026",acc:"Per creare un account servono solo username, email e password, e devi avere almeno 18 anni. La password non la vediamo mai: sul server c’è solo una sua impronta cifrata.",data:"Con l’account, watchlist, segnali, disegni, note, indicatori, script, layout, alert e impostazioni del grafico sono salvati sul nostro server, collegati al tuo account, così li ritrovi su ogni dispositivo da cui entri. Quando esci dall’account spariscono da quel dispositivo e restano nell’account. Lingua, tema, notifiche e musica restano solo sul dispositivo. Con il codice tutto resta solo sul dispositivo.",fid:"Face ID usa una passkey: il tuo volto resta sul telefono, al server arriva solo una firma.",del:"«Ripristina l’app» cancella i dati salvati sul dispositivo. Per cancellare l’account e tutti i suoi dati dal server usa Impostazioni › Account › Elimina account. Per qualsiasi altra richiesta sui tuoi dati scrivi a support@nexuscharts.app o su Telegram.",more:"Tutti i dettagli sono nell’Informativa Privacy: nexuscharts.app/privacy.html",term:"L’account è personale: non condividere la password. Puoi eliminarlo quando vuoi da Impostazioni › Account."},en:{upd:"Last updated: 6 December 2026",acc:"To create an account you only need a username, email and password, and you must be at least 18. We never see your password: the server only keeps an encrypted fingerprint of it.",data:"With an account, watchlists, signals, drawings, notes, indicators, scripts, layouts, alerts and chart settings are saved on our server, linked to your account, so you find them on every device you sign in from. When you sign out they are removed from that device and stay in your account. Language, theme, notifications and music stay on the device only. With a code everything stays on the device only.",fid:"Face ID uses a passkey: your face stays on the phone, the server only receives a signature.",del:"“Reset app” erases the data saved on the device. To delete your account and all its data from the server use Settings › Account › Delete account. For any other request about your data write to support@nexuscharts.app or on Telegram.",more:"All the details are in the Privacy Policy: nexuscharts.app/privacy.html",term:"Your account is personal: don’t share your password. You can delete it at any time from Settings › Account."},es:{upd:"Última actualización: 6 de diciembre de 2026",acc:"Para crear una cuenta solo necesitas nombre de usuario, correo y contraseña, y tener al menos 18 años. Nunca vemos tu contraseña: en el servidor solo hay una huella cifrada.",data:"Con la cuenta, la watchlist, las señales, los dibujos, las notas, los indicadores, los scripts, los diseños, las alertas y los ajustes del gráfico se guardan en nuestro servidor, vinculados a tu cuenta, para que los encuentres en cada dispositivo desde el que entres. Al cerrar sesión desaparecen de ese dispositivo y se quedan en la cuenta. El idioma, el tema, las notificaciones y la música se quedan solo en el dispositivo. Con el código todo se queda solo en el dispositivo.",fid:"Face ID usa una passkey: tu cara se queda en el teléfono, al servidor solo llega una firma.",del:"«Restablecer app» borra los datos guardados en el dispositivo. Para borrar la cuenta y todos sus datos del servidor usa Ajustes › Cuenta › Eliminar cuenta. Para cualquier otra solicitud sobre tus datos escribe a support@nexuscharts.app o por Telegram.",more:"Todos los detalles están en la Política de Privacidad: nexuscharts.app/privacy.html",term:"La cuenta es personal: no compartas la contraseña. Puedes eliminarla cuando quieras desde Ajustes › Cuenta."},fr:{upd:"Dernière mise à jour : 6 décembre 2026",acc:"Pour créer un compte, il suffit d’un pseudo, d’un e-mail et d’un mot de passe, et il faut avoir au moins 18 ans. Nous ne voyons jamais ton mot de passe : le serveur n’en garde qu’une empreinte chiffrée.",data:"Avec un compte, watchlist, signaux, dessins, notes, indicateurs, scripts, mises en page, alertes et réglages du graphique sont enregistrés sur notre serveur, liés à ton compte, pour que tu les retrouves sur chaque appareil depuis lequel tu te connectes. Quand tu te déconnectes, ils disparaissent de cet appareil et restent dans le compte. La langue, le thème, les notifications et la musique restent uniquement sur l’appareil. Avec un code, tout reste uniquement sur l’appareil.",fid:"Face ID utilise une passkey : ton visage reste sur le téléphone, le serveur ne reçoit qu’une signature.",del:"« Réinitialiser l’app » efface les données enregistrées sur l’appareil. Pour supprimer le compte et toutes ses données du serveur, va dans Réglages › Compte › Supprimer le compte. Pour toute autre demande sur tes données, écris à support@nexuscharts.app ou sur Telegram.",more:"Tous les détails sont dans la Politique de Confidentialité : nexuscharts.app/privacy.html",term:"Le compte est personnel : ne partage pas ton mot de passe. Tu peux le supprimer à tout moment depuis Réglages › Compte."},de:{upd:"Zuletzt aktualisiert: 6. Dezember 2026",acc:"Für ein Konto brauchst du nur Benutzername, E-Mail und Passwort, und du musst mindestens 18 Jahre alt sein. Dein Passwort sehen wir nie: auf dem Server liegt nur ein verschlüsselter Fingerabdruck davon.",data:"Mit einem Konto werden Watchlist, Signale, Zeichnungen, Notizen, Indikatoren, Skripte, Layouts, Alarme und Chart-Einstellungen auf unserem Server gespeichert und mit deinem Konto verknüpft, damit du sie auf jedem Gerät wiederfindest, mit dem du dich anmeldest. Beim Abmelden werden sie von diesem Gerät entfernt und bleiben im Konto. Sprache, Design, Benachrichtigungen und Musik bleiben nur auf dem Gerät. Mit einem Code bleibt alles nur auf dem Gerät.",fid:"Face ID nutzt einen Passkey: dein Gesicht bleibt auf dem Handy, beim Server kommt nur eine Signatur an.",del:"„App zurücksetzen“ löscht die auf dem Gerät gespeicherten Daten. Um das Konto und alle seine Daten vom Server zu löschen, nutze Einstellungen › Konto › Konto löschen. Für alle anderen Anfragen zu deinen Daten schreib an support@nexuscharts.app oder auf Telegram.",more:"Alle Details stehen in der Datenschutzerklärung: nexuscharts.app/privacy.html",term:"Das Konto ist persönlich: gib dein Passwort nicht weiter. Du kannst es jederzeit unter Einstellungen › Konto löschen."}}
+x[2].splice(i<0?x[2].length:i+1,0,T[k])}}))}catch(e){}}})();(function(){var T={it:{upd:"Ultimo aggiornamento: 6 dicembre 2026",acc:"Per creare un account servono solo username, email e password, e devi avere almeno 18 anni. La password non la vediamo mai: sul server c’è solo una sua impronta cifrata.",data:"Con l’account, watchlist, segnali, disegni, note, indicatori, script, layout, alert e impostazioni del grafico sono salvati sul nostro server, collegati al tuo account, così li ritrovi su ogni dispositivo da cui entri. Quando esci dall’account spariscono da quel dispositivo e restano nell’account. Lingua, tema, notifiche e musica restano solo sul dispositivo. Con il codice tutto resta solo sul dispositivo.",fid:"Face ID usa una passkey: il tuo volto resta sul telefono, al server arriva solo una firma.",ses:"Per ogni accesso salviamo il tipo di dispositivo, app o browser, versione del sistema e città approssimativa (dalla connessione, niente GPS): li vedi in Impostazioni › Account › Sessioni attive, dove puoi disconnettere gli altri dispositivi.",del:"«Ripristina l’app» cancella i dati salvati sul dispositivo. Per cancellare l’account e tutti i suoi dati dal server usa Impostazioni › Account › Elimina account. Per qualsiasi altra richiesta sui tuoi dati scrivi a support@nexuscharts.app o su Telegram.",more:"Tutti i dettagli sono nell’Informativa Privacy: nexuscharts.app/privacy.html",term:"L’account è personale: non condividere la password. Puoi eliminarlo quando vuoi da Impostazioni › Account."},en:{upd:"Last updated: 6 December 2026",acc:"To create an account you only need a username, email and password, and you must be at least 18. We never see your password: the server only keeps an encrypted fingerprint of it.",data:"With an account, watchlists, signals, drawings, notes, indicators, scripts, layouts, alerts and chart settings are saved on our server, linked to your account, so you find them on every device you sign in from. When you sign out they are removed from that device and stay in your account. Language, theme, notifications and music stay on the device only. With a code everything stays on the device only.",fid:"Face ID uses a passkey: your face stays on the phone, the server only receives a signature.",ses:"For each sign-in we store the device type, app or browser, system version and approximate city (from the connection, no GPS): you can see them in Settings › Account › Active sessions, where you can sign out your other devices.",del:"“Reset app” erases the data saved on the device. To delete your account and all its data from the server use Settings › Account › Delete account. For any other request about your data write to support@nexuscharts.app or on Telegram.",more:"All the details are in the Privacy Policy: nexuscharts.app/privacy.html",term:"Your account is personal: don’t share your password. You can delete it at any time from Settings › Account."},es:{upd:"Última actualización: 6 de diciembre de 2026",acc:"Para crear una cuenta solo necesitas nombre de usuario, correo y contraseña, y tener al menos 18 años. Nunca vemos tu contraseña: en el servidor solo hay una huella cifrada.",data:"Con la cuenta, la watchlist, las señales, los dibujos, las notas, los indicadores, los scripts, los diseños, las alertas y los ajustes del gráfico se guardan en nuestro servidor, vinculados a tu cuenta, para que los encuentres en cada dispositivo desde el que entres. Al cerrar sesión desaparecen de ese dispositivo y se quedan en la cuenta. El idioma, el tema, las notificaciones y la música se quedan solo en el dispositivo. Con el código todo se queda solo en el dispositivo.",fid:"Face ID usa una passkey: tu cara se queda en el teléfono, al servidor solo llega una firma.",ses:"Para cada inicio de sesión guardamos el tipo de dispositivo, app o navegador, versión del sistema y ciudad aproximada (de la conexión, sin GPS): los ves en Ajustes › Cuenta › Sesiones activas, donde puedes cerrar la sesión de tus otros dispositivos.",del:"«Restablecer app» borra los datos guardados en el dispositivo. Para borrar la cuenta y todos sus datos del servidor usa Ajustes › Cuenta › Eliminar cuenta. Para cualquier otra solicitud sobre tus datos escribe a support@nexuscharts.app o por Telegram.",more:"Todos los detalles están en la Política de Privacidad: nexuscharts.app/privacy.html",term:"La cuenta es personal: no compartas la contraseña. Puedes eliminarla cuando quieras desde Ajustes › Cuenta."},fr:{upd:"Dernière mise à jour : 6 décembre 2026",acc:"Pour créer un compte, il suffit d’un pseudo, d’un e-mail et d’un mot de passe, et il faut avoir au moins 18 ans. Nous ne voyons jamais ton mot de passe : le serveur n’en garde qu’une empreinte chiffrée.",data:"Avec un compte, watchlist, signaux, dessins, notes, indicateurs, scripts, mises en page, alertes et réglages du graphique sont enregistrés sur notre serveur, liés à ton compte, pour que tu les retrouves sur chaque appareil depuis lequel tu te connectes. Quand tu te déconnectes, ils disparaissent de cet appareil et restent dans le compte. La langue, le thème, les notifications et la musique restent uniquement sur l’appareil. Avec un code, tout reste uniquement sur l’appareil.",fid:"Face ID utilise une passkey : ton visage reste sur le téléphone, le serveur ne reçoit qu’une signature.",ses:"Pour chaque connexion nous enregistrons le type d’appareil, l’app ou le navigateur, la version du système et la ville approximative (depuis la connexion, sans GPS) : tu les vois dans Réglages › Compte › Sessions actives, où tu peux déconnecter tes autres appareils.",del:"« Réinitialiser l’app » efface les données enregistrées sur l’appareil. Pour supprimer le compte et toutes ses données du serveur, va dans Réglages › Compte › Supprimer le compte. Pour toute autre demande sur tes données, écris à support@nexuscharts.app ou sur Telegram.",more:"Tous les détails sont dans la Politique de Confidentialité : nexuscharts.app/privacy.html",term:"Le compte est personnel : ne partage pas ton mot de passe. Tu peux le supprimer à tout moment depuis Réglages › Compte."},de:{upd:"Zuletzt aktualisiert: 6. Dezember 2026",acc:"Für ein Konto brauchst du nur Benutzername, E-Mail und Passwort, und du musst mindestens 18 Jahre alt sein. Dein Passwort sehen wir nie: auf dem Server liegt nur ein verschlüsselter Fingerabdruck davon.",data:"Mit einem Konto werden Watchlist, Signale, Zeichnungen, Notizen, Indikatoren, Skripte, Layouts, Alarme und Chart-Einstellungen auf unserem Server gespeichert und mit deinem Konto verknüpft, damit du sie auf jedem Gerät wiederfindest, mit dem du dich anmeldest. Beim Abmelden werden sie von diesem Gerät entfernt und bleiben im Konto. Sprache, Design, Benachrichtigungen und Musik bleiben nur auf dem Gerät. Mit einem Code bleibt alles nur auf dem Gerät.",fid:"Face ID nutzt einen Passkey: dein Gesicht bleibt auf dem Handy, beim Server kommt nur eine Signatur an.",ses:"Für jede Anmeldung speichern wir Gerätetyp, App oder Browser, Systemversion und ungefähre Stadt (aus der Verbindung, kein GPS): du siehst sie unter Einstellungen › Konto › Aktive Sitzungen und kannst dort deine anderen Geräte abmelden.",del:"„App zurücksetzen“ löscht die auf dem Gerät gespeicherten Daten. Um das Konto und alle seine Daten vom Server zu löschen, nutze Einstellungen › Konto › Konto löschen. Für alle anderen Anfragen zu deinen Daten schreib an support@nexuscharts.app oder auf Telegram.",more:"Alle Details stehen in der Datenschutzerklärung: nexuscharts.app/privacy.html",term:"Das Konto ist persönlich: gib dein Passwort nicht weiter. Du kannst es jederzeit unter Einstellungen › Konto löschen."}}
 for(var k in T){try{var L=LEGAL[k],t=T[k]
 L.upd=t.upd
 L.s.forEach((function(x){if(x[0]==='privacy'){var a=x[2].filter((function(q){return!/broker|bróker|courtier/i.test(q)}))
 a=a.filter((function(q){return!/(solo sul tuo dispositivo|only on your device|solo en tu dispositivo|uniquement sur ton appareil|nur auf deinem Gerät)/i.test(q)}))
-a=[t.acc,t.data,t.fid].concat(a)
+a=[t.acc,t.data,t.fid,t.ses].filter(Boolean).concat(a)
 var ri=a.findIndex((function(q){return/Ripristina|Reset app|Restablecer|Réinitialiser|zurücksetzen/i.test(q)}))
 if(ri>=0)a.splice(ri,1,t.del)
 else a.push(t.del)
@@ -3066,10 +3066,15 @@ return true}catch(e){msg(nt('fail'))
 return false}}async function pushDisable(){try{const r=await swReady(),s=r&&await r.pushManager.getSubscription()
 if(s){await fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),off:true})}).catch((()=>{}))
 await s.unsubscribe()}try{localStorage.setItem('tc_push','0')}catch(e){}try{PRES.nt=0
-setTimeout((()=>presSend(false)),300)}catch(e){}msg(nt('offdone'))}catch(e){}}setTimeout((async()=>{try{if(await pushState()!=='on')return
+setTimeout((()=>presSend(false)),300)}catch(e){}msg(nt('offdone'))}catch(e){}}async function pushResub(){try{if(!(FRIEND||window.NXACCT&&NXACCT()))return
+if(await pushState()!=='on')return
 const r=await swReady(),s=await r.pushManager.getSubscription()
+if(!s)return
 const ua=navigator.userAgent,dev=/iPhone/.test(ua)?'iPhone':/Android/.test(ua)?'Android':'Computer'
-fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),lang,dev})}).catch((()=>{}))}catch(e){}}),8e3)
+fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),lang,dev})}).catch((()=>{}))}catch(e){}}setTimeout(pushResub,8e3);(function(){const o=start
+start=function(){const r=o.apply(this,arguments)
+setTimeout(pushResub,3e3)
+return r}})()
 function pushInvite(){let seen=null
 try{seen=localStorage.getItem('tc_pushask')}catch(e){}if(seen||!document.body.classList.contains('inapp'))return
 pushState().then((st=>{if(st!=='off')return
@@ -8303,7 +8308,7 @@ const h={'Content-Type':'application/json'}
 if(FRIEND)h.Authorization='Bearer '+FRIEND
 Object.assign(h,acctH())
 PRES.last=Date.now()
-const go=()=>{try{fetch(WORKER+'/hello',{method:'POST',headers:h,body:JSON.stringify({dev:devId(),plat:presPlat(),ver:VERSION,off:!!off,nt:PRES.nt?1:0}),keepalive:true,cache:'no-store'}).catch((()=>{}))}catch(e){}}
+const go=()=>{try{fetch(WORKER+'/hello',{method:'POST',headers:h,body:JSON.stringify({dev:devId(),plat:presPlat(),ver:VERSION,off:!!off,nt:PRES.nt?1:0,dv:typeof nxDevInfo==='function'?nxDevInfo():undefined}),keepalive:true,cache:'no-store'}).catch((()=>{}))}catch(e){}}
 let sent=false
 const once=()=>{if(!sent){sent=true
 go()}}
@@ -11648,7 +11653,7 @@ pk.challenge=unb(pk.challenge)
 pk.user.id=unb(pk.user.id);(pk.excludeCredentials||[]).forEach((function(x){x.id=unb(x.id)}))
 var c
 try{c=await navigator.credentials.create({publicKey:pk})}catch(e){return{ok:false,error:e&&e.name==='InvalidStateError'?'pk_exists':e&&e.name==='NotAllowedError'?'pk_cancel':'pk_failed'}}if(!c)return{ok:false,error:'pk_cancel'}
-return call('pkRegister',{id:c.id,clientDataJSON:enb(c.response.clientDataJSON),attestationObject:enb(c.response.attestationObject)})},pkRemove:function(){return call('pkRemove',{})},pkResume:async function(){var o=await call('pkResumeOptions',{})
+return call('pkRegister',{id:c.id,clientDataJSON:enb(c.response.clientDataJSON),attestationObject:enb(c.response.attestationObject)})},pkRemove:function(){return call('pkRemove',{})},sessTouch:function(dv){return call('sessTouch',{dv})},sessions:function(){return call('sessions',{})},sessEnd:function(o){return call('sessEnd',o||{})},pkResume:async function(){var o=await call('pkResumeOptions',{})
 if(!o.ok)return o
 var pk=o.publicKey
 pk.challenge=unb(pk.challenge);(pk.allowCredentials||[]).forEach((function(x){x.id=unb(x.id)}))
@@ -16759,3 +16764,162 @@ v.next=Date.now()+30*864e5
 save(v)
 sheet(true)}catch(e){}}setTimeout(check,25e3)
 document.addEventListener('visibilitychange',(function(){if(!document.hidden)setTimeout(check,2e4)}))})()
+function nxDevInfo(){var ua=navigator.userAgent||''
+var ios=/iPhone|iPad|iPod/.test(ua)||/Macintosh/.test(ua)&&navigator.maxTouchPoints>1,ipad=/iPad/.test(ua)||/Macintosh/.test(ua)&&navigator.maxTouchPoints>1
+var model='',os='',br=''
+if(ios&&!ipad)model='iPhone'
+else if(ipad)model='iPad'
+else if(/Android/.test(ua))model='Android'
+else if(/Macintosh|Mac OS X/.test(ua))model='Mac'
+else if(/Windows/.test(ua))model='PC Windows'
+else if(/Linux/.test(ua))model='PC Linux'
+else model='Computer'
+var m
+if(ios){m=ua.match(/OS (\d+)[_.](\d+)/)
+os=(ipad?'iPadOS ':'iOS ')+(m?m[1]+'.'+m[2]:'')
+if(!m&&/Macintosh/.test(ua)){m=ua.match(/Version\/(\d+)\.(\d+)/)
+os='iPadOS'+(m?' '+m[1]+'.'+m[2]:'')}}else if(m=ua.match(/Android (\d+(?:\.\d+)?)/))os='Android '+m[1]
+else if(/Mac OS X/.test(ua))os='macOS'
+else if(m=ua.match(/Windows NT (\d+\.\d+)/))os='Windows'+(m[1]==='10.0'?' 10/11':'')
+else if(/Linux/.test(ua))os='Linux'
+br=/CriOS|Chrome\//.test(ua)&&!/Edg/.test(ua)?'Chrome':/FxiOS|Firefox\//.test(ua)?'Firefox':/EdgiOS|Edg\//.test(ua)?'Edge':/OPR\/|OPiOS/.test(ua)?'Opera':/Safari\//.test(ua)?'Safari':''
+var app=false
+try{app=!!(navigator.standalone||window.matchMedia&&matchMedia('(display-mode: standalone)').matches)}catch(e){}return{mode:app?'app':'web',model,os:os.trim(),br,ver:typeof VERSION!=='undefined'?VERSION:''}}(function(){if(!window.NXAuth)return
+var SST={it:{no:'Annulla',row:'Sessioni attive',rowsub:'Dove hai fatto l’accesso',title:'Sessioni attive',note:'Qui vedi i dispositivi dove sei dentro con il tuo account. Se ne disconnetti uno, quel dispositivo esce dall’account: potrà rientrare con l’accesso normale.',cur:'Questo dispositivo',others:'Altri dispositivi',none:'Nessun altro dispositivo è collegato al tuo account.',out:'Disconnetti',outall:'Disconnetti tutte le altre',q1:'Disconnettere questo dispositivo?',q1x:'Uscirà dal tuo account. Potrà rientrare con password o Face ID.',qall:'Disconnettere tutti gli altri dispositivi?',qallx:'Resterai dentro solo su questo. Gli altri potranno rientrare con l’accesso normale.',done:'Dispositivo disconnesso',doneall:'Altri dispositivi disconnessi',app:'App',web:'{b}',since:'Accesso: {d}',last:'Ultima attività: {w}',now:'attivo ora',old:'Dispositivo (dettagli in arrivo)',oldx:'I dettagli compaiono quando apre l’app aggiornata.',err:'Non riesco a caricare le sessioni. Riprova.',kicked:'Sei stato disconnesso da un altro dispositivo.',load:'Carico…'},en:{no:'Cancel',row:'Active sessions',rowsub:'Where you’re signed in',title:'Active sessions',note:'These are the devices signed in to your account. If you sign one out, it leaves your account: it can sign in again normally.',cur:'This device',others:'Other devices',none:'No other device is signed in to your account.',out:'Sign out',outall:'Sign out all others',q1:'Sign out this device?',q1x:'It will leave your account. It can sign in again with password or Face ID.',qall:'Sign out all other devices?',qallx:'You’ll stay signed in only here. The others can sign in again normally.',done:'Device signed out',doneall:'Other devices signed out',app:'App',web:'{b}',since:'Signed in: {d}',last:'Last active: {w}',now:'active now',old:'Device (details coming)',oldx:'Details appear when it opens the updated app.',err:'Couldn’t load sessions. Try again.',kicked:'You were signed out from another device.',load:'Loading…'},es:{no:'Cancelar',row:'Sesiones activas',rowsub:'Dónde has iniciado sesión',title:'Sesiones activas',note:'Aquí ves los dispositivos que tienen tu cuenta abierta. Si cierras uno, ese dispositivo sale de tu cuenta: podrá volver a entrar normalmente.',cur:'Este dispositivo',others:'Otros dispositivos',none:'Ningún otro dispositivo tiene tu cuenta abierta.',out:'Cerrar sesión',outall:'Cerrar todas las demás',q1:'¿Cerrar la sesión de este dispositivo?',q1x:'Saldrá de tu cuenta. Podrá volver a entrar con contraseña o Face ID.',qall:'¿Cerrar todos los demás dispositivos?',qallx:'Solo seguirás dentro en este. Los demás podrán volver a entrar normalmente.',done:'Sesión cerrada',doneall:'Otros dispositivos desconectados',app:'App',web:'{b}',since:'Inicio: {d}',last:'Última actividad: {w}',now:'activo ahora',old:'Dispositivo (detalles en camino)',oldx:'Los detalles aparecen cuando abra la app actualizada.',err:'No se pueden cargar las sesiones. Inténtalo de nuevo.',kicked:'Se cerró tu sesión desde otro dispositivo.',load:'Cargando…'},fr:{no:'Annuler',row:'Sessions actives',rowsub:'Où tu es connecté',title:'Sessions actives',note:'Voici les appareils connectés à ton compte. Si tu en déconnectes un, il quitte ton compte : il pourra se reconnecter normalement.',cur:'Cet appareil',others:'Autres appareils',none:'Aucun autre appareil n’est connecté à ton compte.',out:'Déconnecter',outall:'Déconnecter tous les autres',q1:'Déconnecter cet appareil ?',q1x:'Il quittera ton compte. Il pourra se reconnecter avec le mot de passe ou Face ID.',qall:'Déconnecter tous les autres appareils ?',qallx:'Tu resteras connecté seulement ici. Les autres pourront se reconnecter normalement.',done:'Appareil déconnecté',doneall:'Autres appareils déconnectés',app:'App',web:'{b}',since:'Connexion : {d}',last:'Dernière activité : {w}',now:'actif maintenant',old:'Appareil (détails à venir)',oldx:'Les détails apparaissent quand il ouvre l’app à jour.',err:'Impossible de charger les sessions. Réessaie.',kicked:'Tu as été déconnecté depuis un autre appareil.',load:'Chargement…'},de:{no:'Abbrechen',row:'Aktive Sitzungen',rowsub:'Wo du angemeldet bist',title:'Aktive Sitzungen',note:'Hier siehst du die Geräte, die mit deinem Konto angemeldet sind. Wenn du eines abmeldest, verlässt es dein Konto: es kann sich normal wieder anmelden.',cur:'Dieses Gerät',others:'Andere Geräte',none:'Kein anderes Gerät ist mit deinem Konto angemeldet.',out:'Abmelden',outall:'Alle anderen abmelden',q1:'Dieses Gerät abmelden?',q1x:'Es verlässt dein Konto. Es kann sich mit Passwort oder Face ID wieder anmelden.',qall:'Alle anderen Geräte abmelden?',qallx:'Du bleibst nur hier angemeldet. Die anderen können sich normal wieder anmelden.',done:'Gerät abgemeldet',doneall:'Andere Geräte abgemeldet',app:'App',web:'{b}',since:'Anmeldung: {d}',last:'Zuletzt aktiv: {w}',now:'jetzt aktiv',old:'Gerät (Details folgen)',oldx:'Die Details erscheinen, wenn es die aktuelle App öffnet.',err:'Sitzungen konnten nicht geladen werden. Versuch es noch einmal.',kicked:'Du wurdest von einem anderen Gerät abgemeldet.',load:'Wird geladen…'}}
+function S(k,o){var L=SST[lang]||SST.it,s=L[k]||SST.it[k]||k
+if(o)Object.keys(o).forEach((function(q){s=s.replace('{'+q+'}',o[q])}))
+return s}function loc(){return{it:'it-IT',en:'en-GB',es:'es-ES',fr:'fr-FR',de:'de-DE'}[lang]||'it-IT'}function ago(ts){var d=Date.now()/1e3-ts
+if(d<120)return S('now')
+try{var rf=new Intl.RelativeTimeFormat(loc(),{numeric:'auto',style:'short'})
+if(d<3600)return rf.format(-Math.round(d/60),'minute')
+if(d<86400)return rf.format(-Math.round(d/3600),'hour')
+return rf.format(-Math.round(d/86400),'day')}catch(e){return''}}function day(ts){try{return new Date(ts*1e3).toLocaleDateString(loc(),{day:'numeric',month:'short',year:'numeric'})}catch(e){return''}}function city(x){var c=x.city||''
+var cc=''
+try{if(x.cc)cc=new Intl.DisplayNames([loc()],{type:'region'}).of(x.cc)}catch(e){cc=x.cc||''}return[c,cc].filter(Boolean).join(', ')}function signed(){try{return!!(window.NXACCT&&NXACCT()&&NXAuth.token())}catch(e){return false}}var lastT=0,busy=false
+function kicked(){try{if(window.NXSync)NXSync.clearLocal()}catch(e){}try{nxToast?nxToast(S('kicked')):msg(S('kicked'))}catch(e){try{msg(S('kicked'))}catch(e2){}}try{sessionStorage.setItem('nx_kicked','1')}catch(e){}setTimeout((function(){try{logout()}catch(e){location.reload()}}),1800)}async function touch(force){if(busy||!signed())return
+if(!force&&Date.now()-lastT<6e5)return
+busy=true
+try{var r=await NXAuth.sessTouch(nxDevInfo())
+lastT=Date.now()
+if(r&&r.error==='auth')kicked()}catch(e){}finally{busy=false}}window.nxSessTouch=touch;(function(){var o=start
+start=function(){var r=o.apply(this,arguments)
+setTimeout((function(){touch(true)}),1500)
+return r}})()
+document.addEventListener('visibilitychange',(function(){if(!document.hidden)setTimeout((function(){touch(Date.now()-lastT>12e4)}),800)}))
+setInterval((function(){if(!document.hidden)touch(false)}),6e4)
+try{if(sessionStorage.getItem('nx_kicked')){sessionStorage.removeItem('nx_kicked')
+setTimeout((function(){try{msg(S('kicked'))}catch(e){}}),1200)}}catch(e){}var IC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="13" height="9.5" rx="1.6"/><path d="M6 17h6"/><rect x="16.5" y="8" width="5" height="11" rx="1.3"/><path d="M19 16.5h0"/></svg>'
+var DIC={phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 5.2h3"/></svg>',pc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.8"/><path d="M8.5 20h7M12 16.5V20"/></svg>',tab:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg>'}
+function dic(x){var m=x.model||''
+return/iPad/.test(m)?DIC.tab:/iPhone|Android|SM-|Pixel/.test(m)?DIC.phone:m?DIC.pc:DIC.phone}var CSS='.sscard{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border-radius:16px;background:var(--card,rgba(127,127,127,.08));border:1px solid var(--sep,rgba(127,127,127,.18));margin:0 0 10px}'+'.sscard i{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:color-mix(in srgb,var(--fg,#fff) 8%,transparent);color:var(--fg,#fff)}.sscard i svg{width:20px;height:20px}'+'.sscard.cur i{background:color-mix(in srgb,#c9a95c 20%,transparent);color:#c9a95c}'+'.sscard .ssm{flex:1;min-width:0}.sscard b{display:block;font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}.sscard .ssl{display:block;font-size:12.5px;line-height:1.45;color:var(--muted,#8e8e93);overflow-wrap:anywhere}'+'.sscard .sstag{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:99px;background:color-mix(in srgb,#30c48d 16%,transparent);color:#30c48d}'+'.sscard .ssout{display:inline-block;width:auto!important;min-width:0;max-width:100%;white-space:nowrap;margin:9px 0 0;font:inherit;font-size:13px;font-weight:600;padding:8px 12px;border-radius:99px;border:1px solid color-mix(in srgb,#e06860 45%,transparent);background:transparent;color:#e06860}'+'.sscard .ssout:disabled{opacity:.5}.ssall{width:100%;margin:6px 0 0;font:inherit;font-size:15px;font-weight:600;padding:13px;border-radius:14px;border:1px solid color-mix(in srgb,#e06860 45%,transparent);background:transparent;color:#e06860}'+'.sslbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#8e8e93);margin:16px 4px 8px}.sswrap{padding:0 16px 30px}.ssnote{font-size:13px;line-height:1.5;color:var(--muted,#8e8e93);margin:2px 4px 6px}'+'@media (max-width:350px){.sscard{padding:12px 11px;gap:10px}.sscard .ssout{padding:7px 10px;font-size:12px}}'
+try{var st=document.createElement('style')
+st.textContent=CSS
+document.head.appendChild(st)}catch(e){}function card(box,x,onOut){var c=document.createElement('div')
+c.className='sscard'+(x.cur?' cur':'')
+var ic=document.createElement('i')
+ic.innerHTML=dic(x)
+c.appendChild(ic)
+var m=document.createElement('div')
+m.className='ssm'
+var b=document.createElement('b')
+b.textContent=x.model||S('old')
+m.appendChild(b)
+var l1=[x.mode==='app'?S('app'):x.mode==='web'?x.br||'Browser':'',x.os,city(x)].filter(Boolean).join(' · ')
+if(l1){var s1=document.createElement('span')
+s1.className='ssl'
+s1.textContent=l1
+m.appendChild(s1)}if(!x.model){var s0=document.createElement('span')
+s0.className='ssl'
+s0.textContent=S('oldx')
+m.appendChild(s0)}var s2=document.createElement('span')
+s2.className='ssl'
+s2.textContent=S('since',{d:day(x.created)})
+m.appendChild(s2)
+if(!x.cur){var s3=document.createElement('span')
+s3.className='ssl'
+s3.textContent=S('last',{w:ago(x.last)})
+m.appendChild(s3)}if(x.cur){var tg=document.createElement('span')
+tg.className='sstag'
+tg.textContent=S('cur')
+m.appendChild(tg)}if(!x.cur&&onOut){var o=document.createElement('button')
+o.className='ssout'
+o.type='button'
+o.textContent=S('out')
+o.onclick=function(){onOut(x,o)}
+m.appendChild(o)}c.appendChild(m)
+box.appendChild(c)
+return c}async function page(p){pfSub(p,S('title'))
+try{var bk=p.querySelector('.pfback')
+if(bk){bk.lastChild.textContent=typeof pt==='function'&&pt('settings')||''
+bk.onclick=function(){PF.page='settings'
+renderProfile()
+p.classList.add('pfout')
+setTimeout((function(){p.classList.remove('pfout')}),400)}}}catch(e){}var w=document.createElement('div')
+w.className='sswrap'
+p.appendChild(w)
+var n=document.createElement('div')
+n.className='ssnote'
+n.textContent=S('note')
+w.appendChild(n)
+var box=document.createElement('div')
+w.appendChild(box)
+var ld=document.createElement('div')
+ld.className='ssnote'
+ld.textContent=S('load')
+box.appendChild(ld)
+var r=await NXAuth.sessions()
+if(PF.page!=='sess')return
+box.innerHTML=''
+if(!r||!r.ok){if(r&&r.error==='auth'){kicked()
+return}var e=document.createElement('div')
+e.className='ssnote'
+e.textContent=S('err')
+box.appendChild(e)
+return}var L=r.list||[],cur=L.filter((function(x){return x.cur})),oth=L.filter((function(x){return!x.cur}))
+function lbl(t){var d=document.createElement('div')
+d.className='sslbl'
+d.textContent=t
+box.appendChild(d)}if(cur.length){lbl(S('cur'))
+cur.forEach((function(x){card(box,x)}))}lbl(S('others'))
+if(!oth.length){var e2=document.createElement('div')
+e2.className='ssnote'
+e2.textContent=S('none')
+box.appendChild(e2)
+return}oth.forEach((function(x){card(box,x,(function(x,btn){ncConfirm({title:S('q1'),text:S('q1x'),ok:S('out'),cancel:S('no'),red:true}).then((async function(y){if(!y)return
+btn.disabled=true
+var q=await NXAuth.sessEnd({id:x.id})
+if(q&&q.ok){try{haptic()}catch(e){}msg('✓ '+S('done'))
+PF.keep=true
+renderProfile()}else{btn.disabled=false
+if(q&&q.error==='auth')kicked()
+else msg(S('err'))}}))}))}))
+if(oth.length>1){var a=document.createElement('button')
+a.className='ssall'
+a.type='button'
+a.textContent=S('outall')
+box.appendChild(a)
+a.onclick=function(){ncConfirm({title:S('qall'),text:S('qallx'),ok:S('outall'),cancel:S('no'),red:true}).then((async function(y){if(!y)return
+a.disabled=true
+var q=await NXAuth.sessEnd({all:1})
+if(q&&q.ok){try{haptic()}catch(e){}msg('✓ '+S('doneall'))
+PF.keep=true
+renderProfile()}else{a.disabled=false
+if(q&&q.error==='auth')kicked()
+else msg(S('err'))}}))}}}var oRP=renderProfile
+renderProfile=function(){var p=$('pf-screen')
+if(PF.page==='sess'&&p){if(!signed()){PF.page='settings'
+return oRP.apply(this,arguments)}var stp=PF.keep?p.scrollTop:0
+PF.keep=false
+p.innerHTML=''
+page(p)
+p.scrollTop=stp
+return}var r=oRP.apply(this,arguments)
+try{if(PF.page==='settings'&&signed()&&p&&!p.querySelector('.ssrow')){var rows=[].slice.call(p.querySelectorAll('.pfrow'))
+var pw=rows.filter((function(b){var s=b.querySelector('.pftx span')
+return s&&s.textContent===(SPW[lang]||SPW.it)}))[0]
+if(pw){var g=pw.parentNode
+var nr=pfRow(g,IC,S('row'),S('rowsub'),(function(){pfGo('sess')}),'chev ssrow','#0a84ff')
+g.insertBefore(nr,pw.nextSibling)
+var pk=g.querySelector('.pkrow')
+if(pk&&pk.parentNode===g)g.insertBefore(nr,pk.nextSibling)}}}catch(e){}return r}
+var SPW={it:'Password',en:'Password',es:'Contraseña',fr:'Mot de passe',de:'Passwort'}})()

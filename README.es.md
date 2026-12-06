@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.56.2-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.57.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.56.2 — Correcciones
+### 🆕 Novedades de la 1.57.0 — Sesiones activas
+
+- 🖥️ **Sesiones activas** (Ajustes › Cuenta): ves dónde tienes abierta tu cuenta (iPhone, Android u ordenador, app o navegador, sistema, ciudad aproximada) y puedes **cerrar la sesión** de un dispositivo o de todos los demás. El dispositivo desconectado puede volver a entrar cuando quiera.
+- 🔔 Las notificaciones siguen vinculadas a tu cuenta aunque abras la app desde la pantalla de acceso.
+- 📝 Política de Privacidad y notas legales actualizadas.
+
+### Anteriormente, en la 1.56.2 — Correcciones
 
 - 🔔 El estado de las notificaciones del dispositivo se comunica bien desde que abres la app y al momento cuando las activas o desactivas.
 
@@ -76,11 +82,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📨 «Informar o proponer»: durante el envío el botón muestra «Enviando aviso…», con o sin vídeo.
 - 📝 Nota bajo el formulario y Política de privacidad más claras: usuario y correo sirven para saber de quién llega el aviso.
 
-### Anteriormente, en la 1.56.0 — Reseñas y vídeo
+<details>
+<summary>Anteriormente, en la 1.56.0 — Reseñas y vídeo</summary>
 
 - ⭐ Perfil › Community › **Deja una reseña**: cuenta qué tal es NexusCharts en Trustpilot.
 - 🎬 En «Informar o proponer» también puedes adjuntar **un vídeo** (hasta 3 minutos), además de fotos, con barra de progreso.
 - 👤 Ya no hace falta escribir tu contacto: el mensaje llega con tu cuenta, para saber de quién llega.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.55.4 — Mantenimiento</summary>
@@ -91,13 +100,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 <details>
 <summary>Anteriormente, en la 1.55.3 — Mantenimiento</summary>
-
-- 🔧 Actualizaciones internas, sin cambios visibles en la app.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.55.2 — Mantenimiento</summary>
 
 - 🔧 Actualizaciones internas, sin cambios visibles en la app.
 
@@ -181,6 +183,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 - **Panel personal:** tres recuadros a elegir (watchlist, alertas, ADR, variación, sesiones, cierres…) y el panel de sesiones de mercado
 - **Música de fondo** opcional, creada por la app
 - Acceso con **Face ID** mediante llave de acceso y versión de la app al final del Perfil
+- **Sesiones activas**: los dispositivos con tu cuenta abierta, con la opción de cerrarles la sesión
 - Formulario para avisar de un problema o proponer una idea, con fotos y vídeo
 - **Deja una reseña** en Trustpilot
 - Redes sociales: canal de Telegram, Instagram, TikTok, YouTube y X, que se abren directamente en sus apps
@@ -249,6 +252,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 - 📜 Todos los detalles están en la **[Política de Privacidad](https://nexuscharts.app/privacy.html)**.
 - ☁️ Con la cuenta, la watchlist, los dibujos, los diseños, los indicadores, los scripts, las alertas y los ajustes se guardan **en tu cuenta** y los encuentras en todos tus dispositivos; al cerrar sesión desaparecen del dispositivo. El idioma, el tema y las notificaciones se quedan en el dispositivo. Con el código de amigo todo se queda solo en el dispositivo.
 - 🙂 **Face ID** usa una llave de acceso: tu cara nunca sale del teléfono, el servidor solo recibe una firma.
+- 🖥️ Para cada inicio de sesión guardamos tipo de dispositivo, app o navegador, sistema y **ciudad aproximada** (de la conexión, sin GPS): los ves en **Sesiones activas** y puedes cerrar la sesión de tus otros dispositivos.
 - 📡 El servidor de datos guarda solo precios de mercado: ninguna dirección IP ni datos personales.
 - 🔔 Si activas las notificaciones, tus alertas activas se guardan en el servidor solo para avisarte; borras la alerta y desaparece.
 - 🔐 En este repositorio no hay contraseñas ni claves privadas.
@@ -267,7 +271,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.56.2):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.57.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -345,6 +349,7 @@ Sí, con la cuenta de NexusCharts: la watchlist, los dibujos, los indicadores, l
 | ✅ | Indicadores y dibujos también en el segundo gráfico |
 | ✅ | Vista previa y explicación de cada indicador |
 | ✅ | Datos de la cuenta en todos los dispositivos |
+| ✅ | Sesiones activas: ve y cierra la sesión de los dispositivos de tu cuenta |
 | 🔜 | 3 y 4 gráficos en ordenador e iPad |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |
