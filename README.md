@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.55.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.55.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.55.1 — Flags and legal
+### 🆕 New in 1.55.2 — Maintenance
+
+- 🔧 Internal updates, no visible changes in the app.
+
+### Previously in 1.55.1 — Flags and legal
 
 - 🏳️ New round flags for Forex pairs and indices: they fill the whole circle and are easy to recognise.
 - 📜 Legal and Privacy Policy updated; everything legal is now in Profile › Legal, with the full Policy inside Privacy.
@@ -80,11 +84,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🚪 Signing out clears the device and everything stays safe in your account. Existing accounts upload what they already have on the phone by themselves.
 - 🗂️ The indicator category bar stays still while you scroll the list.
 
-### Previously in 1.54.0 — New chart types
+<details>
+<summary>Previously in 1.54.0 — New chart types</summary>
 
 - 🧱 8 new chart types, 18 in total: Volume candles, High-low, HLC area and the new "Price-based" group with Renko, Line Break, Kagi, Point & Figure and Range.
 - ⚙️ Settings for the price-based types: automatic (ATR) or fixed box, Point & Figure reversal, Line Break lines.
 - 📐 Indicators, signals, crosshair and drawings work on the bricks and columns shown.
+
+</details>
 
 <details>
 <summary>Previously in 1.53.1 — Scroll bar</summary>
@@ -100,15 +107,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 👁️ Tap an indicator (your scripts too) to see its preview: a small live chart with the symbol you are watching, what it does and how to read it, and a button to add it.
 - 🗂️ A tidier library: categories (Averages, Bands, Trend, Oscillators, Volatility, Volume, Levels), short name first and a "+" to add right away.
 - 📖 A simple explanation of all 83 indicators, in 5 languages.
-
-</details>
-
-<details>
-<summary>Previously in 1.52.0 — Drawings on the second chart</summary>
-
-- ✏️ The bottom chart now shows the drawings of its symbol too; with the same symbol on both charts, what you draw appears below right away.
-- 🖐️ With 2 charts, the top chart takes the whole screen while you draw, then the 2 charts come back.
-- 🎚️ Every slider in the app now reaches the end; the bottom chart legend follows the arrow and the legend settings.
 
 </details>
 
@@ -275,7 +273,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.55.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.55.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.
