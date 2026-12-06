@@ -69,7 +69,7 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 ### 🆕 Novità della 1.55.3 — Manutenzione
 
-- 🔧 Aggiornamenti interni; l'Informativa Privacy ora indica anche lo stato delle notifiche del dispositivo.
+- 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
 
 ### In precedenza, nella 1.55.2 — Manutenzione
 

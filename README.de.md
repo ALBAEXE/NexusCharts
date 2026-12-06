@@ -69,7 +69,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 ### 🆕 Neu in 1.55.3 — Wartung
 
-- 🔧 Interne Updates; die Datenschutzerklärung nennt jetzt auch den Benachrichtigungsstatus des Geräts.
+- 🔧 Interne Updates, keine sichtbaren Änderungen in der App.
 
 ### Vorher in 1.55.2 — Wartung
 

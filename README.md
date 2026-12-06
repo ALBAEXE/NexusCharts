@@ -69,7 +69,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 ### 🆕 New in 1.55.3 — Maintenance
 
-- 🔧 Internal updates; the Privacy Policy now also lists the device's notification status.
+- 🔧 Internal updates, no visible changes in the app.
 
 ### Previously in 1.55.2 — Maintenance
 

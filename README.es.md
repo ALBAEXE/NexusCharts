@@ -69,7 +69,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 ### 🆕 Novedades de la 1.55.3 — Mantenimiento
 
-- 🔧 Actualizaciones internas; la Política de Privacidad ahora indica también el estado de las notificaciones del dispositivo.
+- 🔧 Actualizaciones internas, sin cambios visibles en la app.
 
 ### Anteriormente, en la 1.55.2 — Mantenimiento
 
