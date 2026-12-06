@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.55.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.56.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.55.4 — Maintenance
+### 🆕 New in 1.56.0 — Reviews and video
+
+- ⭐ Profile › Community › **Leave a review**: tell others about NexusCharts on Trustpilot.
+- 🎬 In "Report or suggest" you can also attach **a video** (up to 3 minutes) besides photos, with a progress bar.
+- 👤 No need to type your contact any more: the message already comes with your account, so we can reply.
+
+### Previously in 1.55.4 — Maintenance
 
 - 🔧 Internal updates, no visible changes in the app.
 
@@ -75,9 +81,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🔧 Internal updates, no visible changes in the app.
 
-### Previously in 1.55.2 — Maintenance
+<details>
+<summary>Previously in 1.55.2 — Maintenance</summary>
 
 - 🔧 Internal updates, no visible changes in the app.
+
+</details>
 
 <details>
 <summary>Previously in 1.55.1 — Flags and legal</summary>
@@ -95,15 +104,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔄 Change something on one device and it's already on the others when you reopen the app. Language, theme and notifications stay separate for each device.
 - 🚪 Signing out clears the device and everything stays safe in your account. Existing accounts upload what they already have on the phone by themselves.
 - 🗂️ The indicator category bar stays still while you scroll the list.
-
-</details>
-
-<details>
-<summary>Previously in 1.54.0 — New chart types</summary>
-
-- 🧱 8 new chart types, 18 in total: Volume candles, High-low, HLC area and the new "Price-based" group with Renko, Line Break, Kagi, Point & Figure and Range.
-- ⚙️ Settings for the price-based types: automatic (ATR) or fixed box, Point & Figure reversal, Line Break lines.
-- 📐 Indicators, signals, crosshair and drawings work on the bricks and columns shown.
 
 </details>
 
@@ -185,7 +185,8 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 - **Personal dashboard:** three tiles you choose (watchlist, alerts, ADR, daily change, sessions, closes…) and the market sessions panel
 - Optional **background music**, created live by the app
 - **Face ID** sign-in with a passkey, and the app version at the bottom of the Profile
-- Feedback form to report a problem or suggest an idea
+- Feedback form to report a problem or suggest an idea, with photos and video
+- **Leave a review** on Trustpilot
 - Social: Telegram channel, Instagram, TikTok, YouTube and X, opened straight in their apps
 - Refresh data, safe reset, sign out
 
@@ -270,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.55.4):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.56.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

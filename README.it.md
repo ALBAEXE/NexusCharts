@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.55.4-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.56.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.55.4 — Manutenzione
+### 🆕 Novità della 1.56.0 — Recensioni e video
+
+- ⭐ Profilo › Community › **Lascia una recensione**: racconta com'è NexusCharts su Trustpilot.
+- 🎬 In «Segnala o proponi» puoi allegare anche **un video** (fino a 3 minuti), oltre alle foto, con la barra di avanzamento.
+- 👤 Non serve più scrivere il tuo contatto: il messaggio arriva già con il tuo account, così possiamo risponderti.
+
+### In precedenza, nella 1.55.4 — Manutenzione
 
 - 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
 
@@ -75,9 +81,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
 
-### In precedenza, nella 1.55.2 — Manutenzione
+<details>
+<summary>In precedenza, nella 1.55.2 — Manutenzione</summary>
 
 - 🔧 Aggiornamenti interni, nessuna novità visibile nell'app.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.55.1 — Bandiere e note legali</summary>
@@ -95,15 +104,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔄 Cambi qualcosa su un dispositivo e lo trovi già sugli altri quando riapri l'app. Lingua, tema e notifiche restano diversi per ogni dispositivo.
 - 🚪 Uscendo dall'account il dispositivo si svuota e tutto resta al sicuro nell'account. Gli account già creati caricano da soli quello che hanno sul telefono.
 - 🗂️ La barra delle categorie degli indicatori resta ferma mentre scorri la lista.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.54.0 — Nuovi tipi di grafico</summary>
-
-- 🧱 8 nuovi tipi di grafico, 18 in tutto: Candele del volume, Massimo-minimo, Area HLC e il nuovo gruppo «Basati sul prezzo» con Renko, Line Break, Kagi, Point & Figure e Range.
-- ⚙️ Impostazioni per i tipi basati sul prezzo: box automatico (ATR) o fisso, inversione del Point & Figure, linee del Line Break.
-- 📐 Indicatori, segnali, mirino e disegni lavorano sui mattoni e sulle colonne mostrati.
 
 </details>
 
@@ -185,7 +185,8 @@ Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pi
 - **Cruscotto personale:** tre riquadri a scelta (watchlist, alert, ADR, variazione, sessioni, chiusure…) e il pannello delle sessioni di mercato
 - **Musica di sottofondo** facoltativa, creata dall'app
 - Accesso con **Face ID** tramite passkey e versione dell'app in fondo al Profilo
-- Modulo per segnalare un problema o proporre un'idea
+- Modulo per segnalare un problema o proporre un'idea, con foto e video
+- **Lascia una recensione** su Trustpilot
 - Social: canale Telegram, Instagram, TikTok, YouTube e X, che si aprono direttamente nelle loro app
 - Aggiorna dati, ripristino sicuro, esci
 
@@ -270,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.55.4):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.56.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
