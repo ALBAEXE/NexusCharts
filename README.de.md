@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.57.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.58.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.57.4 — Feinschliff
+### 🆕 Neu in 1.58.0 — Kontoseite
+
+- 👤 Neuer Eintrag **Konto** im Profil, über den Einstellungen: dein Benutzername und deine E-Mail, dann E-Mail, Passwort, Face ID, **Aktive Sitzungen** und Konto löschen, alles an einem Ort.
+- ⚙️ Die **Einstellungen** enthalten jetzt nur App-Dinge: Aussehen, Sprache, Musik und Daten.
+- 📝 Datenschutzerklärung und rechtliche Hinweise: die Wege lauten jetzt Profil › Konto.
+
+### Vorher in 1.57.4 — Feinschliff
 
 - ✏️ Unter **Einstellungen** zeigt das Profil, was du darin findest: Aussehen, Sprache, Musik, Konto und Sicherheit.
 
@@ -75,11 +81,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🧭 Profil ohne doppelte Einträge: **Aktualisieren** und **Rechtliches** sind jetzt unter **Über NexusCharts** (Nach Updates suchen lädt auch die Daten neu).
 
-### Vorher in 1.57.2 — Über und Support
+<details>
+<summary>Vorher in 1.57.2 — Über und Support</summary>
 
 - ℹ️ Profil › **Über NexusCharts**: animiertes Logo, Version der App und der Chart-Engine, **Nach Updates suchen** und alle rechtlichen Hinweise geordnet.
 - ✉️ Die **Support-E-Mail** öffnet sich mit den nützlichen Informationen schon ausgefüllt (Version, Gerät, System, Sprache, Konto, offener Chart); dazu **Diagnoseinformationen kopieren**.
 - 📝 Datenschutzerklärung aktualisiert.
+
+</details>
 
 <details>
 <summary>Vorher in 1.57.1 — Korrekturen</summary>
@@ -91,16 +100,9 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <details>
 <summary>Vorher in 1.57.0 — Aktive Sitzungen</summary>
 
-- 🖥️ **Aktive Sitzungen** (Einstellungen › Konto): sieh, wo du mit deinem Konto angemeldet bist (iPhone, Android oder Computer, App oder Browser, System, ungefähre Stadt), und **melde** ein Gerät oder alle anderen **ab**. Ein abgemeldetes Gerät kann sich jederzeit wieder anmelden.
+- 🖥️ **Aktive Sitzungen** (Profil › Konto): sieh, wo du mit deinem Konto angemeldet bist (iPhone, Android oder Computer, App oder Browser, System, ungefähre Stadt), und **melde** ein Gerät oder alle anderen **ab**. Ein abgemeldetes Gerät kann sich jederzeit wieder anmelden.
 - 🔔 Benachrichtigungen bleiben richtig mit deinem Konto verknüpft, auch wenn du die App vom Anmeldebildschirm aus öffnest.
 - 📝 Datenschutzerklärung und rechtliche Hinweise aktualisiert.
-
-</details>
-
-<details>
-<summary>Vorher in 1.56.2 — Korrekturen</summary>
-
-- 🔔 Der Benachrichtigungsstatus des Geräts wird ab dem Öffnen der App richtig übermittelt, und sofort, wenn du Benachrichtigungen ein- oder ausschaltest.
 
 </details>
 
@@ -179,6 +181,7 @@ Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips,
 | **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16, 6 oder 11 Sekunden) |
 
 ### 👤 Profil & Einstellungen
+- **Konto**: E-Mail, Passwort, Face ID, aktive Sitzungen und Kontolöschung auf einer Seite
 - Design (dunkel/hell), Sprache und Benachrichtigungen
 - **Persönliches Dashboard:** drei frei wählbare Kacheln (Watchlist, Alarme, ADR, Veränderung, Sitzungen, Schlusskurse…) und das Panel der Marktsitzungen
 - Optionale **Hintergrundmusik**, live von der App erzeugt
@@ -272,7 +275,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.57.4):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.58.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

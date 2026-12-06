@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.57.4-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.58.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.57.4 — Retoques
+### 🆕 Novedades de la 1.58.0 — Página Cuenta
+
+- 👤 Nuevo apartado **Cuenta** en el Perfil, encima de Ajustes: tu usuario y correo, y después Correo, Contraseña, Face ID, **Sesiones activas** y Eliminar cuenta, todo en un sitio.
+- ⚙️ **Ajustes** ahora solo contiene cosas de la app: apariencia, idioma, música y datos.
+- 📝 Política de Privacidad y notas legales: las rutas ahora son Perfil › Cuenta.
+
+### Anteriormente, en la 1.57.4 — Retoques
 
 - ✏️ Bajo **Ajustes** el Perfil indica lo que encuentras dentro: apariencia, idioma, música, cuenta y seguridad.
 
@@ -75,11 +81,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🧭 Perfil sin elementos duplicados: **Actualizar** y **Notas legales** ahora están en **Acerca de NexusCharts** (Buscar actualizaciones también recarga los datos).
 
-### Anteriormente, en la 1.57.2 — Información y soporte
+<details>
+<summary>Anteriormente, en la 1.57.2 — Información y soporte</summary>
 
 - ℹ️ Perfil › **Acerca de NexusCharts**: logo animado, versión de la app y del motor gráfico, **Buscar actualizaciones** y todas las notas legales en orden.
 - ✉️ El **correo al soporte** se abre con la información útil ya escrita (versión, dispositivo, sistema, idioma, cuenta, gráfico abierto); además, **Copiar la información de diagnóstico**.
 - 📝 Política de Privacidad actualizada.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.57.1 — Correcciones</summary>
@@ -91,16 +100,9 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <details>
 <summary>Anteriormente, en la 1.57.0 — Sesiones activas</summary>
 
-- 🖥️ **Sesiones activas** (Ajustes › Cuenta): ves dónde tienes abierta tu cuenta (iPhone, Android u ordenador, app o navegador, sistema, ciudad aproximada) y puedes **cerrar la sesión** de un dispositivo o de todos los demás. El dispositivo desconectado puede volver a entrar cuando quiera.
+- 🖥️ **Sesiones activas** (Perfil › Cuenta): ves dónde tienes abierta tu cuenta (iPhone, Android u ordenador, app o navegador, sistema, ciudad aproximada) y puedes **cerrar la sesión** de un dispositivo o de todos los demás. El dispositivo desconectado puede volver a entrar cuando quiera.
 - 🔔 Las notificaciones siguen vinculadas a tu cuenta aunque abras la app desde la pantalla de acceso.
 - 📝 Política de Privacidad y notas legales actualizadas.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.56.2 — Correcciones</summary>
-
-- 🔔 El estado de las notificaciones del dispositivo se comunica bien desde que abres la app y al momento cuando las activas o desactivas.
 
 </details>
 
@@ -178,6 +180,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 | **Compartir** | Foto o vídeo animado corto (original o vertical 9:16, 6 u 11 segundos) |
 
 ### 👤 Perfil y ajustes
+- **Cuenta**: correo, contraseña, Face ID, sesiones activas y eliminación de la cuenta en una sola página
 - Tema (oscuro/claro), idioma y notificaciones
 - **Panel personal:** tres recuadros a elegir (watchlist, alertas, ADR, variación, sesiones, cierres…) y el panel de sesiones de mercado
 - **Música de fondo** opcional, creada por la app
@@ -271,7 +274,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.57.4):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.58.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

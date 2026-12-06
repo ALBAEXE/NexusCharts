@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.57.4-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.58.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.57.4 — Ritocchi
+### 🆕 Novità della 1.58.0 — Pagina Account
+
+- 👤 Nuova voce **Account** nel Profilo, sopra Impostazioni: il tuo username ed email, poi Email, Password, Face ID, **Sessioni attive** ed Elimina account, tutto in un posto.
+- ⚙️ **Impostazioni** ora contiene solo le cose dell'app: aspetto, lingua, musica e dati.
+- 📝 Informativa Privacy e note legali: i percorsi ora sono Profilo › Account.
+
+### In precedenza, nella 1.57.4 — Ritocchi
 
 - ✏️ Sotto **Impostazioni** il Profilo dice cosa trovi dentro: aspetto, lingua, musica, account e sicurezza.
 
@@ -75,11 +81,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🧭 Profilo senza voci doppie: **Aggiorna** e **Note legali** ora stanno in **Informazioni su NexusCharts** (Cerca aggiornamenti ricarica anche i dati).
 
-### In precedenza, nella 1.57.2 — Informazioni e supporto
+<details>
+<summary>In precedenza, nella 1.57.2 — Informazioni e supporto</summary>
 
 - ℹ️ Profilo › **Informazioni su NexusCharts**: logo animato, versione dell'app e del motore grafico, **Cerca aggiornamenti** e tutte le note legali in ordine.
 - ✉️ L'**email al supporto** si apre con le informazioni utili già scritte (versione, dispositivo, sistema, lingua, account, grafico aperto); in più **Copia le informazioni diagnostiche**.
 - 📝 Informativa Privacy aggiornata.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.57.1 — Correzioni</summary>
@@ -91,16 +100,9 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <details>
 <summary>In precedenza, nella 1.57.0 — Sessioni attive</summary>
 
-- 🖥️ **Sessioni attive** (Impostazioni › Account): vedi dove sei dentro col tuo account (iPhone, Android o computer, app o browser, sistema, città approssimativa) e puoi **disconnettere** un dispositivo o tutti gli altri. Il dispositivo disconnesso può rientrare quando vuole.
+- 🖥️ **Sessioni attive** (Profilo › Account): vedi dove sei dentro col tuo account (iPhone, Android o computer, app o browser, sistema, città approssimativa) e puoi **disconnettere** un dispositivo o tutti gli altri. Il dispositivo disconnesso può rientrare quando vuole.
 - 🔔 Le notifiche restano collegate correttamente al tuo account anche quando apri l'app dalla schermata di accesso.
 - 📝 Informativa Privacy e note legali aggiornate.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.56.2 — Correzioni</summary>
-
-- 🔔 Lo stato delle notifiche del dispositivo viene comunicato correttamente fin dall'apertura dell'app e subito quando le accendi o le spegni.
 
 </details>
 
@@ -178,6 +180,7 @@ Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pi
 | **Condividi** | Foto o breve video animato (originale o verticale 9:16, 6 o 11 secondi) |
 
 ### 👤 Profilo e impostazioni
+- **Account**: email, password, Face ID, sessioni attive ed eliminazione dell'account in una sola pagina
 - Tema (scuro/chiaro), lingua e notifiche
 - **Cruscotto personale:** tre riquadri a scelta (watchlist, alert, ADR, variazione, sessioni, chiusure…) e il pannello delle sessioni di mercato
 - **Musica di sottofondo** facoltativa, creata dall'app
@@ -271,7 +274,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.57.4):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.58.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.57.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.58.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.57.4 — Touch-ups
+### 🆕 New in 1.58.0 — Account page
+
+- 👤 New **Account** item in the Profile, above Settings: your username and email, then Email, Password, Face ID, **Active sessions** and Delete account, all in one place.
+- ⚙️ **Settings** now only holds app things: appearance, language, music and data.
+- 📝 Privacy Policy and legal notes: paths are now Profile › Account.
+
+### Previously in 1.57.4 — Touch-ups
 
 - ✏️ Under **Settings** the Profile now says what you'll find inside: appearance, language, music, account and security.
 
@@ -75,11 +81,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🧭 Profile without duplicate items: **Refresh** and **Legal** are now in **About NexusCharts** (Check for updates also reloads the data).
 
-### Previously in 1.57.2 — About and support
+<details>
+<summary>Previously in 1.57.2 — About and support</summary>
 
 - ℹ️ Profile › **About NexusCharts**: animated logo, app and chart engine version, **Check for updates** and all the legal notes in order.
 - ✉️ The **support email** opens with the useful information already written (version, device, system, language, account, open chart); plus **Copy diagnostic information**.
 - 📝 Privacy Policy updated.
+
+</details>
 
 <details>
 <summary>Previously in 1.57.1 — Fixes</summary>
@@ -91,16 +100,9 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <details>
 <summary>Previously in 1.57.0 — Active sessions</summary>
 
-- 🖥️ **Active sessions** (Settings › Account): see where you're signed in with your account (iPhone, Android or computer, app or browser, system, approximate city) and **sign out** one device or all the others. A signed-out device can sign in again whenever it wants.
+- 🖥️ **Active sessions** (Profile › Account): see where you're signed in with your account (iPhone, Android or computer, app or browser, system, approximate city) and **sign out** one device or all the others. A signed-out device can sign in again whenever it wants.
 - 🔔 Notifications stay correctly linked to your account even when you open the app from the sign-in screen.
 - 📝 Privacy Policy and legal notes updated.
-
-</details>
-
-<details>
-<summary>Previously in 1.56.2 — Fixes</summary>
-
-- 🔔 The device's notification status is reported correctly from the moment the app opens, and right away when you turn notifications on or off.
 
 </details>
 
@@ -178,6 +180,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 | **Share** | Photo or short animated video (original or vertical 9:16, 6 or 11 seconds) |
 
 ### 👤 Profile & settings
+- **Account**: email, password, Face ID, active sessions and account deletion on one page
 - Theme (dark/light), language and notifications
 - **Personal dashboard:** three tiles you choose (watchlist, alerts, ADR, daily change, sessions, closes…) and the market sessions panel
 - Optional **background music**, created live by the app
@@ -271,7 +274,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.57.4):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.58.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
