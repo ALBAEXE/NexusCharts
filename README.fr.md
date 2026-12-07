@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.65.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.66.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.65.0 — Page Formule repensée
+### 🆕 Nouveautés de la 1.66.0 — Conditions d’utilisation
+
+- 📜 Nouvelle page publique des Conditions d’utilisation (formules, paiements, renouvellement, résiliation et rétractation), accessible aussi depuis À propos de NexusCharts et les Mentions légales.
+- ⏸️ En passant à une formule inférieure, rien n’est supprimé : ce qui dépasse la nouvelle formule reste enregistré mais en pause, et revient avec une formule supérieure.
+
+### Auparavant, dans la 1.65.0 — Page Formule repensée
 
 - ✨ Page Formule repensée : les trois formules défilent sur le côté, les prix changent avec une animation fluide entre Mensuel et Annuel, et la comparaison est répartie par catégories.
 - 🏅 La carte de la formule dans le Compte a un aspect différent pour Free, Advanced et Premium.
@@ -77,10 +82,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔁 Si tu programmes le passage à une autre formule, la page Formule affiche « Passe à … le … » et un e-mail de confirmation arrive.
 
-### Auparavant, dans la 1.64.1 — Abonnements plus clairs
+<details>
+<summary>Auparavant, dans la 1.64.1 — Abonnements plus clairs</summary>
 
 - 🧾 Un abonnement résilié s’affiche désormais « Active jusqu’au … · Résiliée » et il est confirmé par e-mail.
 - ✨ En revenant de la page de paiement, l’app se met à jour toute seule, sans message resté affiché.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.64.0 — Abonnements prêts</summary>
@@ -95,14 +103,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📋 Préparation des limites par formule des watchlists et des symboles par liste, avec compteur dans « Votre utilisation ». Avec Premium les watchlists sont illimitées : l’ancien plafond de 20 listes est supprimé.
 - 🔒 Elles restent éteintes jusqu’au lancement des abonnements : pour l’instant tout fonctionne comme avant. Ce que vous avez déjà enregistré n’est jamais supprimé.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.62.0 — Limites des formules prêtes</summary>
-
-- 📊 Préparation des limites des formules avec compteur (indicateurs sur le graphique, scripts, mises en page et alertes de prix) et de l’encadré « Votre utilisation » sur la page Formule. Ce que vous avez déjà enregistré n’est jamais supprimé.
-- 🔒 Elles restent éteintes jusqu’au lancement des abonnements : pour l’instant tout fonctionne comme avant.
 
 </details>
 
@@ -274,7 +274,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.65.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.66.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

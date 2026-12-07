@@ -1,8 +1,9 @@
-# v1.65.0 — Redesigned Plan page
+# v1.66.0 — Terms of Service
+### Added
+- Public Terms of Service page (terms.html) in 5 languages, linked from About and Legal.
+
 ### Changed
-- Plan page redesigned: swipeable plan cards, smooth price transition between Monthly and Yearly, comparison split into categories.
-- The plan card in Account has a distinct look for each plan.
-- New welcome email.
+- When moving to a lower plan, items beyond the new plan stay saved but are paused until a higher plan is active again.
 
 ### Documentation
 - README updated in 5 languages.
