@@ -1,6 +1,8 @@
-# v1.64.2 — Clear plan changes
+# v1.65.0 — Redesigned Plan page
 ### Changed
-- A scheduled move to another plan is shown on the Plan page ("Moves to … on …").
+- Plan page redesigned: swipeable plan cards, smooth price transition between Monthly and Yearly, comparison split into categories.
+- The plan card in Account has a distinct look for each plan.
+- New welcome email.
 
 ### Documentation
 - README updated in 5 languages.

@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.64.2-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.65.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.64.2 — Cambio de plan claro
+### 🆕 Novedades de la 1.65.0 — Página del plan renovada
+
+- ✨ Página del plan renovada: los tres planes se deslizan de lado, los precios cambian con una animación fluida entre Mensual y Anual, y la comparación se divide en categorías.
+- 🏅 La tarjeta del plan en la Cuenta tiene un aspecto distinto para Free, Advanced y Premium.
+- ✉️ Nuevo email de bienvenida con los primeros pasos.
+
+### Anteriormente, en la 1.64.2 — Cambio de plan claro
 
 - 🔁 Si programas el paso a otro plan, la página del plan muestra «Pasa a … el …» y llega un email de confirmación.
 
@@ -76,10 +82,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧾 Una suscripción cancelada ahora aparece como «Activa hasta … · Cancelada» y se confirma por email.
 - ✨ Al volver de la página de pago, la app se actualiza sola, sin mensajes a medias.
 
-### Anteriormente, en la 1.64.0 — Suscripciones listas
+<details>
+<summary>Anteriormente, en la 1.64.0 — Suscripciones listas</summary>
 
 - 💳 Preparadas las suscripciones Advanced y Premium: pago seguro con Link (Stripe), confirmación obligatoria del inicio inmediato, activación automática del plan, emails de activación, renovación y pago fallido, «Gestionar suscripción».
 - 🔒 Los pagos aún no están abiertos: por ahora todo funciona como antes.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.63.0 — Límites de watchlists y símbolos listos</summary>
@@ -94,14 +103,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📊 Preparados los límites de los planes con contador (indicadores en el gráfico, scripts, diseños y alertas de precio) y el recuadro «Tu uso» en la página del plan. Lo que ya has guardado nunca se elimina.
 - 🔒 Siguen apagados hasta que empiecen las suscripciones: por ahora todo funciona como antes.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.61.0 — Preparación de los planes</summary>
-
-- 🔐 Preparadas las etiquetas de los planes **Advanced** y **Premium** y la ficha que explica qué desbloquea cada función. Siguen apagadas hasta que empiecen las suscripciones: por ahora todo funciona como antes.
-- 🏷️ Página del plan: el descuento anual indica que es para Premium.
 
 </details>
 
@@ -273,7 +274,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.64.2):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.65.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

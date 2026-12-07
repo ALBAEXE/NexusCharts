@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.64.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.65.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.64.2 — Clear plan changes
+### 🆕 New in 1.65.0 — Redesigned Plan page
+
+- ✨ Redesigned Plan page: swipe between the three plans, prices change smoothly between Monthly and Yearly, and the comparison is split into categories.
+- 🏅 The plan card in Account looks different for Free, Advanced and Premium.
+- ✉️ New welcome email with first steps.
+
+### Previously in 1.64.2 — Clear plan changes
 
 - 🔁 When you schedule a move to another plan, the Plan page shows “Moves to … on …” and a confirmation email arrives.
 
@@ -76,10 +82,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧾 A cancelled subscription now shows as “Active until … · Cancelled” and is confirmed by email.
 - ✨ Coming back from the payment page, the app refreshes on its own with no leftover messages.
 
-### Previously in 1.64.0 — Subscriptions ready
+<details>
+<summary>Previously in 1.64.0 — Subscriptions ready</summary>
 
 - 💳 Prepared Advanced and Premium subscriptions: secure payment with Link (Stripe), required confirmation of immediate start, automatic plan activation, activation, renewal and failed-payment emails, “Manage subscription”.
 - 🔒 Payments are not open yet: for now everything works as before.
+
+</details>
 
 <details>
 <summary>Previously in 1.63.0 — Watchlist and symbol limits ready</summary>
@@ -94,14 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📊 Prepared plan limits with counters (indicators on the chart, scripts, layouts and price alerts) and a "Your usage" box on the Plan page. Anything you already saved is never removed.
 - 🔒 They stay off until subscriptions start: for now everything works as before.
-
-</details>
-
-<details>
-<summary>Previously in 1.61.0 — Getting plans ready</summary>
-
-- 🔐 Prepared the **Advanced** and **Premium** plan labels and the card that explains what each feature unlocks. They stay off until subscriptions start: for now everything works as before.
-- 🏷️ Plan page: the yearly discount now says it applies to Premium.
 
 </details>
 
@@ -273,7 +274,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.64.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.65.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
