@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.60.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.61.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.60.0 — Page des formules
+### 🆕 Nouveautés de la 1.61.0 — Préparation des formules
+
+- 🔐 Préparation des étiquettes des formules **Advanced** et **Premium** et de la fiche qui explique ce que débloque chaque fonction. Elles restent éteintes jusqu’au lancement des abonnements : pour l’instant tout fonctionne comme avant.
+- 🏷️ Page Formule : la remise annuelle indique qu’elle vaut pour Premium.
+
+### Auparavant, dans la 1.60.0 — Page des formules
 
 - ⭐ Nouvelle page **Profil › Compte › Formule** : ta formule actuelle et la comparaison **Free · Advanced · Premium** avec prix mensuels et annuels et toutes les différences. Les paiements arrivent bientôt : aucune fonction ne change pour l’instant.
 
@@ -76,9 +81,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧹 Section « Soutenir le projet » avec les dons supprimée : NexusCharts se prépare aux formules **Free · Advanced · Premium**.
 - 📝 Mentions légales et Politique de confidentialité mises à jour (7 décembre 2026).
 
-### Auparavant, dans la 1.58.4 — Retour à la dernière bougie plus malin
+<details>
+<summary>Auparavant, dans la 1.58.4 — Retour à la dernière bougie plus malin</summary>
 
 - ⏩ Le bouton pour revenir à la dernière bougie remet aussi l'**échelle des prix en automatique**, le graphique se réajuste tout seul ; il apparaît aussi quand les bougies sont sorties de l'écran en haut ou en bas.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.58.3 — Positions plus claires et retour fluide</summary>
@@ -94,16 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - ⏪ **Bar Replay › Choisir une date** : après le saut, l'échelle des prix s'adapte toute seule, les bougies d'il y a des années s'affichent tout de suite ; la date sur la ligne affiche aussi l'année.
 - 📐 **Position longue/courte** : le Stop reste toujours du côté de la perte et l'Objectif du côté du gain ; l'entrée reste entre les deux, le R/R est donc toujours juste.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.58.1 — Bar Replay avec date et pips sur les positions</summary>
-
-- ⏪ **Bar Replay › Choisir une date** : touche la date sur la ligne bleue, choisis le jour et l'heure et le graphique y saute, sur n'importe quelle unité de temps. Pendant que tu choisis le point de départ, l'historique continue de se charger vers la gauche, et pendant le replay les bougies suivantes arrivent toutes seules.
-- 📐 Outil **Position longue/courte** : Objectif et Stop affichent aussi les pips et le ratio risque/rendement s'écrit « R/R 1 : x » ; les étiquettes restent toujours dans le graphique.
-- 🏳️ Nouveaux drapeaux ronds pour toutes les devises et tous les indices.
-- ✨ Profil : plus d'éclair à l'ouverture.
 
 </details>
 
@@ -275,7 +273,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.60.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.61.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

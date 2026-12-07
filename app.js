@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.60.0'
+const VERSION='1.61.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17072,6 +17072,7 @@ try{var st=document.createElement('style')
 st.textContent='#rpline #rpdate{pointer-events:auto;cursor:pointer}'+'#rpdsh{position:fixed;inset:0;z-index:9000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;transition:opacity .18s}#rpdsh.on{opacity:1}'+'#rpdsh .bx{width:100%;max-width:520px;background:var(--bg);border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom));transform:translateY(20px);transition:transform .2s}#rpdsh.on .bx{transform:none}'+'#rpdsh h3{margin:0 0 6px;font-size:20px;font-weight:700}#rpdsh p{margin:0 0 14px;font-size:13.5px;line-height:1.45;color:var(--muted)}'+'#rpdsh input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--fg);color-scheme:inherit;min-height:52px}'+'#rpdsh .bt{display:flex;gap:10px;margin-top:16px}#rpdsh .bt button{flex:1;font:inherit;font-size:16px;font-weight:600;padding:14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--fg)}#rpdsh .bt .go{background:#c9a95c;border-color:#c9a95c;color:#111}'
 document.head.appendChild(st)}catch(e){}function two(n){return String(n).padStart(2,'0')}function localVal(ms){var d=new Date(ms)
 return d.getFullYear()+'-'+two(d.getMonth()+1)+'-'+two(d.getDate())+'T'+two(d.getHours())+':'+two(d.getMinutes())}function openPicker(){if(!(window.RP&&RP.on&&dMode==='pick'))return
+if(window.nxGate&&!nxGate('rpdate'))return
 var old=document.getElementById('rpdsh')
 if(old)old.remove()
 var cur0=RPG&&RPG.t||Date.now()
@@ -17204,7 +17205,7 @@ b.type='button'
 b.setAttribute('role','tab')
 b.textContent=o[1]
 if(o[0]==='y'&&sv>0){var s=document.createElement('small')
-s.textContent='−'+sv+'%'
+s.textContent='−'+sv+'% Premium'
 b.appendChild(s)}b.className=PER===o[0]?'on':''
 b.setAttribute('aria-selected',PER===o[0])
 b.onclick=function(){if(PER===o[0])return
@@ -17284,4 +17285,77 @@ page(p)
 p.scrollTop=st
 return}if(PF.page==='plan')PF.page='account'
 oRP.apply(this,arguments)
-try{if(PF.page==='account')accCard($('pf-screen'))}catch(e){}}})()
+try{if(PF.page==='account')accCard($('pf-screen'))}catch(e){}}})();(function(){var NEED={tfc:'adv',vp:'adv',cmp:'adv',multi:'adv',rpintra:'adv',types:'pre',rpdate:'pre'}
+var PRE_TYPES={renko:1,lbreak:1,kagi:1,pnf:1,rangeb:1,volc:1,hlca:1,hilo:1},VP_SID={'b:vpvr':1,'b:svp':1}
+var LT={it:{unlock:'Sblocca con {p}',see:'Scopri {p}',later:'Non ora',inc:'Incluso in {p}',acc:'I piani sono legati all’account: entra con un account per vederli.',f:{tfc:['Timeframe personalizzati','Crea i tuoi timeframe, come 7 minuti, 3 ore o 2 giorni, e mettili tra i preferiti.'],vp:['Volume Profile','Vedi a quali prezzi si è scambiato di più, con POC e area di valore, sulla parte visibile o per sessione.'],cmp:['Confronto simboli','Metti un secondo strumento sopra il grafico e confronta l’andamento in percentuale.'],multi:['Due grafici insieme','Due grafici uno sopra l’altro, ognuno con il suo strumento, timeframe, indicatori e disegni.'],rpintra:['Bar Replay sotto 1H','Riguarda il mercato candela per candela anche su 1, 5 e 15 minuti.'],types:['Tipi di grafico avanzati','Renko, Kagi, Line Break, Point & Figure, Range, candele del volume e altri: il prezzo senza il rumore del tempo.'],rpdate:['Scegli data nel Bar Replay','Salta a qualsiasi giorno e ora dello storico e riparti da lì.']}},en:{unlock:'Unlock with {p}',see:'See {p}',later:'Not now',inc:'Included in {p}',acc:'Plans belong to an account: sign in with an account to see them.',f:{tfc:['Custom timeframes','Create your own timeframes, like 7 minutes, 3 hours or 2 days, and add them to your favourites.'],vp:['Volume Profile','See where most trading happened, with POC and value area, on the visible range or per session.'],cmp:['Symbol comparison','Put a second instrument on top of the chart and compare their moves in percent.'],multi:['Two charts at once','Two charts one above the other, each with its own instrument, timeframe, indicators and drawings.'],rpintra:['Bar Replay below 1H','Replay the market candle by candle on 1, 5 and 15 minutes too.'],types:['Advanced chart types','Renko, Kagi, Line Break, Point & Figure, Range, volume candles and more: price without the noise of time.'],rpdate:['Choose date in Bar Replay','Jump to any day and time in the history and start from there.']}},es:{unlock:'Desbloquear con {p}',see:'Ver {p}',later:'Ahora no',inc:'Incluido en {p}',acc:'Los planes van con la cuenta: entra con una cuenta para verlos.',f:{tfc:['Temporalidades personalizadas','Crea tus temporalidades, como 7 minutos, 3 horas o 2 días, y añádelas a favoritos.'],vp:['Volume Profile','Mira a qué precios se negoció más, con POC y área de valor, en la parte visible o por sesión.'],cmp:['Comparar símbolos','Pon un segundo instrumento sobre el gráfico y compara su recorrido en porcentaje.'],multi:['Dos gráficos a la vez','Dos gráficos uno encima del otro, cada uno con su instrumento, temporalidad, indicadores y dibujos.'],rpintra:['Bar Replay por debajo de 1H','Revive el mercado vela a vela también en 1, 5 y 15 minutos.'],types:['Tipos de gráfico avanzados','Renko, Kagi, Line Break, Point & Figure, Range, velas de volumen y más: el precio sin el ruido del tiempo.'],rpdate:['Elegir fecha en el Bar Replay','Salta a cualquier día y hora del histórico y empieza desde ahí.']}},fr:{unlock:'Débloquer avec {p}',see:'Voir {p}',later:'Pas maintenant',inc:'Inclus dans {p}',acc:'Les formules sont liées au compte : connecte-toi avec un compte pour les voir.',f:{tfc:['Unités de temps personnalisées','Crée tes unités de temps, comme 7 minutes, 3 heures ou 2 jours, et ajoute-les aux favoris.'],vp:['Volume Profile','Vois à quels prix il s’est le plus échangé, avec POC et zone de valeur, sur la partie visible ou par session.'],cmp:['Comparaison de symboles','Ajoute un second instrument sur le graphique et compare leur évolution en pourcentage.'],multi:['Deux graphiques à la fois','Deux graphiques l’un au-dessus de l’autre, chacun avec son instrument, son unité de temps, ses indicateurs et ses dessins.'],rpintra:['Bar Replay sous 1H','Rejoue le marché bougie par bougie aussi en 1, 5 et 15 minutes.'],types:['Types de graphique avancés','Renko, Kagi, Line Break, Point & Figure, Range, bougies de volume et plus : le prix sans le bruit du temps.'],rpdate:['Choisir une date dans le Bar Replay','Saute à n’importe quel jour et heure de l’historique et repars de là.']}},de:{unlock:'Mit {p} freischalten',see:'{p} ansehen',later:'Nicht jetzt',inc:'In {p} enthalten',acc:'Pläne gehören zu einem Konto: melde dich mit einem Konto an, um sie zu sehen.',f:{tfc:['Eigene Zeitrahmen','Erstelle eigene Zeitrahmen wie 7 Minuten, 3 Stunden oder 2 Tage und lege sie in die Favoriten.'],vp:['Volume Profile','Sieh, bei welchen Preisen am meisten gehandelt wurde, mit POC und Value Area, im sichtbaren Bereich oder pro Session.'],cmp:['Symbolvergleich','Lege ein zweites Instrument über den Chart und vergleiche die Bewegung in Prozent.'],multi:['Zwei Charts gleichzeitig','Zwei Charts übereinander, jeder mit eigenem Instrument, Zeitrahmen, Indikatoren und Zeichnungen.'],rpintra:['Bar Replay unter 1H','Spiele den Markt Kerze für Kerze auch auf 1, 5 und 15 Minuten ab.'],types:['Erweiterte Chart-Typen','Renko, Kagi, Line Break, Point & Figure, Range, Volumenkerzen und mehr: der Preis ohne das Rauschen der Zeit.'],rpdate:['Datum wählen im Bar Replay','Springe zu jedem Tag und jeder Uhrzeit der Historie und starte von dort.']}}}
+function L(k,o){var X=LT[lang]||LT.it,s=X[k]!=null?X[k]:LT.it[k]
+if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
+return s}var RANK={free:0,adv:1,pre:2}
+function locksOn(){if(window.NX_LOCKS===true)return true
+try{if(typeof PV_VER!=='undefined'||window.PV_VER)return localStorage.getItem('nx_locks')!=='0'}catch(e){}return false}function myPlan(){try{var u=window.NXAuth&&NXAuth.signedIn()&&NXAuth.user()
+if(u&&u.role&&u.role!=='user')return'pre'}catch(e){}return typeof nxPlan==='function'?nxPlan():'free'}window.nxHas=function(f){var n=NEED[f]
+if(!n||!locksOn())return true
+return RANK[myPlan()]>=RANK[n]}
+function pname(p){return p==='pre'?'Premium':'Advanced'}var LK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg>'
+window.nxLockChip=function(f){var p=NEED[f]
+var c=document.createElement('span')
+c.className='nxlk '+p
+c.innerHTML=LK+'<b></b>'
+c.lastChild.textContent=pname(p)
+return c}
+window.nxGate=function(f){if(window.nxHas(f))return true
+var p=NEED[f],tx=L('f')[f]||['','']
+try{haptic()}catch(e){}var old=document.getElementById('nxlks')
+if(old)old.remove()
+var w=document.createElement('div')
+w.id='nxlks'
+w.innerHTML='<div class="bx '+p+'" role="dialog" aria-modal="true"><div class="orb"><i></i>'+LK+'</div><span class="ch"></span><h3></h3><p></p><button type="button" class="go"></button><button type="button" class="no"></button></div>'
+w.querySelector('.ch').textContent=L('inc',{p:pname(p)})
+w.querySelector('h3').textContent=tx[0]
+w.querySelector('p').textContent=tx[1]
+var acc=!!(window.NXACCT&&NXACCT())
+w.querySelector('.go').textContent=L('see',{p:pname(p)})
+w.querySelector('.no').textContent=L('later')
+var close=function(){w.classList.remove('on')
+setTimeout((function(){w.remove()}),220)}
+w.onclick=function(e){if(e.target===w)close()}
+w.querySelector('.no').onclick=close
+w.querySelector('.go').onclick=function(){close()
+if(!acc){try{msg(L('acc'))}catch(e){}return}try{if(typeof hubClose==='function')hubClose()}catch(e){}try{closeSheet()}catch(e){}try{showTab('pf')}catch(e){}setTimeout((function(){try{PF.page='plan'
+renderProfile()}catch(e){}}),60)}
+document.body.appendChild(w)
+requestAnimationFrame((function(){w.classList.add('on')}))
+return false}
+try{var st=document.createElement('style')
+st.textContent='.nxlk{display:inline-flex;align-items:center;gap:4px;flex:none;margin-left:8px;padding:2px 8px 2px 6px;border-radius:999px;font-family:var(--d3m,ui-monospace,monospace);font-size:9.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;vertical-align:middle}'+'.nxlk{align-self:flex-start;width:auto!important}.nxlk svg{width:10px;height:10px}.nxlk.adv{background:rgba(74,140,255,.15);color:#4f8ff7}.nxlk.pre{background:rgba(201,169,92,.2);color:#b8923f}'+'#nxlks{position:fixed;inset:0;z-index:9500;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.5);opacity:0;transition:opacity .2s}#nxlks.on{opacity:1}'+'#nxlks .bx{width:100%;max-width:520px;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-bottom:0;border-radius:28px 28px 0 0;padding:26px 22px calc(22px + env(safe-area-inset-bottom));text-align:center;transform:translateY(24px);transition:transform .25s cubic-bezier(.2,.8,.2,1)}#nxlks.on .bx{transform:none}'+'#nxlks .orb{position:relative;width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center}#nxlks .orb svg{position:relative;width:26px;height:26px}'+'#nxlks .orb i{position:absolute;inset:0;border-radius:50%;animation:nxlkp 2.4s ease-in-out infinite}'+'#nxlks .adv .orb{color:#4f8ff7}#nxlks .adv .orb i{background:radial-gradient(circle,rgba(74,140,255,.28),rgba(74,140,255,.06) 60%,transparent 72%)}'+'#nxlks .pre .orb{color:#c9a95c}#nxlks .pre .orb i{background:radial-gradient(circle,rgba(201,169,92,.34),rgba(201,169,92,.08) 60%,transparent 72%)}'+'@keyframes nxlkp{0%,100%{transform:scale(.92);opacity:.85}50%{transform:scale(1.12);opacity:1}}@media (prefers-reduced-motion:reduce){#nxlks .orb i{animation:none}}'+'#nxlks .ch{display:inline-block;font-family:var(--d3m,ui-monospace,monospace);font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px}#nxlks .adv .ch{background:rgba(74,140,255,.15);color:#4f8ff7}#nxlks .pre .ch{background:rgba(201,169,92,.2);color:#b8923f}'+'#nxlks h3{margin:12px 0 6px;font-size:21px;font-weight:700;text-wrap:balance}#nxlks p{margin:0 auto 20px;max-width:380px;font-size:14.5px;line-height:1.5;color:var(--muted)}'+'#nxlks .go{display:block;width:100%;height:52px;border:0;border-radius:999px;font:inherit;font-size:16px;font-weight:700;color:#111}#nxlks .adv .go{background:#4f8ff7;color:#fff}#nxlks .pre .go{background:#c9a95c}'+'#nxlks .no{display:block;width:100%;height:46px;margin-top:8px;border:0;background:transparent;color:var(--muted);font:inherit;font-size:15px;font-weight:600}'
+document.head.appendChild(st)}catch(e){}try{var okType=CS.type
+var oRB=rebuildSeries
+rebuildSeries=function(){if(PRE_TYPES[CS.type]&&!nxHas('types')){var t=CS.type
+CS.type=PRE_TYPES[okType]?'candles':okType
+try{saveCS()}catch(e){}setTimeout((function(){try{hubRender()}catch(e){}nxGate('types')}),30)
+if(t===okType)return oRB.apply(this,arguments)
+return}okType=CS.type
+return oRB.apply(this,arguments)}}catch(e){}try{if(PRE_TYPES[CS.type]&&!nxHas('types')){CS.type='candles'
+saveCS()}}catch(e){}try{var oPT=pageType
+pageType=function(b){oPT.apply(this,arguments)
+try{if(!locksOn())return;[].forEach.call(b.querySelectorAll('.tyic[data-k]'),(function(ic){if(!PRE_TYPES[ic.dataset.k]||nxHas('types'))return
+var row=ic.closest('.sh-i')
+var tx=row&&(row.querySelector('.tytx > span')||row.querySelector('.tytx'))||row
+if(tx&&!row.querySelector('.nxlk'))tx.appendChild(nxLockChip('types'))}))}catch(e){}}}catch(e){}try{var oIA=indAdd
+indAdd=function(code,name,sid){if(VP_SID[sid]&&!nxGate('vp'))return{locked:true}
+return oIA.apply(this,arguments)}}catch(e){}try{var oIR=iRow
+iRow=function(b,it){var r=oIR.apply(this,arguments)
+try{if(it&&VP_SID[it.sid]&&!nxHas('vp')){var t=r.querySelector('.it b')||r.querySelector('.it')
+if(t&&!r.querySelector('.nxlk'))t.appendChild(nxLockChip('vp'))}}catch(e){}return r}}catch(e){}try{var oCS=cmpSet
+cmpSet=function(sym){if(sym&&!nxGate('cmp'))return
+return oCS.apply(this,arguments)}}catch(e){}try{if(window.tfcOpen){var oTF=window.tfcOpen
+window.tfcOpen=function(){if(!nxGate('tfc'))return
+return oTF.apply(this,arguments)}}}catch(e){}if(locksOn())try{new MutationObserver((function(){if(document.body.classList.contains('mc2')&&!nxHas('multi')){try{MC.setN(1)}catch(e){}nxGate('multi')}})).observe(document.body,{attributes:true,attributeFilter:['class']})}catch(e){}try{var oRS=rpStart
+rpStart=function(){if((SECS[res]||60)<3600&&!nxGate('rpintra'))return
+return oRS.apply(this,arguments)}}catch(e){}function deco(){if(!locksOn())return
+try{[].forEach.call(document.querySelectorAll('.htile[data-k=multi]'),(function(t){if(!nxHas('multi')&&!t.querySelector('.nxlk')){var s=t.querySelector('span')
+if(s)s.appendChild(nxLockChip('multi'))}}));[].forEach.call(document.querySelectorAll('.tfadd'),(function(t){if(!nxHas('tfc')&&!t.querySelector('.nxlk'))t.appendChild(nxLockChip('tfc'))}))}catch(e){}}var dq=0
+if(locksOn())try{new MutationObserver((function(){if(dq)return
+dq=1
+requestAnimationFrame((function(){dq=0
+deco()}))})).observe(document.body,{childList:true,subtree:true})}catch(e){}document.addEventListener('nxplan',(function(){try{hubRender()}catch(e){}}))})()
