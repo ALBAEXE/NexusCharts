@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.67.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.68.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.67.0 — Immer aktuelle Preise
+### 🆕 Neu in 1.68.0 — Wartung
+
+- 🔧 Interne Verbesserungen bei der Verwaltung von Plänen und Preisen.
+
+### Vorher in 1.67.0 — Immer aktuelle Preise
 
 - 💶 Die Planpreise kommen vom Server und sind immer aktuell: Ändern sie sich, aktualisiert sich die Plan-Seite von selbst.
 
@@ -76,11 +80,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📜 Neue öffentliche Seite mit den Nutzungsbedingungen (Pläne, Zahlungen, Verlängerung, Kündigung und Widerruf), auch erreichbar über „Über NexusCharts“ und die rechtlichen Hinweise.
 - ⏸️ Beim Wechsel zu einem niedrigeren Plan wird nichts gelöscht: Was über den neuen Plan hinausgeht, bleibt gespeichert, ist aber pausiert und kommt mit einem höheren Plan zurück.
 
-### Vorher in 1.65.0 — Neue Plan-Seite
+<details>
+<summary>Vorher in 1.65.0 — Neue Plan-Seite</summary>
 
 - ✨ Neue Plan-Seite: Die drei Pläne lassen sich seitlich wischen, Preise wechseln mit einer flüssigen Animation zwischen Monatlich und Jährlich, und der Vergleich ist in Kategorien aufgeteilt.
 - 🏅 Die Plan-Karte im Konto sieht für Free, Advanced und Premium unterschiedlich aus.
 - ✉️ Neue Willkommens-E-Mail mit den ersten Schritten.
+
+</details>
 
 <details>
 <summary>Vorher in 1.64.2 — Klarer Planwechsel</summary>
@@ -94,14 +101,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🧾 Ein gekündigtes Abo erscheint jetzt als „Aktiv bis … · Gekündigt“ und wird per E-Mail bestätigt.
 - ✨ Nach der Rückkehr von der Zahlungsseite aktualisiert sich die App von selbst, ohne hängengebliebene Meldungen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.64.0 — Abos vorbereitet</summary>
-
-- 💳 Advanced- und Premium-Abos vorbereitet: sichere Zahlung mit Link (Stripe), verpflichtende Bestätigung des sofortigen Starts, automatische Aktivierung des Plans, E-Mails zu Aktivierung, Verlängerung und fehlgeschlagener Zahlung, „Abo verwalten“.
-- 🔒 Zahlungen sind noch nicht geöffnet: vorerst funktioniert alles wie bisher.
 
 </details>
 
@@ -274,7 +273,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.67.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.68.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

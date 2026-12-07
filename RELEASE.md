@@ -1,6 +1,6 @@
-# v1.67.0 — Always up-to-date prices
+# v1.68.0 — Maintenance
 ### Changed
-- Plan prices are loaded from the server, so the Plan page always shows current prices.
+- Internal improvements to plan and price management.
 
 ### Documentation
 - README updated in 5 languages.
