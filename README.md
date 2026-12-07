@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.62.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.63.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.62.0 — Plan limits ready
+### 🆕 New in 1.63.0 — Watchlist and symbol limits ready
+
+- 📋 Prepared per-plan limits for watchlists and symbols per list, with counters in "Your usage". On Premium watchlists are unlimited: the old cap of 20 lists is gone.
+- 🔒 They stay off until subscriptions start: for now everything works as before. Anything you already saved is never removed.
+
+### Previously in 1.62.0 — Plan limits ready
 
 - 📊 Prepared plan limits with counters (indicators on the chart, scripts, layouts and price alerts) and a "Your usage" box on the Plan page. Anything you already saved is never removed.
 - 🔒 They stay off until subscriptions start: for now everything works as before.
@@ -77,9 +82,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔐 Prepared the **Advanced** and **Premium** plan labels and the card that explains what each feature unlocks. They stay off until subscriptions start: for now everything works as before.
 - 🏷️ Plan page: the yearly discount now says it applies to Premium.
 
-### Previously in 1.60.0 — Plans page
+<details>
+<summary>Previously in 1.60.0 — Plans page</summary>
 
 - ⭐ New **Profile › Account › Plan** page: your current plan and a **Free · Advanced · Premium** comparison with monthly and yearly prices and every difference. Payments are coming soon: no feature changes for now.
+
+</details>
 
 <details>
 <summary>Previously in 1.59.0 — Profile cleanup</summary>
@@ -93,15 +101,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.58.4 — Smarter return to the latest candle</summary>
 
 - ⏩ The button that takes you back to the latest candle also turns the **price scale back to automatic**, so the chart fits itself again; it also appears when the candles have moved off the screen above or below.
-
-</details>
-
-<details>
-<summary>Previously in 1.58.3 — Clearer positions and smooth return</summary>
-
-- 📐 **Long/short position**: the ratio reads the way traders say it, risk : reward (e.g. **R/R 2 : 7**), together with the exact value (3.44).
-- 🎨 **Target** and **Stop** colours can be changed with the usual palette, including the zone opacity.
-- ⏩ The button that takes you back to the latest candle now scrolls smoothly instead of jumping.
 
 </details>
 
@@ -273,7 +272,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.62.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.63.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

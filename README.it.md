@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.62.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.63.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.62.0 — Limiti dei piani pronti
+### 🆕 Novità della 1.63.0 — Limiti di watchlist e simboli pronti
+
+- 📋 Preparati i limiti per piano di watchlist e simboli per lista, con contatore in «Il tuo utilizzo». Con Premium le watchlist sono senza limiti: tolto il vecchio tetto di 20 liste.
+- 🔒 Restano spenti finché non partono gli abbonamenti: per ora tutto funziona come prima. Quello che hai già salvato non viene mai tolto.
+
+### In precedenza, nella 1.62.0 — Limiti dei piani pronti
 
 - 📊 Preparati i limiti dei piani con contatore (indicatori sul grafico, script, layout e alert di prezzo) e il riquadro «Il tuo utilizzo» nella pagina Piano. Quello che hai già salvato non viene mai tolto.
 - 🔒 Restano spenti finché non partono gli abbonamenti: per ora tutto funziona come prima.
@@ -77,9 +82,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔐 Preparate le etichette dei piani **Advanced** e **Premium** e la scheda che spiega cosa sblocca ogni funzione. Restano spente finché non partono gli abbonamenti: per ora tutto funziona come prima.
 - 🏷️ Pagina Piano: lo sconto annuale indica che vale per Premium.
 
-### In precedenza, nella 1.60.0 — Pagina dei piani
+<details>
+<summary>In precedenza, nella 1.60.0 — Pagina dei piani</summary>
 
 - ⭐ Nuova pagina **Profilo › Account › Piano**: il tuo piano attuale e il confronto **Free · Advanced · Premium** con prezzi mensili e annuali e tutte le differenze. I pagamenti arrivano a breve: per ora nessuna funzione cambia.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.59.0 — Pulizia del Profilo</summary>
@@ -93,15 +101,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.58.4 — Ritorno all'ultima candela più intelligente</summary>
 
 - ⏩ Il tasto per tornare all'ultima candela rimette anche la **scala dei prezzi automatica**, così il grafico si riassesta da solo; compare anche quando le candele sono finite fuori dallo schermo in alto o in basso.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.58.3 — Posizioni più chiare e ritorno fluido</summary>
-
-- 📐 **Posizione long/short**: il rapporto è scritto come si dice a voce, rischio : profitto (es. **R/R 2 : 7**), insieme al valore esatto (3,44).
-- 🎨 Colori del **Target** e dello **Stop** modificabili con la solita tavolozza, con l'opacità della zona.
-- ⏩ Il tasto per tornare all'ultima candela ora scorre in modo fluido invece che di scatto.
 
 </details>
 
@@ -273,7 +272,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.62.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.63.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.62.0'
+const VERSION='1.63.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -10190,7 +10190,7 @@ dedit.style.animation=''
 placeEdit()}if(dMode!=='edit')lastSel=null
 if(P.on&&!guide.hidden){placeGuide()
 placeBar()}}
-window.d3DrawState=function(){return{on:P.on,k:P.k,ph:P.ph,cx:P.cx,cy:P.cy,brush:P.brush,step:stepNo(),total:total(),hint:hintKey()}}})();(function(){var KEY='nexuscharts.watchlists.v1',MAXN=24,MAXL=20
+window.d3DrawState=function(){return{on:P.on,k:P.k,ph:P.ph,cx:P.cx,cy:P.cy,brush:P.brush,step:stepNo(),total:total(),hint:hintKey()}}})();(function(){var KEY='nexuscharts.watchlists.v1',MAXN=24,MAXL=Infinity
 var B='body.inapp ',L='html[data-theme="light"] '
 var EASE='cubic-bezier(.2,.9,.25,1)'
 var COL=['red','blue','green','orange','violet','sky','pink']
@@ -10742,7 +10742,8 @@ return S.lists.some((function(x){return x.id!==except&&x.name.toLowerCase()===nm
 return usedCols().some((function(o){return o!==c&&colLabel(o).toLowerCase()===v}))}function askName(id){if(id==='main')return
 var l=lx()
 if(id==null&&S.lists.length>=MAXL-1){toastX(l.max)
-return}var isS=!!(id&&id.indexOf('c:')===0),q=ts()
+return}if(id==null&&typeof window.nxLimHit==='function'&&window.nxLimHit('wl',S.lists.length+2))return
+var isS=!!(id&&id.indexOf('c:')===0),q=ts()
 var s=sheet(),c=s.firstChild
 s.setAttribute('aria-label',isS?q.renT:id?l.renT:l.newT)
 c.innerHTML='<h3></h3><label for="d3wlin"></label><div class="d3w-in"><input id="d3wlin" type="text" autocomplete="off" autocapitalize="sentences" spellcheck="false" enterkeyhint="done"><em></em></div><div class="d3w-err" role="alert"></div><div class="d3w-bt"><button type="button" class="no"></button><button type="button" class="go"></button></div>'
@@ -17359,8 +17360,8 @@ if(s)s.appendChild(nxLockChip('multi'))}}));[].forEach.call(document.querySelect
 if(locksOn())try{new MutationObserver((function(){if(dq)return
 dq=1
 requestAnimationFrame((function(){dq=0
-deco()}))})).observe(document.body,{childList:true,subtree:true})}catch(e){}document.addEventListener('nxplan',(function(){try{hubRender()}catch(e){}}))})();(function(){var LIM={free:{ind:3,scr:3,ly:1,alp:3},adv:{ind:10,scr:15,ly:10,alp:100},pre:{ind:Infinity,scr:Infinity,ly:Infinity,alp:Infinity}}
-var LX={it:{t:'Hai raggiunto il limite',x:'Con il piano {cur} puoi avere {n} {w}. {nx}',nxa:'Con Advanced arrivi a {a}, con Premium sono illimitati.',nxp:'Con Premium sono illimitati.',used:'{u} di {n}',see:'Scopri {p}',later:'Non ora',w:{ind:'indicatori per grafico',scr:'script salvati',ly:'layout salvati',alp:'alert di prezzo attivi'},use:'Il tuo utilizzo',inf:'illimitati',keep:'Hai più del limite perché li avevi già: restano tutti, ma non puoi aggiungerne altri.'},en:{t:'You’ve reached the limit',x:'On the {cur} plan you can have {n} {w}. {nx}',nxa:'With Advanced you get {a}, with Premium they are unlimited.',nxp:'With Premium they are unlimited.',used:'{u} of {n}',see:'See {p}',later:'Not now',w:{ind:'indicators per chart',scr:'saved scripts',ly:'saved layouts',alp:'active price alerts'},use:'Your usage',inf:'unlimited',keep:'You are over the limit because you already had them: they all stay, but you can’t add more.'},es:{t:'Has llegado al límite',x:'Con el plan {cur} puedes tener {n} {w}. {nx}',nxa:'Con Advanced llegas a {a}, con Premium son ilimitados.',nxp:'Con Premium son ilimitados.',used:'{u} de {n}',see:'Ver {p}',later:'Ahora no',w:{ind:'indicadores por gráfico',scr:'scripts guardados',ly:'layouts guardados',alp:'alertas de precio activas'},use:'Tu uso',inf:'ilimitados',keep:'Superas el límite porque ya los tenías: se quedan todos, pero no puedes añadir más.'},fr:{t:'Tu as atteint la limite',x:'Avec la formule {cur}, tu peux avoir {n} {w}. {nx}',nxa:'Avec Advanced tu passes à {a}, avec Premium c’est illimité.',nxp:'Avec Premium c’est illimité.',used:'{u} sur {n}',see:'Voir {p}',later:'Pas maintenant',w:{ind:'indicateurs par graphique',scr:'scripts enregistrés',ly:'layouts enregistrés',alp:'alertes de prix actives'},use:'Ton utilisation',inf:'illimités',keep:'Tu dépasses la limite parce que tu les avais déjà : ils restent tous, mais tu ne peux pas en ajouter.'},de:{t:'Du hast das Limit erreicht',x:'Im {cur}-Plan kannst du {n} {w} haben. {nx}',nxa:'Mit Advanced bekommst du {a}, mit Premium unbegrenzt.',nxp:'Mit Premium unbegrenzt.',used:'{u} von {n}',see:'{p} ansehen',later:'Nicht jetzt',w:{ind:'Indikatoren pro Chart',scr:'gespeicherte Skripte',ly:'gespeicherte Layouts',alp:'aktive Preisalarme'},use:'Deine Nutzung',inf:'unbegrenzt',keep:'Du liegst über dem Limit, weil du sie schon hattest: sie bleiben alle, aber du kannst keine neuen hinzufügen.'}}
+deco()}))})).observe(document.body,{childList:true,subtree:true})}catch(e){}document.addEventListener('nxplan',(function(){try{hubRender()}catch(e){}}))})();(function(){var LIM={free:{ind:3,scr:3,ly:1,alp:3,wl:1,wsy:30},adv:{ind:10,scr:15,ly:10,alp:100,wl:10,wsy:500},pre:{ind:Infinity,scr:Infinity,ly:Infinity,alp:Infinity,wl:Infinity,wsy:Infinity}}
+var LX={it:{t:'Hai raggiunto il limite',x:'Con il piano {cur} puoi avere {n} {w}. {nx}',nxa:'Con Advanced arrivi a {a}, con Premium sono illimitati.',nxp:'Con Premium sono illimitati.',used:'{u} di {n}',see:'Scopri {p}',later:'Non ora',w:{ind:'indicatori per grafico',scr:'script salvati',ly:'layout salvati',alp:'alert di prezzo attivi',wl:'watchlist',wsy:'simboli per watchlist'},use:'Il tuo utilizzo',inf:'illimitati',keep:'Hai più del limite perché li avevi già: restano tutti, ma non puoi aggiungerne altri.'},en:{t:'You’ve reached the limit',x:'On the {cur} plan you can have {n} {w}. {nx}',nxa:'With Advanced you get {a}, with Premium they are unlimited.',nxp:'With Premium they are unlimited.',used:'{u} of {n}',see:'See {p}',later:'Not now',w:{ind:'indicators per chart',scr:'saved scripts',ly:'saved layouts',alp:'active price alerts',wl:'watchlists',wsy:'symbols per watchlist'},use:'Your usage',inf:'unlimited',keep:'You are over the limit because you already had them: they all stay, but you can’t add more.'},es:{t:'Has llegado al límite',x:'Con el plan {cur} puedes tener {n} {w}. {nx}',nxa:'Con Advanced llegas a {a}, con Premium son ilimitados.',nxp:'Con Premium son ilimitados.',used:'{u} de {n}',see:'Ver {p}',later:'Ahora no',w:{ind:'indicadores por gráfico',scr:'scripts guardados',ly:'layouts guardados',alp:'alertas de precio activas',wl:'watchlists',wsy:'símbolos por watchlist'},use:'Tu uso',inf:'ilimitados',keep:'Superas el límite porque ya los tenías: se quedan todos, pero no puedes añadir más.'},fr:{t:'Tu as atteint la limite',x:'Avec la formule {cur}, tu peux avoir {n} {w}. {nx}',nxa:'Avec Advanced tu passes à {a}, avec Premium c’est illimité.',nxp:'Avec Premium c’est illimité.',used:'{u} sur {n}',see:'Voir {p}',later:'Pas maintenant',w:{ind:'indicateurs par graphique',scr:'scripts enregistrés',ly:'layouts enregistrés',alp:'alertes de prix actives',wl:'watchlists',wsy:'symboles par watchlist'},use:'Ton utilisation',inf:'illimités',keep:'Tu dépasses la limite parce que tu les avais déjà : ils restent tous, mais tu ne peux pas en ajouter.'},de:{t:'Du hast das Limit erreicht',x:'Im {cur}-Plan kannst du {n} {w} haben. {nx}',nxa:'Mit Advanced bekommst du {a}, mit Premium unbegrenzt.',nxp:'Mit Premium unbegrenzt.',used:'{u} von {n}',see:'{p} ansehen',later:'Nicht jetzt',w:{ind:'Indikatoren pro Chart',scr:'gespeicherte Skripte',ly:'gespeicherte Layouts',alp:'aktive Preisalarme',wl:'Watchlists',wsy:'Symbole pro Watchlist'},use:'Deine Nutzung',inf:'unbegrenzt',keep:'Du liegst über dem Limit, weil du sie schon hattest: sie bleiben alle, aber du kannst keine neuen hinzufügen.'}}
 function X(k,o){var L=LX[lang]||LX.it,s=L[k]!=null?L[k]:LX.it[k]
 if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
 return s}function on(){return typeof window.nxLocksOn==='function'&&window.nxLocksOn()}function plan(){try{var u=window.NXAuth&&NXAuth.signedIn()&&NXAuth.user()
@@ -17391,7 +17392,10 @@ st.textContent='#nxlks .ct{display:flex;flex-direction:column;align-items:center
 document.head.appendChild(st)}catch(e){}function used(k){try{if(k==='ind')return IND.length
 if(k==='scr')return ED.list.length
 if(k==='ly')return LAYOUTS.length
-if(k==='alp')return ALERTS.filter((function(a){return a&&a.active!==false&&a.price!=null})).length}catch(e){}return 0}window.nxUsed=used
+if(k==='alp')return ALERTS.filter((function(a){return a&&a.active!==false&&a.price!=null})).length
+if(k==='wl'){var st=window.NXLists&&NXLists._state()
+return 1+(st&&st.S?st.S.lists.length:0)}if(k==='wsy'){var st2=window.NXLists&&NXLists._state(),m=WATCH.length
+if(st2){m=Math.max(m,(st2.MAIN||[]).length);(st2.S.lists||[]).forEach((function(x){m=Math.max(m,x.syms.length)}))}return m}}catch(e){}return 0}window.nxUsed=used
 try{var oIA=indAdd
 indAdd=function(code,name,sid){var exists=sid&&IND.some((function(x){return x.sid===sid}))
 if(!exists){var n=window.nxLim('ind'),u=used('ind')
@@ -17403,7 +17407,20 @@ if(u>=n){sheet('scr',u)
 return}}return oES.apply(this,arguments)}}catch(e){}try{var oAA=alAdd
 alAdd=function(){var n=window.nxLim('alp'),u=used('alp')
 if(u>=n){sheet('alp',u)
-return}return oAA.apply(this,arguments)}}catch(e){}function guard(getArr,setArr,k,after){var known=new Set(getArr())
+return}return oAA.apply(this,arguments)}}catch(e){}window.nxLimHit=function(k,next){var n=window.nxLim(k)
+if(n===Infinity||next<=n)return false
+sheet(k,next-1)
+return true}
+try{var oSW=saveWatch
+saveWatch=function(){try{var X=window.NXLists,n=window.nxLim('wsy')
+if(n!==Infinity&&X&&X.ready()&&!X.isColor()&&WATCH.length>n){var st=X._state(),id=X.active(),prev=id==='main'?st.MAIN:(st.S.lists.filter((function(x){return x.id===id}))[0]||{}).syms||[]
+var had=new Set(prev),fresh=WATCH.filter((function(x){return!had.has(x)}))
+if(fresh.length){var room=Math.max(0,n-(WATCH.length-fresh.length))
+fresh.slice(room).forEach((function(x){var i=WATCH.indexOf(x)
+if(i>=0)WATCH.splice(i,1)}))
+setTimeout((function(){var t=document.getElementById('d3toast')
+if(t)t.classList.remove('show')
+try{renderWL()}catch(e){}sheet('wsy',WATCH.length)}),60)}}}catch(e){}return oSW.apply(this,arguments)}}catch(e){}function guard(getArr,setArr,k,after){var known=new Set(getArr())
 return function(orig){return function(){var arr=getArr(),fresh=arr.filter((function(x){return!known.has(x)})),n=window.nxLim(k),blocked=false
 if(fresh.length&&n!==Infinity){var u=used(k)
 if(u>n){var keep=arr.filter((function(x){return known.has(x)}))
@@ -17424,7 +17441,7 @@ var h=document.createElement('h5')
 h.textContent=X('use')
 box.appendChild(h)
 var u2=document.createElement('div')
-u2.className='plu';['ind','scr','ly','alp'].forEach((function(k){var n=window.nxLim(k),u=used(k)
+u2.className='plu';['ind','scr','ly','alp','wl','wsy'].forEach((function(k){var n=window.nxLim(k),u=used(k)
 var r=document.createElement('div')
 r.className='plur'
 r.innerHTML='<div><span></span><b></b></div><i><s></s></i>'
