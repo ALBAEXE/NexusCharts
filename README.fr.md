@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.64.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.64.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.64.0 — Abonnements prêts
+### 🆕 Nouveautés de la 1.64.1 — Abonnements plus clairs
+
+- 🧾 Un abonnement résilié s’affiche désormais « Active jusqu’au … · Résiliée » et il est confirmé par e-mail.
+- ✨ En revenant de la page de paiement, l’app se met à jour toute seule, sans message resté affiché.
+
+### Auparavant, dans la 1.64.0 — Abonnements prêts
 
 - 💳 Préparation des abonnements Advanced et Premium : paiement sécurisé avec Link (Stripe), confirmation obligatoire du démarrage immédiat, activation automatique de la formule, e-mails d’activation, de renouvellement et de paiement échoué, « Gérer l’abonnement ».
 - 🔒 Les paiements ne sont pas encore ouverts : pour l’instant tout fonctionne comme avant.
@@ -77,10 +82,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📋 Préparation des limites par formule des watchlists et des symboles par liste, avec compteur dans « Votre utilisation ». Avec Premium les watchlists sont illimitées : l’ancien plafond de 20 listes est supprimé.
 - 🔒 Elles restent éteintes jusqu’au lancement des abonnements : pour l’instant tout fonctionne comme avant. Ce que vous avez déjà enregistré n’est jamais supprimé.
 
-### Auparavant, dans la 1.62.0 — Limites des formules prêtes
+<details>
+<summary>Auparavant, dans la 1.62.0 — Limites des formules prêtes</summary>
 
 - 📊 Préparation des limites des formules avec compteur (indicateurs sur le graphique, scripts, mises en page et alertes de prix) et de l’encadré « Votre utilisation » sur la page Formule. Ce que vous avez déjà enregistré n’est jamais supprimé.
 - 🔒 Elles restent éteintes jusqu’au lancement des abonnements : pour l’instant tout fonctionne comme avant.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.61.0 — Préparation des formules</summary>
@@ -94,14 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.60.0 — Page des formules</summary>
 
 - ⭐ Nouvelle page **Profil › Compte › Formule** : ta formule actuelle et la comparaison **Free · Advanced · Premium** avec prix mensuels et annuels et toutes les différences. Les paiements arrivent bientôt : aucune fonction ne change pour l’instant.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.59.0 — Nettoyage du Profil</summary>
-
-- 🧹 Section « Soutenir le projet » avec les dons supprimée : NexusCharts se prépare aux formules **Free · Advanced · Premium**.
-- 📝 Mentions légales et Politique de confidentialité mises à jour (7 décembre 2026).
 
 </details>
 
@@ -273,7 +273,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.64.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.64.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

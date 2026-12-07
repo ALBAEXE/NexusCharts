@@ -1,10 +1,7 @@
-# v1.64.0 — Subscriptions ready
-### Added
-- Advanced and Premium subscriptions prepared: secure checkout with Link (Stripe), a required confirmation to start immediately, automatic plan activation after payment, "Manage subscription" and "Change plan".
-- Plan page shows the next renewal date for subscriptions.
-
-### Notes
-- Payments are not open to users yet, so nothing changes in this version.
+# v1.64.1 — Clearer subscriptions
+### Changed
+- A cancelled subscription shows "Active until … · Cancelled" on the Plan page.
+- Returning from the payment or subscription page refreshes the app and clears leftover messages.
 
 ### Documentation
 - README updated in 5 languages.

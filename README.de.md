@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.64.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.64.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.64.0 — Abos vorbereitet
+### 🆕 Neu in 1.64.1 — Klarere Abos
+
+- 🧾 Ein gekündigtes Abo erscheint jetzt als „Aktiv bis … · Gekündigt“ und wird per E-Mail bestätigt.
+- ✨ Nach der Rückkehr von der Zahlungsseite aktualisiert sich die App von selbst, ohne hängengebliebene Meldungen.
+
+### Vorher in 1.64.0 — Abos vorbereitet
 
 - 💳 Advanced- und Premium-Abos vorbereitet: sichere Zahlung mit Link (Stripe), verpflichtende Bestätigung des sofortigen Starts, automatische Aktivierung des Plans, E-Mails zu Aktivierung, Verlängerung und fehlgeschlagener Zahlung, „Abo verwalten“.
 - 🔒 Zahlungen sind noch nicht geöffnet: vorerst funktioniert alles wie bisher.
@@ -77,10 +82,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📋 Plan-Limits für Watchlists und Symbole pro Liste vorbereitet, mit Zähler in „Deine Nutzung“. Mit Premium sind Watchlists unbegrenzt: Die alte Grenze von 20 Listen entfällt.
 - 🔒 Sie bleiben aus, bis die Abos starten: vorerst funktioniert alles wie bisher. Bereits Gespeichertes wird nie entfernt.
 
-### Vorher in 1.62.0 — Plan-Limits vorbereitet
+<details>
+<summary>Vorher in 1.62.0 — Plan-Limits vorbereitet</summary>
 
 - 📊 Plan-Limits mit Zähler vorbereitet (Indikatoren im Chart, Skripte, Layouts und Preisalarme) sowie das Feld „Deine Nutzung“ auf der Plan-Seite. Bereits Gespeichertes wird nie entfernt.
 - 🔒 Sie bleiben aus, bis die Abos starten: vorerst funktioniert alles wie bisher.
+
+</details>
 
 <details>
 <summary>Vorher in 1.61.0 — Pläne vorbereitet</summary>
@@ -94,14 +102,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.60.0 — Seite mit den Plänen</summary>
 
 - ⭐ Neue Seite **Profil › Konto › Plan**: dein aktueller Plan und der Vergleich **Free · Advanced · Premium** mit monatlichen und jährlichen Preisen und allen Unterschieden. Zahlungen kommen bald: vorerst ändert sich keine Funktion.
-
-</details>
-
-<details>
-<summary>Vorher in 1.59.0 — Profil aufgeräumt</summary>
-
-- 🧹 Bereich „Projekt unterstützen“ mit Spenden entfernt: NexusCharts bereitet die Pläne **Free · Advanced · Premium** vor.
-- 📝 Rechtliche Hinweise und Datenschutzerklärung aktualisiert (7. Dezember 2026).
 
 </details>
 
@@ -274,7 +274,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.64.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.64.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
