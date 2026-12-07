@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.68.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.68.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.68.0 — Maintenance
+### 🆕 New in 1.68.1 — Faster prices
+
+- 🔧 Updated prices show up faster on the Plan page.
+
+### Previously in 1.68.0 — Maintenance
 
 - 🔧 Internal improvements to plan and price management.
 
@@ -75,10 +79,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 💶 Plan prices come from the server and are always current: if they change, the Plan page updates by itself.
 
-### Previously in 1.66.0 — Terms of Service
+<details>
+<summary>Previously in 1.66.0 — Terms of Service</summary>
 
 - 📜 New public Terms of Service page (plans, payments, renewal, cancellation and withdrawal), also reachable from About NexusCharts and the Legal section.
 - ⏸️ Moving to a lower plan deletes nothing: what goes beyond the new plan stays saved but is paused, and comes back when you return to a higher plan.
+
+</details>
 
 <details>
 <summary>Previously in 1.65.0 — Redesigned Plan page</summary>
@@ -93,14 +100,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.64.2 — Clear plan changes</summary>
 
 - 🔁 When you schedule a move to another plan, the Plan page shows “Moves to … on …” and a confirmation email arrives.
-
-</details>
-
-<details>
-<summary>Previously in 1.64.1 — Clearer subscriptions</summary>
-
-- 🧾 A cancelled subscription now shows as “Active until … · Cancelled” and is confirmed by email.
-- ✨ Coming back from the payment page, the app refreshes on its own with no leftover messages.
 
 </details>
 
@@ -272,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.68.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.68.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.

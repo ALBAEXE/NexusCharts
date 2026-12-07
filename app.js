@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.68.0'
+const VERSION='1.68.1'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17244,7 +17244,7 @@ txt()}if(x<1)b._raf=requestAnimationFrame(f)
 else{b.textContent=eur(to)
 b._raf=0}})(t0)
 var fx=[{filter:'blur(0)',opacity:1,transform:'none'},{filter:'blur(7px)',opacity:.35,transform:'translateY(-3px) scale(.97)',offset:.45},{filter:'blur(0)',opacity:1,transform:'none'}];[b,sp].forEach((function(el){el.animate(fx,{duration:D,easing:'ease-in-out'})}))
-em.animate([{filter:'blur(0)',opacity:1},{filter:'blur(6px)',opacity:0,offset:.5},{filter:'blur(0)',opacity:1}],{duration:D,easing:'ease-in-out'})}))}function page(p){try{loadPrices(2*6e4)}catch(e){}pfSub(p,P('row'))
+em.animate([{filter:'blur(0)',opacity:1},{filter:'blur(6px)',opacity:0,offset:.5},{filter:'blur(0)',opacity:1}],{duration:D,easing:'ease-in-out'})}))}function page(p){try{loadPrices(3e4)}catch(e){}pfSub(p,P('row'))
 try{var bk=p.querySelector('.pfback')
 if(bk){bk.lastChild.textContent={it:'Account',en:'Account',es:'Cuenta',fr:'Compte',de:'Konto'}[lang]||'Account'
 bk.onclick=function(){PF.page='account'
