@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.61.0'
+const VERSION='1.62.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17292,7 +17292,8 @@ function L(k,o){var X=LT[lang]||LT.it,s=X[k]!=null?X[k]:LT.it[k]
 if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
 return s}var RANK={free:0,adv:1,pre:2}
 function locksOn(){if(window.NX_LOCKS===true)return true
-try{if(typeof PV_VER!=='undefined'||window.PV_VER)return localStorage.getItem('nx_locks')!=='0'}catch(e){}return false}function myPlan(){try{var u=window.NXAuth&&NXAuth.signedIn()&&NXAuth.user()
+try{if(typeof PV_VER!=='undefined'||window.PV_VER)return localStorage.getItem('nx_locks')!=='0'}catch(e){}return false}window.nxLocksOn=locksOn
+function myPlan(){try{var u=window.NXAuth&&NXAuth.signedIn()&&NXAuth.user()
 if(u&&u.role&&u.role!=='user')return'pre'}catch(e){}return typeof nxPlan==='function'?nxPlan():'free'}window.nxHas=function(f){var n=NEED[f]
 if(!n||!locksOn())return true
 return RANK[myPlan()]>=RANK[n]}
@@ -17358,4 +17359,82 @@ if(s)s.appendChild(nxLockChip('multi'))}}));[].forEach.call(document.querySelect
 if(locksOn())try{new MutationObserver((function(){if(dq)return
 dq=1
 requestAnimationFrame((function(){dq=0
-deco()}))})).observe(document.body,{childList:true,subtree:true})}catch(e){}document.addEventListener('nxplan',(function(){try{hubRender()}catch(e){}}))})()
+deco()}))})).observe(document.body,{childList:true,subtree:true})}catch(e){}document.addEventListener('nxplan',(function(){try{hubRender()}catch(e){}}))})();(function(){var LIM={free:{ind:3,scr:3,ly:1,alp:3},adv:{ind:10,scr:15,ly:10,alp:100},pre:{ind:Infinity,scr:Infinity,ly:Infinity,alp:Infinity}}
+var LX={it:{t:'Hai raggiunto il limite',x:'Con il piano {cur} puoi avere {n} {w}. {nx}',nxa:'Con Advanced arrivi a {a}, con Premium sono illimitati.',nxp:'Con Premium sono illimitati.',used:'{u} di {n}',see:'Scopri {p}',later:'Non ora',w:{ind:'indicatori per grafico',scr:'script salvati',ly:'layout salvati',alp:'alert di prezzo attivi'},use:'Il tuo utilizzo',inf:'illimitati',keep:'Hai più del limite perché li avevi già: restano tutti, ma non puoi aggiungerne altri.'},en:{t:'You’ve reached the limit',x:'On the {cur} plan you can have {n} {w}. {nx}',nxa:'With Advanced you get {a}, with Premium they are unlimited.',nxp:'With Premium they are unlimited.',used:'{u} of {n}',see:'See {p}',later:'Not now',w:{ind:'indicators per chart',scr:'saved scripts',ly:'saved layouts',alp:'active price alerts'},use:'Your usage',inf:'unlimited',keep:'You are over the limit because you already had them: they all stay, but you can’t add more.'},es:{t:'Has llegado al límite',x:'Con el plan {cur} puedes tener {n} {w}. {nx}',nxa:'Con Advanced llegas a {a}, con Premium son ilimitados.',nxp:'Con Premium son ilimitados.',used:'{u} de {n}',see:'Ver {p}',later:'Ahora no',w:{ind:'indicadores por gráfico',scr:'scripts guardados',ly:'layouts guardados',alp:'alertas de precio activas'},use:'Tu uso',inf:'ilimitados',keep:'Superas el límite porque ya los tenías: se quedan todos, pero no puedes añadir más.'},fr:{t:'Tu as atteint la limite',x:'Avec la formule {cur}, tu peux avoir {n} {w}. {nx}',nxa:'Avec Advanced tu passes à {a}, avec Premium c’est illimité.',nxp:'Avec Premium c’est illimité.',used:'{u} sur {n}',see:'Voir {p}',later:'Pas maintenant',w:{ind:'indicateurs par graphique',scr:'scripts enregistrés',ly:'layouts enregistrés',alp:'alertes de prix actives'},use:'Ton utilisation',inf:'illimités',keep:'Tu dépasses la limite parce que tu les avais déjà : ils restent tous, mais tu ne peux pas en ajouter.'},de:{t:'Du hast das Limit erreicht',x:'Im {cur}-Plan kannst du {n} {w} haben. {nx}',nxa:'Mit Advanced bekommst du {a}, mit Premium unbegrenzt.',nxp:'Mit Premium unbegrenzt.',used:'{u} von {n}',see:'{p} ansehen',later:'Nicht jetzt',w:{ind:'Indikatoren pro Chart',scr:'gespeicherte Skripte',ly:'gespeicherte Layouts',alp:'aktive Preisalarme'},use:'Deine Nutzung',inf:'unbegrenzt',keep:'Du liegst über dem Limit, weil du sie schon hattest: sie bleiben alle, aber du kannst keine neuen hinzufügen.'}}
+function X(k,o){var L=LX[lang]||LX.it,s=L[k]!=null?L[k]:LX.it[k]
+if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
+return s}function on(){return typeof window.nxLocksOn==='function'&&window.nxLocksOn()}function plan(){try{var u=window.NXAuth&&NXAuth.signedIn()&&NXAuth.user()
+if(u&&u.role&&u.role!=='user')return'pre'}catch(e){}return typeof nxPlan==='function'?nxPlan():'free'}window.nxLim=function(k){return on()?LIM[plan()][k]:Infinity}
+function pn(p){return p==='pre'?'Premium':p==='adv'?'Advanced':'Free'}function num(n){return n===Infinity?X('inf'):String(n)}function sheet(k,u){var cur=plan(),nx=cur==='free'?'adv':'pre',n=LIM[cur][k]
+try{haptic()}catch(e){}var old=document.getElementById('nxlks')
+if(old)old.remove()
+var w=document.createElement('div')
+w.id='nxlks'
+w.innerHTML='<div class="bx '+nx+'" role="dialog" aria-modal="true"><div class="ct"><b></b><i><s></s></i></div><h3></h3><p></p><button type="button" class="go"></button><button type="button" class="no"></button></div>'
+w.querySelector('.ct b').textContent=X('used',{u,n})
+w.querySelector('.ct s').style.width='100%'
+w.querySelector('h3').textContent=X('t')
+w.querySelector('p').textContent=X('x',{cur:pn(cur),n,w:X('w')[k],nx:nx==='adv'?X('nxa',{a:LIM.adv[k]}):X('nxp')})+(u>n?' '+X('keep'):'')
+w.querySelector('.go').textContent=X('see',{p:pn(nx)})
+w.querySelector('.no').textContent=X('later')
+var close=function(){w.classList.remove('on')
+setTimeout((function(){w.remove()}),220)}
+w.onclick=function(e){if(e.target===w)close()}
+w.querySelector('.no').onclick=close
+w.querySelector('.go').onclick=function(){close()
+if(!(window.NXACCT&&NXACCT()))return
+try{closeSheet()}catch(e){}try{showTab('pf')}catch(e){}setTimeout((function(){try{PF.page='plan'
+renderProfile()}catch(e){}}),60)}
+document.body.appendChild(w)
+requestAnimationFrame((function(){w.classList.add('on')}))}try{var st=document.createElement('style')
+st.textContent='#nxlks .ct{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0 auto 6px}#nxlks .ct b{font-family:var(--d3m,ui-monospace,monospace);font-size:26px;font-weight:700;letter-spacing:.02em}'+'#nxlks .ct i{display:block;width:160px;height:6px;border-radius:3px;background:color-mix(in srgb,var(--fg) 10%,transparent);overflow:hidden}#nxlks .ct s{display:block;height:100%;border-radius:3px;background:#e06860}'+'.plus{margin:22px 0 0}.plus h5{margin:0 4px 10px;font-family:var(--d3m,ui-monospace,monospace);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}'+'.plu{border:1px solid var(--line);border-radius:20px;padding:6px 16px}.plur{padding:11px 0;border-top:1px solid var(--line)}.plur:first-child{border-top:0}'+'.plur div{display:flex;justify-content:space-between;gap:10px;font-size:14px}.plur div b{font-family:var(--d3m,ui-monospace,monospace);font-weight:600;font-size:13px}'+'.plur i{display:block;height:5px;margin-top:8px;border-radius:3px;background:color-mix(in srgb,var(--fg) 9%,transparent);overflow:hidden}.plur s{display:block;height:100%;border-radius:3px;background:#30c48d}.plur s.hi{background:#f5b301}.plur s.full{background:#e06860}'
+document.head.appendChild(st)}catch(e){}function used(k){try{if(k==='ind')return IND.length
+if(k==='scr')return ED.list.length
+if(k==='ly')return LAYOUTS.length
+if(k==='alp')return ALERTS.filter((function(a){return a&&a.active!==false&&a.price!=null})).length}catch(e){}return 0}window.nxUsed=used
+try{var oIA=indAdd
+indAdd=function(code,name,sid){var exists=sid&&IND.some((function(x){return x.sid===sid}))
+if(!exists){var n=window.nxLim('ind'),u=used('ind')
+if(u>=n){sheet('ind',u)
+return{locked:true}}}return oIA.apply(this,arguments)}}catch(e){}try{var oES=edSave
+edSave=function(){var isNew=!(ED.cur&&ED.cur.id&&ED.list.some((function(x){return x.id===ED.cur.id})))
+if(isNew){var n=window.nxLim('scr'),u=used('scr')
+if(u>=n){sheet('scr',u)
+return}}return oES.apply(this,arguments)}}catch(e){}try{var oAA=alAdd
+alAdd=function(){var n=window.nxLim('alp'),u=used('alp')
+if(u>=n){sheet('alp',u)
+return}return oAA.apply(this,arguments)}}catch(e){}function guard(getArr,setArr,k,after){var known=new Set(getArr())
+return function(orig){return function(){var arr=getArr(),fresh=arr.filter((function(x){return!known.has(x)})),n=window.nxLim(k),blocked=false
+if(fresh.length&&n!==Infinity){var u=used(k)
+if(u>n){var keep=arr.filter((function(x){return known.has(x)}))
+var room=Math.max(0,n-(u-fresh.length))
+var ok=fresh.slice(0,room)
+setArr(arr.filter((function(x){return known.has(x)||ok.indexOf(x)>=0})))
+blocked=true}}var r=orig.apply(this,arguments)
+getArr().forEach((function(x){known.add(x)}))
+if(blocked){try{after&&after()}catch(e){}setTimeout((function(){sheet(k,used(k))}),60)}return r}}}try{saveLayouts=guard((function(){return LAYOUTS}),(function(a){LAYOUTS=a}),'ly',(function(){try{hubRender()}catch(e){}}))(saveLayouts)}catch(e){}try{saveAlerts=guard((function(){return ALERTS}),(function(a){ALERTS.length=0
+a.forEach((function(x){ALERTS.push(x)}))}),'alp',(function(){try{refreshAlertLines()}catch(e){}try{hubRender()}catch(e){}}))(saveAlerts)}catch(e){}try{var oRP=renderProfile
+renderProfile=function(){oRP.apply(this,arguments)
+try{if(PF.page!=='plan'||!on())return
+var p=$('pf-screen'),w=p.querySelector('.plw'),cmp=p.querySelector('.plcmp')
+if(!w||p.querySelector('.plus'))return
+var box=document.createElement('div')
+box.className='plus'
+var h=document.createElement('h5')
+h.textContent=X('use')
+box.appendChild(h)
+var u2=document.createElement('div')
+u2.className='plu';['ind','scr','ly','alp'].forEach((function(k){var n=window.nxLim(k),u=used(k)
+var r=document.createElement('div')
+r.className='plur'
+r.innerHTML='<div><span></span><b></b></div><i><s></s></i>'
+r.querySelector('span').textContent=X('w')[k].charAt(0).toUpperCase()+X('w')[k].slice(1)
+r.querySelector('b').textContent=n===Infinity?u+' · '+X('inf'):X('used',{u,n})
+var pc=n===Infinity?Math.min(100,u?8:0):Math.min(100,Math.round(u/n*100))
+var s=r.querySelector('s')
+s.style.width=pc+'%'
+if(n!==Infinity){if(u>=n)s.className='full'
+else if(pc>=70)s.className='hi'}u2.appendChild(r)}))
+box.appendChild(u2)
+if(cmp)w.insertBefore(box,cmp)
+else w.appendChild(box)}catch(e){}}}catch(e){}})()

@@ -1,9 +1,10 @@
-# v1.61.0 — Getting plans ready
+# v1.62.0 — Plan limits ready
 ### Added
-- Advanced and Premium labels with a lock icon and an "Unlock" card that explains each feature and links to the Plan page. They are switched off until subscriptions start, so nothing changes for users in this version.
+- Plan limits with counters for indicators on the chart, saved scripts, layouts and price alerts, with a "3 of 3" card that links to the Plan page.
+- "Your usage" box on the Plan page.
 
-### Changed
-- Plan page: the yearly discount label now says it applies to Premium.
+### Notes
+- Limits are switched off until subscriptions start, so nothing changes for users in this version. Items saved before a limit applies are never removed.
 
 ### Documentation
 - README updated in 5 languages.

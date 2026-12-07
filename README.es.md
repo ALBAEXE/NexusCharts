@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.61.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.62.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.61.0 — Preparación de los planes
+### 🆕 Novedades de la 1.62.0 — Límites de los planes listos
+
+- 📊 Preparados los límites de los planes con contador (indicadores en el gráfico, scripts, diseños y alertas de precio) y el recuadro «Tu uso» en la página del plan. Lo que ya has guardado nunca se elimina.
+- 🔒 Siguen apagados hasta que empiecen las suscripciones: por ahora todo funciona como antes.
+
+### Anteriormente, en la 1.61.0 — Preparación de los planes
 
 - 🔐 Preparadas las etiquetas de los planes **Advanced** y **Premium** y la ficha que explica qué desbloquea cada función. Siguen apagadas hasta que empiecen las suscripciones: por ahora todo funciona como antes.
 - 🏷️ Página del plan: el descuento anual indica que es para Premium.
@@ -76,10 +81,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - ⭐ Nueva página **Perfil › Cuenta › Plan**: tu plan actual y la comparación **Free · Advanced · Premium** con precios mensuales y anuales y todas las diferencias. Los pagos llegan pronto: por ahora ninguna función cambia.
 
-### Anteriormente, en la 1.59.0 — Limpieza del Perfil
+<details>
+<summary>Anteriormente, en la 1.59.0 — Limpieza del Perfil</summary>
 
 - 🧹 Eliminada la sección «Apoya el proyecto» con las donaciones: NexusCharts se prepara para los planes **Free · Advanced · Premium**.
 - 📝 Notas legales y Política de Privacidad actualizadas (7 de diciembre de 2026).
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.58.4 — Regreso a la última vela más inteligente</summary>
@@ -94,14 +102,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📐 **Posición larga/corta**: la relación se escribe como se dice, riesgo : beneficio (p. ej. **R/R 2 : 7**), junto con el valor exacto (3,44).
 - 🎨 Colores del **Objetivo** y del **Stop** editables con la paleta de siempre, con la opacidad de la zona.
 - ⏩ El botón para volver a la última vela ahora se desplaza con suavidad en lugar de saltar.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.58.2 — Correcciones en Bar Replay y posiciones</summary>
-
-- ⏪ **Bar Replay › Elegir fecha**: tras el salto la escala de precios se adapta sola, así las velas de hace años se ven enseguida; la fecha en la línea muestra también el año.
-- 📐 **Posición larga/corta**: el Stop se queda siempre del lado de la pérdida y el Objetivo del de la ganancia; la entrada queda entre los dos, así el R/R siempre es correcto.
 
 </details>
 
@@ -273,7 +273,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.61.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.62.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

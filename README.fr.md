@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.61.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.62.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.61.0 — Préparation des formules
+### 🆕 Nouveautés de la 1.62.0 — Limites des formules prêtes
+
+- 📊 Préparation des limites des formules avec compteur (indicateurs sur le graphique, scripts, mises en page et alertes de prix) et de l’encadré « Votre utilisation » sur la page Formule. Ce que vous avez déjà enregistré n’est jamais supprimé.
+- 🔒 Elles restent éteintes jusqu’au lancement des abonnements : pour l’instant tout fonctionne comme avant.
+
+### Auparavant, dans la 1.61.0 — Préparation des formules
 
 - 🔐 Préparation des étiquettes des formules **Advanced** et **Premium** et de la fiche qui explique ce que débloque chaque fonction. Elles restent éteintes jusqu’au lancement des abonnements : pour l’instant tout fonctionne comme avant.
 - 🏷️ Page Formule : la remise annuelle indique qu’elle vaut pour Premium.
@@ -76,10 +81,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - ⭐ Nouvelle page **Profil › Compte › Formule** : ta formule actuelle et la comparaison **Free · Advanced · Premium** avec prix mensuels et annuels et toutes les différences. Les paiements arrivent bientôt : aucune fonction ne change pour l’instant.
 
-### Auparavant, dans la 1.59.0 — Nettoyage du Profil
+<details>
+<summary>Auparavant, dans la 1.59.0 — Nettoyage du Profil</summary>
 
 - 🧹 Section « Soutenir le projet » avec les dons supprimée : NexusCharts se prépare aux formules **Free · Advanced · Premium**.
 - 📝 Mentions légales et Politique de confidentialité mises à jour (7 décembre 2026).
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.58.4 — Retour à la dernière bougie plus malin</summary>
@@ -94,14 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📐 **Position longue/courte** : le ratio s'écrit comme on le dit, risque : gain (ex. **R/R 2 : 7**), avec la valeur exacte (3,44).
 - 🎨 Couleurs de l'**Objectif** et du **Stop** modifiables avec la palette habituelle, opacité de la zone comprise.
 - ⏩ Le bouton pour revenir à la dernière bougie défile maintenant en douceur au lieu de sauter.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.58.2 — Corrections du Bar Replay et des positions</summary>
-
-- ⏪ **Bar Replay › Choisir une date** : après le saut, l'échelle des prix s'adapte toute seule, les bougies d'il y a des années s'affichent tout de suite ; la date sur la ligne affiche aussi l'année.
-- 📐 **Position longue/courte** : le Stop reste toujours du côté de la perte et l'Objectif du côté du gain ; l'entrée reste entre les deux, le R/R est donc toujours juste.
 
 </details>
 
@@ -273,7 +273,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.61.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.62.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

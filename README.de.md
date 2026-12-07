@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.61.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.62.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.61.0 — Pläne vorbereitet
+### 🆕 Neu in 1.62.0 — Plan-Limits vorbereitet
+
+- 📊 Plan-Limits mit Zähler vorbereitet (Indikatoren im Chart, Skripte, Layouts und Preisalarme) sowie das Feld „Deine Nutzung“ auf der Plan-Seite. Bereits Gespeichertes wird nie entfernt.
+- 🔒 Sie bleiben aus, bis die Abos starten: vorerst funktioniert alles wie bisher.
+
+### Vorher in 1.61.0 — Pläne vorbereitet
 
 - 🔐 Die Kennzeichnungen der Pläne **Advanced** und **Premium** und die Karte, die erklärt, was jede Funktion freischaltet, sind vorbereitet. Sie bleiben aus, bis die Abos starten: vorerst funktioniert alles wie bisher.
 - 🏷️ Plan-Seite: Der Jahresrabatt zeigt jetzt, dass er für Premium gilt.
@@ -76,10 +81,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - ⭐ Neue Seite **Profil › Konto › Plan**: dein aktueller Plan und der Vergleich **Free · Advanced · Premium** mit monatlichen und jährlichen Preisen und allen Unterschieden. Zahlungen kommen bald: vorerst ändert sich keine Funktion.
 
-### Vorher in 1.59.0 — Profil aufgeräumt
+<details>
+<summary>Vorher in 1.59.0 — Profil aufgeräumt</summary>
 
 - 🧹 Bereich „Projekt unterstützen“ mit Spenden entfernt: NexusCharts bereitet die Pläne **Free · Advanced · Premium** vor.
 - 📝 Rechtliche Hinweise und Datenschutzerklärung aktualisiert (7. Dezember 2026).
+
+</details>
 
 <details>
 <summary>Vorher in 1.58.4 — Klügere Rückkehr zur letzten Kerze</summary>
@@ -94,14 +102,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📐 **Long-/Short-Position**: Das Verhältnis steht so, wie man es sagt, Risiko : Gewinn (z. B. **R/R 2 : 7**), zusammen mit dem genauen Wert (3,44).
 - 🎨 Farben von **Ziel** und **Stop** mit der gewohnten Palette änderbar, inklusive Deckkraft der Zone.
 - ⏩ Die Taste zurück zur letzten Kerze scrollt jetzt sanft statt zu springen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.58.2 — Korrekturen bei Bar Replay und Positionen</summary>
-
-- ⏪ **Bar Replay › Datum wählen**: Nach dem Sprung passt sich die Preisskala von selbst an, so sind Kerzen von vor Jahren sofort sichtbar; das Datum an der Linie zeigt auch das Jahr.
-- 📐 **Long-/Short-Position**: Der Stop bleibt immer auf der Verlustseite und das Ziel auf der Gewinnseite; der Einstieg bleibt dazwischen, so stimmt das R/R immer.
 
 </details>
 
@@ -274,7 +274,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.61.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.62.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
