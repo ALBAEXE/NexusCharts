@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.59.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.60.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.59.0 — Pulizia del Profilo
+### 🆕 Novità della 1.60.0 — Pagina dei piani
+
+- ⭐ Nuova pagina **Profilo › Account › Piano**: il tuo piano attuale e il confronto **Free · Advanced · Premium** con prezzi mensili e annuali e tutte le differenze. I pagamenti arrivano a breve: per ora nessuna funzione cambia.
+
+### In precedenza, nella 1.59.0 — Pulizia del Profilo
 
 - 🧹 Tolta la sezione «Supporta il progetto» con le donazioni: NexusCharts si prepara ai piani **Free · Advanced · Premium**.
 - 📝 Note legali e Informativa Privacy aggiornate (7 dicembre 2026).
@@ -76,11 +80,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - ⏩ Il tasto per tornare all'ultima candela rimette anche la **scala dei prezzi automatica**, così il grafico si riassesta da solo; compare anche quando le candele sono finite fuori dallo schermo in alto o in basso.
 
-### In precedenza, nella 1.58.3 — Posizioni più chiare e ritorno fluido
+<details>
+<summary>In precedenza, nella 1.58.3 — Posizioni più chiare e ritorno fluido</summary>
 
 - 📐 **Posizione long/short**: il rapporto è scritto come si dice a voce, rischio : profitto (es. **R/R 2 : 7**), insieme al valore esatto (3,44).
 - 🎨 Colori del **Target** e dello **Stop** modificabili con la solita tavolozza, con l'opacità della zona.
 - ⏩ Il tasto per tornare all'ultima candela ora scorre in modo fluido invece che di scatto.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.58.2 — Correzioni a Bar Replay e posizioni</summary>
@@ -97,15 +104,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📐 Strumento **Posizione long/short**: Target e Stop mostrano anche i pip e il rapporto rischio/rendimento è scritto «R/R 1 : x»; le etichette restano sempre dentro il grafico.
 - 🏳️ Bandiere rotonde nuove per tutte le valute e gli indici.
 - ✨ Profilo: niente più lampo quando lo apri.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.58.0 — Pagina Account</summary>
-
-- 👤 Nuova voce **Account** nel Profilo, sopra Impostazioni: il tuo username ed email, poi Email, Password, Face ID, **Sessioni attive** ed Elimina account, tutto in un posto.
-- ⚙️ **Impostazioni** ora contiene solo le cose dell'app: aspetto, lingua, musica e dati.
-- 📝 Informativa Privacy e note legali: i percorsi ora sono Profilo › Account.
 
 </details>
 
@@ -277,7 +275,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.59.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.60.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

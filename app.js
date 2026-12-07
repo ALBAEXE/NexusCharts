@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.59.0'
+const VERSION='1.60.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17136,4 +17136,152 @@ if(last<Date.now()-sec*2){MORE=true
 var k=cur+'|'+res
 barsFor(BYN[cur],res,last+1,Math.min(Date.now(),last+sec*15e3)).then((function(b){if(cur+'|'+res!==k||!RP.on)return
 var add=(b||[]).filter((function(x){return x.t>last}))
-if(add.length)RP.full=RP.full.concat(add)})).catch((function(){})).finally((function(){MORE=false}))}}}catch(e){}return oStep.apply(this,arguments)}})()
+if(add.length)RP.full=RP.full.concat(add)})).catch((function(){})).finally((function(){MORE=false}))}}}catch(e){}return oStep.apply(this,arguments)}})();(function(){var PL={it:{row:'Piano',free:'Free',cur:'Il tuo piano',forever:'Gratis, senza scadenza',until:'Attivo fino al {d}',unl:'Senza scadenza',man:'Attivato dal team NexusCharts',sub:'Abbonamento',m:'Mensile',y:'Annuale',save:'risparmi {n}%',pm:'/mese',py:'/anno',eq:'{v} al mese',vat:'Prezzi IVA inclusa.',best:'Il più completo',yours:'Il tuo piano',soon:'Presto disponibile',soonx:'I pagamenti con carta, Apple Pay e Google Pay arrivano a breve. Ti avviseremo nell’app.',cmp:'Confronta i piani',feat:'Funzione',hl:'Cosa trovi',rowsub:'Free · Advanced · Premium',rowcur:'Attivo fino al {d}',rowunl:'Senza scadenza',d_free:'Per iniziare e provare NexusCharts.',d_adv:'Per chi analizza i mercati ogni giorno.',d_pre:'Tutto illimitato, più le funzioni che arriveranno.',h_free:['3 indicatori per grafico','10.000 candele di storico','Bar Replay da 1H in su','3 alert di prezzo','Tutti gli strumenti di disegno'],h_adv:['10 indicatori per grafico e 15 script','30.000 candele di storico','Bar Replay su tutti i timeframe','Volume Profile e timeframe personalizzati','100 alert di prezzo e 30 tecnici','2 grafici insieme e 10 layout'],h_pre:['Tutto illimitato: indicatori, script, layout, watchlist e alert','Storico completo dal 2011','Tutti i 18 tipi di grafico (Renko, Kagi, Point & Figure…)','Bar Replay con «Scegli data»','Order Flow, Footprint e le nuove funzioni Premium','Assistenza prioritaria'],r:{ind:'Indicatori per grafico',scr:'I miei script',multi:'Grafici insieme',types:'Tipi di grafico',tfc:'Timeframe personalizzati',vp:'Volume Profile',cmp:'Confronto simboli',hist:'Storico candele',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlist',wls:'Simboli per watchlist',ly:'Layout salvati',alp:'Alert di prezzo',alt:'Alert su indicatori e disegni',dev:'Dispositivi insieme',vid:'Video da condividere',sup:'Assistenza',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Illimitati',yes:'✓',no:'—',cls:'Classici (10)',all:'Tutti (18)',h1:'Da 1H',alltf:'Tutti i timeframe',alltfd:'Tutti + Scegli data',pan:'Panoramica',full:'Completo',fullh:'Completo + tutto lo storico',h2011:'Tutto, dal 2011',sig:'Con firma',nosig:'Anche senza firma',norm:'Normale',prio:'Prioritaria',m4:'2 (4 su computer)'}},en:{row:'Plan',free:'Free',cur:'Your plan',forever:'Free, no end date',until:'Active until {d}',unl:'No end date',man:'Activated by the NexusCharts team',sub:'Subscription',m:'Monthly',y:'Yearly',save:'save {n}%',pm:'/month',py:'/year',eq:'{v} a month',vat:'Prices include VAT.',best:'Most complete',yours:'Your plan',soon:'Coming soon',soonx:'Payments by card, Apple Pay and Google Pay are coming soon. We’ll let you know in the app.',cmp:'Compare plans',feat:'Feature',hl:'What you get',rowsub:'Free · Advanced · Premium',rowcur:'Active until {d}',rowunl:'No end date',d_free:'To get started and try NexusCharts.',d_adv:'For people who analyse the markets every day.',d_pre:'Everything unlimited, plus the features still to come.',h_free:['3 indicators per chart','10,000 candles of history','Bar Replay from 1H up','3 price alerts','All drawing tools'],h_adv:['10 indicators per chart and 15 scripts','30,000 candles of history','Bar Replay on every timeframe','Volume Profile and custom timeframes','100 price alerts and 30 technical alerts','2 charts at once and 10 layouts'],h_pre:['Everything unlimited: indicators, scripts, layouts, watchlists and alerts','Full history since 2011','All 18 chart types (Renko, Kagi, Point & Figure…)','Bar Replay with “Choose date”','Order Flow, Footprint and new Premium features','Priority support'],r:{ind:'Indicators per chart',scr:'My scripts',multi:'Charts at once',types:'Chart types',tfc:'Custom timeframes',vp:'Volume Profile',cmp:'Symbol comparison',hist:'Candle history',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symbols per watchlist',ly:'Saved layouts',alp:'Price alerts',alt:'Indicator and drawing alerts',dev:'Devices at once',vid:'Shareable videos',sup:'Support',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Unlimited',yes:'✓',no:'—',cls:'Classic (10)',all:'All (18)',h1:'From 1H',alltf:'All timeframes',alltfd:'All + Choose date',pan:'Overview',full:'Full',fullh:'Full + all history',h2011:'All, since 2011',sig:'With signature',nosig:'Also without signature',norm:'Standard',prio:'Priority',m4:'2 (4 on computer)'}},es:{row:'Plan',free:'Free',cur:'Tu plan',forever:'Gratis, sin caducidad',until:'Activo hasta el {d}',unl:'Sin caducidad',man:'Activado por el equipo de NexusCharts',sub:'Suscripción',m:'Mensual',y:'Anual',save:'ahorras un {n}%',pm:'/mes',py:'/año',eq:'{v} al mes',vat:'Precios con IVA incluido.',best:'El más completo',yours:'Tu plan',soon:'Próximamente',soonx:'Los pagos con tarjeta, Apple Pay y Google Pay llegan pronto. Te avisaremos en la app.',cmp:'Comparar planes',feat:'Función',hl:'Qué incluye',rowsub:'Free · Advanced · Premium',rowcur:'Activo hasta el {d}',rowunl:'Sin caducidad',d_free:'Para empezar y probar NexusCharts.',d_adv:'Para quien analiza los mercados cada día.',d_pre:'Todo ilimitado, más las funciones que llegarán.',h_free:['3 indicadores por gráfico','10.000 velas de histórico','Bar Replay desde 1H','3 alertas de precio','Todas las herramientas de dibujo'],h_adv:['10 indicadores por gráfico y 15 scripts','30.000 velas de histórico','Bar Replay en todas las temporalidades','Volume Profile y temporalidades personalizadas','100 alertas de precio y 30 técnicas','2 gráficos a la vez y 10 layouts'],h_pre:['Todo ilimitado: indicadores, scripts, layouts, watchlists y alertas','Histórico completo desde 2011','Los 18 tipos de gráfico (Renko, Kagi, Point & Figure…)','Bar Replay con «Elegir fecha»','Order Flow, Footprint y las nuevas funciones Premium','Asistencia prioritaria'],r:{ind:'Indicadores por gráfico',scr:'Mis scripts',multi:'Gráficos a la vez',types:'Tipos de gráfico',tfc:'Temporalidades personalizadas',vp:'Volume Profile',cmp:'Comparar símbolos',hist:'Histórico de velas',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Símbolos por watchlist',ly:'Layouts guardados',alp:'Alertas de precio',alt:'Alertas de indicadores y dibujos',dev:'Dispositivos a la vez',vid:'Vídeos para compartir',sup:'Asistencia',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Ilimitados',yes:'✓',no:'—',cls:'Clásicos (10)',all:'Todos (18)',h1:'Desde 1H',alltf:'Todas',alltfd:'Todas + Elegir fecha',pan:'Resumen',full:'Completo',fullh:'Completo + todo el histórico',h2011:'Todo, desde 2011',sig:'Con firma',nosig:'También sin firma',norm:'Normal',prio:'Prioritaria',m4:'2 (4 en ordenador)'}},fr:{row:'Formule',free:'Free',cur:'Ta formule',forever:'Gratuite, sans date de fin',until:'Active jusqu’au {d}',unl:'Sans date de fin',man:'Activée par l’équipe NexusCharts',sub:'Abonnement',m:'Mensuel',y:'Annuel',save:'tu économises {n} %',pm:'/mois',py:'/an',eq:'{v} par mois',vat:'Prix TVA incluse.',best:'La plus complète',yours:'Ta formule',soon:'Bientôt disponible',soonx:'Les paiements par carte, Apple Pay et Google Pay arrivent bientôt. On te prévient dans l’app.',cmp:'Comparer les formules',feat:'Fonction',hl:'Ce que tu as',rowsub:'Free · Advanced · Premium',rowcur:'Active jusqu’au {d}',rowunl:'Sans date de fin',d_free:'Pour commencer et essayer NexusCharts.',d_adv:'Pour qui analyse les marchés tous les jours.',d_pre:'Tout illimité, plus les fonctions à venir.',h_free:['3 indicateurs par graphique','10 000 bougies d’historique','Bar Replay à partir de 1H','3 alertes de prix','Tous les outils de dessin'],h_adv:['10 indicateurs par graphique et 15 scripts','30 000 bougies d’historique','Bar Replay sur toutes les unités de temps','Volume Profile et unités de temps personnalisées','100 alertes de prix et 30 techniques','2 graphiques à la fois et 10 layouts'],h_pre:['Tout illimité : indicateurs, scripts, layouts, watchlists et alertes','Historique complet depuis 2011','Les 18 types de graphique (Renko, Kagi, Point & Figure…)','Bar Replay avec « Choisir une date »','Order Flow, Footprint et les nouvelles fonctions Premium','Assistance prioritaire'],r:{ind:'Indicateurs par graphique',scr:'Mes scripts',multi:'Graphiques à la fois',types:'Types de graphique',tfc:'Unités de temps personnalisées',vp:'Volume Profile',cmp:'Comparaison de symboles',hist:'Historique des bougies',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symboles par watchlist',ly:'Layouts enregistrés',alp:'Alertes de prix',alt:'Alertes sur indicateurs et dessins',dev:'Appareils à la fois',vid:'Vidéos à partager',sup:'Assistance',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Illimités',yes:'✓',no:'—',cls:'Classiques (10)',all:'Tous (18)',h1:'Dès 1H',alltf:'Toutes',alltfd:'Toutes + Choisir une date',pan:'Aperçu',full:'Complet',fullh:'Complet + tout l’historique',h2011:'Tout, depuis 2011',sig:'Avec signature',nosig:'Aussi sans signature',norm:'Standard',prio:'Prioritaire',m4:'2 (4 sur ordinateur)'}},de:{row:'Plan',free:'Free',cur:'Dein Plan',forever:'Kostenlos, ohne Ablaufdatum',until:'Aktiv bis {d}',unl:'Ohne Ablaufdatum',man:'Vom NexusCharts-Team aktiviert',sub:'Abo',m:'Monatlich',y:'Jährlich',save:'{n} % gespart',pm:'/Monat',py:'/Jahr',eq:'{v} pro Monat',vat:'Preise inkl. MwSt.',best:'Am vollständigsten',yours:'Dein Plan',soon:'Bald verfügbar',soonx:'Zahlungen mit Karte, Apple Pay und Google Pay kommen bald. Wir sagen dir in der App Bescheid.',cmp:'Pläne vergleichen',feat:'Funktion',hl:'Was du bekommst',rowsub:'Free · Advanced · Premium',rowcur:'Aktiv bis {d}',rowunl:'Ohne Ablaufdatum',d_free:'Zum Einstieg und Ausprobieren.',d_adv:'Für alle, die jeden Tag die Märkte analysieren.',d_pre:'Alles unbegrenzt, plus alle kommenden Funktionen.',h_free:['3 Indikatoren pro Chart','10.000 Kerzen Historie','Bar Replay ab 1H','3 Preisalarme','Alle Zeichenwerkzeuge'],h_adv:['10 Indikatoren pro Chart und 15 Skripte','30.000 Kerzen Historie','Bar Replay in jedem Zeitrahmen','Volume Profile und eigene Zeitrahmen','100 Preisalarme und 30 technische Alarme','2 Charts gleichzeitig und 10 Layouts'],h_pre:['Alles unbegrenzt: Indikatoren, Skripte, Layouts, Watchlists und Alarme','Komplette Historie seit 2011','Alle 18 Chart-Typen (Renko, Kagi, Point & Figure…)','Bar Replay mit „Datum wählen“','Order Flow, Footprint und neue Premium-Funktionen','Bevorzugter Support'],r:{ind:'Indikatoren pro Chart',scr:'Meine Skripte',multi:'Charts gleichzeitig',types:'Chart-Typen',tfc:'Eigene Zeitrahmen',vp:'Volume Profile',cmp:'Symbolvergleich',hist:'Kerzen-Historie',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symbole pro Watchlist',ly:'Gespeicherte Layouts',alp:'Preisalarme',alt:'Alarme auf Indikatoren und Zeichnungen',dev:'Geräte gleichzeitig',vid:'Videos zum Teilen',sup:'Support',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Unbegrenzt',yes:'✓',no:'—',cls:'Klassisch (10)',all:'Alle (18)',h1:'Ab 1H',alltf:'Alle Zeitrahmen',alltfd:'Alle + Datum wählen',pan:'Übersicht',full:'Komplett',fullh:'Komplett + ganze Historie',h2011:'Alles, seit 2011',sig:'Mit Signatur',nosig:'Auch ohne Signatur',norm:'Standard',prio:'Bevorzugt',m4:'2 (4 am Computer)'}}}
+function P(k,o){var L=PL[lang]||PL.it,s=L[k]!=null?L[k]:PL.it[k]
+if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
+return s}var ROWS=[['ind',['3','10','@inf']],['scr',['3','15','@inf']],['multi',['1','2','@m4']],['types',['@cls','@cls','@all']],['tfc',['@no','@yes','@yes']],['vp',['@no','@yes','@yes']],['cmp',['@no','@yes','@yes']],['hist',['10000','30000','@h2011']],['rp',['@h1','@alltf','@alltfd']],['st',['@pan','@full','@fullh']],['wl',['1','10','@inf']],['wls',['30','500','@inf']],['ly',['1','10','@inf']],['alp',['3','100','@inf']],['alt',['1','30','@inf']],['dev',['2','3','5']],['vid',['@sig','@sig','@nosig']],['sup',['@norm','@norm','@prio']],['of',['@no','@no','@yes']]]
+var PRICE={adv:{m:37.99,y:455.99},pre:{m:69.99,y:587.99}}
+function loc(){return typeof LOC!=='undefined'&&LOC[lang]||'it-IT'}function eur(n){try{return n.toLocaleString(loc(),{style:'currency',currency:'EUR'})}catch(e){return n.toFixed(2)+' €'}}function num(v){return/^\d+$/.test(v)?(+v).toLocaleString(loc()):v}function val(v){return v.charAt(0)==='@'?P('v')[v.slice(1)]||v:num(v)}function day(t){try{return new Date(t).toLocaleDateString(loc(),{day:'numeric',month:'long',year:'numeric'})}catch(e){return''}}function pname(p){return p==='pre'?'Premium':p==='adv'?'Advanced':P('free')}var KP='nx_plan'
+function readPlan(){try{var x=JSON.parse(localStorage.getItem(KP)||'null')
+if(x&&x.u===((NXAuth.user()||{}).username||''))return x.plan||null}catch(e){}return null}window.NXPLAN=null
+function setPlan(pl){var u=(window.NXAuth&&NXAuth.user()||{}).username||''
+var nw=pl&&(pl.p==='adv'||pl.p==='pre')?pl:null
+if(JSON.stringify(nw)===JSON.stringify(window.NXPLAN))return
+window.NXPLAN=nw
+try{localStorage.setItem(KP,JSON.stringify({u,plan:window.NXPLAN}))}catch(e){}try{document.dispatchEvent(new CustomEvent('nxplan',{detail:window.NXPLAN}))}catch(e){}}window.nxPlan=function(){var q=window.NXPLAN
+if(!(window.NXACCT&&NXACCT()))return'free'
+return q&&(!q.until||q.until>Date.now())?q.p:'free'}
+try{if(window.NXAuth&&NXAuth.signedIn())window.NXPLAN=readPlan()}catch(e){}if(window.NXAuth&&NXAuth.me){var oMe=NXAuth.me
+NXAuth.me=function(){return oMe.apply(this,arguments).then((function(r){try{if(r&&r.ok&&r.user)setPlan(r.user.plan||null)}catch(e){}return r}))}}var lastMe=0
+function refresh(){if(!(window.NXACCT&&NXACCT())||Date.now()-lastMe<6e4)return
+lastMe=Date.now()
+try{NXAuth.me().catch((function(){}))}catch(e){}}setTimeout(refresh,3500)
+document.addEventListener('visibilitychange',(function(){if(!document.hidden)refresh()}))
+setInterval(refresh,10*6e4)
+document.addEventListener('nxplan',(function(){try{if(PF&&(PF.page==='plan'||PF.page==='account')&&document.body.dataset.tab!=='ch'){PF.keep=true
+renderProfile()}}catch(e){}}))
+try{var st=document.createElement('style')
+st.textContent='.plcard{display:flex;align-items:center;gap:14px;width:100%;box-sizing:border-box;margin:0 0 16px;padding:16px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(135deg,color-mix(in srgb,#c9a95c 12%,transparent),transparent 60%);color:var(--fg);font:inherit;text-align:left}'+'.plcard .plic{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,#c9a95c 18%,transparent);color:#c9a95c}.plcard .plic svg{width:22px;height:22px}'+'.plcard .pltx{flex:1;min-width:0}.plcard .pltx b{display:flex;align-items:center;gap:8px;font-size:16px}.plcard .pltx .pls{display:block;margin-top:2px;font-size:13px;color:var(--muted)}.plcard .plch{flex:none;color:var(--muted)}'+'.plchip{display:inline-block;font-family:var(--d3m,ui-monospace,monospace);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:999px}'+'.plchip.free{background:color-mix(in srgb,var(--fg) 9%,transparent);color:var(--muted)}.plchip.adv{background:rgba(74,140,255,.16);color:#4f8ff7}.plchip.pre{background:rgba(201,169,92,.22);color:#b8923f}'+'body:not(.light) .plchip.pre,html:not([data-theme=light]) .plchip.pre{color:#d8b86a}'+'.plw{padding:0 16px 30px}.plhero{border:1px solid var(--line);border-radius:24px;padding:18px;margin:0 0 18px}'+'.plhero .k{font-family:var(--d3m,ui-monospace,monospace);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.plhero .n{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:28px;font-weight:700;letter-spacing:-.01em}'+'.plhero .d{margin-top:6px;font-size:14px;color:var(--muted);line-height:1.45}'+'.plseg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:16px;background:color-mix(in srgb,var(--fg) 7%,transparent);margin:0 0 14px}'+'.plseg button{height:42px;border:0;border-radius:12px;background:transparent;color:var(--muted);font:inherit;font-size:15px;font-weight:600}.plseg button.on{background:var(--bg);color:var(--fg);box-shadow:0 1px 6px rgba(0,0,0,.18)}.plseg button small{font-size:11px;font-weight:600;color:#30c48d;margin-left:6px}'+'.plbox{position:relative;border:1px solid var(--line);border-radius:24px;padding:18px;margin:0 0 14px}.plbox.adv{border-color:rgba(74,140,255,.45)}.plbox.pre{border-color:rgba(201,169,92,.6);background:linear-gradient(160deg,color-mix(in srgb,#c9a95c 10%,transparent),transparent 55%)}'+'.plbox .bst{position:absolute;top:-11px;right:16px;font-family:var(--d3m,ui-monospace,monospace);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#c9a95c;color:#111}'+'.plbox h4{margin:0;font-size:21px;display:flex;align-items:center;gap:8px}.plbox .ds{margin:4px 0 0;font-size:13.5px;color:var(--muted);line-height:1.4}'+'.plbox .pr{margin-top:12px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}.plbox .pr b{font-size:28px;font-weight:700;letter-spacing:-.01em}.plbox .pr span{font-size:14px;color:var(--muted)}.plbox .pr em{font-style:normal;font-size:12.5px;color:var(--muted);width:100%}'+'.plbox ul{list-style:none;margin:14px 0 0;padding:0}.plbox li{display:flex;gap:10px;font-size:14.5px;line-height:1.4;padding:5px 0}.plbox li i{flex:none;font-style:normal;font-weight:700}.plbox.free li i{color:var(--muted)}.plbox.adv li i{color:#4f8ff7}.plbox.pre li i{color:#c9a95c}'+'.plbox .go{display:block;width:100%;margin-top:16px;height:50px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--muted);font:inherit;font-size:15.5px;font-weight:700}'+'.plbox .go.cur{border-color:color-mix(in srgb,#30c48d 55%,transparent);color:#30c48d;background:transparent}.plbox.pre .go.soon{background:color-mix(in srgb,#c9a95c 22%,transparent);color:var(--fg);border-color:transparent}.plbox.adv .go.soon{background:rgba(74,140,255,.14);color:var(--fg);border-color:transparent}'+'.plnote{font-size:12.5px;line-height:1.5;color:var(--muted);margin:4px 4px 0}'+'.plcmp{margin:22px 0 0}.plcmp h5{margin:0 4px 10px;font-family:var(--d3m,ui-monospace,monospace);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}'+'.pltb{border:1px solid var(--line);border-radius:20px;overflow:hidden}.pltr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 8px;align-items:center;padding:11px 14px;border-top:1px solid var(--line);font-size:13px}.pltr span:first-child{grid-column:1/-1}'+'.pltr:first-child{border-top:0;position:sticky;top:0;background:var(--bg);font-family:var(--d3m,ui-monospace,monospace);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}'+'.pltr span{min-width:0;overflow-wrap:break-word;hyphens:auto;text-align:center;line-height:1.3}.pltr span:first-child{text-align:left;font-size:14px;font-weight:500;color:var(--fg);margin-bottom:2px}.pltr:first-child span:first-child{display:none}'+'.pltr span.c2{color:#4f8ff7;font-weight:600}.pltr span.c3{color:#b8923f;font-weight:600}.pltr span.no{color:var(--muted)}'+'@media (max-width:350px){.pltr{padding:10px 10px;font-size:12px}}'
+document.head.appendChild(st)}catch(e){}var ICP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>'
+function chip(p){var c=document.createElement('span')
+c.className='plchip '+(p||'free')
+c.textContent=pname(p)
+return c}function accCard(p){if(p.querySelector('.plcard'))return
+var hd=p.querySelector('.acchd2')
+if(!hd)return
+var q=window.NXPLAN,cur=nxPlan()
+var b=document.createElement('button')
+b.type='button'
+b.className='plcard'
+b.innerHTML='<span class="plic">'+ICP+'</span><span class="pltx"><b></b><span class="pls"></span></span><span class="plch"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>'
+b.querySelector('b').textContent=P('row')
+b.querySelector('b').appendChild(chip(cur))
+b.querySelector('.pls').textContent=cur==='free'?P('rowsub'):q.until?P('rowcur',{p:pname(cur),d:day(q.until)}):P('rowunl',{p:pname(cur)})
+b.onclick=function(){try{haptic()}catch(e){}pfGo('plan')}
+hd.parentNode.insertBefore(b,hd.nextSibling)}var PER='m'
+function page(p){pfSub(p,P('row'))
+try{var bk=p.querySelector('.pfback')
+if(bk){bk.lastChild.textContent={it:'Account',en:'Account',es:'Cuenta',fr:'Compte',de:'Konto'}[lang]||'Account'
+bk.onclick=function(){PF.page='account'
+renderProfile()
+p.classList.add('pfout')
+setTimeout((function(){p.classList.remove('pfout')}),400)}}}catch(e){}var w=document.createElement('div')
+w.className='plw'
+p.appendChild(w)
+var q=window.NXPLAN,cur=nxPlan()
+var h=document.createElement('div')
+h.className='plhero'
+h.innerHTML='<div class="k"></div><div class="n"></div><div class="d"></div>'
+h.querySelector('.k').textContent=P('cur')
+h.querySelector('.n').textContent=pname(cur)
+h.querySelector('.d').textContent=cur==='free'?P('forever'):[q.until?P('until',{d:day(q.until)}):P('unl'),q.src==='stripe'?P('sub'):P('man')].join(' · ')
+w.appendChild(h)
+var sg=document.createElement('div')
+sg.className='plseg'
+sg.setAttribute('role','tablist')
+var sv=Math.round((1-PRICE.pre.y/(PRICE.pre.m*12))*100);[['m',P('m')],['y',P('y')]].forEach((function(o){var b=document.createElement('button')
+b.type='button'
+b.setAttribute('role','tab')
+b.textContent=o[1]
+if(o[0]==='y'&&sv>0){var s=document.createElement('small')
+s.textContent='−'+sv+'%'
+b.appendChild(s)}b.className=PER===o[0]?'on':''
+b.setAttribute('aria-selected',PER===o[0])
+b.onclick=function(){if(PER===o[0])return
+PER=o[0]
+try{haptic()}catch(e){}PF.keep=true
+renderProfile()}
+sg.appendChild(b)}))
+w.appendChild(sg);['free','adv','pre'].forEach((function(k){var bx=document.createElement('div')
+bx.className='plbox '+k
+if(k==='pre'){var bs=document.createElement('div')
+bs.className='bst'
+bs.textContent=P('best')
+bx.appendChild(bs)}var h4=document.createElement('h4')
+h4.textContent=pname(k)
+bx.appendChild(h4)
+var ds=document.createElement('p')
+ds.className='ds'
+ds.textContent=P('d_'+k)
+bx.appendChild(ds)
+var pr=document.createElement('div')
+pr.className='pr'
+if(k==='free'){pr.innerHTML='<b></b>'
+pr.querySelector('b').textContent=eur(0)}else{var v=PRICE[k][PER]
+pr.innerHTML='<b></b><span></span>'
+pr.querySelector('b').textContent=eur(v)
+pr.querySelector('span').textContent=PER==='m'?P('pm'):P('py')
+if(PER==='y'){var e=document.createElement('em')
+var s2=Math.round((1-PRICE[k].y/(PRICE[k].m*12))*100)
+e.textContent=P('eq',{v:eur(PRICE[k].y/12)})+(s2>0?' · '+P('save',{n:s2}):'')
+pr.appendChild(e)}}bx.appendChild(pr)
+var ul=document.createElement('ul')
+P('h_'+k).forEach((function(t){var li=document.createElement('li')
+li.innerHTML='<i>✓</i><span></span>'
+li.lastChild.textContent=t
+ul.appendChild(li)}))
+bx.appendChild(ul)
+var go=document.createElement('button')
+go.type='button'
+if(k===cur){go.className='go cur'
+go.textContent=P('yours')
+go.disabled=true}else if(k==='free'){go=null}else{go.className='go soon'
+go.textContent=P('soon')
+go.onclick=function(){try{haptic()}catch(e){}try{msg(P('soonx'))}catch(e){}}}if(go)bx.appendChild(go)
+w.appendChild(bx)}))
+var nt=document.createElement('div')
+nt.className='plnote'
+nt.textContent=P('vat')+' '+P('soonx')
+w.appendChild(nt)
+var cm=document.createElement('div')
+cm.className='plcmp'
+var h5=document.createElement('h5')
+h5.textContent=P('cmp')
+cm.appendChild(h5)
+var tb=document.createElement('div')
+tb.className='pltb'
+var hr=document.createElement('div')
+hr.className='pltr';[P('feat'),pname('free'),'Advanced','Premium'].forEach((function(t){var s=document.createElement('span')
+s.textContent=t
+hr.appendChild(s)}))
+tb.appendChild(hr)
+ROWS.forEach((function(r){var d=document.createElement('div')
+d.className='pltr'
+var s=document.createElement('span')
+s.textContent=P('r')[r[0]]
+d.appendChild(s)
+r[1].forEach((function(v,i){var c=document.createElement('span')
+c.textContent=val(v)
+c.className=v==='@no'?'no':i===1?'c2':i===2?'c3':''
+d.appendChild(c)}))
+tb.appendChild(d)}))
+cm.appendChild(tb)
+w.appendChild(cm)}var oRP=renderProfile
+renderProfile=function(){if(PF.page==='plan'&&window.NXACCT&&NXACCT()){var p=$('pf-screen'),st=PF.keep?p.scrollTop:0
+PF.keep=false
+p.innerHTML=''
+page(p)
+p.scrollTop=st
+return}if(PF.page==='plan')PF.page='account'
+oRP.apply(this,arguments)
+try{if(PF.page==='account')accCard($('pf-screen'))}catch(e){}}})()
