@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.58.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.59.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.58.4 — Retour à la dernière bougie plus malin
+### 🆕 Nouveautés de la 1.59.0 — Nettoyage du Profil
+
+- 🧹 Section « Soutenir le projet » avec les dons supprimée : NexusCharts se prépare aux formules **Free · Advanced · Premium**.
+- 📝 Mentions légales et Politique de confidentialité mises à jour (7 décembre 2026).
+
+### Auparavant, dans la 1.58.4 — Retour à la dernière bougie plus malin
 
 - ⏩ Le bouton pour revenir à la dernière bougie remet aussi l'**échelle des prix en automatique**, le graphique se réajuste tout seul ; il apparaît aussi quand les bougies sont sorties de l'écran en haut ou en bas.
 
@@ -77,10 +82,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎨 Couleurs de l'**Objectif** et du **Stop** modifiables avec la palette habituelle, opacité de la zone comprise.
 - ⏩ Le bouton pour revenir à la dernière bougie défile maintenant en douceur au lieu de sauter.
 
-### Auparavant, dans la 1.58.2 — Corrections du Bar Replay et des positions
+<details>
+<summary>Auparavant, dans la 1.58.2 — Corrections du Bar Replay et des positions</summary>
 
 - ⏪ **Bar Replay › Choisir une date** : après le saut, l'échelle des prix s'adapte toute seule, les bougies d'il y a des années s'affichent tout de suite ; la date sur la ligne affiche aussi l'année.
 - 📐 **Position longue/courte** : le Stop reste toujours du côté de la perte et l'Objectif du côté du gain ; l'entrée reste entre les deux, le R/R est donc toujours juste.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.58.1 — Bar Replay avec date et pips sur les positions</summary>
@@ -98,13 +106,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 👤 Nouvelle entrée **Compte** dans le Profil, au-dessus des Réglages : ton nom d'utilisateur et ton e-mail, puis E-mail, Mot de passe, Face ID, **Sessions actives** et Supprimer le compte, tout au même endroit.
 - ⚙️ Les **Réglages** ne contiennent plus que les éléments de l'app : apparence, langue, musique et données.
 - 📝 Politique de confidentialité et mentions légales : les chemins sont maintenant Profil › Compte.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.57.4 — Retouches</summary>
-
-- ✏️ Sous **Réglages**, le Profil indique ce que tu trouves à l'intérieur : apparence, langue, musique, compte et sécurité.
 
 </details>
 
@@ -276,7 +277,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.58.4) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.59.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

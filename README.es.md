@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.58.4-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.59.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.58.4 — Regreso a la última vela más inteligente
+### 🆕 Novedades de la 1.59.0 — Limpieza del Perfil
+
+- 🧹 Eliminada la sección «Apoya el proyecto» con las donaciones: NexusCharts se prepara para los planes **Free · Advanced · Premium**.
+- 📝 Notas legales y Política de Privacidad actualizadas (7 de diciembre de 2026).
+
+### Anteriormente, en la 1.58.4 — Regreso a la última vela más inteligente
 
 - ⏩ El botón para volver a la última vela también vuelve a poner la **escala de precios automática**, así el gráfico se ajusta solo; aparece también cuando las velas han quedado fuera de la pantalla por arriba o por abajo.
 
@@ -77,10 +82,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎨 Colores del **Objetivo** y del **Stop** editables con la paleta de siempre, con la opacidad de la zona.
 - ⏩ El botón para volver a la última vela ahora se desplaza con suavidad en lugar de saltar.
 
-### Anteriormente, en la 1.58.2 — Correcciones en Bar Replay y posiciones
+<details>
+<summary>Anteriormente, en la 1.58.2 — Correcciones en Bar Replay y posiciones</summary>
 
 - ⏪ **Bar Replay › Elegir fecha**: tras el salto la escala de precios se adapta sola, así las velas de hace años se ven enseguida; la fecha en la línea muestra también el año.
 - 📐 **Posición larga/corta**: el Stop se queda siempre del lado de la pérdida y el Objetivo del de la ganancia; la entrada queda entre los dos, así el R/R siempre es correcto.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.58.1 — Bar Replay con fecha y pips en las posiciones</summary>
@@ -98,13 +106,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 👤 Nuevo apartado **Cuenta** en el Perfil, encima de Ajustes: tu usuario y correo, y después Correo, Contraseña, Face ID, **Sesiones activas** y Eliminar cuenta, todo en un sitio.
 - ⚙️ **Ajustes** ahora solo contiene cosas de la app: apariencia, idioma, música y datos.
 - 📝 Política de Privacidad y notas legales: las rutas ahora son Perfil › Cuenta.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.57.4 — Retoques</summary>
-
-- ✏️ Bajo **Ajustes** el Perfil indica lo que encuentras dentro: apariencia, idioma, música, cuenta y seguridad.
 
 </details>
 
@@ -276,7 +277,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.58.4):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.59.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

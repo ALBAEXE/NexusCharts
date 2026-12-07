@@ -1,7 +1,9 @@
-# v1.58.4 — Smarter return to the latest candle
+# v1.59.0 — Profile cleanup
+### Removed
+- The "Support the project" donations section, its payment links and the thank-you message. NexusCharts is preparing Free, Advanced and Premium plans.
+
 ### Changed
-- The "back to the latest candle" button also turns the price scale back to automatic, so the chart fits the current candles after scrolling.
-- The button also appears when the latest candle is off screen vertically (for example after dragging the price scale).
+- Legal notes and Privacy Policy updated in 5 languages (7 December 2026): the voluntary contributions section and the related payment provider were removed.
 
 ### Documentation
 - README updated in 5 languages.

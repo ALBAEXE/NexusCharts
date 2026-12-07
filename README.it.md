@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.58.4-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.59.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.58.4 — Ritorno all'ultima candela più intelligente
+### 🆕 Novità della 1.59.0 — Pulizia del Profilo
+
+- 🧹 Tolta la sezione «Supporta il progetto» con le donazioni: NexusCharts si prepara ai piani **Free · Advanced · Premium**.
+- 📝 Note legali e Informativa Privacy aggiornate (7 dicembre 2026).
+
+### In precedenza, nella 1.58.4 — Ritorno all'ultima candela più intelligente
 
 - ⏩ Il tasto per tornare all'ultima candela rimette anche la **scala dei prezzi automatica**, così il grafico si riassesta da solo; compare anche quando le candele sono finite fuori dallo schermo in alto o in basso.
 
@@ -77,10 +82,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎨 Colori del **Target** e dello **Stop** modificabili con la solita tavolozza, con l'opacità della zona.
 - ⏩ Il tasto per tornare all'ultima candela ora scorre in modo fluido invece che di scatto.
 
-### In precedenza, nella 1.58.2 — Correzioni a Bar Replay e posizioni
+<details>
+<summary>In precedenza, nella 1.58.2 — Correzioni a Bar Replay e posizioni</summary>
 
 - ⏪ **Bar Replay › Scegli data**: dopo il salto la scala dei prezzi si adatta da sola, così le candele di anni fa si vedono subito; la data sulla linea mostra anche l'anno.
 - 📐 **Posizione long/short**: lo Stop resta sempre dal lato della perdita e il Target da quello del guadagno; l'ingresso resta tra i due, così il R/R è sempre giusto.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.58.1 — Bar Replay con data e pip sulle posizioni</summary>
@@ -98,13 +106,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 👤 Nuova voce **Account** nel Profilo, sopra Impostazioni: il tuo username ed email, poi Email, Password, Face ID, **Sessioni attive** ed Elimina account, tutto in un posto.
 - ⚙️ **Impostazioni** ora contiene solo le cose dell'app: aspetto, lingua, musica e dati.
 - 📝 Informativa Privacy e note legali: i percorsi ora sono Profilo › Account.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.57.4 — Ritocchi</summary>
-
-- ✏️ Sotto **Impostazioni** il Profilo dice cosa trovi dentro: aspetto, lingua, musica, account e sicurezza.
 
 </details>
 
@@ -276,7 +277,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.58.4):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.59.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
