@@ -1,12 +1,10 @@
-# v1.63.0 — Watchlist and symbol limits ready
+# v1.64.0 — Subscriptions ready
 ### Added
-- Per-plan limits for watchlists and symbols per list, with counters in "Your usage" on the Plan page.
-
-### Changed
-- The fixed cap of 20 watchlists is removed: on Premium watchlists are unlimited.
+- Advanced and Premium subscriptions prepared: secure checkout with Link (Stripe), a required confirmation to start immediately, automatic plan activation after payment, "Manage subscription" and "Change plan".
+- Plan page shows the next renewal date for subscriptions.
 
 ### Notes
-- Limits are switched off until subscriptions start, so nothing changes for users in this version. Items saved before a limit applies are never removed.
+- Payments are not open to users yet, so nothing changes in this version.
 
 ### Documentation
 - README updated in 5 languages.
