@@ -1,7 +1,6 @@
-# v1.64.1 — Clearer subscriptions
+# v1.64.2 — Clear plan changes
 ### Changed
-- A cancelled subscription shows "Active until … · Cancelled" on the Plan page.
-- Returning from the payment or subscription page refreshes the app and clears leftover messages.
+- A scheduled move to another plan is shown on the Plan page ("Moves to … on …").
 
 ### Documentation
 - README updated in 5 languages.

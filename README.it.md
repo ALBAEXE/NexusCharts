@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.64.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.64.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.64.1 — Abbonamenti più chiari
+### 🆕 Novità della 1.64.2 — Cambio di piano chiaro
+
+- 🔁 Se programmi il passaggio a un altro piano, la pagina Piano mostra «Dal … passa a …» e arriva un’email di conferma.
+
+### In precedenza, nella 1.64.1 — Abbonamenti più chiari
 
 - 🧾 Un abbonamento annullato ora si vede come «Attivo fino al … · Annullato» ed è confermato da un’email.
 - ✨ Tornando dalla pagina di pagamento l’app si aggiorna da sola, senza messaggi rimasti a metà.
@@ -77,10 +81,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 💳 Preparati gli abbonamenti Advanced e Premium: pagamento sicuro con Link (Stripe), conferma obbligatoria dell’avvio immediato, attivazione automatica del piano, email di attivazione, rinnovo e pagamento non riuscito, «Gestisci abbonamento».
 - 🔒 I pagamenti non sono ancora aperti: per ora tutto funziona come prima.
 
-### In precedenza, nella 1.63.0 — Limiti di watchlist e simboli pronti
+<details>
+<summary>In precedenza, nella 1.63.0 — Limiti di watchlist e simboli pronti</summary>
 
 - 📋 Preparati i limiti per piano di watchlist e simboli per lista, con contatore in «Il tuo utilizzo». Con Premium le watchlist sono senza limiti: tolto il vecchio tetto di 20 liste.
 - 🔒 Restano spenti finché non partono gli abbonamenti: per ora tutto funziona come prima. Quello che hai già salvato non viene mai tolto.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.62.0 — Limiti dei piani pronti</summary>
@@ -95,13 +102,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔐 Preparate le etichette dei piani **Advanced** e **Premium** e la scheda che spiega cosa sblocca ogni funzione. Restano spente finché non partono gli abbonamenti: per ora tutto funziona come prima.
 - 🏷️ Pagina Piano: lo sconto annuale indica che vale per Premium.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.60.0 — Pagina dei piani</summary>
-
-- ⭐ Nuova pagina **Profilo › Account › Piano**: il tuo piano attuale e il confronto **Free · Advanced · Premium** con prezzi mensili e annuali e tutte le differenze. I pagamenti arrivano a breve: per ora nessuna funzione cambia.
 
 </details>
 
@@ -273,7 +273,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.64.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.64.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
