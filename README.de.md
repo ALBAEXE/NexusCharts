@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.66.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.67.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.66.0 — Nutzungsbedingungen
+### 🆕 Neu in 1.67.0 — Immer aktuelle Preise
+
+- 💶 Die Planpreise kommen vom Server und sind immer aktuell: Ändern sie sich, aktualisiert sich die Plan-Seite von selbst.
+
+### Vorher in 1.66.0 — Nutzungsbedingungen
 
 - 📜 Neue öffentliche Seite mit den Nutzungsbedingungen (Pläne, Zahlungen, Verlängerung, Kündigung und Widerruf), auch erreichbar über „Über NexusCharts“ und die rechtlichen Hinweise.
 - ⏸️ Beim Wechsel zu einem niedrigeren Plan wird nichts gelöscht: Was über den neuen Plan hinausgeht, bleibt gespeichert, ist aber pausiert und kommt mit einem höheren Plan zurück.
@@ -78,9 +82,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🏅 Die Plan-Karte im Konto sieht für Free, Advanced und Premium unterschiedlich aus.
 - ✉️ Neue Willkommens-E-Mail mit den ersten Schritten.
 
-### Vorher in 1.64.2 — Klarer Planwechsel
+<details>
+<summary>Vorher in 1.64.2 — Klarer Planwechsel</summary>
 
 - 🔁 Wenn du den Wechsel zu einem anderen Plan planst, zeigt die Plan-Seite „Wechselt am … zu …“ und eine Bestätigungs-E-Mail kommt an.
+
+</details>
 
 <details>
 <summary>Vorher in 1.64.1 — Klarere Abos</summary>
@@ -95,14 +102,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 💳 Advanced- und Premium-Abos vorbereitet: sichere Zahlung mit Link (Stripe), verpflichtende Bestätigung des sofortigen Starts, automatische Aktivierung des Plans, E-Mails zu Aktivierung, Verlängerung und fehlgeschlagener Zahlung, „Abo verwalten“.
 - 🔒 Zahlungen sind noch nicht geöffnet: vorerst funktioniert alles wie bisher.
-
-</details>
-
-<details>
-<summary>Vorher in 1.63.0 — Watchlist- und Symbol-Limits vorbereitet</summary>
-
-- 📋 Plan-Limits für Watchlists und Symbole pro Liste vorbereitet, mit Zähler in „Deine Nutzung“. Mit Premium sind Watchlists unbegrenzt: Die alte Grenze von 20 Listen entfällt.
-- 🔒 Sie bleiben aus, bis die Abos starten: vorerst funktioniert alles wie bisher. Bereits Gespeichertes wird nie entfernt.
 
 </details>
 
@@ -275,7 +274,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.66.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.67.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

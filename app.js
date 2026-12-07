@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.66.0'
+const VERSION='1.67.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17156,6 +17156,20 @@ function P(k,o){var L=PL[lang]||PL.it,s=L[k]!=null?L[k]:PL.it[k]
 if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
 return s}var ROWS=[['ind',['3','10','@inf']],['scr',['3','15','@inf']],['multi',['1','2','@m4']],['types',['@cls','@cls','@all']],['tfc',['@no','@yes','@yes']],['vp',['@no','@yes','@yes']],['cmp',['@no','@yes','@yes']],['hist',['10000','30000','@h2011']],['rp',['@h1','@alltf','@alltfd']],['st',['@pan','@full','@fullh']],['wl',['1','10','@inf']],['wls',['30','500','@inf']],['ly',['1','10','@inf']],['alp',['3','100','@inf']],['alt',['1','30','@inf']],['dev',['2','3','5']],['vid',['@sig','@sig','@nosig']],['sup',['@norm','@norm','@prio']],['of',['@no','@no','@yes']]]
 var PRICE={adv:{m:37.99,y:455.99},pre:{m:69.99,y:587.99}}
+function applyP(q){var ch=false;[['adv','m'],['adv','y'],['pre','m'],['pre','y']].forEach((function(k){var x=q&&q[k[0]+'_'+k[1]]
+if(x&&x.c==='eur'&&x.a>0){var v=Math.round(x.a)/100
+if(PRICE[k[0]][k[1]]!==v){PRICE[k[0]][k[1]]=v
+ch=true}}}))
+return ch}try{var pc0=JSON.parse(localStorage.getItem('nx_prices')||'null')
+if(pc0&&pc0.p)applyP(pc0.p)}catch(e){}var lastPr=0
+function loadPrices(minAge){if(Date.now()-lastPr<(minAge||30*6e4))return
+lastPr=Date.now()
+try{fetch('https://nexus-auth.nexuscharts.workers.dev/v1/prices',{method:'POST',headers:{'content-type':'application/json'},body:'{}',cache:'no-store'}).then((function(r){return r.json()})).then((function(r){if(!r||!r.ok||!r.prices)return
+try{localStorage.setItem('nx_prices',JSON.stringify({t:Date.now(),p:r.prices}))}catch(e){}if(applyP(r.prices)){try{if(PF&&PF.page==='plan'&&document.body.dataset.tab!=='ch'){PF.keep=true
+renderProfile()}}catch(e){}}})).catch((function(){}))}catch(e){}}window.nxLoadPrices=function(){lastPr=0
+loadPrices(1)}
+setTimeout((function(){loadPrices()}),5e3)
+document.addEventListener('visibilitychange',(function(){if(!document.hidden)loadPrices()}))
 function loc(){return typeof LOC!=='undefined'&&LOC[lang]||'it-IT'}function eur(n){try{return n.toLocaleString(loc(),{style:'currency',currency:'EUR'})}catch(e){return n.toFixed(2)+' €'}}function num(v){return/^\d+$/.test(v)?(+v).toLocaleString(loc()):v}function val(v){return v.charAt(0)==='@'?P('v')[v.slice(1)]||v:num(v)}function day(t){try{return new Date(t).toLocaleDateString(loc(),{day:'numeric',month:'long',year:'numeric'})}catch(e){return''}}function pname(p){return p==='pre'?'Premium':p==='adv'?'Advanced':P('free')}var KP='nx_plan'
 function readPlan(){try{var x=JSON.parse(localStorage.getItem(KP)||'null')
 if(x&&x.u===((NXAuth.user()||{}).username||''))return x.plan||null}catch(e){}return null}window.NXPLAN=null
@@ -17230,7 +17244,7 @@ txt()}if(x<1)b._raf=requestAnimationFrame(f)
 else{b.textContent=eur(to)
 b._raf=0}})(t0)
 var fx=[{filter:'blur(0)',opacity:1,transform:'none'},{filter:'blur(7px)',opacity:.35,transform:'translateY(-3px) scale(.97)',offset:.45},{filter:'blur(0)',opacity:1,transform:'none'}];[b,sp].forEach((function(el){el.animate(fx,{duration:D,easing:'ease-in-out'})}))
-em.animate([{filter:'blur(0)',opacity:1},{filter:'blur(6px)',opacity:0,offset:.5},{filter:'blur(0)',opacity:1}],{duration:D,easing:'ease-in-out'})}))}function page(p){pfSub(p,P('row'))
+em.animate([{filter:'blur(0)',opacity:1},{filter:'blur(6px)',opacity:0,offset:.5},{filter:'blur(0)',opacity:1}],{duration:D,easing:'ease-in-out'})}))}function page(p){try{loadPrices(2*6e4)}catch(e){}pfSub(p,P('row'))
 try{var bk=p.querySelector('.pfback')
 if(bk){bk.lastChild.textContent={it:'Account',en:'Account',es:'Cuenta',fr:'Compte',de:'Konto'}[lang]||'Account'
 bk.onclick=function(){PF.page='account'
