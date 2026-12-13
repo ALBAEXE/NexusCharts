@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.72.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.73.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.72.0 — Piani aggiornati all’istante
+### 🆕 Novità della 1.73.0 — Notifiche più ordinate
+
+- 🔔 Pagina Notifiche riorganizzata: in cima l’interruttore generale e una riga per ogni tipo di notifica, con il riassunto di cosa è acceso.
+- 🌍 Le sessioni di mercato hanno una pagina tutta loro con le quattro città e la scelta apertura/chiusura.
+
+### In precedenza, nella 1.72.0 — Piani aggiornati all’istante
 
 - ⚡ Limiti, prezzi e offerte dei piani si aggiornano all’istante nell’app aperta, senza chiuderla.
 - 👤 Quando il tuo piano cambia, la tua app lo mostra subito.
@@ -77,12 +82,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🏷️ Il risparmio dell'annuale si vede con un bollino dorato, il prezzo di prima barrato e quanto risparmi.
 - 🔥 Le offerte a tempo hanno un banner con la data di fine e i giorni che mancano.
 
-### In precedenza, nella 1.70.0 — Piani più chiari
+<details>
+<summary>In precedenza, nella 1.70.0 — Piani più chiari</summary>
 
 - 💎 Il piano attivo si vede accanto al tuo username nel Profilo: toccalo per aprire la pagina Piano.
 - ✅ La pagina Piano elenca solo le funzioni che oggi ci sono nell'app.
 - 🆓 Il piano Free ora dice «Gratis per sempre».
 - 🔄 Limiti e tabella di confronto sono sempre quelli dei piani attuali, senza aggiornare l'app.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.69.1 — Manutenzione</summary>
@@ -98,13 +106,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔒 Le funzioni di un piano superiore hanno un lucchetto: toccalo per vedere cosa fanno e in quale piano sono incluse.
 - 💳 Ti abboni da **Profilo › Account › Piano**, mensile o annuale. I pagamenti sono gestiti da Link (Stripe); gestisci o annulli quando vuoi dalla stessa pagina.
 - ⏸️ Superare i limiti di un piano non cancella niente: quello in più resta in pausa e torna con un piano superiore.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.68.1 — Prezzi più rapidi</summary>
-
-- 🔧 I prezzi aggiornati compaiono più in fretta nella pagina Piano.
 
 </details>
 
@@ -277,7 +278,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.72.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.73.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

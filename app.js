@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.72.0'
+const VERSION='1.73.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17971,4 +17971,136 @@ c.setAttribute('aria-label',nm)}c.querySelector('.ar').hidden=p==='pre'}catch(e)
 document.addEventListener('nxplan',(function(){setTimeout(paint,0)}));(function wait(){var pf=document.getElementById('pf-screen')
 if(!pf)return setTimeout(wait,400)
 new MutationObserver((function(){setTimeout(paint,0)})).observe(pf,{childList:true,subtree:true})
-paint()})()})()
+paint()})()})();(function(){var NC={it:{alsum:'Quando il prezzo tocca un alert',alT:'Alert di prezzo',types:'Tipi di notifica',on:'Attive',off:'Spente',all4:'Tutte le sessioni',o:'apertura',c:'chiusura',and:' e ',need:'Accendi prima le notifiche qui sopra',sess:'Quali sessioni',when:'Quando avvisarti',alx:'Ti avvisiamo quando il prezzo tocca uno dei tuoi alert, anche ad app chiusa. Gli alert li crei dal grafico.',sesx:'Ti avvisiamo quando una sessione di mercato apre o chiude.'},en:{alsum:'When price touches an alert',alT:'Price alerts',types:'Notification types',on:'On',off:'Off',all4:'All sessions',o:'open',c:'close',and:' and ',need:'Turn on notifications above first',sess:'Which sessions',when:'When to notify you',alx:'We let you know when the price touches one of your alerts, even with the app closed. You create alerts from the chart.',sesx:'We let you know when a market session opens or closes.'},es:{alsum:'Cuando el precio toca una alerta',alT:'Alertas de precio',types:'Tipos de notificación',on:'Activas',off:'Desactivadas',all4:'Todas las sesiones',o:'apertura',c:'cierre',and:' y ',need:'Activa primero las notificaciones de arriba',sess:'Qué sesiones',when:'Cuándo avisarte',alx:'Te avisamos cuando el precio toca una de tus alertas, incluso con la app cerrada. Las alertas se crean desde el gráfico.',sesx:'Te avisamos cuando una sesión de mercado abre o cierra.'},fr:{alsum:'Quand le prix touche une alerte',alT:'Alertes de prix',types:'Types de notifications',on:'Activées',off:'Désactivées',all4:'Toutes les séances',o:'ouverture',c:'fermeture',and:' et ',need:'Active d’abord les notifications ci-dessus',sess:'Quelles séances',when:'Quand te prévenir',alx:'On te prévient quand le prix touche une de tes alertes, même avec l’app fermée. Les alertes se créent depuis le graphique.',sesx:'On te prévient quand une séance de marché ouvre ou ferme.'},de:{alsum:'Wenn der Preis einen Alarm berührt',alT:'Preisalarme',types:'Mitteilungsarten',on:'An',off:'Aus',all4:'Alle Sitzungen',o:'Öffnung',c:'Schließung',and:' und ',need:'Schalte zuerst oben die Mitteilungen ein',sess:'Welche Sitzungen',when:'Wann benachrichtigen',alx:'Wir melden uns, wenn der Preis einen deiner Alarme berührt, auch bei geschlossener App. Alarme erstellst du im Chart.',sesx:'Wir melden uns, wenn eine Marktsitzung öffnet oder schließt.'}}
+function T(k){var L=NC[lang]||NC.en
+return L[k]!=null?L[k]:NC.en[k]}var COL=['#26a69a','#ef5350','#5b8def','#d9a441']
+var IC={al:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/><circle cx="8" cy="12" r="1.2" fill="currentColor"/></svg>',ses:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',chev:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>'}
+try{var st=document.createElement('style')
+st.textContent='.ntcs{display:flex;flex-direction:column;gap:10px;padding:0 0 4px}'+'.ntc{display:flex;align-items:center;gap:13px;width:100%;box-sizing:border-box;margin:0;padding:13px 14px 13px 13px;border-radius:24px;border:1px solid var(--line);background:transparent;color:var(--fg);font:inherit;text-align:left;-webkit-tap-highlight-color:transparent;transition:transform .15s,background .2s}'+'.ntc:active{transform:scale(.985);background:color-mix(in srgb,var(--fg) 5%,transparent)}.ntc.dis{opacity:.55}'+'.ntc .ic{flex:none;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}.ntc .ic svg{width:22px;height:22px}'+'.ntc .tx{flex:1;min-width:0}.ntc .tx b{display:block;font-size:16px;font-weight:600}.ntc .tx small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'+'.ntc .st{flex:none;font-style:normal;font-family:var(--d3m,ui-monospace,monospace);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:color-mix(in srgb,var(--fg) 8%,transparent);color:var(--muted)}'+'.ntc .st.on{background:color-mix(in srgb,var(--gold,#c9a95c) 18%,transparent);color:var(--goldfg,#c9a95c)}.ntc .cv{flex:none;color:var(--muted);display:flex}'+'.ntdx{margin:2px 18px 14px;font-size:13.5px;line-height:1.5;color:var(--muted)}'+'.ntsg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 6px}.ntsg button{display:flex;align-items:center;gap:8px;width:100%;min-width:0;height:48px;margin:0;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:15px;font-weight:600;text-align:left;transition:background .2s,color .2s,border-color .2s}'+'.ntsg button i{flex:none;width:9px;height:9px;border-radius:50%;opacity:.45}.ntsg button span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ntsg button.on{color:var(--fg);border-color:color-mix(in srgb,var(--c) 60%,transparent);background:color-mix(in srgb,var(--c) 12%,transparent)}.ntsg button.on i{opacity:1;box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent)}'+'.ntsg button:disabled{opacity:.45}.ntsg.when button{justify-content:center}'+'@media (max-width:350px){.ntsg button{font-size:14px;padding:0 10px}.ntc .st{display:none}}'
+document.head.appendChild(st)}catch(e){}function swRow(wrap,title,sub,on,dis,fn){var r=document.createElement('label')
+r.className='swrow'+(dis?' dis':'')
+r.innerHTML='<span class="nt3t"><b></b><small></small></span>'
+r.querySelector('b').textContent=title
+r.querySelector('small').textContent=sub
+var i=document.createElement('input')
+i.type='checkbox'
+i.setAttribute('switch','')
+i.checked=!!on
+i.disabled=!!dis
+i.onchange=function(){fn(i.checked,i,r)}
+r.appendChild(i)
+wrap.appendChild(r)
+return r}function sesSum(){var c=sespCfg()
+if(!c.on)return null
+var n=sesp('S'),on=n.filter((function(x,i){return c.s[i]}))
+var a=on.length===4?T('all4'):on.length?on.join(', '):'—'
+var w=c.o&&c.c?T('o')+T('and')+T('c'):c.o?T('o'):c.c?T('c'):'—'
+return a+' · '+w}function back(p,to,label){var bk=p.querySelector('.pfback')
+if(!bk)return
+bk.lastChild.textContent=label
+bk.onclick=function(){PF.page=to
+renderProfile()
+p.classList.add('pfout')
+setTimeout((function(){p.classList.remove('pfout')}),400)}}function cat(box,k,title,sum,on,dis){var b=document.createElement('button')
+b.type='button'
+b.className='ntc'+(dis?' dis':'')
+b.style.setProperty('--c',k==='al'?'#ff9800':'#5b8def')
+b.innerHTML='<i class="ic">'+IC[k]+'</i><span class="tx"><b></b><small></small></span><em class="st"></em><span class="cv">'+IC.chev+'</span>'
+b.querySelector('b').textContent=title
+b.querySelector('small').textContent=sum
+var s=b.querySelector('.st')
+s.textContent=on?T('on'):T('off')
+s.classList.toggle('on',!!on)
+b.onclick=function(){try{haptic()}catch(e){}PF.page=k==='al'?'ntal':'ntses'
+renderProfile()
+var p=$('pf-screen')
+p.classList.add('pfin')
+setTimeout((function(){p.classList.remove('pfin')}),400)}
+box.appendChild(b)
+return b}renderNotif=function(p){pfSub(p,nt('n'))
+var card=document.createElement('div')
+card.className='ntcard nt3'
+card.innerHTML='<i>'+PIC.bell+'</i><b>…</b><span></span>'
+card.children[2].textContent=nt('why')
+p.appendChild(card)
+var wrap=document.createElement('div')
+wrap.className='nt3w'
+p.appendChild(wrap)
+pushState().then((function(stt){var on=stt==='on'
+card.classList.toggle('on',on)
+card.children[1].textContent=on?nt('on'):nt('off')
+wrap.innerHTML=''
+shEl(wrap,'sh-l',nt3('sec'))
+if(stt==='old'||stt==='home'||stt==='denied'){shEl(wrap,'pfnote',nt(stt))
+return}swRow(wrap,nt3('dev'),nt3('devsub'),on,false,(async function(v,i,r){i.disabled=true
+r.querySelector('small').textContent=nt3('wait')
+try{if(v)await pushEnable()
+else await pushDisable()}catch(e){}try{haptic()}catch(e){}PF.keep=true
+renderProfile()}))
+shEl(wrap,'sh-l',T('types'))
+var box=document.createElement('div')
+box.className='ntcs'
+wrap.appendChild(box)
+var alOn=on&&alPushOn()
+cat(box,'al',T('alT'),on?alOn?T('alsum'):T('off'):T('need'),alOn,!on)
+var ss=sesSum()
+cat(box,'ses',sesp('sec'),on?ss||T('off'):T('need'),on&&!!ss,!on)})).catch((function(){}))}
+function detAl(p){pfSub(p,T('alT'))
+back(p,'notif',nt('n'))
+var wrap=document.createElement('div')
+wrap.className='nt3w'
+p.appendChild(wrap)
+shEl(wrap,'ntdx',T('alx'))
+pushState().then((function(stt){var on=stt==='on'
+swRow(wrap,alt('alpush'),on?alt('alpushsub'):alt('alneed'),on&&alPushOn(),!on,(function(v){try{localStorage.setItem('tc_alpush',v?'1':'0')}catch(e){}try{haptic()}catch(e){}alSync(0)}))})).catch((function(){}))}function detSes(p){pfSub(p,sesp('sec'))
+back(p,'notif',nt('n'))
+var wrap=document.createElement('div')
+wrap.className='nt3w'
+p.appendChild(wrap)
+shEl(wrap,'ntdx',T('sesx'))
+pushState().then((function(stt){var on=stt==='on',c=sespCfg()
+var sub=document.createElement('div')
+swRow(wrap,sesp('all'),on?sesp('allsub'):sesp('need'),on&&c.on,!on,(function(v){var k=sespCfg()
+k.on=v
+sespSave(k)
+try{haptic()}catch(e){}paint()}))
+wrap.appendChild(sub)
+shEl(sub,'sh-l',T('sess'))
+var g1=document.createElement('div')
+g1.className='ntsg'
+sub.appendChild(g1)
+sesp('S').forEach((function(n,i){var b=document.createElement('button')
+b.type='button'
+b.style.setProperty('--c',COL[i])
+b.innerHTML='<i></i><span></span>'
+b.querySelector('i').style.background=COL[i]
+b.querySelector('span').textContent=n
+b.onclick=function(){var k=sespCfg()
+k.s[i]=!k.s[i]
+if(!k.s.some(Boolean))k.s[i]=true
+sespSave(k)
+try{haptic()}catch(e){}paint()}
+g1.appendChild(b)}))
+shEl(sub,'sh-l',T('when'))
+var g2=document.createElement('div')
+g2.className='ntsg when'
+sub.appendChild(g2);[['o',sesp('o')],['c',sesp('c')]].forEach((function(z){var b=document.createElement('button')
+b.type='button'
+b.style.setProperty('--c','#c9a95c')
+b.innerHTML='<span></span>'
+b.querySelector('span').textContent=z[1]
+b.onclick=function(){var k=sespCfg()
+k[z[0]]=!k[z[0]]
+if(!k.o&&!k.c)k[z[0]]=true
+sespSave(k)
+try{haptic()}catch(e){}paint()}
+b.dataset.k=z[0]
+g2.appendChild(b)}))
+shEl(sub,'sesp-note',sesp('note'))
+function paint(){var k=sespCfg(),dis=!(on&&k.on);[].forEach.call(g1.children,(function(b,i){b.classList.toggle('on',!!k.s[i])
+b.disabled=dis}));[].forEach.call(g2.children,(function(b){b.classList.toggle('on',!!k[b.dataset.k])
+b.disabled=dis}))
+sub.style.opacity=dis?.55:1}paint()})).catch((function(){}))}var oRP=renderProfile
+renderProfile=function(){if(PF.page==='ntal'||PF.page==='ntses'){var p=$('pf-screen')
+p.innerHTML='';(PF.page==='ntal'?detAl:detSes)(p)
+return}return oRP.apply(this,arguments)}})()

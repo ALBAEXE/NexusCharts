@@ -1,7 +1,7 @@
-# v1.72.0 — Instant plan updates
+# v1.73.0 — Tidier notifications
 ### Changed
-- Plan limits, prices and offers update instantly in the open app.
-- A change to your plan shows up in your app right away.
+- The Notifications page shows the main switch and one row per notification type with a summary; each type has its own page.
+- Market session alerts have a dedicated page with the four sessions and open/close choices.
 
 ### Documentation
 - README updated in 5 languages.

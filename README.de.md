@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.72.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.73.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.72.0 — Pläne sofort aktuell
+### 🆕 Neu in 1.73.0 — Aufgeräumte Mitteilungen
+
+- 🔔 Mitteilungsseite neu geordnet: oben der Hauptschalter und eine Zeile pro Mitteilungsart mit einer Zusammenfassung, was an ist.
+- 🌍 Marktsitzungen haben eine eigene Seite mit den vier Städten und der Wahl Öffnung/Schließung.
+
+### Vorher in 1.72.0 — Pläne sofort aktuell
 
 - ⚡ Limits, Preise und Angebote der Pläne aktualisieren sich sofort in der geöffneten App, ohne sie zu schließen.
 - 👤 Wenn sich dein Plan ändert, zeigt deine App es sofort.
@@ -77,12 +82,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🏷️ Die Jahresersparnis wird mit einem goldenen Badge, dem durchgestrichenen alten Preis und deiner Ersparnis angezeigt.
 - 🔥 Zeitlich begrenzte Angebote haben ein eigenes Banner mit Enddatum und verbleibenden Tagen.
 
-### Vorher in 1.70.0 — Klarere Pläne
+<details>
+<summary>Vorher in 1.70.0 — Klarere Pläne</summary>
 
 - 💎 Dein aktiver Plan steht im Profil neben deinem Benutzernamen: Tippe darauf, um die Plan-Seite zu öffnen.
 - ✅ Die Plan-Seite zeigt nur Funktionen, die es heute in der App gibt.
 - 🆓 Der Free-Plan zeigt jetzt „Kostenlos für immer“.
 - 🔄 Limits und Vergleichstabelle passen immer zu den aktuellen Plänen, ohne App-Update.
+
+</details>
 
 <details>
 <summary>Vorher in 1.69.1 — Wartung</summary>
@@ -98,13 +106,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔒 Funktionen eines höheren Plans tragen ein Schloss: Tippe darauf, um zu sehen, was sie tun und in welchem Plan sie enthalten sind.
 - 💳 Abonniere unter **Profil › Konto › Plan**, monatlich oder jährlich. Zahlungen laufen über Link (Stripe); verwalten oder kündigen jederzeit auf derselben Seite.
 - ⏸️ Wer die Grenzen eines Plans überschreitet, verliert nichts: Das Zusätzliche wird pausiert und kommt mit einem höheren Plan zurück.
-
-</details>
-
-<details>
-<summary>Vorher in 1.68.1 — Schnellere Preise</summary>
-
-- 🔧 Aktualisierte Preise erscheinen schneller auf der Plan-Seite.
 
 </details>
 
@@ -278,7 +279,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.72.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.73.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
