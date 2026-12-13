@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.70.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.71.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.70.0 — Planes más claros
+### 🆕 Novedades de la 1.71.0 — Ofertas más claras
+
+- 🏷️ El ahorro anual se muestra con una etiqueta dorada, el precio anterior tachado y cuánto ahorras.
+- 🔥 Las ofertas por tiempo limitado tienen su propio banner con la fecha de fin y los días que quedan.
+
+### Anteriormente, en la 1.70.0 — Planes más claros
 
 - 💎 Tu plan activo se ve junto a tu nombre de usuario en el Perfil: tócalo para abrir la página del Plan.
 - ✅ La página del Plan muestra solo las funciones que hoy están en la app.
@@ -78,12 +83,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🔧 Mejoras internas en la gestión de las suscripciones.
 
-### Anteriormente, en la 1.69.0 — Llegan los planes
+<details>
+<summary>Anteriormente, en la 1.69.0 — Llegan los planes</summary>
 
 - 💎 Tres planes: **Free**, **Advanced** y **Premium**. Free sigue siendo gratis, con límites; Advanced y Premium desbloquean más gráficos, indicadores, historial y alertas.
 - 🔒 Las funciones de un plan superior llevan un candado: tócalo para ver qué hacen y en qué plan están incluidas.
 - 💳 Suscríbete desde **Perfil › Cuenta › Plan**, mensual o anual. Los pagos los gestiona Link (Stripe); gestiona o cancela cuando quieras desde la misma página.
 - ⏸️ Superar los límites de un plan no borra nada: lo que sobra queda en pausa y vuelve con un plan superior.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.68.1 — Precios más rápidos</summary>
@@ -96,13 +104,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.68.0 — Mantenimiento</summary>
 
 - 🔧 Mejoras internas en la gestión de planes y precios.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.67.0 — Precios siempre actualizados</summary>
-
-- 💶 Los precios de los planes llegan del servidor y son siempre los actuales: si cambian, la página del plan se actualiza sola.
 
 </details>
 
@@ -275,7 +276,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.70.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.71.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

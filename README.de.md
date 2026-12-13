@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.70.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.71.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.70.0 — Klarere Pläne
+### 🆕 Neu in 1.71.0 — Klarere Angebote
+
+- 🏷️ Die Jahresersparnis wird mit einem goldenen Badge, dem durchgestrichenen alten Preis und deiner Ersparnis angezeigt.
+- 🔥 Zeitlich begrenzte Angebote haben ein eigenes Banner mit Enddatum und verbleibenden Tagen.
+
+### Vorher in 1.70.0 — Klarere Pläne
 
 - 💎 Dein aktiver Plan steht im Profil neben deinem Benutzernamen: Tippe darauf, um die Plan-Seite zu öffnen.
 - ✅ Die Plan-Seite zeigt nur Funktionen, die es heute in der App gibt.
@@ -78,12 +83,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🔧 Interne Verbesserungen bei der Abo-Verwaltung.
 
-### Vorher in 1.69.0 — Die Pläne sind da
+<details>
+<summary>Vorher in 1.69.0 — Die Pläne sind da</summary>
 
 - 💎 Drei Pläne: **Free**, **Advanced** und **Premium**. Free bleibt kostenlos, mit Grenzen; Advanced und Premium schalten mehr Charts, Indikatoren, Historie und Alarme frei.
 - 🔒 Funktionen eines höheren Plans tragen ein Schloss: Tippe darauf, um zu sehen, was sie tun und in welchem Plan sie enthalten sind.
 - 💳 Abonniere unter **Profil › Konto › Plan**, monatlich oder jährlich. Zahlungen laufen über Link (Stripe); verwalten oder kündigen jederzeit auf derselben Seite.
 - ⏸️ Wer die Grenzen eines Plans überschreitet, verliert nichts: Das Zusätzliche wird pausiert und kommt mit einem höheren Plan zurück.
+
+</details>
 
 <details>
 <summary>Vorher in 1.68.1 — Schnellere Preise</summary>
@@ -96,13 +104,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.68.0 — Wartung</summary>
 
 - 🔧 Interne Verbesserungen bei der Verwaltung von Plänen und Preisen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.67.0 — Immer aktuelle Preise</summary>
-
-- 💶 Die Planpreise kommen vom Server und sind immer aktuell: Ändern sie sich, aktualisiert sich die Plan-Seite von selbst.
 
 </details>
 
@@ -276,7 +277,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.70.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.71.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
