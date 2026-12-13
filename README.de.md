@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.74.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.74.3 — Flüssigeres Paper Trading
+### 🆕 Neu in 1.75.0 — Direkt im Chart handeln
+
+- 👆 Tippe im Chart auf eine Position, um sie zu schließen, oder zieh „+ SL“ und „+ TP“, um sie zu setzen.
+- 🟢 Kaufen und Verkaufen zu jedem Preis über das Lang-Drück-Menü im Chart.
+- ⚙️ Trading-Einstellungen: Trading mit einem Tipp, Standard-Lots, automatischer SL/TP, Bestätigung vor dem Schließen.
+- 📈 Zieh den Finger über die Saldokurve, um jeden Schritt zu sehen.
+
+### Vorher in 1.74.3 — Flüssigeres Paper Trading
 
 - 🎯 Die Etiketten im Chart bleiben an ihren Linien, während du den Chart verschiebst oder zoomst.
 - ✨ Die Paper-Trading-Leiste zeigt das NexusCharts-Logo mit seinen Umlaufbahnen.
@@ -76,11 +83,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📋 Die Planseite zeigt Paper Trading auf jeder Plankarte, in einem eigenen Reiter des Vergleichs und in deiner Nutzung.
 
-### Vorher in 1.74.1 — Paper Trading nach deinem Geschmack
+<details>
+<summary>Vorher in 1.74.1 — Paper Trading nach deinem Geschmack</summary>
 
 - 🌍 Wähle die Kontowährung: Dollar, Euro, Pfund, Yen, Schweizer Franken und 13 weitere, jede mit ihrem Symbol.
 - ⚖️ Hebel von 1:1 bis 1:1000 mit einem Regler, gleich für alle Instrumente.
 - ✨ Paper Trading öffnest du jetzt über ein Banner oben im Chart-Hub.
+
+</details>
 
 <details>
 <summary>Vorher in 1.74.0 — Paper Trading</summary>
@@ -97,14 +107,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🔔 Mitteilungsseite neu geordnet: oben der Hauptschalter und eine Zeile pro Mitteilungsart mit einer Zusammenfassung, was an ist.
 - 🌍 Marktsitzungen haben eine eigene Seite mit den vier Städten und der Wahl Öffnung/Schließung.
-
-</details>
-
-<details>
-<summary>Vorher in 1.72.0 — Pläne sofort aktuell</summary>
-
-- ⚡ Limits, Preise und Angebote der Pläne aktualisieren sich sofort in der geöffneten App, ohne sie zu schließen.
-- 👤 Wenn sich dein Plan ändert, zeigt deine App es sofort.
 
 </details>
 
@@ -278,7 +280,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.74.3):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

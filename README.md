@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.74.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.74.3 — Smoother paper trading
+### 🆕 New in 1.75.0 — Trade from the chart
+
+- 👆 Tap a position on the chart to close it, or drag “+ SL” and “+ TP” to set them.
+- 🟢 Buy and Sell at any price from the long-press menu on the chart.
+- ⚙️ Trading settings: one-tap trading, default lots, automatic SL/TP, close confirmation.
+- 📈 Drag your finger along the balance curve to see each step.
+
+### Previously in 1.74.3 — Smoother paper trading
 
 - 🎯 Labels on the chart stay glued to their lines while you move or zoom the chart.
 - ✨ The paper trading bar shows the NexusCharts logo with its orbits.
@@ -76,11 +83,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📋 The Plan page shows paper trading on every plan card, in its own tab of the comparison table and in your usage.
 
-### Previously in 1.74.1 — Paper trading, your way
+<details>
+<summary>Previously in 1.74.1 — Paper trading, your way</summary>
 
 - 🌍 Choose the account currency: dollar, euro, pound, yen, Swiss franc and 13 more, each with its symbol.
 - ⚖️ Leverage from 1:1 to 1:1000 with one slider, the same for every instrument.
 - ✨ Paper trading now opens from a banner at the top of the Chart Hub.
+
+</details>
 
 <details>
 <summary>Previously in 1.74.0 — Paper trading</summary>
@@ -97,14 +107,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🔔 Notifications page reorganised: the main switch at the top and one row per notification type, with a summary of what is on.
 - 🌍 Market sessions have their own page with the four cities and open/close choices.
-
-</details>
-
-<details>
-<summary>Previously in 1.72.0 — Instant plan updates</summary>
-
-- ⚡ Plan limits, prices and offers update instantly in the open app, without closing it.
-- 👤 When your plan changes, your app shows it right away.
 
 </details>
 
@@ -277,7 +279,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.74.3):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
