@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.69.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.69.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.69.0 — Arrivano i piani
+### 🆕 Novità della 1.69.1 — Manutenzione
+
+- 🔧 Miglioramenti interni alla gestione degli abbonamenti.
+
+### In precedenza, nella 1.69.0 — Arrivano i piani
 
 - 💎 Tre piani: **Free**, **Advanced** e **Premium**. Free resta gratis, con dei limiti; Advanced e Premium sbloccano più grafici, indicatori, storico e alert.
 - 🔒 Le funzioni di un piano superiore hanno un lucchetto: toccalo per vedere cosa fanno e in quale piano sono incluse.
@@ -78,9 +82,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔧 I prezzi aggiornati compaiono più in fretta nella pagina Piano.
 
-### In precedenza, nella 1.68.0 — Manutenzione
+<details>
+<summary>In precedenza, nella 1.68.0 — Manutenzione</summary>
 
 - 🔧 Miglioramenti interni alla gestione dei piani e dei prezzi.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.67.0 — Prezzi sempre aggiornati</summary>
@@ -94,15 +101,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📜 Nuova pagina pubblica dei Termini di servizio (piani, pagamenti, rinnovo, disdetta e recesso), apribile anche da Informazioni su NexusCharts e dalle Note legali.
 - ⏸️ Passando a un piano più basso nulla viene cancellato: quello che supera il nuovo piano resta salvato ma va in pausa, e si riattiva tornando al piano superiore.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.65.0 — Pagina Piano rinnovata</summary>
-
-- ✨ Pagina Piano rifatta: i tre piani si scorrono di lato, i prezzi cambiano con un’animazione fluida tra Mensile e Annuale, il confronto è diviso in categorie.
-- 🏅 La scheda del piano nell’Account ha un aspetto diverso per Free, Advanced e Premium.
-- ✉️ Nuova email di benvenuto con i primi passi.
 
 </details>
 
@@ -275,7 +273,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.69.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.69.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

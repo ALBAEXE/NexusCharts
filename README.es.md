@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.69.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.69.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.69.0 — Llegan los planes
+### 🆕 Novedades de la 1.69.1 — Mantenimiento
+
+- 🔧 Mejoras internas en la gestión de las suscripciones.
+
+### Anteriormente, en la 1.69.0 — Llegan los planes
 
 - 💎 Tres planes: **Free**, **Advanced** y **Premium**. Free sigue siendo gratis, con límites; Advanced y Premium desbloquean más gráficos, indicadores, historial y alertas.
 - 🔒 Las funciones de un plan superior llevan un candado: tócalo para ver qué hacen y en qué plan están incluidas.
@@ -78,9 +82,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🔧 Los precios actualizados aparecen antes en la página del plan.
 
-### Anteriormente, en la 1.68.0 — Mantenimiento
+<details>
+<summary>Anteriormente, en la 1.68.0 — Mantenimiento</summary>
 
 - 🔧 Mejoras internas en la gestión de planes y precios.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.67.0 — Precios siempre actualizados</summary>
@@ -94,15 +101,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📜 Nueva página pública de Términos del servicio (planes, pagos, renovación, cancelación y desistimiento), accesible también desde Información sobre NexusCharts y los Avisos legales.
 - ⏸️ Al pasar a un plan inferior no se borra nada: lo que supera el nuevo plan sigue guardado pero queda en pausa, y vuelve al regresar a un plan superior.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.65.0 — Página del plan renovada</summary>
-
-- ✨ Página del plan renovada: los tres planes se deslizan de lado, los precios cambian con una animación fluida entre Mensual y Anual, y la comparación se divide en categorías.
-- 🏅 La tarjeta del plan en la Cuenta tiene un aspecto distinto para Free, Advanced y Premium.
-- ✉️ Nuevo email de bienvenida con los primeros pasos.
 
 </details>
 
@@ -275,7 +273,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.69.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.69.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

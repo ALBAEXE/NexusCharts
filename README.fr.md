@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.69.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.69.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.69.0 — Les formules arrivent
+### 🆕 Nouveautés de la 1.69.1 — Maintenance
+
+- 🔧 Améliorations internes de la gestion des abonnements.
+
+### Auparavant, dans la 1.69.0 — Les formules arrivent
 
 - 💎 Trois formules : **Free**, **Advanced** et **Premium**. Free reste gratuite, avec des limites ; Advanced et Premium débloquent plus de graphiques, d’indicateurs, d’historique et d’alertes.
 - 🔒 Les fonctions d’une formule supérieure portent un cadenas : touchez-le pour voir ce qu’elles font et dans quelle formule elles sont incluses.
@@ -78,9 +82,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔧 Les prix mis à jour apparaissent plus vite sur la page Formule.
 
-### Auparavant, dans la 1.68.0 — Maintenance
+<details>
+<summary>Auparavant, dans la 1.68.0 — Maintenance</summary>
 
 - 🔧 Améliorations internes de la gestion des formules et des prix.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.67.0 — Prix toujours à jour</summary>
@@ -94,15 +101,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📜 Nouvelle page publique des Conditions d’utilisation (formules, paiements, renouvellement, résiliation et rétractation), accessible aussi depuis À propos de NexusCharts et les Mentions légales.
 - ⏸️ En passant à une formule inférieure, rien n’est supprimé : ce qui dépasse la nouvelle formule reste enregistré mais en pause, et revient avec une formule supérieure.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.65.0 — Page Formule repensée</summary>
-
-- ✨ Page Formule repensée : les trois formules défilent sur le côté, les prix changent avec une animation fluide entre Mensuel et Annuel, et la comparaison est répartie par catégories.
-- 🏅 La carte de la formule dans le Compte a un aspect différent pour Free, Advanced et Premium.
-- ✉️ Nouvel e-mail de bienvenue avec les premiers pas.
 
 </details>
 
@@ -275,7 +273,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.69.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.69.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

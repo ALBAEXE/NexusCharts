@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.69.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.69.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.69.0 — Die Pläne sind da
+### 🆕 Neu in 1.69.1 — Wartung
+
+- 🔧 Interne Verbesserungen bei der Abo-Verwaltung.
+
+### Vorher in 1.69.0 — Die Pläne sind da
 
 - 💎 Drei Pläne: **Free**, **Advanced** und **Premium**. Free bleibt kostenlos, mit Grenzen; Advanced und Premium schalten mehr Charts, Indikatoren, Historie und Alarme frei.
 - 🔒 Funktionen eines höheren Plans tragen ein Schloss: Tippe darauf, um zu sehen, was sie tun und in welchem Plan sie enthalten sind.
@@ -78,9 +82,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🔧 Aktualisierte Preise erscheinen schneller auf der Plan-Seite.
 
-### Vorher in 1.68.0 — Wartung
+<details>
+<summary>Vorher in 1.68.0 — Wartung</summary>
 
 - 🔧 Interne Verbesserungen bei der Verwaltung von Plänen und Preisen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.67.0 — Immer aktuelle Preise</summary>
@@ -94,15 +101,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📜 Neue öffentliche Seite mit den Nutzungsbedingungen (Pläne, Zahlungen, Verlängerung, Kündigung und Widerruf), auch erreichbar über „Über NexusCharts“ und die rechtlichen Hinweise.
 - ⏸️ Beim Wechsel zu einem niedrigeren Plan wird nichts gelöscht: Was über den neuen Plan hinausgeht, bleibt gespeichert, ist aber pausiert und kommt mit einem höheren Plan zurück.
-
-</details>
-
-<details>
-<summary>Vorher in 1.65.0 — Neue Plan-Seite</summary>
-
-- ✨ Neue Plan-Seite: Die drei Pläne lassen sich seitlich wischen, Preise wechseln mit einer flüssigen Animation zwischen Monatlich und Jährlich, und der Vergleich ist in Kategorien aufgeteilt.
-- 🏅 Die Plan-Karte im Konto sieht für Free, Advanced und Premium unterschiedlich aus.
-- ✉️ Neue Willkommens-E-Mail mit den ersten Schritten.
 
 </details>
 
@@ -276,7 +274,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.69.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.69.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
