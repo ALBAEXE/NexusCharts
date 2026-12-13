@@ -1,13 +1,16 @@
-# v1.74.0 — Paper trading
+# v1.74.1 — Paper trading, your way
 ### Added
-- Paper trading: simulated accounts with a chosen starting balance and leverage, real prices and a small simulated spread.
-- Market, limit and stop orders with lots, margin, free margin, stop loss, take profit, partial close and stop-out.
-- Order ticket with risk in money, pips and percent of the account, risk/reward and position size from risk.
-- Entry, stop loss, take profit and pending order lines on the chart; labels can be dragged to move levels.
-- Account page with equity, history, statistics and balance curve; several accounts per user.
-- Levels reached while the app is closed are applied from 1-minute candles when it reopens.
-- Push notifications for stop loss, take profit and filled pending orders while the app is closed, with their own switch in Notifications.
-- Number of paper accounts per plan, shown in the plan comparison.
+- Account currency chosen when opening a paper account: USD, EUR, GBP, JPY, CHF and 13 more (AUD, CAD, NZD, SEK, NOK, PLN, HUF, TRY, MXN, ZAR, SGD, HKD, CNH), each with its symbol; balances, P&L and margin are converted with live rates.
+- Leverage slider from 1:1 to 1:1000, applied to every instrument.
+
+### Changed
+- Paper trading opens from a banner at the top of the Chart Hub, with the animated logo; the same logo appears when opening an account.
+- Notification type icons use the same outline style as the Profile rows.
+- Paper trading notifications show the account currency symbol.
+
+### Fixed
+- P&L of positions on pairs quoted in currencies such as MXN or SEK.
+- Starting balance buttons no longer wrap on narrow screens.
 
 ### Documentation
 - README updated in 5 languages.

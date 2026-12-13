@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.74.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.74.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.74.0 — Paper trading
+### 🆕 Novedades de la 1.74.1 — Paper trading a tu manera
+
+- 🌍 Elige la divisa de la cuenta: dólar, euro, libra, yen, franco suizo y 13 más, cada una con su símbolo.
+- ⚖️ Apalancamiento de 1:1 a 1:1000 con un solo control, igual para todos los instrumentos.
+- ✨ El paper trading ahora se abre desde un banner arriba del Hub del gráfico.
+
+### Anteriormente, en la 1.74.0 — Paper trading
 
 - 📈 Paper trading: abre una cuenta simulada con el saldo que quieras y opera con precios reales — órdenes a mercado, límite y stop, lotes, apalancamiento, margen, stop loss y take profit.
 - 🎯 Líneas de entrada, SL y TP en el gráfico: arrastra la etiqueta para mover el SL, el TP o una orden pendiente.
@@ -79,10 +85,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔔 Página de Notificaciones reorganizada: arriba el interruptor general y una fila por cada tipo de notificación, con un resumen de lo activado.
 - 🌍 Las sesiones de mercado tienen su propia página con las cuatro ciudades y la elección apertura/cierre.
 
-### Anteriormente, en la 1.72.0 — Planes actualizados al instante
+<details>
+<summary>Anteriormente, en la 1.72.0 — Planes actualizados al instante</summary>
 
 - ⚡ Los límites, precios y ofertas de los planes se actualizan al instante en la app abierta, sin cerrarla.
 - 👤 Cuando cambia tu plan, tu app lo muestra enseguida.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.71.0 — Ofertas más claras</summary>
@@ -99,13 +108,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✅ La página del Plan muestra solo las funciones que hoy están en la app.
 - 🆓 El plan Free ahora dice «Gratis para siempre».
 - 🔄 Los límites y la tabla comparativa siempre coinciden con los planes actuales, sin actualizar la app.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.69.1 — Mantenimiento</summary>
-
-- 🔧 Mejoras internas en la gestión de las suscripciones.
 
 </details>
 
@@ -278,7 +280,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.74.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.74.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

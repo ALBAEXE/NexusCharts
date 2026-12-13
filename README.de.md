@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.74.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.74.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.74.0 — Paper Trading
+### 🆕 Neu in 1.74.1 — Paper Trading nach deinem Geschmack
+
+- 🌍 Wähle die Kontowährung: Dollar, Euro, Pfund, Yen, Schweizer Franken und 13 weitere, jede mit ihrem Symbol.
+- ⚖️ Hebel von 1:1 bis 1:1000 mit einem Regler, gleich für alle Instrumente.
+- ✨ Paper Trading öffnest du jetzt über ein Banner oben im Chart-Hub.
+
+### Vorher in 1.74.0 — Paper Trading
 
 - 📈 Paper Trading: Eröffne ein simuliertes Konto mit dem Guthaben deiner Wahl und trade mit echten Preisen — Markt-, Limit- und Stop-Orders, Lots, Hebel, Margin, Stop Loss und Take Profit.
 - 🎯 Einstiegs-, SL- und TP-Linien im Chart: Zieh das Etikett, um SL, TP oder eine wartende Order zu verschieben.
@@ -79,10 +85,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔔 Mitteilungsseite neu geordnet: oben der Hauptschalter und eine Zeile pro Mitteilungsart mit einer Zusammenfassung, was an ist.
 - 🌍 Marktsitzungen haben eine eigene Seite mit den vier Städten und der Wahl Öffnung/Schließung.
 
-### Vorher in 1.72.0 — Pläne sofort aktuell
+<details>
+<summary>Vorher in 1.72.0 — Pläne sofort aktuell</summary>
 
 - ⚡ Limits, Preise und Angebote der Pläne aktualisieren sich sofort in der geöffneten App, ohne sie zu schließen.
 - 👤 Wenn sich dein Plan ändert, zeigt deine App es sofort.
+
+</details>
 
 <details>
 <summary>Vorher in 1.71.0 — Klarere Angebote</summary>
@@ -99,13 +108,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✅ Die Plan-Seite zeigt nur Funktionen, die es heute in der App gibt.
 - 🆓 Der Free-Plan zeigt jetzt „Kostenlos für immer“.
 - 🔄 Limits und Vergleichstabelle passen immer zu den aktuellen Plänen, ohne App-Update.
-
-</details>
-
-<details>
-<summary>Vorher in 1.69.1 — Wartung</summary>
-
-- 🔧 Interne Verbesserungen bei der Abo-Verwaltung.
 
 </details>
 
@@ -279,7 +281,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.74.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.74.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
