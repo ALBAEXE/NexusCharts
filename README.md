@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.71.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.72.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.71.0 — Clearer offers
+### 🆕 New in 1.72.0 — Instant plan updates
+
+- ⚡ Plan limits, prices and offers update instantly in the open app, without closing it.
+- 👤 When your plan changes, your app shows it right away.
+
+### Previously in 1.71.0 — Clearer offers
 
 - 🏷️ Yearly savings are shown with a golden badge, the old price crossed out and how much you save.
 - 🔥 Limited-time offers get their own banner with the end date and the days left.
@@ -79,9 +84,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🆓 The Free plan now reads “Free forever”.
 - 🔄 Plan limits and the comparison table always match the current plans, with no update needed.
 
-### Previously in 1.69.1 — Maintenance
+<details>
+<summary>Previously in 1.69.1 — Maintenance</summary>
 
 - 🔧 Internal improvements to subscription management.
+
+</details>
 
 <details>
 <summary>Previously in 1.69.0 — Plans are here</summary>
@@ -97,13 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.68.1 — Faster prices</summary>
 
 - 🔧 Updated prices show up faster on the Plan page.
-
-</details>
-
-<details>
-<summary>Previously in 1.68.0 — Maintenance</summary>
-
-- 🔧 Internal improvements to plan and price management.
 
 </details>
 
@@ -276,7 +277,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.71.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.72.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

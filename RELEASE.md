@@ -1,7 +1,7 @@
-# v1.71.0 — Clearer offers
+# v1.72.0 — Instant plan updates
 ### Changed
-- Yearly savings on the Plan page are shown with a badge, the crossed-out previous price and the amount saved.
-- Limited-time offers show a banner with the end date and the days left.
+- Plan limits, prices and offers update instantly in the open app.
+- A change to your plan shows up in your app right away.
 
 ### Documentation
 - README updated in 5 languages.
