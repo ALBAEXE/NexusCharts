@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.73.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.74.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.73.0 — Notifiche più ordinate
+### 🆕 Novità della 1.74.0 — Paper trading
+
+- 📈 Paper trading: apri un conto simulato con il saldo che vuoi e fai trading con prezzi reali — ordini a mercato, limite e stop, lotti, leva, margine, stop loss e take profit.
+- 🎯 Linee di entrata, SL e TP sul grafico: trascini l’etichetta per spostare SL, TP o un ordine in attesa.
+- 📊 Pagina del conto con equity, storico e statistiche (vincenti, profit factor, drawdown).
+- 🔔 Notifica quando scatta uno stop loss, un take profit o un ordine in attesa, anche ad app chiusa.
+
+### In precedenza, nella 1.73.0 — Notifiche più ordinate
 
 - 🔔 Pagina Notifiche riorganizzata: in cima l’interruttore generale e una riga per ogni tipo di notifica, con il riassunto di cosa è acceso.
 - 🌍 Le sessioni di mercato hanno una pagina tutta loro con le quattro città e la scelta apertura/chiusura.
@@ -77,10 +84,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚡ Limiti, prezzi e offerte dei piani si aggiornano all’istante nell’app aperta, senza chiuderla.
 - 👤 Quando il tuo piano cambia, la tua app lo mostra subito.
 
-### In precedenza, nella 1.71.0 — Offerte più chiare
+<details>
+<summary>In precedenza, nella 1.71.0 — Offerte più chiare</summary>
 
 - 🏷️ Il risparmio dell'annuale si vede con un bollino dorato, il prezzo di prima barrato e quanto risparmi.
 - 🔥 Le offerte a tempo hanno un banner con la data di fine e i giorni che mancano.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.70.0 — Piani più chiari</summary>
@@ -96,16 +106,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.69.1 — Manutenzione</summary>
 
 - 🔧 Miglioramenti interni alla gestione degli abbonamenti.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.69.0 — Arrivano i piani</summary>
-
-- 💎 Tre piani: **Free**, **Advanced** e **Premium**. Free resta gratis, con dei limiti; Advanced e Premium sbloccano più grafici, indicatori, storico e alert.
-- 🔒 Le funzioni di un piano superiore hanno un lucchetto: toccalo per vedere cosa fanno e in quale piano sono incluse.
-- 💳 Ti abboni da **Profilo › Account › Piano**, mensile o annuale. I pagamenti sono gestiti da Link (Stripe); gestisci o annulli quando vuoi dalla stessa pagina.
-- ⏸️ Superare i limiti di un piano non cancella niente: quello in più resta in pausa e torna con un piano superiore.
 
 </details>
 
@@ -278,7 +278,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.73.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.74.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

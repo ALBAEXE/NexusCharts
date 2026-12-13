@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.73.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.74.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.73.0 — Notificaciones más ordenadas
+### 🆕 Novedades de la 1.74.0 — Paper trading
+
+- 📈 Paper trading: abre una cuenta simulada con el saldo que quieras y opera con precios reales — órdenes a mercado, límite y stop, lotes, apalancamiento, margen, stop loss y take profit.
+- 🎯 Líneas de entrada, SL y TP en el gráfico: arrastra la etiqueta para mover el SL, el TP o una orden pendiente.
+- 📊 Página de la cuenta con equity, historial y estadísticas (ganadoras, profit factor, drawdown).
+- 🔔 Aviso cuando salta un stop loss, un take profit o una orden pendiente, incluso con la app cerrada.
+
+### Anteriormente, en la 1.73.0 — Notificaciones más ordenadas
 
 - 🔔 Página de Notificaciones reorganizada: arriba el interruptor general y una fila por cada tipo de notificación, con un resumen de lo activado.
 - 🌍 Las sesiones de mercado tienen su propia página con las cuatro ciudades y la elección apertura/cierre.
@@ -77,10 +84,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⚡ Los límites, precios y ofertas de los planes se actualizan al instante en la app abierta, sin cerrarla.
 - 👤 Cuando cambia tu plan, tu app lo muestra enseguida.
 
-### Anteriormente, en la 1.71.0 — Ofertas más claras
+<details>
+<summary>Anteriormente, en la 1.71.0 — Ofertas más claras</summary>
 
 - 🏷️ El ahorro anual se muestra con una etiqueta dorada, el precio anterior tachado y cuánto ahorras.
 - 🔥 Las ofertas por tiempo limitado tienen su propio banner con la fecha de fin y los días que quedan.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.70.0 — Planes más claros</summary>
@@ -96,16 +106,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.69.1 — Mantenimiento</summary>
 
 - 🔧 Mejoras internas en la gestión de las suscripciones.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.69.0 — Llegan los planes</summary>
-
-- 💎 Tres planes: **Free**, **Advanced** y **Premium**. Free sigue siendo gratis, con límites; Advanced y Premium desbloquean más gráficos, indicadores, historial y alertas.
-- 🔒 Las funciones de un plan superior llevan un candado: tócalo para ver qué hacen y en qué plan están incluidas.
-- 💳 Suscríbete desde **Perfil › Cuenta › Plan**, mensual o anual. Los pagos los gestiona Link (Stripe); gestiona o cancela cuando quieras desde la misma página.
-- ⏸️ Superar los límites de un plan no borra nada: lo que sobra queda en pausa y vuelve con un plan superior.
 
 </details>
 
@@ -278,7 +278,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.73.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.74.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

@@ -1,10 +1,10 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.73.0'
+const VERSION='1.74.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
 var SP=Storage.prototype,oSet=SP.setItem,oRem=SP.removeItem,oGet=SP.getItem
-var EX={tc_watch:1,tc_sym:1,'nexuscharts.watchlists.v1':1,tc_chart:1,tc_ind:1,tc_indfav:1,tc_inddef:1,tc_scripts:1,tc_sdraft:1,tc_layouts:1,tc_lycur:1,tc_alerts:1,tc_tffav:1,tc_tfcus:1,tc_dfav:1,tc_dcolc:1,tc_multi:1,tc_pfdash:1,tc_wmtx2:1}
+var EX={tc_paper:1,tc_watch:1,tc_sym:1,'nexuscharts.watchlists.v1':1,tc_chart:1,tc_ind:1,tc_indfav:1,tc_inddef:1,tc_scripts:1,tc_sdraft:1,tc_layouts:1,tc_lycur:1,tc_alerts:1,tc_tffav:1,tc_tfcus:1,tc_dfav:1,tc_dcolc:1,tc_multi:1,tc_pfdash:1,tc_wmtx2:1}
 var PRE=/^tc_(draw|note)_[A-Za-z0-9_.:-]{1,120}$/
 function isS(k){k=String(k)
 return EX[k]===1||PRE.test(k)}function g(k){try{return oGet.call(LS,k)}catch(e){return null}}function s(k,v){try{oSet.call(LS,k,v)
@@ -3672,7 +3672,8 @@ const nxk=n=>{try{const r=window.NXReg&&NXReg.regOf(n)
 return r&&NXReg.active(n)?r.k:null}catch(e){return null}}
 const list=alPushOn()?ALERTS.filter((a=>a.active&&BYN[a.sym])).map((a=>({id:a.id,sym:a.sym,tid:BYN[a.sym].tid,route:BYN[a.sym].route,k:nxk(a.sym),p:a.price,dir:a.dir,dec:alDec(a.sym),ts:a.ts}))).filter((x=>x.k||!BYN[x.sym].nx)).slice(0,50):[]
 const ack=AL_ACK.slice()
-const res=await fetch(WORKER+'/alerts/sync',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:s.toJSON(),lang,alerts:list,ack})})
+let pp=[]
+try{if(document.hidden&&window.NXPAPER)pp=NXPAPER.pp()}catch(e){}const res=await fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:s.toJSON(),lang,alerts:list,ack,pp})})
 if(!res.ok)return
 AL_ACK=AL_ACK.filter((x=>!ack.includes(x)))
 const j=await res.json()
@@ -3686,7 +3687,9 @@ ch=true}AL_ACK.push(f.id)}))
 if(ch){saveAlerts()
 refreshAlertLines()
 if(HUB.open)hubRender()}alSync(300)}}catch(e){}}setTimeout((()=>alSync(0)),7e3)
-document.addEventListener('visibilitychange',(()=>{if(!document.hidden)alSync(800)}))
+document.addEventListener('visibilitychange',(()=>{if(!document.hidden)alSync(800)
+else{try{if(window.NXPAPER&&NXPAPER.state().acc.some((a=>a.pos.length||a.ord.length))){clearTimeout(alSyncT)
+alSyncNow()}}catch(e){}}}))
 function alWhen(ms){try{return new Date(ms).toLocaleString(LOC[lang]||'it-IT',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return''}}function alRow(b,a){const on=a.active,r=document.createElement('div')
 r.className='alrow'+(on?'':' off')
 const it=BYN[a.sym]
@@ -11531,6 +11534,9 @@ for(var j2=0;j2<INST.length;j2++)if(+INST[j2].tid===id2&&symOf(INST[j2].name)){s
 break}}catch(e){}}return oA.apply(this,arguments)}}catch(e){}function live(){return!!(S.ws&&S.ws.readyState===1&&Date.now()-S.wsOk<5e3&&Date.now()>S.off)}S.live=live
 window.NXNY={kind:nyKind,day:nyTDay,h4:ny4ms}
 window.NXLIVE=function(n){try{return live()&&!!S.last[symOf(n)]}catch(e){return false}}
+window.NXQ=function(n){try{if(!live())return null
+var x=S.last[symOf(n)]
+return x&&isFinite(x.m)?x:null}catch(e){return null}}
 function open(){if(S.ws||document.hidden||!usable())return
 var c=cred()
 if(!c)return
@@ -11566,7 +11572,7 @@ open()}}))
 setInterval((function(){if(!S.ws)open()}),5e3)
 function sub(){if(!S.ws||S.ws.readyState!==1)return
 var want=[]
-try{(cur?[cur]:[]).concat(window.MC&&MC.sym&&MC.sym()||[]).concat(WATCH).forEach((function(n){var s=symOf(n)
+try{(cur?[cur]:[]).concat(window.NXPAPER?NXPAPER.syms():[]).concat(window.MC&&MC.sym&&MC.sym()||[]).concat(WATCH).forEach((function(n){var s=symOf(n)
 if(s&&want.indexOf(s)<0)want.push(s)}))}catch(e){}want=want.slice(0,40)
 var k=want.join(',')
 if(k===S.subKey)return
@@ -17151,11 +17157,11 @@ if(last<Date.now()-sec*2){MORE=true
 var k=cur+'|'+res
 barsFor(BYN[cur],res,last+1,Math.min(Date.now(),last+sec*15e3)).then((function(b){if(cur+'|'+res!==k||!RP.on)return
 var add=(b||[]).filter((function(x){return x.t>last}))
-if(add.length)RP.full=RP.full.concat(add)})).catch((function(){})).finally((function(){MORE=false}))}}}catch(e){}return oStep.apply(this,arguments)}})();(function(){var PL={it:{row:'Piano',free:'Free',cur:'Il tuo piano',forever:'Gratis, senza scadenza',until:'Attivo fino al {d}',ren:'Si rinnova il {d}',cxl:'Annullato, non si rinnova',nx:'Dal {d} passa a {q}',unl:'Senza scadenza',man:'Attivato dal team NexusCharts',sub:'Abbonamento',m:'Mensile',y:'Annuale',save:'risparmi {n}%',pm:'/mese',py:'/anno',eq:'{v} al mese',vat:'Prezzi IVA inclusa.',best:'Il più completo',yours:'Il tuo piano',soon:'Presto disponibile',soonx:'I pagamenti con carta, Apple Pay e Google Pay arrivano a breve. Ti avviseremo nell’app.',cmp:'Confronta i piani',feat:'Funzione',hl:'Cosa trovi',rowsub:'Free · Advanced · Premium',rowcur:'Attivo fino al {d}',rowunl:'Senza scadenza',d_free:'Per iniziare e provare NexusCharts.',d_adv:'Per chi analizza i mercati ogni giorno.',d_pre:'Tutto illimitato, con ogni funzione dell’app.',h_free:['3 indicatori per grafico','10.000 candele di storico','Bar Replay da 1H in su','3 alert di prezzo','Tutti gli strumenti di disegno'],h_adv:['10 indicatori per grafico e 15 script','30.000 candele di storico','Bar Replay su tutti i timeframe','Volume Profile e timeframe personalizzati','100 alert di prezzo e 30 tecnici','2 grafici insieme e 10 layout'],h_pre:['Tutto illimitato: indicatori, script, layout, watchlist e alert','Tutto lo storico','Tutti i 18 tipi di grafico (Renko, Kagi, Point & Figure…)','Bar Replay con «Scegli data»','Assistenza prioritaria'],r:{ind:'Indicatori per grafico',scr:'I miei script',multi:'Grafici insieme',types:'Tipi di grafico',tfc:'Timeframe personalizzati',vp:'Volume Profile',cmp:'Confronto simboli',hist:'Storico candele',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlist',wls:'Simboli per watchlist',ly:'Layout salvati',alp:'Alert di prezzo',alt:'Alert su indicatori e disegni',dev:'Dispositivi insieme',vid:'Video da condividere',sup:'Assistenza',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Illimitati',yes:'✓',no:'—',cls:'Classici (10)',all:'Tutti (18)',h1:'Da 1H',alltf:'Tutti i timeframe',alltfd:'Tutti + Scegli data',pan:'Panoramica',full:'Completo',fullh:'Completo + tutto lo storico',h2011:'Tutto lo storico',sig:'Con firma',nosig:'Anche senza firma',norm:'Normale',prio:'Prioritaria',m4:'2 (4 su computer)'}},en:{row:'Plan',free:'Free',cur:'Your plan',forever:'Free, no end date',until:'Active until {d}',ren:'Renews on {d}',cxl:'Cancelled, won’t renew',nx:'Moves to {q} on {d}',unl:'No end date',man:'Activated by the NexusCharts team',sub:'Subscription',m:'Monthly',y:'Yearly',save:'save {n}%',pm:'/month',py:'/year',eq:'{v} a month',vat:'Prices include VAT.',best:'Most complete',yours:'Your plan',soon:'Coming soon',soonx:'Payments by card, Apple Pay and Google Pay are coming soon. We’ll let you know in the app.',cmp:'Compare plans',feat:'Feature',hl:'What you get',rowsub:'Free · Advanced · Premium',rowcur:'Active until {d}',rowunl:'No end date',d_free:'To get started and try NexusCharts.',d_adv:'For people who analyse the markets every day.',d_pre:'Everything unlimited, with every feature in the app.',h_free:['3 indicators per chart','10,000 candles of history','Bar Replay from 1H up','3 price alerts','All drawing tools'],h_adv:['10 indicators per chart and 15 scripts','30,000 candles of history','Bar Replay on every timeframe','Volume Profile and custom timeframes','100 price alerts and 30 technical alerts','2 charts at once and 10 layouts'],h_pre:['Everything unlimited: indicators, scripts, layouts, watchlists and alerts','The full history','All 18 chart types (Renko, Kagi, Point & Figure…)','Bar Replay with “Choose date”','Priority support'],r:{ind:'Indicators per chart',scr:'My scripts',multi:'Charts at once',types:'Chart types',tfc:'Custom timeframes',vp:'Volume Profile',cmp:'Symbol comparison',hist:'Candle history',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symbols per watchlist',ly:'Saved layouts',alp:'Price alerts',alt:'Indicator and drawing alerts',dev:'Devices at once',vid:'Shareable videos',sup:'Support',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Unlimited',yes:'✓',no:'—',cls:'Classic (10)',all:'All (18)',h1:'From 1H',alltf:'All timeframes',alltfd:'All + Choose date',pan:'Overview',full:'Full',fullh:'Full + all history',h2011:'All the history',sig:'With signature',nosig:'Also without signature',norm:'Standard',prio:'Priority',m4:'2 (4 on computer)'}},es:{row:'Plan',free:'Free',cur:'Tu plan',forever:'Gratis, sin caducidad',until:'Activo hasta el {d}',ren:'Se renueva el {d}',cxl:'Cancelada, no se renueva',nx:'Pasa a {q} el {d}',unl:'Sin caducidad',man:'Activado por el equipo de NexusCharts',sub:'Suscripción',m:'Mensual',y:'Anual',save:'ahorras un {n}%',pm:'/mes',py:'/año',eq:'{v} al mes',vat:'Precios con IVA incluido.',best:'El más completo',yours:'Tu plan',soon:'Próximamente',soonx:'Los pagos con tarjeta, Apple Pay y Google Pay llegan pronto. Te avisaremos en la app.',cmp:'Comparar planes',feat:'Función',hl:'Qué incluye',rowsub:'Free · Advanced · Premium',rowcur:'Activo hasta el {d}',rowunl:'Sin caducidad',d_free:'Para empezar y probar NexusCharts.',d_adv:'Para quien analiza los mercados cada día.',d_pre:'Todo ilimitado, con todas las funciones de la app.',h_free:['3 indicadores por gráfico','10.000 velas de histórico','Bar Replay desde 1H','3 alertas de precio','Todas las herramientas de dibujo'],h_adv:['10 indicadores por gráfico y 15 scripts','30.000 velas de histórico','Bar Replay en todas las temporalidades','Volume Profile y temporalidades personalizadas','100 alertas de precio y 30 técnicas','2 gráficos a la vez y 10 layouts'],h_pre:['Todo ilimitado: indicadores, scripts, layouts, watchlists y alertas','Todo el histórico','Los 18 tipos de gráfico (Renko, Kagi, Point & Figure…)','Bar Replay con «Elegir fecha»','Asistencia prioritaria'],r:{ind:'Indicadores por gráfico',scr:'Mis scripts',multi:'Gráficos a la vez',types:'Tipos de gráfico',tfc:'Temporalidades personalizadas',vp:'Volume Profile',cmp:'Comparar símbolos',hist:'Histórico de velas',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Símbolos por watchlist',ly:'Layouts guardados',alp:'Alertas de precio',alt:'Alertas de indicadores y dibujos',dev:'Dispositivos a la vez',vid:'Vídeos para compartir',sup:'Asistencia',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Ilimitados',yes:'✓',no:'—',cls:'Clásicos (10)',all:'Todos (18)',h1:'Desde 1H',alltf:'Todas',alltfd:'Todas + Elegir fecha',pan:'Resumen',full:'Completo',fullh:'Completo + todo el histórico',h2011:'Todo el histórico',sig:'Con firma',nosig:'También sin firma',norm:'Normal',prio:'Prioritaria',m4:'2 (4 en ordenador)'}},fr:{row:'Formule',free:'Free',cur:'Ta formule',forever:'Gratuite, sans date de fin',until:'Active jusqu’au {d}',ren:'Se renouvelle le {d}',cxl:'Résiliée, sans renouvellement',nx:'Passe à {q} le {d}',unl:'Sans date de fin',man:'Activée par l’équipe NexusCharts',sub:'Abonnement',m:'Mensuel',y:'Annuel',save:'tu économises {n} %',pm:'/mois',py:'/an',eq:'{v} par mois',vat:'Prix TVA incluse.',best:'La plus complète',yours:'Ta formule',soon:'Bientôt disponible',soonx:'Les paiements par carte, Apple Pay et Google Pay arrivent bientôt. On te prévient dans l’app.',cmp:'Comparer les formules',feat:'Fonction',hl:'Ce que tu as',rowsub:'Free · Advanced · Premium',rowcur:'Active jusqu’au {d}',rowunl:'Sans date de fin',d_free:'Pour commencer et essayer NexusCharts.',d_adv:'Pour qui analyse les marchés tous les jours.',d_pre:'Tout illimité, avec toutes les fonctions de l’app.',h_free:['3 indicateurs par graphique','10 000 bougies d’historique','Bar Replay à partir de 1H','3 alertes de prix','Tous les outils de dessin'],h_adv:['10 indicateurs par graphique et 15 scripts','30 000 bougies d’historique','Bar Replay sur toutes les unités de temps','Volume Profile et unités de temps personnalisées','100 alertes de prix et 30 techniques','2 graphiques à la fois et 10 layouts'],h_pre:['Tout illimité : indicateurs, scripts, layouts, watchlists et alertes','Tout l’historique','Les 18 types de graphique (Renko, Kagi, Point & Figure…)','Bar Replay avec « Choisir une date »','Assistance prioritaire'],r:{ind:'Indicateurs par graphique',scr:'Mes scripts',multi:'Graphiques à la fois',types:'Types de graphique',tfc:'Unités de temps personnalisées',vp:'Volume Profile',cmp:'Comparaison de symboles',hist:'Historique des bougies',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symboles par watchlist',ly:'Layouts enregistrés',alp:'Alertes de prix',alt:'Alertes sur indicateurs et dessins',dev:'Appareils à la fois',vid:'Vidéos à partager',sup:'Assistance',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Illimités',yes:'✓',no:'—',cls:'Classiques (10)',all:'Tous (18)',h1:'Dès 1H',alltf:'Toutes',alltfd:'Toutes + Choisir une date',pan:'Aperçu',full:'Complet',fullh:'Complet + tout l’historique',h2011:'Tout l’historique',sig:'Avec signature',nosig:'Aussi sans signature',norm:'Standard',prio:'Prioritaire',m4:'2 (4 sur ordinateur)'}},de:{row:'Plan',free:'Free',cur:'Dein Plan',forever:'Kostenlos, ohne Ablaufdatum',until:'Aktiv bis {d}',ren:'Verlängert sich am {d}',cxl:'Gekündigt, keine Verlängerung',nx:'Wechselt am {d} zu {q}',unl:'Ohne Ablaufdatum',man:'Vom NexusCharts-Team aktiviert',sub:'Abo',m:'Monatlich',y:'Jährlich',save:'{n} % gespart',pm:'/Monat',py:'/Jahr',eq:'{v} pro Monat',vat:'Preise inkl. MwSt.',best:'Am vollständigsten',yours:'Dein Plan',soon:'Bald verfügbar',soonx:'Zahlungen mit Karte, Apple Pay und Google Pay kommen bald. Wir sagen dir in der App Bescheid.',cmp:'Pläne vergleichen',feat:'Funktion',hl:'Was du bekommst',rowsub:'Free · Advanced · Premium',rowcur:'Aktiv bis {d}',rowunl:'Ohne Ablaufdatum',d_free:'Zum Einstieg und Ausprobieren.',d_adv:'Für alle, die jeden Tag die Märkte analysieren.',d_pre:'Alles unbegrenzt, mit allen Funktionen der App.',h_free:['3 Indikatoren pro Chart','10.000 Kerzen Historie','Bar Replay ab 1H','3 Preisalarme','Alle Zeichenwerkzeuge'],h_adv:['10 Indikatoren pro Chart und 15 Skripte','30.000 Kerzen Historie','Bar Replay in jedem Zeitrahmen','Volume Profile und eigene Zeitrahmen','100 Preisalarme und 30 technische Alarme','2 Charts gleichzeitig und 10 Layouts'],h_pre:['Alles unbegrenzt: Indikatoren, Skripte, Layouts, Watchlists und Alarme','Die gesamte Historie','Alle 18 Chart-Typen (Renko, Kagi, Point & Figure…)','Bar Replay mit „Datum wählen“','Bevorzugter Support'],r:{ind:'Indikatoren pro Chart',scr:'Meine Skripte',multi:'Charts gleichzeitig',types:'Chart-Typen',tfc:'Eigene Zeitrahmen',vp:'Volume Profile',cmp:'Symbolvergleich',hist:'Kerzen-Historie',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symbole pro Watchlist',ly:'Gespeicherte Layouts',alp:'Preisalarme',alt:'Alarme auf Indikatoren und Zeichnungen',dev:'Geräte gleichzeitig',vid:'Videos zum Teilen',sup:'Support',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Unbegrenzt',yes:'✓',no:'—',cls:'Klassisch (10)',all:'Alle (18)',h1:'Ab 1H',alltf:'Alle Zeitrahmen',alltfd:'Alle + Datum wählen',pan:'Übersicht',full:'Komplett',fullh:'Komplett + ganze Historie',h2011:'Gesamte Historie',sig:'Mit Signatur',nosig:'Auch ohne Signatur',norm:'Standard',prio:'Bevorzugt',m4:'2 (4 am Computer)'}}}
+if(add.length)RP.full=RP.full.concat(add)})).catch((function(){})).finally((function(){MORE=false}))}}}catch(e){}return oStep.apply(this,arguments)}})();(function(){var PL={it:{row:'Piano',free:'Free',cur:'Il tuo piano',forever:'Gratis, senza scadenza',until:'Attivo fino al {d}',ren:'Si rinnova il {d}',cxl:'Annullato, non si rinnova',nx:'Dal {d} passa a {q}',unl:'Senza scadenza',man:'Attivato dal team NexusCharts',sub:'Abbonamento',m:'Mensile',y:'Annuale',save:'risparmi {n}%',pm:'/mese',py:'/anno',eq:'{v} al mese',vat:'Prezzi IVA inclusa.',best:'Il più completo',yours:'Il tuo piano',soon:'Presto disponibile',soonx:'I pagamenti con carta, Apple Pay e Google Pay arrivano a breve. Ti avviseremo nell’app.',cmp:'Confronta i piani',feat:'Funzione',hl:'Cosa trovi',rowsub:'Free · Advanced · Premium',rowcur:'Attivo fino al {d}',rowunl:'Senza scadenza',d_free:'Per iniziare e provare NexusCharts.',d_adv:'Per chi analizza i mercati ogni giorno.',d_pre:'Tutto illimitato, con ogni funzione dell’app.',h_free:['3 indicatori per grafico','10.000 candele di storico','Bar Replay da 1H in su','3 alert di prezzo','Tutti gli strumenti di disegno'],h_adv:['10 indicatori per grafico e 15 script','30.000 candele di storico','Bar Replay su tutti i timeframe','Volume Profile e timeframe personalizzati','100 alert di prezzo e 30 tecnici','2 grafici insieme e 10 layout'],h_pre:['Tutto illimitato: indicatori, script, layout, watchlist e alert','Tutto lo storico','Tutti i 18 tipi di grafico (Renko, Kagi, Point & Figure…)','Bar Replay con «Scegli data»','Assistenza prioritaria'],r:{ppa:'Conti paper trading',ind:'Indicatori per grafico',scr:'I miei script',multi:'Grafici insieme',types:'Tipi di grafico',tfc:'Timeframe personalizzati',vp:'Volume Profile',cmp:'Confronto simboli',hist:'Storico candele',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlist',wls:'Simboli per watchlist',ly:'Layout salvati',alp:'Alert di prezzo',alt:'Alert su indicatori e disegni',dev:'Dispositivi insieme',vid:'Video da condividere',sup:'Assistenza',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Illimitati',yes:'✓',no:'—',cls:'Classici (10)',all:'Tutti (18)',h1:'Da 1H',alltf:'Tutti i timeframe',alltfd:'Tutti + Scegli data',pan:'Panoramica',full:'Completo',fullh:'Completo + tutto lo storico',h2011:'Tutto lo storico',sig:'Con firma',nosig:'Anche senza firma',norm:'Normale',prio:'Prioritaria',m4:'2 (4 su computer)'}},en:{row:'Plan',free:'Free',cur:'Your plan',forever:'Free, no end date',until:'Active until {d}',ren:'Renews on {d}',cxl:'Cancelled, won’t renew',nx:'Moves to {q} on {d}',unl:'No end date',man:'Activated by the NexusCharts team',sub:'Subscription',m:'Monthly',y:'Yearly',save:'save {n}%',pm:'/month',py:'/year',eq:'{v} a month',vat:'Prices include VAT.',best:'Most complete',yours:'Your plan',soon:'Coming soon',soonx:'Payments by card, Apple Pay and Google Pay are coming soon. We’ll let you know in the app.',cmp:'Compare plans',feat:'Feature',hl:'What you get',rowsub:'Free · Advanced · Premium',rowcur:'Active until {d}',rowunl:'No end date',d_free:'To get started and try NexusCharts.',d_adv:'For people who analyse the markets every day.',d_pre:'Everything unlimited, with every feature in the app.',h_free:['3 indicators per chart','10,000 candles of history','Bar Replay from 1H up','3 price alerts','All drawing tools'],h_adv:['10 indicators per chart and 15 scripts','30,000 candles of history','Bar Replay on every timeframe','Volume Profile and custom timeframes','100 price alerts and 30 technical alerts','2 charts at once and 10 layouts'],h_pre:['Everything unlimited: indicators, scripts, layouts, watchlists and alerts','The full history','All 18 chart types (Renko, Kagi, Point & Figure…)','Bar Replay with “Choose date”','Priority support'],r:{ppa:'Paper trading accounts',ind:'Indicators per chart',scr:'My scripts',multi:'Charts at once',types:'Chart types',tfc:'Custom timeframes',vp:'Volume Profile',cmp:'Symbol comparison',hist:'Candle history',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symbols per watchlist',ly:'Saved layouts',alp:'Price alerts',alt:'Indicator and drawing alerts',dev:'Devices at once',vid:'Shareable videos',sup:'Support',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Unlimited',yes:'✓',no:'—',cls:'Classic (10)',all:'All (18)',h1:'From 1H',alltf:'All timeframes',alltfd:'All + Choose date',pan:'Overview',full:'Full',fullh:'Full + all history',h2011:'All the history',sig:'With signature',nosig:'Also without signature',norm:'Standard',prio:'Priority',m4:'2 (4 on computer)'}},es:{row:'Plan',free:'Free',cur:'Tu plan',forever:'Gratis, sin caducidad',until:'Activo hasta el {d}',ren:'Se renueva el {d}',cxl:'Cancelada, no se renueva',nx:'Pasa a {q} el {d}',unl:'Sin caducidad',man:'Activado por el equipo de NexusCharts',sub:'Suscripción',m:'Mensual',y:'Anual',save:'ahorras un {n}%',pm:'/mes',py:'/año',eq:'{v} al mes',vat:'Precios con IVA incluido.',best:'El más completo',yours:'Tu plan',soon:'Próximamente',soonx:'Los pagos con tarjeta, Apple Pay y Google Pay llegan pronto. Te avisaremos en la app.',cmp:'Comparar planes',feat:'Función',hl:'Qué incluye',rowsub:'Free · Advanced · Premium',rowcur:'Activo hasta el {d}',rowunl:'Sin caducidad',d_free:'Para empezar y probar NexusCharts.',d_adv:'Para quien analiza los mercados cada día.',d_pre:'Todo ilimitado, con todas las funciones de la app.',h_free:['3 indicadores por gráfico','10.000 velas de histórico','Bar Replay desde 1H','3 alertas de precio','Todas las herramientas de dibujo'],h_adv:['10 indicadores por gráfico y 15 scripts','30.000 velas de histórico','Bar Replay en todas las temporalidades','Volume Profile y temporalidades personalizadas','100 alertas de precio y 30 técnicas','2 gráficos a la vez y 10 layouts'],h_pre:['Todo ilimitado: indicadores, scripts, layouts, watchlists y alertas','Todo el histórico','Los 18 tipos de gráfico (Renko, Kagi, Point & Figure…)','Bar Replay con «Elegir fecha»','Asistencia prioritaria'],r:{ppa:'Cuentas de paper trading',ind:'Indicadores por gráfico',scr:'Mis scripts',multi:'Gráficos a la vez',types:'Tipos de gráfico',tfc:'Temporalidades personalizadas',vp:'Volume Profile',cmp:'Comparar símbolos',hist:'Histórico de velas',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Símbolos por watchlist',ly:'Layouts guardados',alp:'Alertas de precio',alt:'Alertas de indicadores y dibujos',dev:'Dispositivos a la vez',vid:'Vídeos para compartir',sup:'Asistencia',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Ilimitados',yes:'✓',no:'—',cls:'Clásicos (10)',all:'Todos (18)',h1:'Desde 1H',alltf:'Todas',alltfd:'Todas + Elegir fecha',pan:'Resumen',full:'Completo',fullh:'Completo + todo el histórico',h2011:'Todo el histórico',sig:'Con firma',nosig:'También sin firma',norm:'Normal',prio:'Prioritaria',m4:'2 (4 en ordenador)'}},fr:{row:'Formule',free:'Free',cur:'Ta formule',forever:'Gratuite, sans date de fin',until:'Active jusqu’au {d}',ren:'Se renouvelle le {d}',cxl:'Résiliée, sans renouvellement',nx:'Passe à {q} le {d}',unl:'Sans date de fin',man:'Activée par l’équipe NexusCharts',sub:'Abonnement',m:'Mensuel',y:'Annuel',save:'tu économises {n} %',pm:'/mois',py:'/an',eq:'{v} par mois',vat:'Prix TVA incluse.',best:'La plus complète',yours:'Ta formule',soon:'Bientôt disponible',soonx:'Les paiements par carte, Apple Pay et Google Pay arrivent bientôt. On te prévient dans l’app.',cmp:'Comparer les formules',feat:'Fonction',hl:'Ce que tu as',rowsub:'Free · Advanced · Premium',rowcur:'Active jusqu’au {d}',rowunl:'Sans date de fin',d_free:'Pour commencer et essayer NexusCharts.',d_adv:'Pour qui analyse les marchés tous les jours.',d_pre:'Tout illimité, avec toutes les fonctions de l’app.',h_free:['3 indicateurs par graphique','10 000 bougies d’historique','Bar Replay à partir de 1H','3 alertes de prix','Tous les outils de dessin'],h_adv:['10 indicateurs par graphique et 15 scripts','30 000 bougies d’historique','Bar Replay sur toutes les unités de temps','Volume Profile et unités de temps personnalisées','100 alertes de prix et 30 techniques','2 graphiques à la fois et 10 layouts'],h_pre:['Tout illimité : indicateurs, scripts, layouts, watchlists et alertes','Tout l’historique','Les 18 types de graphique (Renko, Kagi, Point & Figure…)','Bar Replay avec « Choisir une date »','Assistance prioritaire'],r:{ppa:'Comptes de paper trading',ind:'Indicateurs par graphique',scr:'Mes scripts',multi:'Graphiques à la fois',types:'Types de graphique',tfc:'Unités de temps personnalisées',vp:'Volume Profile',cmp:'Comparaison de symboles',hist:'Historique des bougies',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symboles par watchlist',ly:'Layouts enregistrés',alp:'Alertes de prix',alt:'Alertes sur indicateurs et dessins',dev:'Appareils à la fois',vid:'Vidéos à partager',sup:'Assistance',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Illimités',yes:'✓',no:'—',cls:'Classiques (10)',all:'Tous (18)',h1:'Dès 1H',alltf:'Toutes',alltfd:'Toutes + Choisir une date',pan:'Aperçu',full:'Complet',fullh:'Complet + tout l’historique',h2011:'Tout l’historique',sig:'Avec signature',nosig:'Aussi sans signature',norm:'Standard',prio:'Prioritaire',m4:'2 (4 sur ordinateur)'}},de:{row:'Plan',free:'Free',cur:'Dein Plan',forever:'Kostenlos, ohne Ablaufdatum',until:'Aktiv bis {d}',ren:'Verlängert sich am {d}',cxl:'Gekündigt, keine Verlängerung',nx:'Wechselt am {d} zu {q}',unl:'Ohne Ablaufdatum',man:'Vom NexusCharts-Team aktiviert',sub:'Abo',m:'Monatlich',y:'Jährlich',save:'{n} % gespart',pm:'/Monat',py:'/Jahr',eq:'{v} pro Monat',vat:'Preise inkl. MwSt.',best:'Am vollständigsten',yours:'Dein Plan',soon:'Bald verfügbar',soonx:'Zahlungen mit Karte, Apple Pay und Google Pay kommen bald. Wir sagen dir in der App Bescheid.',cmp:'Pläne vergleichen',feat:'Funktion',hl:'Was du bekommst',rowsub:'Free · Advanced · Premium',rowcur:'Aktiv bis {d}',rowunl:'Ohne Ablaufdatum',d_free:'Zum Einstieg und Ausprobieren.',d_adv:'Für alle, die jeden Tag die Märkte analysieren.',d_pre:'Alles unbegrenzt, mit allen Funktionen der App.',h_free:['3 Indikatoren pro Chart','10.000 Kerzen Historie','Bar Replay ab 1H','3 Preisalarme','Alle Zeichenwerkzeuge'],h_adv:['10 Indikatoren pro Chart und 15 Skripte','30.000 Kerzen Historie','Bar Replay in jedem Zeitrahmen','Volume Profile und eigene Zeitrahmen','100 Preisalarme und 30 technische Alarme','2 Charts gleichzeitig und 10 Layouts'],h_pre:['Alles unbegrenzt: Indikatoren, Skripte, Layouts, Watchlists und Alarme','Die gesamte Historie','Alle 18 Chart-Typen (Renko, Kagi, Point & Figure…)','Bar Replay mit „Datum wählen“','Bevorzugter Support'],r:{ppa:'Paper-Trading-Konten',ind:'Indikatoren pro Chart',scr:'Meine Skripte',multi:'Charts gleichzeitig',types:'Chart-Typen',tfc:'Eigene Zeitrahmen',vp:'Volume Profile',cmp:'Symbolvergleich',hist:'Kerzen-Historie',rp:'Bar Replay',st:'Strategy Tester',wl:'Watchlists',wls:'Symbole pro Watchlist',ly:'Gespeicherte Layouts',alp:'Preisalarme',alt:'Alarme auf Indikatoren und Zeichnungen',dev:'Geräte gleichzeitig',vid:'Videos zum Teilen',sup:'Support',of:'Order Flow, Footprint, Bookmap'},v:{inf:'Unbegrenzt',yes:'✓',no:'—',cls:'Klassisch (10)',all:'Alle (18)',h1:'Ab 1H',alltf:'Alle Zeitrahmen',alltfd:'Alle + Datum wählen',pan:'Übersicht',full:'Komplett',fullh:'Komplett + ganze Historie',h2011:'Gesamte Historie',sig:'Mit Signatur',nosig:'Auch ohne Signatur',norm:'Standard',prio:'Bevorzugt',m4:'2 (4 am Computer)'}}}
 window.__nxPL=PL
 function P(k,o){var L=PL[lang]||PL.it,s=L[k]!=null?L[k]:PL.it[k]
 if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
-return s}var ROWS=[['ind',['3','10','@inf']],['scr',['3','15','@inf']],['multi',['1','2','@m4']],['types',['@cls','@cls','@all']],['tfc',['@no','@yes','@yes']],['vp',['@no','@yes','@yes']],['cmp',['@no','@yes','@yes']],['hist',['10000','30000','@h2011']],['rp',['@h1','@alltf','@alltfd']],['wl',['1','10','@inf']],['wls',['30','500','@inf']],['ly',['1','10','@inf']],['alp',['3','100','@inf']],['alt',['1','30','@inf']],['dev',['2','3','5']],['sup',['@norm','@norm','@prio']]]
+return s}var ROWS=[['ind',['3','10','@inf']],['scr',['3','15','@inf']],['multi',['1','2','@m4']],['types',['@cls','@cls','@all']],['tfc',['@no','@yes','@yes']],['vp',['@no','@yes','@yes']],['cmp',['@no','@yes','@yes']],['hist',['10000','30000','@h2011']],['rp',['@h1','@alltf','@alltfd']],['wl',['1','10','@inf']],['wls',['30','500','@inf']],['ly',['1','10','@inf']],['alp',['3','100','@inf']],['alt',['1','30','@inf']],['ppa',['1','3','@inf']],['dev',['2','3','5']],['sup',['@norm','@norm','@prio']]]
 window.__nxROWS=ROWS
 var PRICE={adv:{m:37.99,y:455.99},pre:{m:69.99,y:587.99}}
 function applyP(q){var ch=false;[['adv','m'],['adv','y'],['pre','m'],['pre','y']].forEach((function(k){var x=q&&q[k[0]+'_'+k[1]]
@@ -17534,9 +17540,9 @@ if(s)s.appendChild(nxLockChip('multi'))}}));[].forEach.call(document.querySelect
 if(locksOn())try{new MutationObserver((function(){if(dq)return
 dq=1
 requestAnimationFrame((function(){dq=0
-deco()}))})).observe(document.body,{childList:true,subtree:true})}catch(e){}document.addEventListener('nxplan',(function(){try{hubRender()}catch(e){}}))})();(function(){var LIM={free:{ind:3,scr:3,ly:1,alp:3,wl:1,wsy:30},adv:{ind:10,scr:15,ly:10,alp:100,wl:10,wsy:500},pre:{ind:Infinity,scr:Infinity,ly:Infinity,alp:Infinity,wl:Infinity,wsy:Infinity}}
+deco()}))})).observe(document.body,{childList:true,subtree:true})}catch(e){}document.addEventListener('nxplan',(function(){try{hubRender()}catch(e){}}))})();(function(){var LIM={free:{ind:3,scr:3,ly:1,alp:3,wl:1,wsy:30,ppa:1},adv:{ind:10,scr:15,ly:10,alp:100,wl:10,wsy:500,ppa:3},pre:{ppa:Infinity,ind:Infinity,scr:Infinity,ly:Infinity,alp:Infinity,wl:Infinity,wsy:Infinity}}
 window.__nxLIM=LIM
-var LX={it:{t:'Hai raggiunto il limite',x:'Con il piano {cur} puoi avere {n} {w}. {nx}',nxa:'Con Advanced arrivi a {a}, con Premium sono illimitati.',nxp:'Con Premium sono illimitati.',used:'{u} di {n}',see:'Scopri {p}',later:'Non ora',w:{ind:'indicatori per grafico',scr:'script salvati',ly:'layout salvati',alp:'alert di prezzo attivi',wl:'watchlist',wsy:'simboli per watchlist'},use:'Il tuo utilizzo',inf:'illimitati',keep:'Quelli oltre il limite restano salvati, ma in pausa finché non cambi piano.'},en:{t:'You’ve reached the limit',x:'On the {cur} plan you can have {n} {w}. {nx}',nxa:'With Advanced you get {a}, with Premium they are unlimited.',nxp:'With Premium they are unlimited.',used:'{u} of {n}',see:'See {p}',later:'Not now',w:{ind:'indicators per chart',scr:'saved scripts',ly:'saved layouts',alp:'active price alerts',wl:'watchlists',wsy:'symbols per watchlist'},use:'Your usage',inf:'unlimited',keep:'The ones over the limit stay saved, but paused until you change plan.'},es:{t:'Has llegado al límite',x:'Con el plan {cur} puedes tener {n} {w}. {nx}',nxa:'Con Advanced llegas a {a}, con Premium son ilimitados.',nxp:'Con Premium son ilimitados.',used:'{u} de {n}',see:'Ver {p}',later:'Ahora no',w:{ind:'indicadores por gráfico',scr:'scripts guardados',ly:'layouts guardados',alp:'alertas de precio activas',wl:'watchlists',wsy:'símbolos por watchlist'},use:'Tu uso',inf:'ilimitados',keep:'Los que superan el límite siguen guardados, pero en pausa hasta que cambies de plan.'},fr:{t:'Tu as atteint la limite',x:'Avec la formule {cur}, tu peux avoir {n} {w}. {nx}',nxa:'Avec Advanced tu passes à {a}, avec Premium c’est illimité.',nxp:'Avec Premium c’est illimité.',used:'{u} sur {n}',see:'Voir {p}',later:'Pas maintenant',w:{ind:'indicateurs par graphique',scr:'scripts enregistrés',ly:'layouts enregistrés',alp:'alertes de prix actives',wl:'watchlists',wsy:'symboles par watchlist'},use:'Ton utilisation',inf:'illimités',keep:'Ceux qui dépassent la limite restent enregistrés, mais en pause jusqu’à ce que tu changes de formule.'},de:{t:'Du hast das Limit erreicht',x:'Im {cur}-Plan kannst du {n} {w} haben. {nx}',nxa:'Mit Advanced bekommst du {a}, mit Premium unbegrenzt.',nxp:'Mit Premium unbegrenzt.',used:'{u} von {n}',see:'{p} ansehen',later:'Nicht jetzt',w:{ind:'Indikatoren pro Chart',scr:'gespeicherte Skripte',ly:'gespeicherte Layouts',alp:'aktive Preisalarme',wl:'Watchlists',wsy:'Symbole pro Watchlist'},use:'Deine Nutzung',inf:'unbegrenzt',keep:'Was über dem Limit liegt, bleibt gespeichert, aber pausiert, bis du den Plan wechselst.'}}
+var LX={it:{t:'Hai raggiunto il limite',x:'Con il piano {cur} puoi avere {n} {w}. {nx}',nxa:'Con Advanced arrivi a {a}, con Premium sono illimitati.',nxp:'Con Premium sono illimitati.',used:'{u} di {n}',see:'Scopri {p}',later:'Non ora',w:{ppa:'conti paper trading',ind:'indicatori per grafico',scr:'script salvati',ly:'layout salvati',alp:'alert di prezzo attivi',wl:'watchlist',wsy:'simboli per watchlist'},use:'Il tuo utilizzo',inf:'illimitati',keep:'Quelli oltre il limite restano salvati, ma in pausa finché non cambi piano.'},en:{t:'You’ve reached the limit',x:'On the {cur} plan you can have {n} {w}. {nx}',nxa:'With Advanced you get {a}, with Premium they are unlimited.',nxp:'With Premium they are unlimited.',used:'{u} of {n}',see:'See {p}',later:'Not now',w:{ppa:'paper trading accounts',ind:'indicators per chart',scr:'saved scripts',ly:'saved layouts',alp:'active price alerts',wl:'watchlists',wsy:'symbols per watchlist'},use:'Your usage',inf:'unlimited',keep:'The ones over the limit stay saved, but paused until you change plan.'},es:{t:'Has llegado al límite',x:'Con el plan {cur} puedes tener {n} {w}. {nx}',nxa:'Con Advanced llegas a {a}, con Premium son ilimitados.',nxp:'Con Premium son ilimitados.',used:'{u} de {n}',see:'Ver {p}',later:'Ahora no',w:{ppa:'cuentas de paper trading',ind:'indicadores por gráfico',scr:'scripts guardados',ly:'layouts guardados',alp:'alertas de precio activas',wl:'watchlists',wsy:'símbolos por watchlist'},use:'Tu uso',inf:'ilimitados',keep:'Los que superan el límite siguen guardados, pero en pausa hasta que cambies de plan.'},fr:{t:'Tu as atteint la limite',x:'Avec la formule {cur}, tu peux avoir {n} {w}. {nx}',nxa:'Avec Advanced tu passes à {a}, avec Premium c’est illimité.',nxp:'Avec Premium c’est illimité.',used:'{u} sur {n}',see:'Voir {p}',later:'Pas maintenant',w:{ppa:'comptes de paper trading',ind:'indicateurs par graphique',scr:'scripts enregistrés',ly:'layouts enregistrés',alp:'alertes de prix actives',wl:'watchlists',wsy:'symboles par watchlist'},use:'Ton utilisation',inf:'illimités',keep:'Ceux qui dépassent la limite restent enregistrés, mais en pause jusqu’à ce que tu changes de formule.'},de:{t:'Du hast das Limit erreicht',x:'Im {cur}-Plan kannst du {n} {w} haben. {nx}',nxa:'Mit Advanced bekommst du {a}, mit Premium unbegrenzt.',nxp:'Mit Premium unbegrenzt.',used:'{u} von {n}',see:'{p} ansehen',later:'Nicht jetzt',w:{ppa:'Paper-Trading-Konten',ind:'Indikatoren pro Chart',scr:'gespeicherte Skripte',ly:'gespeicherte Layouts',alp:'aktive Preisalarme',wl:'Watchlists',wsy:'Symbole pro Watchlist'},use:'Deine Nutzung',inf:'unbegrenzt',keep:'Was über dem Limit liegt, bleibt gespeichert, aber pausiert, bis du den Plan wechselst.'}}
 function X(k,o){var L=LX[lang]||LX.it,s=L[k]!=null?L[k]:LX.it[k]
 if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
 return s}function on(){return typeof window.nxLocksOn==='function'&&window.nxLocksOn()}function plan(){try{var u=window.NXAuth&&NXAuth.signedIn()&&NXAuth.user()
@@ -17896,7 +17902,7 @@ return o.call(this,e)}}}catch(e){}return r}}catch(e){}function fixAll(){if(!wind
 try{indFix()}catch(e){}try{alFix()}catch(e){}try{wlFix()}catch(e){}}window.nxPauseFix=fixAll
 document.addEventListener('nxplan',(function(){setTimeout(fixAll,50)}))
 setTimeout(fixAll,4e3)
-document.addEventListener('visibilitychange',(function(){if(!document.hidden)setTimeout(fixAll,800)}))})();(function(){var DEF={lim:{ind:[3,10,null],scr:[3,15,null],ly:[1,10,null],alp:[3,100,null],alt:[1,30,null],wl:[1,10,null],wsy:[30,500,null],dev:[2,3,5],hist:[1e4,3e4,null]},feat:{tfc:'adv',vp:'adv',cmp:'adv',multi:'adv',rpintra:'adv',types:'pre',rpdate:'pre'}}
+document.addEventListener('visibilitychange',(function(){if(!document.hidden)setTimeout(fixAll,800)}))})();(function(){var DEF={lim:{ind:[3,10,null],scr:[3,15,null],ly:[1,10,null],alp:[3,100,null],alt:[1,30,null],wl:[1,10,null],wsy:[30,500,null],dev:[2,3,5],hist:[1e4,3e4,null],ppa:[1,3,null]},feat:{tfc:'adv',vp:'adv',cmp:'adv',multi:'adv',rpintra:'adv',types:'pre',rpdate:'pre'}}
 window.NX_PLANCFG_DEF=DEF
 var HL={it:{ind:'{n} indicatori per grafico',indscr:'{a} indicatori per grafico e {b} script',hist:'{n} candele di storico',histall:'Tutto lo storico',rp1:'Bar Replay da 1H in su',rpall:'Bar Replay su tutti i timeframe',rpdate:'Bar Replay con «Scegli data»',alp:'{n} alert di prezzo',alpalt:'{a} alert di prezzo e {b} tecnici',ly:'{n} layout',mly:'2 grafici insieme e {n} layout',draw:'Tutti gli strumenti di disegno',f:{tfc:'timeframe personalizzati',vp:'Volume Profile',cmp:'confronto simboli',types:'tutti i 18 tipi di grafico'}},en:{ind:'{n} indicators per chart',indscr:'{a} indicators per chart and {b} scripts',hist:'{n} candles of history',histall:'The full history',rp1:'Bar Replay from 1H up',rpall:'Bar Replay on every timeframe',rpdate:'Bar Replay with “Choose date”',alp:'{n} price alerts',alpalt:'{a} price alerts and {b} technical alerts',ly:'{n} layouts',mly:'2 charts at once and {n} layouts',draw:'All drawing tools',f:{tfc:'custom timeframes',vp:'Volume Profile',cmp:'symbol comparison',types:'all 18 chart types'}},es:{ind:'{n} indicadores por gráfico',indscr:'{a} indicadores por gráfico y {b} scripts',hist:'{n} velas de histórico',histall:'Todo el histórico',rp1:'Bar Replay desde 1H',rpall:'Bar Replay en todos los timeframes',rpdate:'Bar Replay con «Elegir fecha»',alp:'{n} alertas de precio',alpalt:'{a} alertas de precio y {b} técnicas',ly:'{n} layouts',mly:'2 gráficos a la vez y {n} layouts',draw:'Todas las herramientas de dibujo',f:{tfc:'timeframes personalizados',vp:'Volume Profile',cmp:'comparar símbolos',types:'los 18 tipos de gráfico'}},fr:{ind:'{n} indicateurs par graphique',indscr:'{a} indicateurs par graphique et {b} scripts',hist:'{n} bougies d’historique',histall:'Tout l’historique',rp1:'Bar Replay dès 1H',rpall:'Bar Replay sur toutes les unités de temps',rpdate:'Bar Replay avec « Choisir une date »',alp:'{n} alertes de prix',alpalt:'{a} alertes de prix et {b} techniques',ly:'{n} layouts',mly:'2 graphiques à la fois et {n} layouts',draw:'Tous les outils de dessin',f:{tfc:'unités de temps personnalisées',vp:'Volume Profile',cmp:'comparaison de symboles',types:'les 18 types de graphique'}},de:{ind:'{n} Indikatoren pro Chart',indscr:'{a} Indikatoren pro Chart und {b} Skripte',hist:'{n} Kerzen Historie',histall:'Die gesamte Historie',rp1:'Bar Replay ab 1H',rpall:'Bar Replay in allen Zeitrahmen',rpdate:'Bar Replay mit „Datum wählen“',alp:'{n} Preisalarme',alpalt:'{a} Preisalarme und {b} technische',ly:'{n} Layouts',mly:'2 Charts gleichzeitig und {n} Layouts',draw:'Alle Zeichenwerkzeuge',f:{tfc:'eigene Zeitrahmen',vp:'Volume Profile',cmp:'Symbolvergleich',types:'alle 18 Charttypen'}}}
 var RK={free:0,adv:1,pre:2},PI=['free','adv','pre']
@@ -17933,9 +17939,9 @@ CUR=c
 var N=window.__nxNEED
 if(N)Object.keys(c.feat).forEach((function(k){N[k]=c.feat[k]==='all'?null:c.feat[k]}))
 var LM=window.__nxLIM
-if(LM)PI.forEach((function(p,i){['ind','scr','ly','alp','wl','wsy','alt'].forEach((function(k){LM[p][k]=c.lim[k][i]==null?Infinity:c.lim[k][i]}))}))
+if(LM)PI.forEach((function(p,i){['ind','scr','ly','alp','wl','wsy','alt','ppa'].forEach((function(k){LM[p][k]=c.lim[k][i]==null?Infinity:c.lim[k][i]}))}))
 var R=window.__nxROWS
-if(R){var put=function(k,v){R.forEach((function(r){if(r[0]===k)r[1]=v}))};['ind','scr','wl','ly','alp','alt'].forEach((function(k){put(k,c.lim[k].map((function(v){return v==null?'@inf':String(v)})))}))
+if(R){var put=function(k,v){R.forEach((function(r){if(r[0]===k)r[1]=v}))};['ind','scr','wl','ly','alp','alt','ppa'].forEach((function(k){put(k,c.lim[k].map((function(v){return v==null?'@inf':String(v)})))}))
 put('wls',c.lim.wsy.map((function(v){return v==null?'@inf':String(v)})))
 put('dev',c.lim.dev.map((function(v){return v==null?'@inf':String(v)})))
 put('hist',c.lim.hist.map((function(v){return v==null?'@h2011':String(v)})));['tfc','vp','cmp'].forEach((function(k){put(k,PI.map((function(p){return has(c,k,p)?'@yes':'@no'})))}))
@@ -17971,10 +17977,10 @@ c.setAttribute('aria-label',nm)}c.querySelector('.ar').hidden=p==='pre'}catch(e)
 document.addEventListener('nxplan',(function(){setTimeout(paint,0)}));(function wait(){var pf=document.getElementById('pf-screen')
 if(!pf)return setTimeout(wait,400)
 new MutationObserver((function(){setTimeout(paint,0)})).observe(pf,{childList:true,subtree:true})
-paint()})()})();(function(){var NC={it:{alsum:'Quando il prezzo tocca un alert',alT:'Alert di prezzo',types:'Tipi di notifica',on:'Attive',off:'Spente',all4:'Tutte le sessioni',o:'apertura',c:'chiusura',and:' e ',need:'Accendi prima le notifiche qui sopra',sess:'Quali sessioni',when:'Quando avvisarti',alx:'Ti avvisiamo quando il prezzo tocca uno dei tuoi alert, anche ad app chiusa. Gli alert li crei dal grafico.',sesx:'Ti avvisiamo quando una sessione di mercato apre o chiude.'},en:{alsum:'When price touches an alert',alT:'Price alerts',types:'Notification types',on:'On',off:'Off',all4:'All sessions',o:'open',c:'close',and:' and ',need:'Turn on notifications above first',sess:'Which sessions',when:'When to notify you',alx:'We let you know when the price touches one of your alerts, even with the app closed. You create alerts from the chart.',sesx:'We let you know when a market session opens or closes.'},es:{alsum:'Cuando el precio toca una alerta',alT:'Alertas de precio',types:'Tipos de notificación',on:'Activas',off:'Desactivadas',all4:'Todas las sesiones',o:'apertura',c:'cierre',and:' y ',need:'Activa primero las notificaciones de arriba',sess:'Qué sesiones',when:'Cuándo avisarte',alx:'Te avisamos cuando el precio toca una de tus alertas, incluso con la app cerrada. Las alertas se crean desde el gráfico.',sesx:'Te avisamos cuando una sesión de mercado abre o cierra.'},fr:{alsum:'Quand le prix touche une alerte',alT:'Alertes de prix',types:'Types de notifications',on:'Activées',off:'Désactivées',all4:'Toutes les séances',o:'ouverture',c:'fermeture',and:' et ',need:'Active d’abord les notifications ci-dessus',sess:'Quelles séances',when:'Quand te prévenir',alx:'On te prévient quand le prix touche une de tes alertes, même avec l’app fermée. Les alertes se créent depuis le graphique.',sesx:'On te prévient quand une séance de marché ouvre ou ferme.'},de:{alsum:'Wenn der Preis einen Alarm berührt',alT:'Preisalarme',types:'Mitteilungsarten',on:'An',off:'Aus',all4:'Alle Sitzungen',o:'Öffnung',c:'Schließung',and:' und ',need:'Schalte zuerst oben die Mitteilungen ein',sess:'Welche Sitzungen',when:'Wann benachrichtigen',alx:'Wir melden uns, wenn der Preis einen deiner Alarme berührt, auch bei geschlossener App. Alarme erstellst du im Chart.',sesx:'Wir melden uns, wenn eine Marktsitzung öffnet oder schließt.'}}
+paint()})()})();(function(){var NC={it:{alsum:'Quando il prezzo tocca un alert',ppT:'Paper trading',ppsub:'Stop loss, take profit e ordini eseguiti',ppsw:'Avvisi del paper trading',ppx:'Ti avvisiamo quando nel tuo conto paper scatta uno stop loss o un take profit, o viene eseguito un ordine in attesa, anche ad app chiusa. Alla riapertura il conto è già aggiornato.',alT:'Alert di prezzo',types:'Tipi di notifica',on:'Attive',off:'Spente',all4:'Tutte le sessioni',o:'apertura',c:'chiusura',and:' e ',need:'Accendi prima le notifiche qui sopra',sess:'Quali sessioni',when:'Quando avvisarti',alx:'Ti avvisiamo quando il prezzo tocca uno dei tuoi alert, anche ad app chiusa. Gli alert li crei dal grafico.',sesx:'Ti avvisiamo quando una sessione di mercato apre o chiude.'},en:{alsum:'When price touches an alert',ppT:'Paper trading',ppsub:'Stop loss, take profit and filled orders',ppsw:'Paper trading alerts',ppx:'We let you know when a stop loss or take profit triggers in your paper account, or a pending order is filled, even with the app closed. When you reopen it, the account is already up to date.',alT:'Price alerts',types:'Notification types',on:'On',off:'Off',all4:'All sessions',o:'open',c:'close',and:' and ',need:'Turn on notifications above first',sess:'Which sessions',when:'When to notify you',alx:'We let you know when the price touches one of your alerts, even with the app closed. You create alerts from the chart.',sesx:'We let you know when a market session opens or closes.'},es:{alsum:'Cuando el precio toca una alerta',ppT:'Paper trading',ppsub:'Stop loss, take profit y órdenes ejecutadas',ppsw:'Avisos del paper trading',ppx:'Te avisamos cuando en tu cuenta paper salta un stop loss o un take profit, o se ejecuta una orden pendiente, incluso con la app cerrada. Al volver a abrirla, la cuenta ya está actualizada.',alT:'Alertas de precio',types:'Tipos de notificación',on:'Activas',off:'Desactivadas',all4:'Todas las sesiones',o:'apertura',c:'cierre',and:' y ',need:'Activa primero las notificaciones de arriba',sess:'Qué sesiones',when:'Cuándo avisarte',alx:'Te avisamos cuando el precio toca una de tus alertas, incluso con la app cerrada. Las alertas se crean desde el gráfico.',sesx:'Te avisamos cuando una sesión de mercado abre o cierra.'},fr:{alsum:'Quand le prix touche une alerte',ppT:'Paper trading',ppsub:'Stop loss, take profit et ordres exécutés',ppsw:'Alertes du paper trading',ppx:'On te prévient quand un stop loss ou un take profit se déclenche dans ton compte paper, ou qu’un ordre en attente est exécuté, même avec l’app fermée. À la réouverture, le compte est déjà à jour.',alT:'Alertes de prix',types:'Types de notifications',on:'Activées',off:'Désactivées',all4:'Toutes les séances',o:'ouverture',c:'fermeture',and:' et ',need:'Active d’abord les notifications ci-dessus',sess:'Quelles séances',when:'Quand te prévenir',alx:'On te prévient quand le prix touche une de tes alertes, même avec l’app fermée. Les alertes se créent depuis le graphique.',sesx:'On te prévient quand une séance de marché ouvre ou ferme.'},de:{alsum:'Wenn der Preis einen Alarm berührt',ppT:'Paper Trading',ppsub:'Stop Loss, Take Profit und ausgeführte Orders',ppsw:'Paper-Trading-Mitteilungen',ppx:'Wir melden uns, wenn in deinem Paper-Konto ein Stop Loss oder Take Profit auslöst oder eine wartende Order ausgeführt wird, auch bei geschlossener App. Beim nächsten Öffnen ist das Konto schon aktuell.',alT:'Preisalarme',types:'Mitteilungsarten',on:'An',off:'Aus',all4:'Alle Sitzungen',o:'Öffnung',c:'Schließung',and:' und ',need:'Schalte zuerst oben die Mitteilungen ein',sess:'Welche Sitzungen',when:'Wann benachrichtigen',alx:'Wir melden uns, wenn der Preis einen deiner Alarme berührt, auch bei geschlossener App. Alarme erstellst du im Chart.',sesx:'Wir melden uns, wenn eine Marktsitzung öffnet oder schließt.'}}
 function T(k){var L=NC[lang]||NC.en
 return L[k]!=null?L[k]:NC.en[k]}var COL=['#26a69a','#ef5350','#5b8def','#d9a441']
-var IC={al:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/><circle cx="8" cy="12" r="1.2" fill="currentColor"/></svg>',ses:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',chev:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>'}
+var IC={al:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/><circle cx="8" cy="12" r="1.2" fill="currentColor"/></svg>',ses:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',pp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 15l3-3 2.5 2L17 9"/><path d="M14.5 9H17v2.5"/></svg>',chev:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>'}
 try{var st=document.createElement('style')
 st.textContent='.ntcs{display:flex;flex-direction:column;gap:10px;padding:0 0 4px}'+'.ntc{display:flex;align-items:center;gap:13px;width:100%;box-sizing:border-box;margin:0;padding:13px 14px 13px 13px;border-radius:24px;border:1px solid var(--line);background:transparent;color:var(--fg);font:inherit;text-align:left;-webkit-tap-highlight-color:transparent;transition:transform .15s,background .2s}'+'.ntc:active{transform:scale(.985);background:color-mix(in srgb,var(--fg) 5%,transparent)}.ntc.dis{opacity:.55}'+'.ntc .ic{flex:none;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}.ntc .ic svg{width:22px;height:22px}'+'.ntc .tx{flex:1;min-width:0}.ntc .tx b{display:block;font-size:16px;font-weight:600}.ntc .tx small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted);line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'+'.ntc .st{flex:none;font-style:normal;font-family:var(--d3m,ui-monospace,monospace);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:color-mix(in srgb,var(--fg) 8%,transparent);color:var(--muted)}'+'.ntc .st.on{background:color-mix(in srgb,var(--gold,#c9a95c) 18%,transparent);color:var(--goldfg,#c9a95c)}.ntc .cv{flex:none;color:var(--muted);display:flex}'+'.ntdx{margin:2px 18px 14px;font-size:13.5px;line-height:1.5;color:var(--muted)}'+'.ntsg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 6px}.ntsg button{display:flex;align-items:center;gap:8px;width:100%;min-width:0;height:48px;margin:0;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:15px;font-weight:600;text-align:left;transition:background .2s,color .2s,border-color .2s}'+'.ntsg button i{flex:none;width:9px;height:9px;border-radius:50%;opacity:.45}.ntsg button span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ntsg button.on{color:var(--fg);border-color:color-mix(in srgb,var(--c) 60%,transparent);background:color-mix(in srgb,var(--c) 12%,transparent)}.ntsg button.on i{opacity:1;box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent)}'+'.ntsg button:disabled{opacity:.45}.ntsg.when button{justify-content:center}'+'@media (max-width:350px){.ntsg button{font-size:14px;padding:0 10px}.ntc .st{display:none}}'
 document.head.appendChild(st)}catch(e){}function swRow(wrap,title,sub,on,dis,fn){var r=document.createElement('label')
@@ -18004,14 +18010,14 @@ p.classList.add('pfout')
 setTimeout((function(){p.classList.remove('pfout')}),400)}}function cat(box,k,title,sum,on,dis){var b=document.createElement('button')
 b.type='button'
 b.className='ntc'+(dis?' dis':'')
-b.style.setProperty('--c',k==='al'?'#ff9800':'#5b8def')
+b.style.setProperty('--c',k==='al'?'#ff9800':k==='pp'?'#c9a95c':'#5b8def')
 b.innerHTML='<i class="ic">'+IC[k]+'</i><span class="tx"><b></b><small></small></span><em class="st"></em><span class="cv">'+IC.chev+'</span>'
 b.querySelector('b').textContent=title
 b.querySelector('small').textContent=sum
 var s=b.querySelector('.st')
 s.textContent=on?T('on'):T('off')
 s.classList.toggle('on',!!on)
-b.onclick=function(){try{haptic()}catch(e){}PF.page=k==='al'?'ntal':'ntses'
+b.onclick=function(){try{haptic()}catch(e){}PF.page=k==='al'?'ntal':k==='pp'?'ntpp':'ntses'
 renderProfile()
 var p=$('pf-screen')
 p.classList.add('pfin')
@@ -18044,7 +18050,9 @@ wrap.appendChild(box)
 var alOn=on&&alPushOn()
 cat(box,'al',T('alT'),on?alOn?T('alsum'):T('off'):T('need'),alOn,!on)
 var ss=sesSum()
-cat(box,'ses',sesp('sec'),on?ss||T('off'):T('need'),on&&!!ss,!on)})).catch((function(){}))}
+cat(box,'ses',sesp('sec'),on?ss||T('off'):T('need'),on&&!!ss,!on)
+var ppOn=on&&ppOnK()
+cat(box,'pp',T('ppT'),on?ppOn?T('ppsub'):T('off'):T('need'),ppOn,!on)})).catch((function(){}))}
 function detAl(p){pfSub(p,T('alT'))
 back(p,'notif',nt('n'))
 var wrap=document.createElement('div')
@@ -18100,7 +18108,911 @@ shEl(sub,'sesp-note',sesp('note'))
 function paint(){var k=sespCfg(),dis=!(on&&k.on);[].forEach.call(g1.children,(function(b,i){b.classList.toggle('on',!!k.s[i])
 b.disabled=dis}));[].forEach.call(g2.children,(function(b){b.classList.toggle('on',!!k[b.dataset.k])
 b.disabled=dis}))
-sub.style.opacity=dis?.55:1}paint()})).catch((function(){}))}var oRP=renderProfile
-renderProfile=function(){if(PF.page==='ntal'||PF.page==='ntses'){var p=$('pf-screen')
-p.innerHTML='';(PF.page==='ntal'?detAl:detSes)(p)
-return}return oRP.apply(this,arguments)}})()
+sub.style.opacity=dis?.55:1}paint()})).catch((function(){}))}function ppOnK(){try{return localStorage.getItem('tc_pppush')!=='0'}catch(e){return true}}function detPP(p){pfSub(p,T('ppT'))
+back(p,'notif',nt('n'))
+var wrap=document.createElement('div')
+wrap.className='nt3w'
+p.appendChild(wrap)
+shEl(wrap,'ntdx',T('ppx'))
+pushState().then((function(stt){var on=stt==='on'
+swRow(wrap,T('ppsw'),on?T('ppsub'):T('need'),on&&ppOnK(),!on,(function(v){try{localStorage.setItem('tc_pppush',v?'1':'0')}catch(e){}try{haptic()}catch(e){}}))})).catch((function(){}))}var oRP=renderProfile
+renderProfile=function(){if(PF.page==='ntal'||PF.page==='ntses'||PF.page==='ntpp'){var p=$('pf-screen')
+p.innerHTML='';(PF.page==='ntal'?detAl:PF.page==='ntpp'?detPP:detSes)(p)
+return}return oRP.apply(this,arguments)}})();(function(){var KEY='tc_paper',SPREAD_OFF=false
+var PT={it:{name:'Paper trading',tag:'Conto simulato',open:'Apri un conto paper',openx:'Fai pratica con soldi finti e prezzi veri. Nessun rischio, nessun broker.',bal:'Saldo iniziale',custom:'Altro importo',lev:'Leva',accname:'Nome del conto',accdef:'Il mio conto',create:'Apri il conto',buy:'Compra',sell:'Vendi',market:'Mercato',limit:'Limite',stop:'Stop',price:'Prezzo',lots:'Lotti',sl:'Stop loss',tp:'Take profit',none:'Nessuno',risk:'Rischio',reward:'Obiettivo',margin:'Margine',free:'Margine libero',equity:'Equity',balance:'Saldo',mlevel:'Livello margine',pnl:'P&L',order:'Ordine',positions:'Posizioni',orders:'In attesa',history:'Storico',account:'Conto',place:'{s} {l} lotti',placep:'Piazza ordine {t}',noPos:'Nessuna posizione aperta',noOrd:'Nessun ordine in attesa',noHist:'Ancora nessuna operazione chiusa',close:'Chiudi',closeAll:'Chiudi tutte',edit:'Modifica',cancel:'Annulla',save:'Salva',partial:'Chiudi una parte',closed:'Posizione chiusa: {p}',opened:'{s} {l} lotti {y} a {p}',placed:'Ordine {t} piazzato a {p}',filled:'Ordine eseguito: {s} {l} {y} a {p}',hitSL:'Stop loss su {y}: {p}',hitTP:'Take profit su {y}: {p}',so:'Stop-out: margine troppo basso, chiusa {y}',nomoney:'Margine libero insufficiente',badsl:'Lo stop loss deve stare dalla parte della perdita',badtp:'Il take profit deve stare dalla parte del guadagno',badpx:'Prezzo non valido per questo tipo di ordine',closedMkt:'Mercato chiuso: adesso non si apre a mercato. Puoi mettere un ordine limite o stop, scatta quando il mercato riapre.',noprice:'Prezzo non disponibile, riprova tra un attimo',stats:'Statistiche',trades:'Operazioni',winrate:'Vincenti',pf:'Profit factor',avgw:'Media vincita',avgl:'Media perdita',best:'Migliore',worst:'Peggiore',dd:'Drawdown max',ret:'Rendimento',reset:'Ricomincia il conto',resetq:'Ricominciare «{n}»?',resetx:'Posizioni, ordini e storico vengono cancellati e il saldo torna a {b}.',del:'Elimina il conto',delq:'Eliminare «{n}»?',delx:'Il conto e tutto il suo storico spariscono. Non si può annullare.',newacc:'Nuovo conto',accs:'I tuoi conti',active:'In uso',use:'Usa',limitAcc:'Con il tuo piano puoi avere {n} conti paper.',hide:'Nascondi la barra',show:'Mostra',offline:'Ricostruisco cosa è successo mentre l’app era chiusa…',rebuilt:'Aggiornato: {n} operazioni chiuse mentre eri via',note:'Conto simulato con prezzi reali e spread simulato. Nessun denaro reale. I risultati passati non garantiscono quelli futuri.',pips:'pip',pts:'pt',openq:'{s} {l} lotti {y}?',at:'a',dist:'Distanza',size:'Dimensione',dur:'Durata',from:'Apertura',to:'Chiusura',why_sl:'SL',why_tp:'TP',why_man:'Manuale',why_so:'Stop-out',riskx:'Rischi {v} ({p} del conto)',rewx:'Obiettivo {v}',rr:'R/R',calc:'Calcola i lotti dal rischio',riskp:'Rischio %',swap:'Niente commissioni né swap: il conto paper è semplificato.',lotsx:'1 lotto = {c}'},en:{name:'Paper trading',tag:'Simulated account',open:'Open a paper account',openx:'Practise with fake money and real prices. No risk, no broker.',bal:'Starting balance',custom:'Other amount',lev:'Leverage',accname:'Account name',accdef:'My account',create:'Open account',buy:'Buy',sell:'Sell',market:'Market',limit:'Limit',stop:'Stop',price:'Price',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'None',risk:'Risk',reward:'Target',margin:'Margin',free:'Free margin',equity:'Equity',balance:'Balance',mlevel:'Margin level',pnl:'P&L',order:'Order',positions:'Positions',orders:'Pending',history:'History',account:'Account',place:'{s} {l} lots',placep:'Place {t} order',noPos:'No open positions',noOrd:'No pending orders',noHist:'No closed trades yet',close:'Close',closeAll:'Close all',edit:'Edit',cancel:'Cancel',save:'Save',partial:'Close part',closed:'Position closed: {p}',opened:'{s} {l} lots {y} at {p}',placed:'{t} order placed at {p}',filled:'Order filled: {s} {l} {y} at {p}',hitSL:'Stop loss on {y}: {p}',hitTP:'Take profit on {y}: {p}',so:'Stop-out: margin too low, closed {y}',nomoney:'Not enough free margin',badsl:'The stop loss must be on the losing side',badtp:'The take profit must be on the winning side',badpx:'Invalid price for this order type',closedMkt:'Market closed: market orders can’t open right now. You can place a limit or stop order, it triggers once the market reopens.',noprice:'Price not available, try again in a moment',stats:'Statistics',trades:'Trades',winrate:'Win rate',pf:'Profit factor',avgw:'Average win',avgl:'Average loss',best:'Best',worst:'Worst',dd:'Max drawdown',ret:'Return',reset:'Restart the account',resetq:'Restart “{n}”?',resetx:'Positions, orders and history are deleted and the balance goes back to {b}.',del:'Delete the account',delq:'Delete “{n}”?',delx:'The account and all its history disappear. This can’t be undone.',newacc:'New account',accs:'Your accounts',active:'In use',use:'Use',limitAcc:'With your plan you can have {n} paper accounts.',hide:'Hide the bar',show:'Show',offline:'Rebuilding what happened while the app was closed…',rebuilt:'Updated: {n} trades closed while you were away',note:'Simulated account with real prices and a simulated spread. No real money. Past results don’t guarantee future ones.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y}?',at:'at',dist:'Distance',size:'Size',dur:'Duration',from:'Open',to:'Close',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'You risk {v} ({p} of the account)',rewx:'Target {v}',rr:'R/R',calc:'Size from risk',riskp:'Risk %',swap:'No commissions or swaps: the paper account is simplified.',lotsx:'1 lot = {c}'},es:{name:'Paper trading',tag:'Cuenta simulada',open:'Abre una cuenta paper',openx:'Practica con dinero ficticio y precios reales. Sin riesgo, sin bróker.',bal:'Saldo inicial',custom:'Otra cantidad',lev:'Apalancamiento',accname:'Nombre de la cuenta',accdef:'Mi cuenta',create:'Abrir la cuenta',buy:'Comprar',sell:'Vender',market:'Mercado',limit:'Límite',stop:'Stop',price:'Precio',lots:'Lotes',sl:'Stop loss',tp:'Take profit',none:'Ninguno',risk:'Riesgo',reward:'Objetivo',margin:'Margen',free:'Margen libre',equity:'Equity',balance:'Saldo',mlevel:'Nivel de margen',pnl:'P&L',order:'Orden',positions:'Posiciones',orders:'Pendientes',history:'Historial',account:'Cuenta',place:'{s} {l} lotes',placep:'Colocar orden {t}',noPos:'No hay posiciones abiertas',noOrd:'No hay órdenes pendientes',noHist:'Aún no hay operaciones cerradas',close:'Cerrar',closeAll:'Cerrar todas',edit:'Editar',cancel:'Cancelar',save:'Guardar',partial:'Cerrar una parte',closed:'Posición cerrada: {p}',opened:'{s} {l} lotes {y} a {p}',placed:'Orden {t} colocada a {p}',filled:'Orden ejecutada: {s} {l} {y} a {p}',hitSL:'Stop loss en {y}: {p}',hitTP:'Take profit en {y}: {p}',so:'Stop-out: margen demasiado bajo, cerrada {y}',nomoney:'Margen libre insuficiente',badsl:'El stop loss debe estar del lado de la pérdida',badtp:'El take profit debe estar del lado de la ganancia',badpx:'Precio no válido para este tipo de orden',closedMkt:'Mercado cerrado: ahora no se puede abrir a mercado. Puedes poner una orden límite o stop, se activa cuando el mercado reabra.',noprice:'Precio no disponible, inténtalo en un momento',stats:'Estadísticas',trades:'Operaciones',winrate:'Ganadoras',pf:'Profit factor',avgw:'Ganancia media',avgl:'Pérdida media',best:'Mejor',worst:'Peor',dd:'Drawdown máx.',ret:'Rendimiento',reset:'Reiniciar la cuenta',resetq:'¿Reiniciar «{n}»?',resetx:'Se borran posiciones, órdenes e historial y el saldo vuelve a {b}.',del:'Eliminar la cuenta',delq:'¿Eliminar «{n}»?',delx:'La cuenta y todo su historial desaparecen. No se puede deshacer.',newacc:'Nueva cuenta',accs:'Tus cuentas',active:'En uso',use:'Usar',limitAcc:'Con tu plan puedes tener {n} cuentas paper.',hide:'Ocultar la barra',show:'Mostrar',offline:'Reconstruyo lo que pasó mientras la app estaba cerrada…',rebuilt:'Actualizado: {n} operaciones cerradas mientras no estabas',note:'Cuenta simulada con precios reales y spread simulado. Sin dinero real. Los resultados pasados no garantizan los futuros.',pips:'pips',pts:'pt',openq:'¿{s} {l} lotes {y}?',at:'a',dist:'Distancia',size:'Tamaño',dur:'Duración',from:'Apertura',to:'Cierre',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'Arriesgas {v} ({p} de la cuenta)',rewx:'Objetivo {v}',rr:'R/R',calc:'Lotes según el riesgo',riskp:'Riesgo %',swap:'Sin comisiones ni swaps: la cuenta paper es simplificada.',lotsx:'1 lote = {c}'},fr:{name:'Paper trading',tag:'Compte simulé',open:'Ouvre un compte paper',openx:'Entraîne-toi avec de l’argent fictif et des prix réels. Aucun risque, aucun courtier.',bal:'Solde de départ',custom:'Autre montant',lev:'Levier',accname:'Nom du compte',accdef:'Mon compte',create:'Ouvrir le compte',buy:'Acheter',sell:'Vendre',market:'Marché',limit:'Limite',stop:'Stop',price:'Prix',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'Aucun',risk:'Risque',reward:'Objectif',margin:'Marge',free:'Marge libre',equity:'Équité',balance:'Solde',mlevel:'Niveau de marge',pnl:'P&L',order:'Ordre',positions:'Positions',orders:'En attente',history:'Historique',account:'Compte',place:'{s} {l} lots',placep:'Placer l’ordre {t}',noPos:'Aucune position ouverte',noOrd:'Aucun ordre en attente',noHist:'Pas encore d’opération clôturée',close:'Clôturer',closeAll:'Tout clôturer',edit:'Modifier',cancel:'Annuler',save:'Enregistrer',partial:'Clôturer une partie',closed:'Position clôturée : {p}',opened:'{s} {l} lots {y} à {p}',placed:'Ordre {t} placé à {p}',filled:'Ordre exécuté : {s} {l} {y} à {p}',hitSL:'Stop loss sur {y} : {p}',hitTP:'Take profit sur {y} : {p}',so:'Stop-out : marge trop faible, {y} clôturé',nomoney:'Marge libre insuffisante',badsl:'Le stop loss doit être du côté de la perte',badtp:'Le take profit doit être du côté du gain',badpx:'Prix non valide pour ce type d’ordre',closedMkt:'Marché fermé : impossible d’ouvrir au marché maintenant. Tu peux placer un ordre limite ou stop, il se déclenche à la réouverture.',noprice:'Prix indisponible, réessaie dans un instant',stats:'Statistiques',trades:'Opérations',winrate:'Gagnantes',pf:'Profit factor',avgw:'Gain moyen',avgl:'Perte moyenne',best:'Meilleure',worst:'Pire',dd:'Drawdown max',ret:'Rendement',reset:'Recommencer le compte',resetq:'Recommencer « {n} » ?',resetx:'Positions, ordres et historique sont effacés et le solde revient à {b}.',del:'Supprimer le compte',delq:'Supprimer « {n} » ?',delx:'Le compte et tout son historique disparaissent. Impossible d’annuler.',newacc:'Nouveau compte',accs:'Tes comptes',active:'Utilisé',use:'Utiliser',limitAcc:'Avec ta formule tu peux avoir {n} comptes paper.',hide:'Masquer la barre',show:'Afficher',offline:'Je reconstruis ce qui s’est passé pendant que l’app était fermée…',rebuilt:'Mis à jour : {n} opérations clôturées pendant ton absence',note:'Compte simulé avec des prix réels et un spread simulé. Pas d’argent réel. Les résultats passés ne garantissent pas les futurs.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y} ?',at:'à',dist:'Distance',size:'Taille',dur:'Durée',from:'Ouverture',to:'Clôture',why_sl:'SL',why_tp:'TP',why_man:'Manuel',why_so:'Stop-out',riskx:'Tu risques {v} ({p} du compte)',rewx:'Objectif {v}',rr:'R/R',calc:'Lots selon le risque',riskp:'Risque %',swap:'Ni commissions ni swaps : le compte paper est simplifié.',lotsx:'1 lot = {c}'},de:{name:'Paper Trading',tag:'Simuliertes Konto',open:'Paper-Konto eröffnen',openx:'Übe mit Spielgeld und echten Preisen. Kein Risiko, kein Broker.',bal:'Startguthaben',custom:'Anderer Betrag',lev:'Hebel',accname:'Kontoname',accdef:'Mein Konto',create:'Konto eröffnen',buy:'Kaufen',sell:'Verkaufen',market:'Markt',limit:'Limit',stop:'Stop',price:'Preis',lots:'Lots',sl:'Stop Loss',tp:'Take Profit',none:'Keiner',risk:'Risiko',reward:'Ziel',margin:'Margin',free:'Freie Margin',equity:'Equity',balance:'Guthaben',mlevel:'Margin-Level',pnl:'G&V',order:'Order',positions:'Positionen',orders:'Wartend',history:'Verlauf',account:'Konto',place:'{s} {l} Lots',placep:'{t}-Order platzieren',noPos:'Keine offenen Positionen',noOrd:'Keine wartenden Orders',noHist:'Noch keine geschlossenen Trades',close:'Schließen',closeAll:'Alle schließen',edit:'Ändern',cancel:'Abbrechen',save:'Speichern',partial:'Teil schließen',closed:'Position geschlossen: {p}',opened:'{s} {l} Lots {y} zu {p}',placed:'{t}-Order bei {p} platziert',filled:'Order ausgeführt: {s} {l} {y} zu {p}',hitSL:'Stop Loss bei {y}: {p}',hitTP:'Take Profit bei {y}: {p}',so:'Stop-out: Margin zu niedrig, {y} geschlossen',nomoney:'Nicht genug freie Margin',badsl:'Der Stop Loss muss auf der Verlustseite liegen',badtp:'Der Take Profit muss auf der Gewinnseite liegen',badpx:'Ungültiger Preis für diesen Ordertyp',closedMkt:'Markt geschlossen: Markt-Orders gehen gerade nicht. Du kannst eine Limit- oder Stop-Order setzen, sie wird bei Marktöffnung ausgelöst.',noprice:'Preis nicht verfügbar, versuch es gleich nochmal',stats:'Statistiken',trades:'Trades',winrate:'Gewinnquote',pf:'Profitfaktor',avgw:'Ø Gewinn',avgl:'Ø Verlust',best:'Bester',worst:'Schlechtester',dd:'Max. Drawdown',ret:'Rendite',reset:'Konto neu starten',resetq:'„{n}“ neu starten?',resetx:'Positionen, Orders und Verlauf werden gelöscht, das Guthaben geht zurück auf {b}.',del:'Konto löschen',delq:'„{n}“ löschen?',delx:'Das Konto und sein ganzer Verlauf verschwinden. Das kann nicht rückgängig gemacht werden.',newacc:'Neues Konto',accs:'Deine Konten',active:'Aktiv',use:'Nutzen',limitAcc:'Mit deinem Plan kannst du {n} Paper-Konten haben.',hide:'Leiste ausblenden',show:'Anzeigen',offline:'Ich rekonstruiere, was passiert ist, während die App geschlossen war…',rebuilt:'Aktualisiert: {n} Trades wurden geschlossen, während du weg warst',note:'Simuliertes Konto mit echten Preisen und simuliertem Spread. Kein echtes Geld. Vergangene Ergebnisse garantieren keine zukünftigen.',pips:'Pips',pts:'Pkt',openq:'{s} {l} Lots {y}?',at:'zu',dist:'Abstand',size:'Größe',dur:'Dauer',from:'Eröffnung',to:'Schließung',why_sl:'SL',why_tp:'TP',why_man:'Manuell',why_so:'Stop-out',riskx:'Du riskierst {v} ({p} des Kontos)',rewx:'Ziel {v}',rr:'R/R',calc:'Lots aus dem Risiko',riskp:'Risiko %',swap:'Keine Kommissionen oder Swaps: Das Paper-Konto ist vereinfacht.',lotsx:'1 Lot = {c}'}}
+function T(k,o){var L=PT[lang]||PT.en,s=L[k]!=null?L[k]:PT.en[k]
+if(o)Object.keys(o).forEach((function(q){s=String(s).split('{'+q+'}').join(o[q])}))
+return s}var LOCx=function(){return typeof LOC!=='undefined'&&LOC[lang]||'it-IT'}
+function money(v,sign){if(!isFinite(v))return'—'
+var s=Math.abs(v).toLocaleString(LOCx(),{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:'always'})+' $'
+return(sign&&v>0?'+':v<0?'−':'')+s}function pct(v){return(v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString(LOCx(),{minimumFractionDigits:2,maximumFractionDigits:2})+'%'}function lotsTx(l){return(+l).toLocaleString(LOCx(),{minimumFractionDigits:l%1?2:0,maximumFractionDigits:2})}function cat(n){try{return info(BYN[n]).cat}catch(e){return'oth'}}function base(n){return String(n||'').toUpperCase().replace(/[^A-Z0-9]/g,'')}function spec(n){var b=base(n),c=cat(n),s={cs:1,step:.01,min:.01,hs:0,q:'USD',lev:null,unit:''}
+if(c==='fx'){s.cs=1e5
+s.q=b.slice(3,6)
+s.hs=/JPY/.test(b)?.004:4e-5
+s.unit=b.slice(0,3)}else if(/^XAU/.test(b)){s.cs=100
+s.hs=.12
+s.unit='oz'}else if(/^XAG/.test(b)){s.cs=5e3
+s.hs=.01
+s.unit='oz'}else if(/^(XTI|XBR|WTI|USOIL|UKOIL|BRENT|OIL)/.test(b)){s.cs=1e3
+s.hs=.015
+s.unit='bbl'}else if(/^(NGAS|XNG)/.test(b)){s.cs=1e4
+s.hs=.002
+s.unit='MMBtu'}else if(c==='com'){s.cs=100
+s.hs=.01}else if(c==='idx'){s.cs=1
+s.hs=/500|SPX/.test(b)?.25:/DE|GER|DAX/.test(b)?.6:1
+s.q=/DE|GER|DAX|EU|FRA|CAC/.test(b)?'EUR':/UK|FTSE/.test(b)?'GBP':/JP|NIK/.test(b)?'JPY':'USD'}else if(c==='cry'){s.cs=1
+s.hs=-3e-4
+s.lev=20}else if(c==='stk'){s.cs=1
+s.step=1
+s.min=1
+s.hs=.01
+s.lev=5}else{s.cs=1
+s.hs=0}return s}function halfSp(n,px){var s=spec(n)
+if(SPREAD_OFF)return 0
+return s.hs<0?Math.abs(s.hs)*px:s.hs}function mid(n){try{var x=window.NXQ&&window.NXQ(n)
+if(x&&isFinite(x.m))return x.m}catch(e){}try{var q=QUOTE[n]
+if(q&&isFinite(q.last))return q.last}catch(e){}if(n===cur&&lastBars&&lastBars.length)return lastBars[lastBars.length-1].c
+var c=PX[n]
+return c&&Date.now()-c.t<12e4?c.v:null}var PX={}
+function bidAsk(n){var m=mid(n)
+if(m==null)return null
+var h=halfSp(n,m)
+return{b:m-h,a:m+h,m}}function fx(ccy){if(!ccy||ccy==='USD')return 1
+var d=mid(ccy+'USD')
+if(d)return d
+var i=mid('USD'+ccy)
+if(i)return 1/i
+return null}var CONV={EUR:'EURUSD',GBP:'GBPUSD',AUD:'AUDUSD',NZD:'NZDUSD',JPY:'USDJPY',CHF:'USDCHF',CAD:'USDCAD'}
+function exists(n){return!!(BYN&&BYN[n])}var ST=null,RAW=null,CK='nx_ppchk'
+function getChk(){try{return+localStorage.getItem(CK)||0}catch(e){return 0}}function setChk(t){try{localStorage.setItem(CK,String(t||Date.now()))}catch(e){}}function load(){var r=null
+try{r=localStorage.getItem(KEY)}catch(e){}if(ST&&r===RAW)return ST
+RAW=r
+try{ST=JSON.parse(r||'null')}catch(e){ST=null}if(!ST||!Array.isArray(ST.acc))ST={v:1,act:null,acc:[],bar:true}
+if(ST.bar==null)ST.bar=true
+return ST}function save(){try{RAW=JSON.stringify(ST)
+localStorage.setItem(KEY,RAW)}catch(e){}}function acc(){load()
+var a=ST.acc.filter((function(x){return x.id===ST.act}))[0]
+if(!a&&ST.acc.length){a=ST.acc[0]
+ST.act=a.id}return a||null}function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)}function maxAcc(){try{var n=typeof window.nxLim==='function'?window.nxLim('ppa'):Infinity
+return n==null||!isFinite(n)?Infinity:n}catch(e){return Infinity}}function levOf(a,n){var s=spec(n)
+return Math.min(a.lev||100,s.lev||a.lev||100)}function pnlOf(p,px){var s=spec(p.sym),r=fx(s.q)
+if(r==null)return null
+return(px-p.open)*p.side*p.lots*s.cs*r}function exitPx(p){var q=bidAsk(p.sym)
+if(!q)return null
+return p.side>0?q.b:q.a}function marginOf(a,p){var s=spec(p.sym),r=fx(s.q),m=mid(p.sym)||p.open
+if(r==null)r=1
+return p.lots*s.cs*m*r/levOf(a,p.sym)}function snap(a){var fl=0,mg=0,ok=true;(a.pos||[]).forEach((function(p){var x=exitPx(p),v=x==null?null:pnlOf(p,x)
+if(v==null){ok=false
+v=p.last||0}else p.last=v
+fl+=v
+mg+=marginOf(a,p)}))
+var eq=a.bal+fl
+return{bal:a.bal,fl,eq,mg,free:eq-mg,lvl:mg>0?eq/mg*100:null,ok}}function pipOf(n){try{return nxPip(n)}catch(e){return 1e-4}}function decN(n){try{var q=QUOTE[n]
+if(q&&q.dec!=null)return q.dec}catch(e){}if(n===cur&&typeof dec!=='undefined')return dec
+var c=cat(n)
+return c==='fx'?/JPY/.test(n)?3:5:c==='idx'?2:2}function pxTx(n,v){return v==null||!isFinite(v)?'—':(+v).toLocaleString(LOCx(),{minimumFractionDigits:decN(n),maximumFractionDigits:decN(n),useGrouping:'always'})}function rnd(n,v){var d=decN(n)
+return Math.round(v*Math.pow(10,d))/Math.pow(10,d)}function notice(t,kind){try{nxToast(t)}catch(e){try{msg(t)}catch(_){}}try{haptic(kind==='bad'?'error':'success')}catch(e){}}function checkSLTP(side,ref,sl,tp){if(sl!=null&&(side>0?sl>=ref:sl<=ref))return'badsl'
+if(tp!=null&&(side>0?tp<=ref:tp>=ref))return'badtp'
+return null}function openPos(a,o){var q=bidAsk(o.sym)
+if(!q)return T('noprice')
+var s=spec(o.sym)
+o.lots=Math.max(s.min,Math.round(o.lots/s.step)*s.step)
+o.lots=Math.round(o.lots*100)/100
+if(o.type==='market'){var px=o.side>0?q.a:q.b
+try{if(!mktOpen(o.sym))return T('closedMkt')}catch(e){}var e=checkSLTP(o.side,px,o.sl,o.tp)
+if(e)return T(e)
+var p={id:uid(),sym:o.sym,side:o.side,lots:o.lots,open:rnd(o.sym,px),ot:Date.now(),sl:o.sl,tp:o.tp}
+var sn=snap(a)
+if(sn.free<marginOf(a,p))return T('nomoney')
+a.pos.push(p)
+save()
+notice(T('opened',{s:o.side>0?T('buy'):T('sell'),l:lotsTx(o.lots),y:o.sym,p:pxTx(o.sym,p.open)}))
+return null}var ref=o.side>0?q.a:q.b,pp=+o.price
+if(!isFinite(pp)||pp<=0)return T('badpx')
+if(o.type==='limit'&&(o.side>0?pp>=ref:pp<=ref))return T('badpx')
+if(o.type==='stop'&&(o.side>0?pp<=ref:pp>=ref))return T('badpx')
+var e2=checkSLTP(o.side,pp,o.sl,o.tp)
+if(e2)return T(e2)
+a.ord.push({id:uid(),sym:o.sym,side:o.side,lots:o.lots,type:o.type,price:rnd(o.sym,pp),sl:o.sl,tp:o.tp,ct:Date.now()})
+save()
+notice(T('placed',{t:T(o.type),p:pxTx(o.sym,pp)}))
+return null}function closePos(a,p,px,why,lots,quiet){lots=lots==null||lots>=p.lots?p.lots:lots
+var r=fx(spec(p.sym).q)
+if(r==null)r=1
+var pl=(px-p.open)*p.side*lots*spec(p.sym).cs*r
+pl=Math.round(pl*100)/100
+a.bal=Math.round((a.bal+pl)*100)/100
+a.hist.unshift({id:p.id+(lots<p.lots?'-'+uid():''),sym:p.sym,side:p.side,lots,open:p.open,close:rnd(p.sym,px),ot:p.ot,ct:Date.now(),pnl:pl,why,sl:p.sl,tp:p.tp})
+if(a.hist.length>2e3)a.hist.length=2e3
+if(lots<p.lots){p.lots=Math.round((p.lots-lots)*100)/100}else a.pos=a.pos.filter((function(x){return x!==p}))
+a.eqh=a.eqh||[]
+a.eqh.push([Date.now(),a.bal])
+if(a.eqh.length>1e3)a.eqh.splice(0,a.eqh.length-1e3)
+save()
+if(!quiet){var k=why==='sl'?'hitSL':why==='tp'?'hitTP':why==='so'?'so':'closed'
+notice(T(k,{y:p.sym,p:money(pl,1)}),pl<0?'bad':'ok')}return pl}function tickAcc(a){var ch=false;(a.ord||[]).slice().forEach((function(o){var q=bidAsk(o.sym)
+if(!q)return
+var px=o.side>0?q.a:q.b,hit=o.type==='limit'?o.side>0?px<=o.price:px>=o.price:o.side>0?px>=o.price:px<=o.price
+if(!hit)return
+try{if(!mktOpen(o.sym))return}catch(e){}a.ord=a.ord.filter((function(x){return x!==o}))
+var p={id:o.id,sym:o.sym,side:o.side,lots:o.lots,open:o.price,ot:Date.now(),sl:o.sl,tp:o.tp}
+a.pos.push(p)
+ch=true
+notice(T('filled',{s:o.side>0?T('buy'):T('sell'),l:lotsTx(o.lots),y:o.sym,p:pxTx(o.sym,o.price)}))}));(a.pos||[]).slice().forEach((function(p){var x=exitPx(p)
+if(x==null)return
+if(p.sl!=null&&(p.side>0?x<=p.sl:x>=p.sl)){closePos(a,p,x,'sl')
+ch=true
+return}if(p.tp!=null&&(p.side>0?x>=p.tp:x<=p.tp)){closePos(a,p,p.tp,'tp')
+ch=true}}))
+var sn=snap(a)
+if(sn.ok&&sn.mg>0&&sn.lvl<50){var w=(a.pos||[]).slice().sort((function(u,v){return(u.last||0)-(v.last||0)}))[0]
+if(w){var x2=exitPx(w)
+if(x2!=null){closePos(a,w,x2,'so')
+ch=true}}}if(ch)save()
+return ch}var REB=false,GAP=true
+async function rebuild(){if(REB)return
+load()
+var from=getChk()
+var all=ST.acc.filter((function(a){return a.pos.length||a.ord.length}))
+if(!from||Date.now()-from<9e4||!all.length){setChk()
+GAP=false
+return}REB=true
+var n0=0
+all.forEach((function(a){n0+=a.hist.length}))
+try{var syms={}
+all.forEach((function(a){a.pos.forEach((function(p){syms[p.sym]=1}))
+a.ord.forEach((function(o){syms[o.sym]=1}))}))
+var to=Date.now(),fr=Math.max(from-6e4,to-7*864e5),bars={}
+for(var s in syms){var it=BYN[s]
+if(!it)continue
+var b=[]
+try{b=await barsFor(it,'1m',fr,to)}catch(e){b=[]}bars[s]=(b||[]).filter((function(k){return k.t>=from-6e4}))}all.forEach((function(a){var ev=[]
+Object.keys(bars).forEach((function(s){bars[s].forEach((function(k){ev.push({s,k})}))}))
+ev.sort((function(u,v){return u.k.t-v.k.t}))
+ev.forEach((function(e){var s=e.s,k=e.k,h=halfSp(s,k.c)
+a.ord.slice().forEach((function(o){if(o.sym!==s||o.ct>k.t+6e4)return
+var lo=k.l+(o.side>0?h:-h),hi=k.h+(o.side>0?h:-h)
+var hit=o.type==='limit'?o.side>0?lo<=o.price:hi>=o.price:o.side>0?hi>=o.price:lo<=o.price
+if(!hit)return
+var gap=o.type==='stop'?o.side>0?Math.max(o.price,k.o+h):Math.min(o.price,k.o-h):o.price
+a.ord=a.ord.filter((function(x){return x!==o}))
+a.pos.push({id:o.id,sym:s,side:o.side,lots:o.lots,open:rnd(s,gap),ot:k.t,sl:o.sl,tp:o.tp})}))
+a.pos.slice().forEach((function(p){if(p.sym!==s||p.ot>k.t+6e4)return
+var lo=k.l-(p.side>0?h:-h),hi=k.h-(p.side>0?h:-h),op=k.o-(p.side>0?h:-h)
+var slh=p.sl!=null&&(p.side>0?lo<=p.sl:hi>=p.sl),tph=p.tp!=null&&(p.side>0?hi>=p.tp:lo<=p.tp)
+if(slh){var f=p.side>0?Math.min(p.sl,op):Math.max(p.sl,op)
+closePos(a,p,f,'sl',null,true)
+a.hist[0].ct=k.t+6e4
+return}if(tph){var f2=p.side>0?Math.max(p.tp,op):Math.min(p.tp,op)
+closePos(a,p,f2,'tp',null,true)
+a.hist[0].ct=k.t+6e4}}))}))}))
+save()
+setChk(to)
+var n=0
+all.forEach((function(a){n+=a.hist.length}))
+n-=n0
+if(n>0)notice(T('rebuilt',{n}))}catch(e){}REB=false
+GAP=false
+try{UI.paint(true)}catch(e){}}function stats(a){var h=a.hist||[],w=h.filter((function(x){return x.pnl>0})),l=h.filter((function(x){return x.pnl<0}))
+var gw=w.reduce((function(s,x){return s+x.pnl}),0),gl=-l.reduce((function(s,x){return s+x.pnl}),0)
+var eq=[a.bal0],t=a.bal0
+h.slice().reverse().forEach((function(x){t+=x.pnl
+eq.push(t)}))
+var pk=eq[0],dd=0
+eq.forEach((function(v){if(v>pk)pk=v
+var d=pk>0?(pk-v)/pk*100:0
+if(d>dd)dd=d}))
+return{n:h.length,wr:h.length?w.length/h.length*100:null,pf:gl>0?gw/gl:gw>0?Infinity:null,aw:w.length?gw/w.length:null,al:l.length?-gl/l.length:null,best:h.length?Math.max.apply(null,h.map((function(x){return x.pnl}))):null,worst:h.length?Math.min.apply(null,h.map((function(x){return x.pnl}))):null,dd,ret:(a.bal-a.bal0)/a.bal0*100,eq}}function ppList(){load()
+var out=[],nxk=function(n){try{var r=window.NXReg&&NXReg.regOf(n)
+return r&&NXReg.active(n)?r.k:null}catch(e){return null}}
+ST.acc.forEach((function(a){var nm=a.name
+a.pos.forEach((function(p){var k=nxk(p.sym)
+if(!k)return
+var s=spec(p.sym),r=fx(s.q)||1,val=function(px){return Math.round((px-p.open)*p.side*p.lots*s.cs*r*100)/100}
+if(p.sl!=null)out.push({id:'s'+p.id,sym:p.sym,k,p:p.sl,dir:p.side>0?'below':'above',dec:decN(p.sym),ts:Date.now(),kind:'sl',v:val(p.sl),side:p.side,lots:p.lots,acc:nm})
+if(p.tp!=null)out.push({id:'t'+p.id,sym:p.sym,k,p:p.tp,dir:p.side>0?'above':'below',dec:decN(p.sym),ts:Date.now(),kind:'tp',v:val(p.tp),side:p.side,lots:p.lots,acc:nm})}))
+a.ord.forEach((function(o){var k=nxk(o.sym)
+if(!k)return
+var up=o.type==='limit'?o.side<0:o.side>0
+out.push({id:'o'+o.id,sym:o.sym,k,p:o.price,dir:up?'above':'below',dec:decN(o.sym),ts:Date.now(),kind:'ord',v:null,side:o.side,lots:o.lots,acc:nm,ot:o.type})}))}))
+return out.slice(0,300)}function ppPushOn(){try{return localStorage.getItem('tc_pppush')!=='0'}catch(e){return true}}window.NXPAPER={pp:function(){return ppPushOn()?ppList():[]},pushOn:ppPushOn,syms:function(){load()
+var out=[]
+var add=function(n){if(n&&exists(n)&&out.indexOf(n)<0)out.push(n)}
+ST.acc.forEach((function(a){a.pos.forEach((function(p){add(p.sym)
+var q=spec(p.sym).q
+if(q!=='USD')add(CONV[q])}))
+a.ord.forEach((function(o){add(o.sym)}))}))
+return out},state:function(){return ST},acc,snap:function(){var a=acc()
+return a?snap(a):null},stats:function(){var a=acc()
+return a?stats(a):null},_open:function(o){var a=acc()
+return a?openPos(a,o):'noacc'},_close:function(id,px){var a=acc()
+var p=a&&a.pos.filter((function(x){return x.id===id}))[0]
+return p?closePos(a,p,px!=null?px:exitPx(p),'man'):null},_tick:function(){var a=acc()
+return a?tickAcc(a):false},_rebuild:rebuild,_spec:spec,_bidAsk:bidAsk,_setSpread:function(v){SPREAD_OFF=!v}}
+var PXT=0
+async function pxFill(){if(Date.now()-PXT<2e4)return
+PXT=Date.now()
+var need=window.NXPAPER.syms().filter((function(n){return!(window.NXQ&&window.NXQ(n))&&!(QUOTE[n]&&isFinite(QUOTE[n].last))&&n!==cur}))
+for(var i=0;i<need.length&&i<6;i++){var it=BYN[need[i]]
+try{var b=await barsFor(it,'1m',Date.now()-20*6e4,Date.now())
+if(b&&b.length)PX[need[i]]={v:b[b.length-1].c,t:Date.now()}}catch(e){}}}load()
+var UI={paint:function(){}}
+window.__nxPaperUI=function(u){UI=u}
+window.__nxPaperT=T
+window.__nxPaperFmt={money,pct,lots:lotsTx,px:pxTx,rnd,pip:pipOf,dec:decN}
+window.__nxPaperCore={load,save,acc,maxAcc,uid,snap,stats,spec,bidAsk,mid,fx,pnlOf,exitPx,marginOf,levOf,openPos,closePos,checkSLTP,tickAcc,rebuild,notice}
+var SVT=0
+setInterval((function(){try{load()
+if(!ST.acc.length)return
+pxFill()
+if(!GAP&&!REB){ST.acc.forEach((function(x){tickAcc(x)}))
+if(!document.hidden&&Date.now()-SVT>5e3){SVT=Date.now()
+setChk()}}UI.paint()}catch(e){}}),500)
+setTimeout((function(){rebuild()}),2500)
+document.addEventListener('visibilitychange',(function(){if(!document.hidden){GAP=true
+setTimeout(rebuild,800)}else if(!REB&&!GAP)setChk()}))
+window.addEventListener('pagehide',(function(){if(!REB&&!GAP)setChk()}))})();(function(){var C=window.__nxPaperCore,T=window.__nxPaperT,F=window.__nxPaperFmt
+if(!C)return
+var GOLD='#c9a95c'
+var IC={paper:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 15l3-3 2.5 2L17 9"/><path d="M14.5 9H17v2.5"/></svg>',up:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>',dn:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>',x:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>'}
+try{if(window.HIC)HIC.paper=IC.paper
+if(window.HCOL)HCOL.paper=GOLD}catch(e){}try{var st=document.createElement('style')
+st.textContent='body.pp #ch-screen{--chb:calc(var(--tbb) + var(--tbh) + var(--gapb) + var(--rowh) + 6px + 52px)}'+'#ppbar{position:absolute;left:var(--side);right:var(--side);bottom:calc(var(--tbb) + var(--tbh) + var(--gapb) + var(--rowh) + 10px);height:44px;z-index:6;display:none;align-items:center;gap:6px;padding:4px;border-radius:999px;box-sizing:border-box}'+'body.pp #ppbar{display:flex}body.nxfull #ppbar,body.d3rp #ppbar,body.mcfocus #ppbar{display:none!important}body.nxfull.pp #ch-screen,body.d3rp.pp #ch-screen{--chb:calc(var(--tbb) + var(--tbh) + var(--gapb) + var(--rowh) + 6px)}'+'#ppbar .acc{flex:1;width:auto;min-width:0;height:36px;display:flex;align-items:center;gap:8px;padding:0 10px 0 6px;margin:0;border:0;border-radius:999px;background:transparent;color:var(--fg);font:inherit;text-align:left}'+'#ppbar .acc .dot{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,#c9a95c 18%,transparent);color:#c9a95c}#ppbar .acc .dot svg{width:15px;height:15px}'+'#ppbar .acc .tx{min-width:0;display:flex;flex-direction:column;line-height:1.1}#ppbar .acc b{font-size:13.5px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#ppbar .acc small{font-size:11px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}'+'#ppbar .acc small.up{color:var(--up)}#ppbar .acc small.dn{color:var(--down)}'+'#ppbar .bs{flex:none;width:auto;height:36px;min-width:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0;padding:0 10px;border:0;border-radius:999px;color:#fff;font:inherit;line-height:1.05}'+'#ppbar .bs span{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.9}#ppbar .bs b{font-size:13px;font-variant-numeric:tabular-nums}'+'#ppbar .bs.s{background:var(--down)}#ppbar .bs.b{background:var(--up)}#ppbar .bs:active{transform:scale(.96)}'+'@media (max-width:350px){#ppbar .bs{min-width:70px;padding:0 6px}#ppbar .acc .dot{display:none}}'+'#ppsh{position:fixed;left:0;right:0;bottom:0;z-index:60;height:calc(100% - env(safe-area-inset-top,0px) - 34px);border-radius:26px 26px 0 0;background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -18px 40px -20px rgba(0,0,0,.6);transform:translateY(100%);transition:transform .38s cubic-bezier(.2,.85,.25,1);display:flex;flex-direction:column;touch-action:none}'+'#ppsh.drag{transition:none}#ppbg{position:fixed;inset:0;z-index:59;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .3s}#ppbg.on{opacity:1;pointer-events:auto}'+'#ppsh .hd{flex:none;padding:8px 16px 0;cursor:grab}#ppsh .hd .hb{width:40px;height:5px;border-radius:9px;background:color-mix(in srgb,var(--fg) 25%,transparent);margin:0 auto 10px}'+'#ppsh .hd .row{display:flex;align-items:center;gap:10px}#ppsh .hd .row .t{flex:1;min-width:0}#ppsh .hd .k{font-family:var(--d3m,ui-monospace,monospace);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c9a95c;font-weight:700}'+'#ppsh .hd .n{font-size:20px;font-weight:750;letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#ppsh .hd .n small{font-size:13px;font-weight:700;margin-left:6px}#ppsh .hd .n small.up{color:var(--up)}#ppsh .hd .n small.dn{color:var(--down)}'+'#ppsh .hd .xb{flex:none;min-width:0;width:34px;height:34px;margin:0;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--fg) 8%,transparent);color:var(--fg);display:grid;place-items:center}'+'#ppsh .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:12px 16px 10px;flex:none}#ppsh .tabs::-webkit-scrollbar{display:none}'+'#ppsh .tabs button{flex:none;width:auto;margin:0;height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:650;white-space:nowrap}#ppsh .tabs button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}#ppsh .tabs button i{font-style:normal;margin-left:5px;opacity:.7}'+'#ppsh .bd{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:2px 16px calc(var(--ppy,0px) + var(--ppft,0px) + 24px + env(safe-area-inset-bottom,0px));touch-action:pan-y;overscroll-behavior:contain}'+'.ppside{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}.ppside button{height:58px;margin:0;border-radius:18px;border:1.5px solid var(--line);background:transparent;color:var(--fg);font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}'+'.ppside button span{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.ppside button b{font-size:18px;font-variant-numeric:tabular-nums}'+'.ppside button.s.on{background:var(--down);border-color:var(--down);color:#fff}.ppside button.b.on{background:var(--up);border-color:var(--up);color:#fff}.ppside button.on span{color:#fff;opacity:.85}'+'.ppsym{display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px;font-size:13px;color:var(--muted)}.ppsym b{color:var(--fg);font-size:15px}'+'.ppseg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:14px;background:color-mix(in srgb,var(--fg) 7%,transparent);margin:0 0 12px}.ppseg button{height:34px;margin:0;border:0;border-radius:10px;background:transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:650}.ppseg button.on{background:var(--bg);color:var(--fg);box-shadow:0 1px 6px rgba(0,0,0,.2)}'+'.ppf{border:1px solid var(--line);border-radius:18px;padding:11px 12px;margin:0 0 10px}.ppf .lb{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:650;color:var(--muted);margin:0 0 8px}.ppf .lb em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}'+'.ppst{display:flex;align-items:center;gap:8px}.ppst button{flex:none;width:44px;height:44px;margin:0;padding:0;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--fg);font:inherit;font-size:22px;line-height:1}'+'.ppst input{flex:1;min-width:0;width:100%;height:44px;border-radius:14px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 4%,transparent);color:var(--fg);font:inherit;font-size:18px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums;outline:none;padding:0 6px;box-sizing:border-box}'+'.ppst input:disabled{opacity:.5}.ppchips{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.ppchips button{flex:none;width:auto;margin:0;height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:650}.ppchips button.on{border-color:#c9a95c;color:var(--fg);background:color-mix(in srgb,#c9a95c 14%,transparent)}'+'.ppf.sl .lb b{color:var(--down)}.ppf.tp .lb b{color:var(--up)}.ppf .sw{display:flex;align-items:center;gap:8px}.ppf .sw input[type=checkbox]{margin:0}.ppf.off .ppst{display:none}'+'.ppsum{border-radius:16px;padding:11px 13px;background:color-mix(in srgb,var(--fg) 5%,transparent);margin:2px 0 12px;font-size:13px;line-height:1.55;color:var(--muted)}.ppsum b{color:var(--fg);font-weight:650;font-variant-numeric:tabular-nums}.ppsum .r{display:flex;justify-content:space-between;gap:10px}'+'#ppsh .ft{position:absolute;left:0;right:0;bottom:var(--ppy,0px);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,transparent,var(--bg) 22%);z-index:3}#ppsh .ft:empty{display:none}'+'.ppgo{display:block;width:100%;height:54px;margin:0;border:0;border-radius:999px;color:#fff;font:inherit;font-size:16.5px;font-weight:750;letter-spacing:.01em;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}.ppgo.b{background:var(--up)}.ppgo.s{background:var(--down)}.ppgo:disabled{opacity:.45}.pperr{color:var(--down);font-size:13px;margin:8px 4px 0;text-align:center}'+'.ppcard{border:1px solid var(--line);border-radius:20px;padding:12px 13px;margin:0 0 10px}.ppcard .r1{display:flex;align-items:center;gap:8px}.ppcard .r1 .sy{font-size:15.5px;font-weight:700}'+'.ppchip{font-style:normal;font-family:var(--d3m,ui-monospace,monospace);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px}.ppchip.b{background:color-mix(in srgb,var(--up) 18%,transparent);color:var(--up)}.ppchip.s{background:color-mix(in srgb,var(--down) 18%,transparent);color:var(--down)}.ppchip.g{background:color-mix(in srgb,var(--fg) 9%,transparent);color:var(--muted)}'+'.ppcard .pl{margin-left:auto;font-size:17px;font-weight:750;font-variant-numeric:tabular-nums}.pl.up{color:var(--up)}.pl.dn{color:var(--down)}'+'.ppcard .r2{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}.ppcard .r2 b{color:var(--fg);font-weight:600}'+'.ppcard .r3{display:flex;gap:8px;margin-top:10px}.ppcard .r3 button{flex:1;height:38px;margin:0;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--fg);font:inherit;font-size:13.5px;font-weight:650}.ppcard .r3 button.cl{background:color-mix(in srgb,var(--fg) 8%,transparent)}'+'.ppempty{text-align:center;color:var(--muted);font-size:14px;padding:26px 10px}.ppall{display:block;width:100%;height:42px;margin:4px 0 10px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--down);font:inherit;font-weight:650}'+'.pped{margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px}.pped label{display:flex;flex-direction:column;gap:5px;font-size:11.5px;font-weight:700;color:var(--muted)}.pped input{height:40px;border-radius:12px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 4%,transparent);color:var(--fg);font:inherit;font-size:15px;font-weight:650;text-align:center;font-variant-numeric:tabular-nums;width:100%;box-sizing:border-box;padding:0 6px}'+'.pped .sv{grid-column:1/-1;height:40px;margin:0;border:0;border-radius:12px;background:#c9a95c;color:#111;font:inherit;font-weight:750}'+'.pphr{display:flex;align-items:center;gap:10px;padding:11px 2px;border-top:1px solid var(--line)}.pphr:first-child{border-top:0}.pphr .tx{flex:1;min-width:0}.pphr .tx b{font-size:14.5px}.pphr .tx small{display:block;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:2px}.pphr .pl{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}'+'.ppacc{border-radius:22px;padding:16px;margin:0 0 12px;background:linear-gradient(150deg,color-mix(in srgb,#c9a95c 14%,transparent),transparent 60%);border:1px solid color-mix(in srgb,#c9a95c 40%,transparent)}'+'.ppacc .k{font-family:var(--d3m,ui-monospace,monospace);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.ppacc .e{font-size:30px;font-weight:780;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-top:2px}.ppacc .e small{font-size:14px;font-weight:700;margin-left:6px}'+'.ppgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.ppgrid div{border-radius:14px;padding:9px 11px;background:color-mix(in srgb,var(--fg) 5%,transparent)}.ppgrid span{display:block;font-size:11.5px;color:var(--muted)}.ppgrid b{display:block;font-size:15px;font-variant-numeric:tabular-nums;margin-top:2px}'+'.ppcv{width:100%;height:120px;display:block;margin:6px 0 4px}.pph{display:flex;align-items:center;gap:10px;margin:18px 2px 10px;font-family:var(--d3m,ui-monospace,monospace);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}.pph:after{content:"";flex:1;height:1px;background:var(--line)}'+'.ppaccs button.ac{display:flex;align-items:center;gap:10px;width:100%;margin:0 0 8px;padding:11px 12px;border-radius:16px;border:1px solid var(--line);background:transparent;color:var(--fg);font:inherit;text-align:left}.ppaccs button.ac.on{border-color:#c9a95c}.ppaccs .ac .tx{flex:1;min-width:0}.ppaccs .ac b{display:block;font-size:14.5px}.ppaccs .ac small{display:block;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}'+'.pplink{display:block;width:100%;height:44px;margin:0 0 8px;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--fg);font:inherit;font-weight:650}.pplink.red{color:var(--down)}.ppnote{font-size:12px;color:var(--muted);line-height:1.5;margin:10px 4px 0;text-align:center}'+'.ppnew .hero{text-align:center;padding:6px 8px 16px}.ppnew .hero i{display:inline-grid;place-items:center;width:62px;height:62px;border-radius:20px;background:color-mix(in srgb,#c9a95c 18%,transparent);color:#c9a95c}.ppnew .hero i svg{width:30px;height:30px}'+'.ppnew .hero h3{margin:12px 0 4px;font-size:22px}.ppnew .hero p{margin:0;color:var(--muted);font-size:14px;line-height:1.45}'+'.ppbal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ppbal button{height:52px;margin:0;border-radius:16px;border:1.5px solid var(--line);background:transparent;color:var(--fg);font:inherit;font-size:16px;font-weight:750;font-variant-numeric:tabular-nums}.ppbal button.on{border-color:#c9a95c;background:color-mix(in srgb,#c9a95c 14%,transparent)}'+'.ppin{width:100%;height:46px;box-sizing:border-box;border-radius:14px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 4%,transparent);color:var(--fg);font:inherit;font-size:16px;font-weight:650;padding:0 14px;margin-top:8px}'+'.ppcreate{display:block;width:100%;height:54px;margin:0;border:0;border-radius:999px;background:#c9a95c;color:#111;font:inherit;font-size:16.5px;font-weight:750}'+'#ppov{position:absolute;inset:0;pointer-events:none;z-index:5;overflow:hidden}#ppov .pl2{position:absolute;left:8px;height:22px;display:flex;align-items:center;gap:5px;padding:0 8px;border-radius:7px;font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums;color:#fff;white-space:nowrap;pointer-events:auto;transform:translateY(-50%);box-shadow:0 2px 8px rgba(0,0,0,.35);touch-action:none;-webkit-user-select:none;user-select:none}'+'#ppov .pl2.rt{left:auto;right:calc(var(--ppsw,64px) + 6px)}#ppov .pl2.e{background:#5b6472}#ppov .pl2.e.b{background:color-mix(in srgb,var(--up) 85%,#000)}#ppov .pl2.e.s{background:color-mix(in srgb,var(--down) 85%,#000)}#ppov .pl2.sl{background:var(--down);cursor:ns-resize}#ppov .pl2.tp{background:var(--up);cursor:ns-resize}#ppov .pl2.o{background:#a8862f;cursor:ns-resize}#ppov .pl2.pv{opacity:.85;outline:1.5px dashed rgba(255,255,255,.7)}'+'#ppov .pl2 .g{opacity:.75;font-size:10px;letter-spacing:.06em}#ppov .pl2.drag{transform:translateY(-50%) scale(1.08);box-shadow:0 4px 16px rgba(0,0,0,.5)}'+'@media (prefers-reduced-motion:reduce){#ppsh{transition:none}}'
+document.head.appendChild(st)}catch(e){}var bar=null,sh=null,bg=null,ov=null
+function build(){if(bar)return
+var scr=$('ch-screen')
+if(!scr)return
+bar=document.createElement('div')
+bar.id='ppbar'
+bar.className='glass'
+bar.innerHTML='<button class="acc" type="button"><i class="dot">'+IC.paper+'</i><span class="tx"><b></b><small></small></span></button><button class="bs s" type="button"><span></span><b></b></button><button class="bs b" type="button"><span></span><b></b></button>'
+scr.appendChild(bar)
+bar.querySelector('.acc').onclick=function(){haptic&&haptic()
+open(LAST_TAB==='order'?'pos':LAST_TAB)}
+bar.querySelector('.bs.s').onclick=function(){try{haptic()}catch(e){}TK.side=-1
+open('order')}
+bar.querySelector('.bs.b').onclick=function(){try{haptic()}catch(e){}TK.side=1
+open('order')}
+bg=document.createElement('div')
+bg.id='ppbg'
+document.body.appendChild(bg)
+bg.onclick=function(){close()}
+sh=document.createElement('div')
+sh.id='ppsh'
+sh.setAttribute('role','dialog')
+sh.innerHTML='<div class="hd"><div class="hb"></div><div class="row"><div class="t"><div class="k"></div><div class="n"></div></div><button class="xb" type="button" aria-label="Close">'+IC.x+'</button></div></div><div class="tabs"></div><div class="bd"></div><div class="ft"></div>'
+document.body.appendChild(sh)
+sh.querySelector('.xb').onclick=function(){close()}
+dragSheet()
+var box=$('chartbox')
+ov=document.createElement('div')
+ov.id='ppov'
+box.appendChild(ov)}var SH={open:false,y:0,full:false},LAST_TAB='order'
+function hFull(){return sh.getBoundingClientRect().height}function yHalf(){return Math.max(0,hFull()-Math.min(window.innerHeight*.6,560))}function ftH(){var f=sh.querySelector('.ft')
+sh.style.setProperty('--ppft',(f&&f.children.length?f.offsetHeight:0)+'px')}function setY(y,anim){SH.y=y
+if(!anim||y<=hFull())sh.style.setProperty('--ppy',Math.max(0,Math.min(y,hFull()))+'px')
+sh.classList.toggle('drag',!anim)
+sh.style.transform='translateY('+y+'px)'
+bg.classList.toggle('on',SH.open&&y<yHalf()-40)}function open(tab,full){build()
+try{if(!document.querySelector('#ch-screen.on,#ch-screen.active')&&typeof showTab==='function'&&document.getElementById('ch-screen')&&getComputedStyle(document.getElementById('ch-screen')).display==='none')showTab('ch')}catch(e){}if(!C.acc()&&tab!=='new')tab='new'
+LAST_TAB=tab||LAST_TAB
+SH.open=true
+render()
+requestAnimationFrame((function(){setY(full||tab==='new'||tab==='acc'?0:yHalf(),true)}))
+try{document.body.classList.add('ppopen')}catch(e){}}function close(){if(!sh)return
+SH.open=false
+setY(hFull()+20,true)
+bg.classList.remove('on')
+PV=null
+try{document.body.classList.remove('ppopen')}catch(e){}paint2(true)}function dragSheet(){var hd=sh.querySelector('.hd'),y0=0,s0=0,t0=0,dn=false
+hd.addEventListener('pointerdown',(function(e){if(e.target.closest('.xb'))return
+dn=true
+y0=e.clientY
+s0=SH.y
+t0=Date.now()
+try{hd.setPointerCapture(e.pointerId)}catch(_){}}))
+hd.addEventListener('pointermove',(function(e){if(!dn)return
+var y=Math.max(0,s0+e.clientY-y0)
+setY(y,false)}))
+var up=function(e){if(!dn)return
+dn=false
+var dy=e.clientY-y0,v=dy/Math.max(1,Date.now()-t0),yh=yHalf(),y=SH.y
+if(v>.8||y>yh+(hFull()-yh)*.45)close()
+else if(v<-.6||y<yh*.5)setY(0,true)
+else setY(yh,true)}
+hd.addEventListener('pointerup',up)
+hd.addEventListener('pointercancel',up)}var TK={side:1,type:'market',lots:.1,px:'',slOn:false,tpOn:false,sl:'',tp:'',riskOn:false,risk:1,sym:null}
+var PV=null
+function num(s){s=String(s==null?'':s).trim().replace(/\s/g,'')
+if(/,\d+$/.test(s)&&s.indexOf('.')>=0)s=s.replace(/\./g,'').replace(',','.')
+else s=s.replace(',','.')
+var v=parseFloat(s)
+return isFinite(v)?v:null}function fmtIn(n,v){if(v==null||!isFinite(v))return''
+return(+v).toFixed(F.dec(n))}function defDist(n,px){var p=F.pip(n)
+var d=Math.max(px*.003,p*10)
+return Math.round(d/p)*p}function render(){if(!sh)return
+var a=C.acc(),bd=sh.querySelector('.bd'),tb=sh.querySelector('.tabs'),ft=sh.querySelector('.ft'),st0=bd.scrollTop
+bd.innerHTML=''
+tb.innerHTML=''
+ft.innerHTML=''
+sh.querySelector('.k').textContent=T('name')+(a?' · '+a.name:'')
+if(!a||LAST_TAB==='new'){sh.querySelector('.n').textContent=T('tag')
+tb.hidden=true
+pageNew(bd)
+ftH()
+return}tb.hidden=false;[['order',T('order')],['pos',T('positions'),a.pos.length],['ord',T('orders'),a.ord.length],['hist',T('history')],['acc',T('account')]].forEach((function(t){var b=document.createElement('button')
+b.type='button'
+b.className=LAST_TAB===t[0]?'on':''
+b.textContent=t[1]
+if(t[2]){var i=document.createElement('i')
+i.textContent=t[2]
+b.appendChild(i)}b.onclick=function(){try{haptic()}catch(e){}LAST_TAB=t[0]
+render()
+if(t[0]==='acc'||t[0]==='hist')setY(0,true)}
+tb.appendChild(b)}))
+var on=tb.querySelector('.on')
+if(on)requestAnimationFrame((function(){try{var r=on.getBoundingClientRect(),q=tb.getBoundingClientRect()
+if(r.right>q.right-8||r.left<q.left+8)tb.scrollLeft+=r.left-q.left-(q.width-r.width)/2}catch(e){}}));({order:pageOrder,pos:pagePos,ord:pageOrd,hist:pageHist,acc:pageAcc})[LAST_TAB](bd,a)
+head()
+ftH()
+if(LAST_TAB!=='order')PV=null
+bd.scrollTop=st0}function head(){var a=C.acc()
+if(!a||!sh)return
+var s=C.snap(a)
+var n=sh.querySelector('.n')
+n.textContent=F.money(s.eq)
+var sm=document.createElement('small')
+sm.textContent=F.money(s.fl,1)
+sm.className=s.fl>0?'up':s.fl<0?'dn':''
+n.appendChild(sm)}function pageNew(bd,isNew){var w=document.createElement('div')
+w.className='ppnew'
+bd.appendChild(w)
+w.innerHTML='<div class="hero"><i>'+IC.paper+'</i><h3></h3><p></p></div><div class="ppf"><div class="lb"><span></span></div><div class="ppbal"></div><input class="ppin cu" inputmode="numeric" autocomplete="off"></div><div class="ppf"><div class="lb"><span></span></div><div class="ppbal lv"></div></div><div class="ppf"><div class="lb"><span></span></div><input class="ppin nm" maxlength="24" autocomplete="off"></div><button class="ppcreate" type="button"></button><div class="pperr" hidden></div><div class="ppnote"></div>'
+w.querySelector('h3').textContent=T('open')
+w.querySelector('.hero p').textContent=T('openx')
+var lbs=w.querySelectorAll('.lb span')
+lbs[0].textContent=T('bal')
+lbs[1].textContent=T('lev')
+lbs[2].textContent=T('accname')
+var sel={b:1e4,l:100},bb=w.querySelector('.ppbal'),cu=w.querySelector('.cu'),lv=w.querySelector('.lv'),nm=w.querySelector('.nm')
+cu.placeholder=T('custom')
+nm.value=T('accdef')+(C.load().acc.length?' '+(C.load().acc.length+1):'');[1e3,1e4,1e5].forEach((function(v){var b=document.createElement('button')
+b.type='button'
+b.textContent=v.toLocaleString(LOC[lang]||'it-IT',{useGrouping:'always'})+' $'
+b.onclick=function(){sel.b=v
+cu.value=''
+paint()}
+b.dataset.v=v
+bb.appendChild(b)}));[30,100,500].forEach((function(v){var b=document.createElement('button')
+b.type='button'
+b.textContent='1:'+v
+b.onclick=function(){sel.l=v
+paint()}
+b.dataset.v=v
+lv.appendChild(b)}))
+cu.oninput=function(){var v=num(cu.value)
+if(v)sel.b=Math.round(v)
+paint()}
+function paint(){[].forEach.call(bb.children,(function(b){b.classList.toggle('on',+b.dataset.v===sel.b&&!cu.value)}));[].forEach.call(lv.children,(function(b){b.classList.toggle('on',+b.dataset.v===sel.l)}))}paint()
+var go=w.querySelector('.ppcreate'),er=w.querySelector('.pperr')
+var ft=sh.querySelector('.ft')
+ft.appendChild(er)
+ft.appendChild(go)
+go.textContent=T('create')
+w.querySelector('.ppnote').textContent=T('note')
+go.onclick=function(){var S=C.load(),mx=C.maxAcc()
+if(S.acc.length>=mx){try{if(window.nxLimHit&&nxLimHit('ppa',S.acc.length+1))return}catch(e){}er.textContent=T('limitAcc',{n:mx})
+er.hidden=false
+ftH()
+return}if(!(sel.b>=100&&sel.b<=1e7)){er.textContent=T('badpx')
+er.hidden=false
+ftH()
+return}var a={id:C.uid(),name:(nm.value||T('accdef')).slice(0,24),cur:'USD',lev:sel.l,bal0:sel.b,bal:sel.b,created:Date.now(),pos:[],ord:[],hist:[],eqh:[[Date.now(),sel.b]]}
+S.acc.push(a)
+S.act=a.id
+S.bar=true
+C.save()
+try{haptic('success')}catch(e){}LAST_TAB='order'
+render()
+setY(yHalf(),true)
+paint2(true)}}function pageOrder(bd,a){var n=cur
+TK.sym=n
+var q=C.bidAsk(n),sp=C.spec(n)
+var w=document.createElement('div')
+bd.appendChild(w)
+w.innerHTML='<div class="ppsym"><b></b><span></span></div><div class="ppside"><button class="s" type="button"><span></span><b></b></button><button class="b" type="button"><span></span><b></b></button></div><div class="ppseg ty"></div>'+'<div class="ppf px"><div class="lb"><span></span><em></em></div><div class="ppst"><button type="button" class="m">−</button><input inputmode="decimal" autocomplete="off"><button type="button" class="p">+</button></div></div>'+'<div class="ppf lt"><div class="lb"><span></span><em></em></div><div class="ppst"><button type="button" class="m">−</button><input inputmode="decimal" autocomplete="off"><button type="button" class="p">+</button></div><div class="ppchips"></div></div>'+'<div class="ppf sl"><div class="lb"><b></b><label class="sw"><em></em><input type="checkbox" switch></label></div><div class="ppst"><button type="button" class="m">−</button><input inputmode="decimal" autocomplete="off"><button type="button" class="p">+</button></div></div>'+'<div class="ppf tp"><div class="lb"><b></b><label class="sw"><em></em><input type="checkbox" switch></label></div><div class="ppst"><button type="button" class="m">−</button><input inputmode="decimal" autocomplete="off"><button type="button" class="p">+</button></div></div>'+'<div class="ppsum"></div><button class="ppgo" type="button"></button><div class="pperr" hidden></div><div class="ppnote"></div>'
+w.querySelector('.ppsym b').textContent=n
+w.querySelector('.ppsym span').textContent=T('lotsx',{c:sp.cs.toLocaleString(LOC[lang]||'it-IT')+(sp.unit?' '+sp.unit:'')})
+var sS=w.querySelector('.ppside .s'),sB=w.querySelector('.ppside .b')
+sS.querySelector('span').textContent=T('sell')
+sB.querySelector('span').textContent=T('buy')
+sS.onclick=function(){TK.side=-1
+flipSLTP()
+paint()}
+sB.onclick=function(){TK.side=1
+flipSLTP()
+paint()}
+var ty=w.querySelector('.ty');['market','limit','stop'].forEach((function(t){var b=document.createElement('button')
+b.type='button'
+b.textContent=T(t)
+b.dataset.t=t
+b.onclick=function(){TK.type=t
+if(t!=='market'&&!TK.px){var q2=C.bidAsk(n)
+if(q2)TK.px=fmtIn(n,q2.m+(t==='limit'?-1:1)*TK.side*defDist(n,q2.m))}paint()}
+ty.appendChild(b)}))
+var fPx=w.querySelector('.ppf.px'),iPx=fPx.querySelector('input')
+fPx.querySelector('.lb span').textContent=T('price')
+var fL=w.querySelector('.ppf.lt'),iL=fL.querySelector('input')
+fL.querySelector('.lb span').textContent=T('lots')
+var fSL=w.querySelector('.ppf.sl'),iSL=fSL.querySelector('.ppst input'),cSL=fSL.querySelector('input[type=checkbox]')
+fSL.querySelector('.lb b').textContent=T('sl')
+var fTP=w.querySelector('.ppf.tp'),iTP=fTP.querySelector('.ppst input'),cTP=fTP.querySelector('input[type=checkbox]')
+fTP.querySelector('.lb b').textContent=T('tp')
+var chips=fL.querySelector('.ppchips');(sp.step>=1?[1,5,10,50]:[.01,.1,.5,1]).forEach((function(v){var b=document.createElement('button')
+b.type='button'
+b.textContent=F.lots(v)
+b.onclick=function(){TK.lots=v
+TK.riskOn=false
+iL.value=F.lots(v)
+paint()}
+b.dataset.v=v
+chips.appendChild(b)}))
+var rk=document.createElement('button')
+rk.type='button'
+rk.className='rk'
+rk.textContent=T('risk')+' 1%'
+rk.onclick=function(){TK.riskOn=!TK.riskOn
+if(TK.riskOn&&!TK.slOn){TK.slOn=true
+flipSLTP(true)}paint()}
+chips.appendChild(rk)
+if(TK.lots<sp.min||sp.step>=1&&TK.lots%1)TK.lots=sp.min
+iL.value=F.lots(TK.lots)
+iPx.value=TK.px
+function base(){var q2=C.bidAsk(n)
+if(!q2)return null
+return TK.type==='market'?TK.side>0?q2.a:q2.b:num(TK.px)}function flipSLTP(force){var p=base()
+if(p==null)return
+var d=defDist(n,p)
+if(TK.slOn&&(force||!num(TK.sl)||(TK.side>0?num(TK.sl)>=p:num(TK.sl)<=p)))TK.sl=fmtIn(n,p-TK.side*d)
+if(TK.tpOn&&(force||!num(TK.tp)||(TK.side>0?num(TK.tp)<=p:num(TK.tp)>=p)))TK.tp=fmtIn(n,p+TK.side*d*2)}cSL.checked=TK.slOn
+cTP.checked=TK.tpOn
+iSL.value=TK.sl
+iTP.value=TK.tp
+cSL.onchange=function(){TK.slOn=cSL.checked
+if(TK.slOn&&!num(TK.sl))flipSLTP()
+paint()}
+cTP.onchange=function(){TK.tpOn=cTP.checked
+if(TK.tpOn&&!num(TK.tp))flipSLTP()
+paint()}
+var step=function(inp,dir,isLots){if(isLots){var v=(num(inp.value)||0)+dir*sp.step
+v=Math.max(sp.min,Math.round(v/sp.step)*sp.step)
+TK.lots=Math.round(v*100)/100
+TK.riskOn=false
+inp.value=F.lots(TK.lots)}else{var p=num(inp.value)
+if(p==null){var b2=base()
+p=b2}var pp=F.pip(n)
+inp.value=fmtIn(n,p+dir*pp)}inp.dispatchEvent(new Event('input'))};[[fPx,iPx,0],[fL,iL,1],[fSL,iSL,0],[fTP,iTP,0]].forEach((function(z){z[0].querySelector('.m').onclick=function(){step(z[1],-1,z[2])}
+z[0].querySelector('.p').onclick=function(){step(z[1],1,z[2])}}))
+iPx.oninput=function(){TK.px=iPx.value
+paint(1)}
+iL.oninput=function(){var v=num(iL.value)
+if(v!=null)TK.lots=v
+TK.riskOn=false
+paint(1)}
+iSL.oninput=function(){TK.sl=iSL.value
+paint(1)}
+iTP.oninput=function(){TK.tp=iTP.value
+paint(1)}
+var sum=w.querySelector('.ppsum'),go=w.querySelector('.ppgo'),er=w.querySelector('.pperr')
+var ft=sh.querySelector('.ft')
+ft.appendChild(er)
+ft.appendChild(go)
+w.querySelector('.ppnote').textContent=T('swap')
+function paint(keep){var q2=C.bidAsk(n)
+sS.querySelector('b').textContent=q2?F.px(n,q2.b):'—'
+sB.querySelector('b').textContent=q2?F.px(n,q2.a):'—'
+sS.classList.toggle('on',TK.side<0)
+sB.classList.toggle('on',TK.side>0);[].forEach.call(ty.children,(function(b){b.classList.toggle('on',b.dataset.t===TK.type)}))
+fPx.hidden=TK.type==='market'
+fSL.classList.toggle('off',!TK.slOn)
+fTP.classList.toggle('off',!TK.tpOn)
+fSL.querySelector('.sw em').textContent=TK.slOn?'':T('none')
+fTP.querySelector('.sw em').textContent=TK.tpOn?'':T('none')
+if(!keep){iSL.value=TK.sl
+iTP.value=TK.tp
+iPx.value=TK.px}var p=base(),sl=TK.slOn?num(TK.sl):null,tp=TK.tpOn?num(TK.tp):null,s=C.snap(a)
+if(TK.riskOn&&p!=null&&sl!=null&&Math.abs(p-sl)>0){var r=C.fx(sp.q)||1,perLot=Math.abs(p-sl)*sp.cs*r,l=s.eq*TK.risk/100/perLot
+l=Math.max(sp.min,Math.floor(l/sp.step)*sp.step)
+TK.lots=Math.round(l*100)/100
+if(document.activeElement!==iL)iL.value=F.lots(TK.lots)}[].forEach.call(chips.children,(function(b){b.classList.toggle('on',b.classList.contains('rk')?TK.riskOn:!TK.riskOn&&+b.dataset.v===TK.lots)}))
+var r2=C.fx(sp.q)||1,pip=F.pip(n),u=pip>=1?T('pts'):T('pips'),rows=[]
+if(p!=null){var mg=TK.lots*sp.cs*p*r2/C.levOf(a,n)
+rows.push([T('margin'),F.money(mg)+' · '+T('free')+' '+F.money(s.free)])
+if(sl!=null){var lo=Math.abs(p-sl)*TK.lots*sp.cs*r2
+rows.push([T('risk'),'−'+F.money(lo).replace('−','')+' · '+Math.round(Math.abs(p-sl)/pip*10)/10+' '+u+' · '+(lo/s.eq*100).toFixed(2)+'%'])}if(tp!=null){var gn=Math.abs(tp-p)*TK.lots*sp.cs*r2
+rows.push([T('reward'),'+'+F.money(gn)+' · '+Math.round(Math.abs(tp-p)/pip*10)/10+' '+u])
+if(sl!=null)rows.push([T('rr'),'1 : '+(Math.abs(tp-p)/Math.abs(p-sl)).toFixed(2)])}}sum.innerHTML=''
+rows.forEach((function(r){var d=document.createElement('div')
+d.className='r'
+d.innerHTML='<span></span><b></b>'
+d.firstChild.textContent=r[0]
+d.lastChild.textContent=r[1]
+sum.appendChild(d)}))
+go.className='ppgo '+(TK.side>0?'b':'s')
+go.textContent=TK.type==='market'?T('place',{s:TK.side>0?T('buy'):T('sell'),l:F.lots(TK.lots)}):T('placep',{t:T(TK.type)})+' · '+F.lots(TK.lots)
+if(!er.hidden){er.hidden=true
+ftH()}PV={sym:n,side:TK.side,px:TK.type==='market'?null:num(TK.px),sl,tp}
+lines()}go.onclick=function(){var e=C.openPos(a,{sym:n,side:TK.side,lots:TK.lots,type:TK.type,price:num(TK.px),sl:TK.slOn?num(TK.sl):null,tp:TK.tpOn?num(TK.tp):null})
+if(e){er.textContent=e
+er.hidden=false
+ftH()
+try{haptic('error')}catch(_){}return}TK.px=''
+LAST_TAB=TK.type==='market'?'pos':'ord'
+PV=null
+render()
+setY(yHalf(),true)
+paint2(true)}
+UI_ORDER=paint
+paint()}var UI_ORDER=null
+function pnlCls(v){return v>0?'up':v<0?'dn':''}function pagePos(bd,a){if(!a.pos.length){shEl(bd,'ppempty',T('noPos'))
+return}if(a.pos.length>1){var ca=document.createElement('button')
+ca.type='button'
+ca.className='ppall'
+ca.textContent=T('closeAll')
+ca.onclick=function(){ncConfirm({title:T('closeAll')+'?',ok:T('close'),cancel:T('cancel'),danger:true}).then((function(y){if(!y)return
+a.pos.slice().forEach((function(p){var x=C.exitPx(p)
+if(x!=null)C.closePos(a,p,x,'man',null,true)}))
+C.notice(T('closeAll'))
+render()
+paint2(true)}))}
+bd.appendChild(ca)}a.pos.slice().reverse().forEach((function(p){var c=document.createElement('div')
+c.className='ppcard'
+c.dataset.id=p.id
+c.innerHTML='<div class="r1"><span class="sy"></span><i class="ppchip '+(p.side>0?'b':'s')+'"></i><span class="lt"></span><span class="pl"></span></div><div class="r2"></div><div class="r3"><button type="button" class="ed"></button><button type="button" class="hf">½</button><button type="button" class="cl"></button></div>'
+c.querySelector('.sy').textContent=p.sym
+c.querySelector('.ppchip').textContent=p.side>0?T('buy'):T('sell')
+c.querySelector('.lt').textContent=F.lots(p.lots)
+c.querySelector('.ed').textContent=T('edit')
+c.querySelector('.cl').textContent=T('close')
+c.querySelector('.cl').onclick=function(){var x=C.exitPx(p)
+if(x==null)return C.notice(T('noprice'),'bad')
+C.closePos(a,p,x,'man')
+render()
+paint2(true)}
+c.querySelector('.hf').onclick=function(){var sp=C.spec(p.sym),h=Math.max(sp.min,Math.round(p.lots/2/sp.step)*sp.step)
+if(h>=p.lots)return
+var x=C.exitPx(p)
+if(x==null)return
+C.closePos(a,p,x,'man',Math.round(h*100)/100)
+render()
+paint2(true)}
+c.querySelector('.ed').onclick=function(){var ex=c.querySelector('.pped')
+if(ex){ex.remove()
+return}editBox(c,a,p,false)}
+bd.appendChild(c)}))
+livePos()}function editBox(c,a,o,isOrd){var e=document.createElement('div')
+e.className='pped'
+e.innerHTML=(isOrd?'<label style="grid-column:1/-1"><span></span><input class="px" inputmode="decimal"></label>':'')+'<label><span></span><input class="sl" inputmode="decimal"></label><label><span></span><input class="tp" inputmode="decimal"></label><button type="button" class="sv"></button>'
+var ls=e.querySelectorAll('label span')
+var k=0
+if(isOrd){ls[k++].textContent=T('price')
+e.querySelector('.px').value=fmtIn(o.sym,o.price)}ls[k++].textContent=T('sl')
+ls[k].textContent=T('tp')
+e.querySelector('.sl').value=o.sl!=null?fmtIn(o.sym,o.sl):''
+e.querySelector('.tp').value=o.tp!=null?fmtIn(o.sym,o.tp):''
+e.querySelector('.sl').placeholder=e.querySelector('.tp').placeholder=T('none')
+e.querySelector('.sv').textContent=T('save')
+e.querySelector('.sv').onclick=function(){var sl=num(e.querySelector('.sl').value),tp=num(e.querySelector('.tp').value),px=isOrd?num(e.querySelector('.px').value):null
+var ref=isOrd?px:C.exitPx(o)||o.open
+var err=C.checkSLTP(o.side,ref,sl,tp)
+if(err){C.notice(T(err),'bad')
+return}if(isOrd){if(!px)return C.notice(T('badpx'),'bad')
+o.price=F.rnd(o.sym,px)}o.sl=sl
+o.tp=tp
+C.save()
+try{haptic('success')}catch(_){}render()
+paint2(true)}
+c.appendChild(e)}function livePos(){if(!sh||LAST_TAB!=='pos')return
+var a=C.acc()
+if(!a)return;[].forEach.call(sh.querySelectorAll('.ppcard[data-id]'),(function(c){var p=a.pos.filter((function(x){return x.id===c.dataset.id}))[0]
+if(!p)return
+var x=C.exitPx(p),v=x==null?null:C.pnlOf(p,x)
+var pl=c.querySelector('.pl')
+pl.textContent=v==null?'—':F.money(v,1)
+pl.className='pl '+pnlCls(v)
+var r2=c.querySelector('.r2')
+r2.innerHTML='';[[F.px(p.sym,p.open)+' → ',x==null?'—':F.px(p.sym,x)],[T('sl')+' ',p.sl!=null?F.px(p.sym,p.sl):'—'],[T('tp')+' ',p.tp!=null?F.px(p.sym,p.tp):'—']].forEach((function(z){var s=document.createElement('span')
+s.textContent=z[0]
+var b=document.createElement('b')
+b.textContent=z[1]
+s.appendChild(b)
+r2.appendChild(s)}))}))}function pageOrd(bd,a){if(!a.ord.length){shEl(bd,'ppempty',T('noOrd'))
+return}a.ord.slice().reverse().forEach((function(o){var c=document.createElement('div')
+c.className='ppcard'
+c.innerHTML='<div class="r1"><span class="sy"></span><i class="ppchip '+(o.side>0?'b':'s')+'"></i><i class="ppchip g"></i><span class="lt"></span></div><div class="r2"></div><div class="r3"><button type="button" class="ed"></button><button type="button" class="cl"></button></div>'
+c.querySelector('.sy').textContent=o.sym
+c.querySelector('.ppchip').textContent=o.side>0?T('buy'):T('sell')
+c.querySelectorAll('.ppchip')[1].textContent=T(o.type)
+c.querySelector('.lt').textContent=F.lots(o.lots)
+var r2=c.querySelector('.r2');[[T('price')+' ',F.px(o.sym,o.price)],[T('sl')+' ',o.sl!=null?F.px(o.sym,o.sl):'—'],[T('tp')+' ',o.tp!=null?F.px(o.sym,o.tp):'—']].forEach((function(z){var s=document.createElement('span')
+s.textContent=z[0]
+var b=document.createElement('b')
+b.textContent=z[1]
+s.appendChild(b)
+r2.appendChild(s)}))
+c.querySelector('.ed').textContent=T('edit')
+c.querySelector('.cl').textContent=T('cancel')
+c.querySelector('.cl').onclick=function(){a.ord=a.ord.filter((function(x){return x!==o}))
+C.save()
+try{haptic()}catch(e){}render()
+paint2(true)}
+c.querySelector('.ed').onclick=function(){var ex=c.querySelector('.pped')
+if(ex){ex.remove()
+return}editBox(c,a,o,true)}
+bd.appendChild(c)}))}function dt(t){try{return new Date(t).toLocaleString(LOC[lang]||'it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(e){return''}}function pageHist(bd,a){if(!a.hist.length){shEl(bd,'ppempty',T('noHist'))
+return}var box=document.createElement('div')
+bd.appendChild(box)
+a.hist.slice(0,200).forEach((function(h){var r=document.createElement('div')
+r.className='pphr'
+r.innerHTML='<div class="tx"><b></b> <i class="ppchip '+(h.side>0?'b':'s')+'"></i> <i class="ppchip g"></i><small></small></div><span class="pl"></span>'
+r.querySelector('b').textContent=h.sym+' · '+F.lots(h.lots)
+r.querySelector('.ppchip').textContent=h.side>0?T('buy'):T('sell')
+r.querySelectorAll('.ppchip')[1].textContent=T('why_'+h.why)
+r.querySelector('small').textContent=F.px(h.sym,h.open)+' → '+F.px(h.sym,h.close)+' · '+dt(h.ct)
+var pl=r.querySelector('.pl')
+pl.textContent=F.money(h.pnl,1)
+pl.className='pl '+pnlCls(h.pnl)
+box.appendChild(r)}))}function pageAcc(bd,a){var s=C.snap(a),S=C.stats(a)
+var c=document.createElement('div')
+c.className='ppacc'
+c.innerHTML='<div class="k"></div><div class="e"></div><div class="ppgrid"></div>'
+c.querySelector('.k').textContent=T('equity')+' · 1:'+a.lev
+var e=c.querySelector('.e'),er0=(s.eq-a.bal0)/a.bal0*100
+e.textContent=F.money(s.eq)
+var sm=document.createElement('small')
+sm.textContent=F.pct(er0)
+sm.className='pl '+pnlCls(er0)
+e.appendChild(sm)
+var g=c.querySelector('.ppgrid');[[T('balance'),F.money(s.bal)],[T('pnl'),F.money(s.fl,1)],[T('margin'),F.money(s.mg)],[T('free'),F.money(s.free)],[T('mlevel'),s.lvl==null?'—':Math.round(s.lvl).toLocaleString(LOC[lang]||'it-IT')+'%'],[T('bal'),F.money(a.bal0)]].forEach((function(z){var d=document.createElement('div')
+d.innerHTML='<span></span><b></b>'
+d.firstChild.textContent=z[0]
+d.lastChild.textContent=z[1]
+g.appendChild(d)}))
+bd.appendChild(c)
+if(S.n){shEl(bd,'pph',T('balance'))
+var cv=document.createElement('canvas')
+cv.className='ppcv'
+bd.appendChild(cv)
+requestAnimationFrame((function(){curve(cv,S.eq)}))}shEl(bd,'pph',T('stats'))
+var g2=document.createElement('div')
+g2.className='ppgrid'
+bd.appendChild(g2);[[T('trades'),String(S.n)],[T('winrate'),S.wr==null?'—':S.wr.toFixed(1)+'%'],[T('pf'),S.pf==null?'—':S.pf===Infinity?'∞':S.pf.toFixed(2)],[T('dd'),S.dd.toFixed(2)+'%'],[T('avgw'),S.aw==null?'—':F.money(S.aw,1)],[T('avgl'),S.al==null?'—':F.money(S.al,1)],[T('best'),S.best==null?'—':F.money(S.best,1)],[T('worst'),S.worst==null?'—':F.money(S.worst,1)]].forEach((function(z){var d=document.createElement('div')
+d.innerHTML='<span></span><b></b>'
+d.firstChild.textContent=z[0]
+d.lastChild.textContent=z[1]
+g2.appendChild(d)}))
+shEl(bd,'pph',T('accs'))
+var L=document.createElement('div')
+L.className='ppaccs'
+bd.appendChild(L)
+var St=C.load()
+St.acc.forEach((function(x){var b=document.createElement('button')
+b.type='button'
+b.className='ac'+(x.id===St.act?' on':'')
+b.innerHTML='<span class="tx"><b></b><small></small></span><i class="ppchip g"></i>'
+b.querySelector('b').textContent=x.name
+b.querySelector('small').textContent=F.money(x.bal)+' · 1:'+x.lev
+b.querySelector('.ppchip').textContent=x.id===St.act?T('active'):T('use')
+b.onclick=function(){if(x.id===St.act)return
+St.act=x.id
+C.save()
+try{haptic()}catch(e){}render()
+paint2(true)}
+L.appendChild(b)}))
+var nb=document.createElement('button')
+nb.type='button'
+nb.className='pplink'
+nb.textContent='+ '+T('newacc')
+nb.onclick=function(){var mx=C.maxAcc()
+if(St.acc.length>=mx){try{if(window.nxLimHit&&nxLimHit('ppa',St.acc.length+1))return}catch(e){}C.notice(T('limitAcc',{n:mx}),'bad')
+return}LAST_TAB='new'
+render()
+setY(0,true)}
+L.appendChild(nb)
+shEl(bd,'pph','')
+var hb=document.createElement('button')
+hb.type='button'
+hb.className='pplink'
+hb.textContent=T('hide')
+hb.onclick=function(){St.bar=false
+C.save()
+close()
+paint2(true)}
+bd.appendChild(hb)
+var rs=document.createElement('button')
+rs.type='button'
+rs.className='pplink red'
+rs.textContent=T('reset')
+rs.onclick=function(){ncConfirm({title:T('resetq',{n:a.name}),text:T('resetx',{b:F.money(a.bal0)}),ok:T('reset'),cancel:T('cancel'),danger:true}).then((function(y){if(!y)return
+a.bal=a.bal0
+a.pos=[]
+a.ord=[]
+a.hist=[]
+a.eqh=[[Date.now(),a.bal0]]
+C.save()
+render()
+paint2(true)}))}
+bd.appendChild(rs)
+var dl=document.createElement('button')
+dl.type='button'
+dl.className='pplink red'
+dl.textContent=T('del')
+dl.onclick=function(){ncConfirm({title:T('delq',{n:a.name}),text:T('delx'),ok:T('del'),cancel:T('cancel'),danger:true}).then((function(y){if(!y)return
+St.acc=St.acc.filter((function(x){return x!==a}))
+St.act=St.acc[0]?St.acc[0].id:null
+C.save()
+if(!St.acc.length){close()}else render()
+paint2(true)}))}
+bd.appendChild(dl)
+shEl(bd,'ppnote',T('note'))}function curve(cv,eq){var r=cv.getBoundingClientRect(),dp=window.devicePixelRatio||1
+cv.width=r.width*dp
+cv.height=r.height*dp
+var g=cv.getContext('2d')
+g.scale(dp,dp)
+var w=r.width,h=r.height
+if(eq.length<2)eq=[eq[0],eq[0]]
+var lo=Math.min.apply(null,eq),hi=Math.max.apply(null,eq)
+if(hi===lo){hi+=1
+lo-=1}var X=function(i){return i/(eq.length-1)*(w-4)+2},Y=function(v){return h-6-(v-lo)/(hi-lo)*(h-12)}
+var up=eq[eq.length-1]>=eq[0],col=up?themeVar('--up')||'#22ab94':themeVar('--down')||'#f23645'
+var gr=g.createLinearGradient(0,0,0,h)
+gr.addColorStop(0,col+'55')
+gr.addColorStop(1,col+'00')
+g.beginPath()
+eq.forEach((function(v,i){i?g.lineTo(X(i),Y(v)):g.moveTo(X(i),Y(v))}))
+g.lineWidth=2
+g.strokeStyle=col
+g.stroke()
+g.lineTo(X(eq.length-1),h)
+g.lineTo(X(0),h)
+g.closePath()
+g.fillStyle=gr
+g.fill()
+g.setLineDash([3,4])
+g.strokeStyle=themeVar('--muted')||'#888'
+g.lineWidth=1
+g.beginPath()
+g.moveTo(0,Y(eq[0]))
+g.lineTo(w,Y(eq[0]))
+g.stroke()}var LN={ser:null,list:[]}
+function want(){var a=C.acc(),out=[]
+if(!a||!cur)return out
+a.pos.forEach((function(p){if(p.sym!==cur)return
+out.push({k:'e',id:p.id,px:p.open,side:p.side,p})
+if(p.sl!=null)out.push({k:'sl',id:p.id,px:p.sl,p})
+if(p.tp!=null)out.push({k:'tp',id:p.id,px:p.tp,p})}))
+a.ord.forEach((function(o){if(o.sym!==cur)return
+out.push({k:'o',id:o.id,px:o.price,o})
+if(o.sl!=null)out.push({k:'sl',id:o.id,px:o.sl,o})
+if(o.tp!=null)out.push({k:'tp',id:o.id,px:o.tp,o})}))
+if(PV&&SH.open&&PV.sym===cur){if(PV.px!=null)out.push({k:'o',id:'pv',px:PV.px,pv:1})
+if(PV.sl!=null)out.push({k:'sl',id:'pv',px:PV.sl,pv:1})
+if(PV.tp!=null)out.push({k:'tp',id:'pv',px:PV.tp,pv:1})}return out}function lines(){if(!ov||typeof series==='undefined'||!series)return
+var w=want(),key=JSON.stringify(w.map((function(x){return[x.k,x.id,x.px]})))
+if(LN.ser!==series||LN.key!==key){if(LN.ser===series)LN.list.forEach((function(l){try{series.removePriceLine(l)}catch(e){}}))
+LN.list=[]
+LN.ser=series
+LN.key=key
+var up=themeVar('--up')||'#22ab94',dn=themeVar('--down')||'#f23645'
+w.forEach((function(x){if(DRAG&&DRAG.x.k===x.k&&DRAG.x.id===x.id)return
+var col=x.k==='e'?x.side>0?up:dn:x.k==='sl'?dn:x.k==='tp'?up:'#c9a95c'
+try{LN.list.push(series.createPriceLine({price:x.px,color:col,lineWidth:x.k==='e'?2:1,lineStyle:x.k==='e'?0:2,axisLabelVisible:true,title:''}))}catch(e){}}))}labels(w)}var DRAG=null
+function labels(w){if(!ov)return
+try{ov.style.setProperty('--ppsw',(chart.priceScale('right').width()||64)+'px')}catch(e){}var keep={}
+w.forEach((function(x){var k=x.k+'|'+x.id
+keep[k]=1
+var el=ov.querySelector('[data-k="'+k+'"]')
+if(!el){el=document.createElement('div')
+el.className='pl2 '+x.k+(x.pv?' pv':'')+(x.k==='e'?x.side>0?' b':' s':'')
+el.dataset.k=k
+ov.appendChild(el)
+if(x.k!=='e')dragLbl(el,x)
+else el.onclick=function(){LAST_TAB='pos'
+open('pos')}}el._x=x
+var y=null
+try{y=series.priceToCoordinate(DRAG&&DRAG.el===el?DRAG.px:x.px)}catch(e){}if(y==null||y<10||y>ov.clientHeight-6){el.style.display='none'
+return}el.style.display=''
+el.style.top=y+'px'
+el.classList.toggle('rt',y<(window.innerWidth<380?150:120))
+el.textContent=lblTx(x,DRAG&&DRAG.el===el?DRAG.px:x.px)}));[].forEach.call(ov.querySelectorAll('.pl2'),(function(el){if(!keep[el.dataset.k])el.remove()}))}function lblTx(x,px){var a=C.acc(),p=x.p,o=x.o
+if(x.k==='e'){var e=C.exitPx(p),v=e==null?null:C.pnlOf(p,e)
+return(p.side>0?T('buy'):T('sell')).toUpperCase()+' '+F.lots(p.lots)+' · '+(v==null?'—':F.money(v,1))}var tg=x.k==='sl'?'SL':x.k==='tp'?'TP':T(o&&o.type||TK.type).toUpperCase()
+var ref=p||o||(PV?{sym:PV.sym,side:PV.side,lots:TK.lots,open:PV.px!=null?PV.px:(C.bidAsk(PV.sym)||{}).m}:null)
+if(!ref)return tg
+var base=p?p.open:o?o.price:ref.open
+if(x.k==='o')return tg+' '+F.px(cur,px)
+var v2=(px-base)*(ref.side||1)*(ref.lots||TK.lots)*C.spec(cur).cs*(C.fx(C.spec(cur).q)||1)
+return tg+' '+F.money(v2,1)}function dragLbl(el,x0){el.addEventListener('pointerdown',(function(e){e.preventDefault()
+e.stopPropagation()
+var x=el._x
+DRAG={el,x,px:x.px}
+el.classList.add('drag')
+try{el.setPointerCapture(e.pointerId)}catch(_){}try{haptic()}catch(_){}LN.key=''
+lines()}))
+el.addEventListener('pointermove',(function(e){if(!DRAG||DRAG.el!==el)return
+e.preventDefault()
+e.stopPropagation()
+var r=ov.getBoundingClientRect(),p=null
+try{p=series.coordinateToPrice(e.clientY-r.top)}catch(_){}if(p==null)return
+DRAG.px=F.rnd(cur,p)
+labels(want())}))
+var up=function(e){if(!DRAG||DRAG.el!==el)return
+e.stopPropagation()
+var d=DRAG
+DRAG=null
+el.classList.remove('drag')
+commit(d.x,d.px)
+LN.key=''
+lines()}
+el.addEventListener('pointerup',up)
+el.addEventListener('pointercancel',up)}function commit(x,px){var a=C.acc()
+if(!a)return
+if(x.pv){if(x.k==='sl')TK.sl=fmtIn(cur,px)
+else if(x.k==='tp')TK.tp=fmtIn(cur,px)
+else TK.px=fmtIn(cur,px)
+if(UI_ORDER)UI_ORDER()
+return}var t=x.p||x.o
+if(!t)return
+if(x.k==='o'){var q=C.bidAsk(t.sym)
+if(q){var ref=t.side>0?q.a:q.b
+if(t.type==='limit'&&(t.side>0?px>=ref:px<=ref)||t.type==='stop'&&(t.side>0?px<=ref:px>=ref)){C.notice(T('badpx'),'bad')
+return}}t.price=px}else{var refp=x.p?C.exitPx(x.p)||x.p.open:t.price
+var err=C.checkSLTP(t.side,refp,x.k==='sl'?px:t.sl,x.k==='tp'?px:t.tp)
+if(err){C.notice(T(err),'bad')
+return}t[x.k]=px}C.save()
+try{haptic('success')}catch(e){}if(SH.open)render()}function paint2(force){build()
+var a=C.acc(),S=C.load(),on=!!a&&S.bar!==false
+document.body.classList.toggle('pp',on)
+if(!bar)return
+if(on){var s=C.snap(a)
+bar.querySelector('.acc b').textContent=F.money(s.eq)
+var sm=bar.querySelector('.acc small')
+sm.textContent=a.pos.length?F.money(s.fl,1):a.name
+sm.className=a.pos.length?pnlCls(s.fl):''
+var q=cur?C.bidAsk(cur):null
+bar.querySelector('.bs.s span').textContent=T('sell')
+bar.querySelector('.bs.b span').textContent=T('buy')
+bar.querySelector('.bs.s b').textContent=q?F.px(cur,q.b):'—'
+bar.querySelector('.bs.b b').textContent=q?F.px(cur,q.a):'—'}lines()
+if(SH.open){head()
+if(LAST_TAB==='pos')livePos()
+if(LAST_TAB==='order'&&UI_ORDER&&force!==true){}if(force===true)render()}}var LT=0
+window.__nxPaperUI({paint:function(force){if(force){paint2(true)
+return}var t=Date.now()
+if(t-LT<480)return
+LT=t
+try{paint2()
+if(SH.open&&LAST_TAB==='order'&&UI_ORDER){var ae=document.activeElement
+if(!ae||ae.tagName!=='INPUT')UI_ORDER(1)}}catch(e){}}})
+window.nxPaperOpen=function(tab){var S=C.load()
+if(S.acc.length&&S.bar===false){S.bar=true
+C.save()}open(tab||(C.acc()?'order':'new'))
+paint2(true)}
+try{var oR=hubRoot
+hubRoot=function(b){oR(b)
+var ref=b.querySelector('.htile[data-k=rp]')
+if(!ref)return
+var t=document.createElement('button')
+t.className='htile'
+t.dataset.k='paper'
+t.innerHTML='<i class="hic">'+IC.paper+'</i><span></span>'
+t.lastChild.textContent=T('name')
+try{icTint(t,GOLD)}catch(e){}t.onclick=function(){closeHub()
+setTimeout((function(){window.nxPaperOpen()}),250)}
+ref.after(t)}}catch(e){}try{var oST=showTab
+showTab=function(x){var r=oST.apply(this,arguments)
+try{if(x!=='ch'&&SH.open)close()}catch(e){}return r}}catch(e){}setInterval((function(){try{if(series&&LN.ser!==series){LN.key=''
+lines()}else lines()}catch(e){}}),300)
+try{var oL=NXAPP.onLang
+NXAPP.onLang=function(k){try{oL&&oL(k)}catch(e){}try{if(SH.open)render()
+paint2(true)}catch(e){}}}catch(e){}setTimeout((function(){paint2(true)}),1500)})()
