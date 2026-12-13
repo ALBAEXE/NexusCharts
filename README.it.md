@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.74.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.74.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.74.1 — Paper trading a modo tuo
+### 🆕 Novità della 1.74.2 — Paper trading nei piani
+
+- 📋 La pagina Piano mostra il paper trading in ogni scheda dei piani, in una scheda tutta sua del confronto e nel tuo utilizzo.
+
+### In precedenza, nella 1.74.1 — Paper trading a modo tuo
 
 - 🌍 Scegli la valuta del conto: dollaro, euro, sterlina, yen, franco svizzero e altre 13, ognuna col suo simbolo.
 - ⚖️ Leva da 1:1 a 1:1000 con un solo cursore, uguale per tutti gli strumenti.
@@ -80,10 +84,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📊 Pagina del conto con equity, storico e statistiche (vincenti, profit factor, drawdown).
 - 🔔 Notifica quando scatta uno stop loss, un take profit o un ordine in attesa, anche ad app chiusa.
 
-### In precedenza, nella 1.73.0 — Notifiche più ordinate
+<details>
+<summary>In precedenza, nella 1.73.0 — Notifiche più ordinate</summary>
 
 - 🔔 Pagina Notifiche riorganizzata: in cima l’interruttore generale e una riga per ogni tipo di notifica, con il riassunto di cosa è acceso.
 - 🌍 Le sessioni di mercato hanno una pagina tutta loro con le quattro città e la scelta apertura/chiusura.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.72.0 — Piani aggiornati all’istante</summary>
@@ -98,16 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🏷️ Il risparmio dell'annuale si vede con un bollino dorato, il prezzo di prima barrato e quanto risparmi.
 - 🔥 Le offerte a tempo hanno un banner con la data di fine e i giorni che mancano.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.70.0 — Piani più chiari</summary>
-
-- 💎 Il piano attivo si vede accanto al tuo username nel Profilo: toccalo per aprire la pagina Piano.
-- ✅ La pagina Piano elenca solo le funzioni che oggi ci sono nell'app.
-- 🆓 Il piano Free ora dice «Gratis per sempre».
-- 🔄 Limiti e tabella di confronto sono sempre quelli dei piani attuali, senza aggiornare l'app.
 
 </details>
 
@@ -280,7 +277,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.74.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.74.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
