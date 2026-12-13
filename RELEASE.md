@@ -1,8 +1,7 @@
-# v1.74.2 — Paper trading in the plans
-### Added
-- Plan page: paper trading line on every plan card (number of accounts per plan).
-- Plan comparison: new "Paper trading" tab with accounts per plan, closed-app SL/TP notifications, currencies and leverage.
-- "Your usage" shows the number of paper accounts.
+# v1.74.3 — Smoother paper trading
+### Changed
+- Paper trading labels on the chart follow their lines on every frame while the chart moves or zooms.
+- The paper trading bar shows the animated NexusCharts logo.
 
 ### Documentation
 - README updated in 5 languages.

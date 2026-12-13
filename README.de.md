@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.74.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.74.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.74.2 — Paper Trading in den Plänen
+### 🆕 Neu in 1.74.3 — Flüssigeres Paper Trading
+
+- 🎯 Die Etiketten im Chart bleiben an ihren Linien, während du den Chart verschiebst oder zoomst.
+- ✨ Die Paper-Trading-Leiste zeigt das NexusCharts-Logo mit seinen Umlaufbahnen.
+
+### Vorher in 1.74.2 — Paper Trading in den Plänen
 
 - 📋 Die Planseite zeigt Paper Trading auf jeder Plankarte, in einem eigenen Reiter des Vergleichs und in deiner Nutzung.
 
@@ -77,12 +82,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⚖️ Hebel von 1:1 bis 1:1000 mit einem Regler, gleich für alle Instrumente.
 - ✨ Paper Trading öffnest du jetzt über ein Banner oben im Chart-Hub.
 
-### Vorher in 1.74.0 — Paper Trading
+<details>
+<summary>Vorher in 1.74.0 — Paper Trading</summary>
 
 - 📈 Paper Trading: Eröffne ein simuliertes Konto mit dem Guthaben deiner Wahl und trade mit echten Preisen — Markt-, Limit- und Stop-Orders, Lots, Hebel, Margin, Stop Loss und Take Profit.
 - 🎯 Einstiegs-, SL- und TP-Linien im Chart: Zieh das Etikett, um SL, TP oder eine wartende Order zu verschieben.
 - 📊 Kontoseite mit Equity, Verlauf und Statistiken (Gewinnquote, Profitfaktor, Drawdown).
 - 🔔 Mitteilung, wenn ein Stop Loss, Take Profit oder eine wartende Order auslöst, auch bei geschlossener App.
+
+</details>
 
 <details>
 <summary>Vorher in 1.73.0 — Aufgeräumte Mitteilungen</summary>
@@ -97,14 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - ⚡ Limits, Preise und Angebote der Pläne aktualisieren sich sofort in der geöffneten App, ohne sie zu schließen.
 - 👤 Wenn sich dein Plan ändert, zeigt deine App es sofort.
-
-</details>
-
-<details>
-<summary>Vorher in 1.71.0 — Klarere Angebote</summary>
-
-- 🏷️ Die Jahresersparnis wird mit einem goldenen Badge, dem durchgestrichenen alten Preis und deiner Ersparnis angezeigt.
-- 🔥 Zeitlich begrenzte Angebote haben ein eigenes Banner mit Enddatum und verbleibenden Tagen.
 
 </details>
 
@@ -278,7 +278,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.74.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.74.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

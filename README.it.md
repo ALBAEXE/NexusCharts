@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.74.2-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.74.3-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.74.2 — Paper trading nei piani
+### 🆕 Novità della 1.74.3 — Paper trading più fluido
+
+- 🎯 Le etichette sul grafico restano incollate alle loro linee mentre sposti o ingrandisci il grafico.
+- ✨ La barra del paper trading mostra il logo NexusCharts con le sue orbite.
+
+### In precedenza, nella 1.74.2 — Paper trading nei piani
 
 - 📋 La pagina Piano mostra il paper trading in ogni scheda dei piani, in una scheda tutta sua del confronto e nel tuo utilizzo.
 
@@ -77,12 +82,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚖️ Leva da 1:1 a 1:1000 con un solo cursore, uguale per tutti gli strumenti.
 - ✨ Il paper trading ora si apre da un banner in cima all’Hub del grafico.
 
-### In precedenza, nella 1.74.0 — Paper trading
+<details>
+<summary>In precedenza, nella 1.74.0 — Paper trading</summary>
 
 - 📈 Paper trading: apri un conto simulato con il saldo che vuoi e fai trading con prezzi reali — ordini a mercato, limite e stop, lotti, leva, margine, stop loss e take profit.
 - 🎯 Linee di entrata, SL e TP sul grafico: trascini l’etichetta per spostare SL, TP o un ordine in attesa.
 - 📊 Pagina del conto con equity, storico e statistiche (vincenti, profit factor, drawdown).
 - 🔔 Notifica quando scatta uno stop loss, un take profit o un ordine in attesa, anche ad app chiusa.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.73.0 — Notifiche più ordinate</summary>
@@ -97,14 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - ⚡ Limiti, prezzi e offerte dei piani si aggiornano all’istante nell’app aperta, senza chiuderla.
 - 👤 Quando il tuo piano cambia, la tua app lo mostra subito.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.71.0 — Offerte più chiare</summary>
-
-- 🏷️ Il risparmio dell'annuale si vede con un bollino dorato, il prezzo di prima barrato e quanto risparmi.
-- 🔥 Le offerte a tempo hanno un banner con la data di fine e i giorni che mancano.
 
 </details>
 
@@ -277,7 +277,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.74.2):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.74.3):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
