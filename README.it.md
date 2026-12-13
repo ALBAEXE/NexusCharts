@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.68.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.69.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.68.1 — Prezzi più rapidi
+### 🆕 Novità della 1.69.0 — Arrivano i piani
+
+- 💎 Tre piani: **Free**, **Advanced** e **Premium**. Free resta gratis, con dei limiti; Advanced e Premium sbloccano più grafici, indicatori, storico e alert.
+- 🔒 Le funzioni di un piano superiore hanno un lucchetto: toccalo per vedere cosa fanno e in quale piano sono incluse.
+- 💳 Ti abboni da **Profilo › Account › Piano**, mensile o annuale. I pagamenti sono gestiti da Link (Stripe); gestisci o annulli quando vuoi dalla stessa pagina.
+- ⏸️ Superare i limiti di un piano non cancella niente: quello in più resta in pausa e torna con un piano superiore.
+
+### In precedenza, nella 1.68.1 — Prezzi più rapidi
 
 - 🔧 I prezzi aggiornati compaiono più in fretta nella pagina Piano.
 
@@ -75,9 +82,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔧 Miglioramenti interni alla gestione dei piani e dei prezzi.
 
-### In precedenza, nella 1.67.0 — Prezzi sempre aggiornati
+<details>
+<summary>In precedenza, nella 1.67.0 — Prezzi sempre aggiornati</summary>
 
 - 💶 I prezzi dei piani arrivano dal server e sono sempre quelli attuali: se cambiano, la pagina Piano si aggiorna da sola.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.66.0 — Termini di servizio</summary>
@@ -93,13 +103,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✨ Pagina Piano rifatta: i tre piani si scorrono di lato, i prezzi cambiano con un’animazione fluida tra Mensile e Annuale, il confronto è diviso in categorie.
 - 🏅 La scheda del piano nell’Account ha un aspetto diverso per Free, Advanced e Premium.
 - ✉️ Nuova email di benvenuto con i primi passi.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.64.2 — Cambio di piano chiaro</summary>
-
-- 🔁 Se programmi il passaggio a un altro piano, la pagina Piano mostra «Dal … passa a …» e arriva un’email di conferma.
 
 </details>
 
@@ -178,6 +181,7 @@ Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pi
 
 ### 👤 Profilo e impostazioni
 - **Account**: email, password, Face ID, sessioni attive ed eliminazione dell'account in una sola pagina
+- **Piano**: Free, Advanced o Premium, con il confronto, il tuo utilizzo e la gestione dell'abbonamento
 - Tema (scuro/chiaro), lingua e notifiche
 - **Cruscotto personale:** tre riquadri a scelta (watchlist, alert, ADR, variazione, sessioni, chiusure…) e il pannello delle sessioni di mercato
 - **Musica di sottofondo** facoltativa, creata dall'app
@@ -271,7 +275,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.68.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.69.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -283,7 +287,7 @@ Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.68.1
 
 <details>
 <summary><b>Devo pagare o abbonarmi?</b></summary>
-No. Installare e usare NexusCharts è gratis: ti basta creare un account gratuito con username, email e password.
+No. NexusCharts ha un piano **Free**: basta creare un account gratuito con username, email e password. Se vuoi di più (indicatori, grafici, storico e alert) puoi abbonarti ad **Advanced** o **Premium** da Profilo › Account › Piano e annullare quando vuoi.
 </details>
 
 <details>
@@ -350,6 +354,7 @@ Sì, con l'account NexusCharts: watchlist, disegni, indicatori, script, layout e
 | ✅ | Anteprima e spiegazione di ogni indicatore |
 | ✅ | Dati dell'account su ogni dispositivo |
 | ✅ | Sessioni attive: vedi e disconnetti i dispositivi del tuo account |
+| ✅ | Piani: Free, Advanced e Premium |
 | 🔜 | 3 e 4 grafici su computer e iPad |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |

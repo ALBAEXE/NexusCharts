@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.68.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.69.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.68.1 — Faster prices
+### 🆕 New in 1.69.0 — Plans are here
+
+- 💎 Three plans: **Free**, **Advanced** and **Premium**. Free stays free, with limits; Advanced and Premium unlock more charts, indicators, history and alerts.
+- 🔒 Features of a higher plan show a lock: tap it to see what it does and which plan includes it.
+- 💳 Subscribe from **Profile › Account › Plan**, monthly or yearly. Payments are handled by Link (Stripe); manage or cancel any time from the same page.
+- ⏸️ Going over a plan's limits deletes nothing: the extra items are paused and come back on a higher plan.
+
+### Previously in 1.68.1 — Faster prices
 
 - 🔧 Updated prices show up faster on the Plan page.
 
@@ -75,9 +82,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🔧 Internal improvements to plan and price management.
 
-### Previously in 1.67.0 — Always up-to-date prices
+<details>
+<summary>Previously in 1.67.0 — Always up-to-date prices</summary>
 
 - 💶 Plan prices come from the server and are always current: if they change, the Plan page updates by itself.
+
+</details>
 
 <details>
 <summary>Previously in 1.66.0 — Terms of Service</summary>
@@ -93,13 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ✨ Redesigned Plan page: swipe between the three plans, prices change smoothly between Monthly and Yearly, and the comparison is split into categories.
 - 🏅 The plan card in Account looks different for Free, Advanced and Premium.
 - ✉️ New welcome email with first steps.
-
-</details>
-
-<details>
-<summary>Previously in 1.64.2 — Clear plan changes</summary>
-
-- 🔁 When you schedule a move to another plan, the Plan page shows “Moves to … on …” and a confirmation email arrives.
 
 </details>
 
@@ -178,6 +181,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 
 ### 👤 Profile & settings
 - **Account**: email, password, Face ID, active sessions and account deletion on one page
+- **Plan**: Free, Advanced or Premium, with the comparison, your usage and subscription management
 - Theme (dark/light), language and notifications
 - **Personal dashboard:** three tiles you choose (watchlist, alerts, ADR, daily change, sessions, closes…) and the market sessions panel
 - Optional **background music**, created live by the app
@@ -271,7 +275,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.68.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.69.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -283,7 +287,7 @@ Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.68.1):
 
 <details>
 <summary><b>Do I need to pay or subscribe?</b></summary>
-No. Installing and using NexusCharts is free — just create a free account with a username, email and password.
+No. NexusCharts has a **Free** plan: just create a free account with a username, email and password. If you want more (indicators, charts, history and alerts), you can subscribe to **Advanced** or **Premium** from Profile › Account › Plan and cancel any time.
 </details>
 
 <details>
@@ -350,6 +354,7 @@ Yes, with a NexusCharts account: watchlists, drawings, indicators, scripts, layo
 | ✅ | Preview and explanation of every indicator |
 | ✅ | Account data on every device |
 | ✅ | Active sessions: see and sign out your account's devices |
+| ✅ | Plans: Free, Advanced and Premium |
 | 🔜 | 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |

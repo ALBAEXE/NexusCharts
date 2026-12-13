@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.68.1'
+const VERSION='1.69.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17407,8 +17407,7 @@ var LT={it:{unlock:'Sblocca con {p}',see:'Scopri {p}',later:'Non ora',inc:'Inclu
 function L(k,o){var X=LT[lang]||LT.it,s=X[k]!=null?X[k]:LT.it[k]
 if(o&&typeof s==='string')Object.keys(o).forEach((function(q){s=s.split('{'+q+'}').join(o[q])}))
 return s}var RANK={free:0,adv:1,pre:2}
-function locksOn(){if(window.NX_LOCKS===true)return true
-try{if(typeof PV_VER!=='undefined'||window.PV_VER)return localStorage.getItem('nx_locks')!=='0'}catch(e){}return false}window.nxLocksOn=locksOn
+function locksOn(){try{if(typeof PV_VER!=='undefined'||window.PV_VER)return localStorage.getItem('nx_locks')!=='0'}catch(e){}return window.NX_LOCKS!==false}window.nxLocksOn=locksOn
 function myPlan(){try{var u=window.NXAuth&&NXAuth.signedIn()&&NXAuth.user()
 if(u&&u.role&&u.role!=='user')return'pre'}catch(e){}return typeof nxPlan==='function'?nxPlan():'free'}window.nxHas=function(f){var n=NEED[f]
 if(!n||!locksOn())return true

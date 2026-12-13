@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.68.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.69.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.68.1 — Precios más rápidos
+### 🆕 Novedades de la 1.69.0 — Llegan los planes
+
+- 💎 Tres planes: **Free**, **Advanced** y **Premium**. Free sigue siendo gratis, con límites; Advanced y Premium desbloquean más gráficos, indicadores, historial y alertas.
+- 🔒 Las funciones de un plan superior llevan un candado: tócalo para ver qué hacen y en qué plan están incluidas.
+- 💳 Suscríbete desde **Perfil › Cuenta › Plan**, mensual o anual. Los pagos los gestiona Link (Stripe); gestiona o cancela cuando quieras desde la misma página.
+- ⏸️ Superar los límites de un plan no borra nada: lo que sobra queda en pausa y vuelve con un plan superior.
+
+### Anteriormente, en la 1.68.1 — Precios más rápidos
 
 - 🔧 Los precios actualizados aparecen antes en la página del plan.
 
@@ -75,9 +82,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🔧 Mejoras internas en la gestión de planes y precios.
 
-### Anteriormente, en la 1.67.0 — Precios siempre actualizados
+<details>
+<summary>Anteriormente, en la 1.67.0 — Precios siempre actualizados</summary>
 
 - 💶 Los precios de los planes llegan del servidor y son siempre los actuales: si cambian, la página del plan se actualiza sola.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.66.0 — Términos del servicio</summary>
@@ -93,13 +103,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✨ Página del plan renovada: los tres planes se deslizan de lado, los precios cambian con una animación fluida entre Mensual y Anual, y la comparación se divide en categorías.
 - 🏅 La tarjeta del plan en la Cuenta tiene un aspecto distinto para Free, Advanced y Premium.
 - ✉️ Nuevo email de bienvenida con los primeros pasos.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.64.2 — Cambio de plan claro</summary>
-
-- 🔁 Si programas el paso a otro plan, la página del plan muestra «Pasa a … el …» y llega un email de confirmación.
 
 </details>
 
@@ -178,6 +181,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 
 ### 👤 Perfil y ajustes
 - **Cuenta**: correo, contraseña, Face ID, sesiones activas y eliminación de la cuenta en una sola página
+- **Plan**: Free, Advanced o Premium, con la comparación, tu uso y la gestión de la suscripción
 - Tema (oscuro/claro), idioma y notificaciones
 - **Panel personal:** tres recuadros a elegir (watchlist, alertas, ADR, variación, sesiones, cierres…) y el panel de sesiones de mercado
 - **Música de fondo** opcional, creada por la app
@@ -271,7 +275,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.68.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.69.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -283,7 +287,7 @@ Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.6
 
 <details>
 <summary><b>¿Tengo que pagar o suscribirme?</b></summary>
-No. Instalar y usar NexusCharts es gratis: basta con crear una cuenta gratuita con usuario, correo y contraseña.
+No. NexusCharts tiene un plan **Free**: solo crea una cuenta gratuita con nombre de usuario, email y contraseña. Si quieres más (indicadores, gráficos, historial y alertas), puedes suscribirte a **Advanced** o **Premium** desde Perfil › Cuenta › Plan y cancelar cuando quieras.
 </details>
 
 <details>
@@ -350,6 +354,7 @@ Sí, con la cuenta de NexusCharts: la watchlist, los dibujos, los indicadores, l
 | ✅ | Vista previa y explicación de cada indicador |
 | ✅ | Datos de la cuenta en todos los dispositivos |
 | ✅ | Sesiones activas: ve y cierra la sesión de los dispositivos de tu cuenta |
+| ✅ | Planes: Free, Advanced y Premium |
 | 🔜 | 3 y 4 gráficos en ordenador e iPad |
 | 🔜 | Años de historial para los demás pares de Forex |
 | 🔜 | Versión completa para ordenador |

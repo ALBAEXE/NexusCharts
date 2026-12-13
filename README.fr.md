@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.68.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.69.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.68.1 — Prix plus rapides
+### 🆕 Nouveautés de la 1.69.0 — Les formules arrivent
+
+- 💎 Trois formules : **Free**, **Advanced** et **Premium**. Free reste gratuite, avec des limites ; Advanced et Premium débloquent plus de graphiques, d’indicateurs, d’historique et d’alertes.
+- 🔒 Les fonctions d’une formule supérieure portent un cadenas : touchez-le pour voir ce qu’elles font et dans quelle formule elles sont incluses.
+- 💳 Abonnez-vous depuis **Profil › Compte › Formule**, au mois ou à l’année. Les paiements sont gérés par Link (Stripe) ; gérez ou résiliez quand vous voulez depuis la même page.
+- ⏸️ Dépasser les limites d’une formule ne supprime rien : le surplus est mis en pause et revient avec une formule supérieure.
+
+### Auparavant, dans la 1.68.1 — Prix plus rapides
 
 - 🔧 Les prix mis à jour apparaissent plus vite sur la page Formule.
 
@@ -75,9 +82,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔧 Améliorations internes de la gestion des formules et des prix.
 
-### Auparavant, dans la 1.67.0 — Prix toujours à jour
+<details>
+<summary>Auparavant, dans la 1.67.0 — Prix toujours à jour</summary>
 
 - 💶 Les prix des formules viennent du serveur et sont toujours à jour : s’ils changent, la page Formule se met à jour toute seule.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.66.0 — Conditions d’utilisation</summary>
@@ -93,13 +103,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ✨ Page Formule repensée : les trois formules défilent sur le côté, les prix changent avec une animation fluide entre Mensuel et Annuel, et la comparaison est répartie par catégories.
 - 🏅 La carte de la formule dans le Compte a un aspect différent pour Free, Advanced et Premium.
 - ✉️ Nouvel e-mail de bienvenue avec les premiers pas.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.64.2 — Changement de formule clair</summary>
-
-- 🔁 Si tu programmes le passage à une autre formule, la page Formule affiche « Passe à … le … » et un e-mail de confirmation arrive.
 
 </details>
 
@@ -178,6 +181,7 @@ La **Règle** mesure entre deux points l'écart de prix et en %, ticks et pips, 
 
 ### 👤 Profil et réglages
 - **Compte** : e-mail, mot de passe, Face ID, sessions actives et suppression du compte sur une seule page
+- **Formule** : Free, Advanced ou Premium, avec la comparaison, votre utilisation et la gestion de l’abonnement
 - Thème (sombre/clair), langue et notifications
 - **Tableau de bord personnel :** trois cases au choix (watchlist, alertes, ADR, variation, séances, clôtures…) et le panneau des séances de marché
 - **Musique de fond** facultative, créée par l'app
@@ -271,7 +275,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.68.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.69.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -283,7 +287,7 @@ Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.68.1)
 
 <details>
 <summary><b>Dois-je payer ou m'abonner ?</b></summary>
-Non. Installer et utiliser NexusCharts est gratuit : il suffit de créer un compte gratuit avec un pseudo, un e-mail et un mot de passe.
+Non. NexusCharts a une formule **Free** : il suffit de créer un compte gratuit avec un nom d’utilisateur, un e-mail et un mot de passe. Pour aller plus loin (indicateurs, graphiques, historique et alertes), vous pouvez vous abonner à **Advanced** ou **Premium** depuis Profil › Compte › Formule et résilier quand vous voulez.
 </details>
 
 <details>
@@ -350,6 +354,7 @@ Oui, avec un compte NexusCharts : watchlist, dessins, indicateurs, scripts, mise
 | ✅ | Aperçu et explication de chaque indicateur |
 | ✅ | Données du compte sur tous les appareils |
 | ✅ | Sessions actives : vois et déconnecte les appareils de ton compte |
+| ✅ | Formules : Free, Advanced et Premium |
 | 🔜 | 3 et 4 graphiques sur ordinateur et iPad |
 | 🔜 | Des années d'historique pour les autres paires Forex |
 | 🔜 | Version complète pour ordinateur |
