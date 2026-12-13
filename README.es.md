@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.69.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.70.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.69.1 — Mantenimiento
+### 🆕 Novedades de la 1.70.0 — Planes más claros
+
+- 💎 Tu plan activo se ve junto a tu nombre de usuario en el Perfil: tócalo para abrir la página del Plan.
+- ✅ La página del Plan muestra solo las funciones que hoy están en la app.
+- 🆓 El plan Free ahora dice «Gratis para siempre».
+- 🔄 Los límites y la tabla comparativa siempre coinciden con los planes actuales, sin actualizar la app.
+
+### Anteriormente, en la 1.69.1 — Mantenimiento
 
 - 🔧 Mejoras internas en la gestión de las suscripciones.
 
@@ -78,9 +85,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 💳 Suscríbete desde **Perfil › Cuenta › Plan**, mensual o anual. Los pagos los gestiona Link (Stripe); gestiona o cancela cuando quieras desde la misma página.
 - ⏸️ Superar los límites de un plan no borra nada: lo que sobra queda en pausa y vuelve con un plan superior.
 
-### Anteriormente, en la 1.68.1 — Precios más rápidos
+<details>
+<summary>Anteriormente, en la 1.68.1 — Precios más rápidos</summary>
 
 - 🔧 Los precios actualizados aparecen antes en la página del plan.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.68.0 — Mantenimiento</summary>
@@ -93,14 +103,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.67.0 — Precios siempre actualizados</summary>
 
 - 💶 Los precios de los planes llegan del servidor y son siempre los actuales: si cambian, la página del plan se actualiza sola.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.66.0 — Términos del servicio</summary>
-
-- 📜 Nueva página pública de Términos del servicio (planes, pagos, renovación, cancelación y desistimiento), accesible también desde Información sobre NexusCharts y los Avisos legales.
-- ⏸️ Al pasar a un plan inferior no se borra nada: lo que supera el nuevo plan sigue guardado pero queda en pausa, y vuelve al regresar a un plan superior.
 
 </details>
 
@@ -179,7 +181,7 @@ La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, ba
 
 ### 👤 Perfil y ajustes
 - **Cuenta**: correo, contraseña, Face ID, sesiones activas y eliminación de la cuenta en una sola página
-- **Plan**: Free, Advanced o Premium, con la comparación, tu uso y la gestión de la suscripción
+- **Plan**: visible junto a tu nombre de usuario; Free, Advanced o Premium, con la comparación, tu uso y la gestión de la suscripción
 - Tema (oscuro/claro), idioma y notificaciones
 - **Panel personal:** tres recuadros a elegir (watchlist, alertas, ADR, variación, sesiones, cierres…) y el panel de sesiones de mercado
 - **Música de fondo** opcional, creada por la app
@@ -273,7 +275,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.69.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.70.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

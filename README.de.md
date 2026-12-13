@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.69.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.70.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.69.1 — Wartung
+### 🆕 Neu in 1.70.0 — Klarere Pläne
+
+- 💎 Dein aktiver Plan steht im Profil neben deinem Benutzernamen: Tippe darauf, um die Plan-Seite zu öffnen.
+- ✅ Die Plan-Seite zeigt nur Funktionen, die es heute in der App gibt.
+- 🆓 Der Free-Plan zeigt jetzt „Kostenlos für immer“.
+- 🔄 Limits und Vergleichstabelle passen immer zu den aktuellen Plänen, ohne App-Update.
+
+### Vorher in 1.69.1 — Wartung
 
 - 🔧 Interne Verbesserungen bei der Abo-Verwaltung.
 
@@ -78,9 +85,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 💳 Abonniere unter **Profil › Konto › Plan**, monatlich oder jährlich. Zahlungen laufen über Link (Stripe); verwalten oder kündigen jederzeit auf derselben Seite.
 - ⏸️ Wer die Grenzen eines Plans überschreitet, verliert nichts: Das Zusätzliche wird pausiert und kommt mit einem höheren Plan zurück.
 
-### Vorher in 1.68.1 — Schnellere Preise
+<details>
+<summary>Vorher in 1.68.1 — Schnellere Preise</summary>
 
 - 🔧 Aktualisierte Preise erscheinen schneller auf der Plan-Seite.
+
+</details>
 
 <details>
 <summary>Vorher in 1.68.0 — Wartung</summary>
@@ -93,14 +103,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.67.0 — Immer aktuelle Preise</summary>
 
 - 💶 Die Planpreise kommen vom Server und sind immer aktuell: Ändern sie sich, aktualisiert sich die Plan-Seite von selbst.
-
-</details>
-
-<details>
-<summary>Vorher in 1.66.0 — Nutzungsbedingungen</summary>
-
-- 📜 Neue öffentliche Seite mit den Nutzungsbedingungen (Pläne, Zahlungen, Verlängerung, Kündigung und Widerruf), auch erreichbar über „Über NexusCharts“ und die rechtlichen Hinweise.
-- ⏸️ Beim Wechsel zu einem niedrigeren Plan wird nichts gelöscht: Was über den neuen Plan hinausgeht, bleibt gespeichert, ist aber pausiert und kommt mit einem höheren Plan zurück.
 
 </details>
 
@@ -180,7 +182,7 @@ Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips,
 
 ### 👤 Profil & Einstellungen
 - **Konto**: E-Mail, Passwort, Face ID, aktive Sitzungen und Kontolöschung auf einer Seite
-- **Plan**: Free, Advanced oder Premium, mit Vergleich, deiner Nutzung und Abo-Verwaltung
+- **Plan**: neben deinem Benutzernamen sichtbar; Free, Advanced oder Premium, mit Vergleich, deiner Nutzung und Abo-Verwaltung
 - Design (dunkel/hell), Sprache und Benachrichtigungen
 - **Persönliches Dashboard:** drei frei wählbare Kacheln (Watchlist, Alarme, ADR, Veränderung, Sitzungen, Schlusskurse…) und das Panel der Marktsitzungen
 - Optionale **Hintergrundmusik**, live von der App erzeugt
@@ -274,7 +276,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.69.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.70.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

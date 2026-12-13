@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.69.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.70.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.69.1 — Maintenance
+### 🆕 Nouveautés de la 1.70.0 — Formules plus claires
+
+- 💎 Ta formule active s’affiche à côté de ton nom d’utilisateur dans le Profil : touche-la pour ouvrir la page Formule.
+- ✅ La page Formule ne liste que les fonctions présentes aujourd’hui dans l’app.
+- 🆓 La formule Free affiche désormais « Gratuit pour toujours ».
+- 🔄 Les limites et le tableau comparatif correspondent toujours aux formules actuelles, sans mise à jour de l’app.
+
+### Auparavant, dans la 1.69.1 — Maintenance
 
 - 🔧 Améliorations internes de la gestion des abonnements.
 
@@ -78,9 +85,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 💳 Abonnez-vous depuis **Profil › Compte › Formule**, au mois ou à l’année. Les paiements sont gérés par Link (Stripe) ; gérez ou résiliez quand vous voulez depuis la même page.
 - ⏸️ Dépasser les limites d’une formule ne supprime rien : le surplus est mis en pause et revient avec une formule supérieure.
 
-### Auparavant, dans la 1.68.1 — Prix plus rapides
+<details>
+<summary>Auparavant, dans la 1.68.1 — Prix plus rapides</summary>
 
 - 🔧 Les prix mis à jour apparaissent plus vite sur la page Formule.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.68.0 — Maintenance</summary>
@@ -93,14 +103,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.67.0 — Prix toujours à jour</summary>
 
 - 💶 Les prix des formules viennent du serveur et sont toujours à jour : s’ils changent, la page Formule se met à jour toute seule.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.66.0 — Conditions d’utilisation</summary>
-
-- 📜 Nouvelle page publique des Conditions d’utilisation (formules, paiements, renouvellement, résiliation et rétractation), accessible aussi depuis À propos de NexusCharts et les Mentions légales.
-- ⏸️ En passant à une formule inférieure, rien n’est supprimé : ce qui dépasse la nouvelle formule reste enregistré mais en pause, et revient avec une formule supérieure.
 
 </details>
 
@@ -179,7 +181,7 @@ La **Règle** mesure entre deux points l'écart de prix et en %, ticks et pips, 
 
 ### 👤 Profil et réglages
 - **Compte** : e-mail, mot de passe, Face ID, sessions actives et suppression du compte sur une seule page
-- **Formule** : Free, Advanced ou Premium, avec la comparaison, votre utilisation et la gestion de l’abonnement
+- **Formule** : visible à côté du nom d’utilisateur ; Free, Advanced ou Premium, avec la comparaison, votre utilisation et la gestion de l’abonnement
 - Thème (sombre/clair), langue et notifications
 - **Tableau de bord personnel :** trois cases au choix (watchlist, alertes, ADR, variation, séances, clôtures…) et le panneau des séances de marché
 - **Musique de fond** facultative, créée par l'app
@@ -273,7 +275,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.69.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.70.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

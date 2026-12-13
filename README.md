@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.69.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.70.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.69.1 — Maintenance
+### 🆕 New in 1.70.0 — Clearer plans
+
+- 💎 Your active plan is shown next to your username in Profile: tap it to open the Plan page.
+- ✅ The Plan page lists only features that are in the app today.
+- 🆓 The Free plan now reads “Free forever”.
+- 🔄 Plan limits and the comparison table always match the current plans, with no update needed.
+
+### Previously in 1.69.1 — Maintenance
 
 - 🔧 Internal improvements to subscription management.
 
@@ -78,9 +85,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 💳 Subscribe from **Profile › Account › Plan**, monthly or yearly. Payments are handled by Link (Stripe); manage or cancel any time from the same page.
 - ⏸️ Going over a plan's limits deletes nothing: the extra items are paused and come back on a higher plan.
 
-### Previously in 1.68.1 — Faster prices
+<details>
+<summary>Previously in 1.68.1 — Faster prices</summary>
 
 - 🔧 Updated prices show up faster on the Plan page.
+
+</details>
 
 <details>
 <summary>Previously in 1.68.0 — Maintenance</summary>
@@ -93,14 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.67.0 — Always up-to-date prices</summary>
 
 - 💶 Plan prices come from the server and are always current: if they change, the Plan page updates by itself.
-
-</details>
-
-<details>
-<summary>Previously in 1.66.0 — Terms of Service</summary>
-
-- 📜 New public Terms of Service page (plans, payments, renewal, cancellation and withdrawal), also reachable from About NexusCharts and the Legal section.
-- ⏸️ Moving to a lower plan deletes nothing: what goes beyond the new plan stays saved but is paused, and comes back when you return to a higher plan.
 
 </details>
 
@@ -179,7 +181,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 
 ### 👤 Profile & settings
 - **Account**: email, password, Face ID, active sessions and account deletion on one page
-- **Plan**: Free, Advanced or Premium, with the comparison, your usage and subscription management
+- **Plan**: shown next to your username; Free, Advanced or Premium, with the comparison, your usage and subscription management
 - Theme (dark/light), language and notifications
 - **Personal dashboard:** three tiles you choose (watchlist, alerts, ADR, daily change, sessions, closes…) and the market sessions panel
 - Optional **background music**, created live by the app
@@ -273,7 +275,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.69.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.70.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
