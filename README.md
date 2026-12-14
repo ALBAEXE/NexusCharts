@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.2 — Exact P&L on every instrument
+### 🆕 New in 1.76.3 — Notifications in sync
+
+- 🔔 If you turn off NexusCharts notifications from the iPhone Settings, the app now tells the server too, so you no longer stay subscribed without knowing it.
+
+### Previously in 1.76.2 — Exact P&L on every instrument
 
 - 🧮 Paper trading P&L and margin checked on all 51 instruments: gold and silver quoted in EUR, GBP or AUD and the AUS200, FR40 and STOXX50 indices are now calculated in their own currency.
 
@@ -75,10 +79,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📄 The account PDF is now a single summary page: equity, key stats, balance curve and results, without the long list of trades.
 
-### Previously in 1.76.0 — Account PDF report
+<details>
+<summary>Previously in 1.76.0 — Account PDF report</summary>
 
 - 📄 Export your paper account as a PDF: final equity, key stats, balance curve, P&L by instrument and the full trade history.
 - 👀 See every page in a preview first, then save or share it with one tap. Everything is created on your phone.
+
+</details>
 
 <details>
 <summary>Previously in 1.75.8 — Any color you like</summary>
@@ -92,14 +99,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📈 New “Bid and Ask lines” switch in Chart appearance: see the buy and sell prices on the chart, the same used by paper trading.
 - 🎨 Choose the color of the price line and price label (blue, gold, orange, red, green, purple or white).
-
-</details>
-
-<details>
-<summary>Previously in 1.75.6 — Paper trading your way</summary>
-
-- ⚙️ Change the leverage of your account anytime, filter the history by TP, SL or manual close, and turn the chart bar on or off in the settings.
-- 🔔 Stop loss and take profit notifications use the same Bid/Ask prices as the app, like a broker, with a cleaner layout: amount first, then price and account.
 
 </details>
 
@@ -272,7 +271,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.

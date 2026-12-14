@@ -1,14 +1,7 @@
-# v1.76.2 — Exact P&L on every instrument
+# v1.76.3 — Notifications in sync
 ### Fixed
-- Paper trading: gold and silver quoted in other currencies (XAUEUR, XAUGBP, XAUAUD, XAGEUR) now calculate P&L and margin in their quote currency instead of USD.
-- Paper trading: AUS200 is now calculated in AUD, FR40 and STOXX50 in EUR (previously USD).
-- Pending orders on instruments quoted in other currencies now also follow the conversion rate needed to value them.
-
-### Changed
-- Platinum and palladium use a realistic simulated spread.
-
-### Tests
-- P&L and margin verified against manual calculations on all 51 instruments, with EUR and JPY accounts.
+- When notifications are turned off from the iPhone Settings (or the subscription is lost), the app now removes that device's subscription from the server when it opens, so device counts stay accurate and the phone no longer stays subscribed.
+- The app remembers its own subscription address locally so it can be removed later.
 
 ### Documentation
 - README updated in 5 languages.

@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.76.2'
+const VERSION='1.76.3'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -3081,18 +3081,21 @@ if(!s)s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey
 const ua=navigator.userAgent,dev=/iPhone/.test(ua)?'iPhone':/iPad/.test(ua)?'iPad':/Android/.test(ua)?'Android':'Computer'
 const res=await fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),lang,dev})})
 if(!res.ok)throw new Error(res.status)
-try{localStorage.setItem('tc_push','1')}catch(e){}try{PRES.nt=1
+try{localStorage.setItem('tc_push','1')
+localStorage.setItem('nx_psep',s.endpoint)}catch(e){}try{PRES.nt=1
 setTimeout((()=>presSend(false)),300)}catch(e){}msg(nt('done'))
 haptic()
 return true}catch(e){msg(nt('fail'))
 return false}}async function pushDisable(){try{const r=await swReady(),s=r&&await r.pushManager.getSubscription()
 if(s){await fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),off:true})}).catch((()=>{}))
-await s.unsubscribe()}try{localStorage.setItem('tc_push','0')}catch(e){}try{PRES.nt=0
-setTimeout((()=>presSend(false)),300)}catch(e){}msg(nt('offdone'))}catch(e){}}async function pushResub(){try{if(!(FRIEND||window.NXACCT&&NXACCT()))return
-if(await pushState()!=='on')return
+await s.unsubscribe()}try{localStorage.setItem('tc_push','0')
+localStorage.removeItem('nx_psep')}catch(e){}try{PRES.nt=0
+setTimeout((()=>presSend(false)),300)}catch(e){}msg(nt('offdone'))}catch(e){}}async function pushResub(){try{const st=await pushState()
+if(st!=='on'){if(st==='off'||st==='denied'){let ep=null
+try{ep=localStorage.getItem('nx_psep')}catch(e){}if(ep)fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:{endpoint:ep},off:true})}).then((x=>{if(x.ok)try{localStorage.removeItem('nx_psep')}catch(e){}})).catch((()=>{}))}return}if(!(FRIEND||window.NXACCT&&NXACCT()))return
 const r=await swReady(),s=await r.pushManager.getSubscription()
 if(!s)return
-const ua=navigator.userAgent,dev=/iPhone/.test(ua)?'iPhone':/Android/.test(ua)?'Android':'Computer'
+try{localStorage.setItem('nx_psep',s.endpoint)}catch(e){}const ua=navigator.userAgent,dev=/iPhone/.test(ua)?'iPhone':/Android/.test(ua)?'Android':'Computer'
 fetch(WORKER+'/push/sub',{method:'POST',headers:pushHeaders(),body:JSON.stringify({sub:s.toJSON(),lang,dev})}).catch((()=>{}))}catch(e){}}setTimeout(pushResub,8e3);(function(){const o=start
 start=function(){const r=o.apply(this,arguments)
 setTimeout(pushResub,3e3)
