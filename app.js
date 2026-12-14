@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.76.1'
+const VERSION='1.76.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -18207,21 +18207,24 @@ s.unit=b.slice(0,3)}else if(/^XAU/.test(b)){s.cs=100
 s.hs=.12
 s.unit='oz'}else if(/^XAG/.test(b)){s.cs=5e3
 s.hs=.01
+s.unit='oz'}else if(/^(XPT|XPD)/.test(b)){s.cs=100
+s.hs=.5
 s.unit='oz'}else if(/^(XTI|XBR|WTI|USOIL|UKOIL|BRENT|OIL)/.test(b)){s.cs=1e3
 s.hs=.015
 s.unit='bbl'}else if(/^(NGAS|XNG)/.test(b)){s.cs=1e4
 s.hs=.002
 s.unit='MMBtu'}else if(c==='com'){s.cs=100
 s.hs=.01}else if(c==='idx'){s.cs=1
-s.hs=/500|SPX/.test(b)?.25:/DE|GER|DAX/.test(b)?.6:1
-s.q=/DE|GER|DAX|EU|FRA|CAC/.test(b)?'EUR':/UK|FTSE/.test(b)?'GBP':/JP|NIK/.test(b)?'JPY':'USD'}else if(c==='cry'){s.cs=1
+s.hs=/500|SPX/.test(b)?.25:/^(DE|GER|DAX)/.test(b)?.6:1
+s.q=/^(DE|GER|DAX|FR|FRA|CAC|STOXX|EU50|EUSTX|SX5|ES35|SPA|NL25|AEX|IT40)/.test(b)?'EUR':/^(UK|FTSE)/.test(b)?'GBP':/^(JP|JPN|NIK)/.test(b)?'JPY':/^(AUS|AU200|ASX)/.test(b)?'AUD':/^(HK|HSI)/.test(b)?'HKD':/^(CH20|SMI|SWI)/.test(b)?'CHF':'USD'}else if(c==='cry'){s.cs=1
 s.hs=-3e-4
 s.lev=20}else if(c==='stk'){s.cs=1
 s.step=1
 s.min=1
 s.hs=.01
 s.lev=5}else{s.cs=1
-s.hs=0}return s}function halfSp(n,px){var s=spec(n)
+s.hs=0}if(/^(XAU|XAG|XPT|XPD)[A-Z]{3}$/.test(b))s.q=b.slice(3,6)
+return s}function halfSp(n,px){var s=spec(n)
 if(SPREAD_OFF)return 0
 return s.hs<0?Math.abs(s.hs)*px:s.hs}function mid(n){try{var x=window.NXQ&&window.NXQ(n)
 if(x&&isFinite(x.m))return x.m}catch(e){}try{var q=QUOTE[n]
@@ -18401,7 +18404,9 @@ ST.acc.forEach((function(a){if(a.cur&&a.cur!=='USD'&&(a.pos.length||a.ord.length
 a.pos.forEach((function(p){add(p.sym)
 var q=spec(p.sym).q
 if(q!=='USD')add(CONV[q])}))
-a.ord.forEach((function(o){add(o.sym)}))}))
+a.ord.forEach((function(o){add(o.sym)
+var q=spec(o.sym).q
+if(q!=='USD')add(CONV[q])}))}))
 return out},state:function(){return ST},acc,snap:function(){var a=acc()
 return a?snap(a):null},stats:function(){var a=acc()
 return a?stats(a):null},_open:function(o){var a=acc()
