@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.75.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.7-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.75.6 — Paper Trading nach Maß
+### 🆕 Neu in 1.75.7 — Bid/Ask-Linien und Farbe der Preislinie
+
+- 📈 Neuer Schalter „Bid- und Ask-Linien“ in der Chart-Darstellung: Kauf- und Verkaufspreise direkt im Chart, dieselben wie im Paper Trading.
+- 🎨 Wähle die Farbe von Preislinie und Preisetikett (Blau, Gold, Orange, Rot, Grün, Lila oder Weiß).
+
+### Vorher in 1.75.6 — Paper Trading nach Maß
 
 - ⚙️ Ändere den Hebel deines Kontos jederzeit, filtere den Verlauf nach TP, SL oder manuellem Schließen und schalte die Chart-Leiste in den Einstellungen ein oder aus.
 - 🔔 Stop-Loss- und Take-Profit-Mitteilungen nutzen dieselben Bid/Ask-Preise wie die App, wie ein Broker, mit klarerem Text: zuerst der Betrag, dann Preis und Konto.
@@ -77,10 +82,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎯 Beim erneuten Öffnen der App werden Stop Loss und Take Profit, die bei geschlossener App erreicht wurden, immer angewendet, auch nach nur wenigen Sekunden.
 - 🔔 Mitteilungen zeigen den genauen Betrag, kommen in gleichmäßigen Abständen, und eine per Stop Loss geschlossene Position meldet nicht zusätzlich ihren Take Profit.
 
-### Vorher in 1.75.4 — Schnellere Paper-Trading-Mitteilungen
+<details>
+<summary>Vorher in 1.75.4 — Schnellere Paper-Trading-Mitteilungen</summary>
 
 - 🔔 Stop-Loss-, Take-Profit- und Order-Level bleiben jetzt immer auf dem Server, wie TradingView-Alarme: Mitteilungen kommen in etwa einer halben Minute, auch direkt nach dem Eröffnen eines Trades.
 - ⚡ Mit aktiviertem Ein-Tipp-Trading platziert Kaufen/Verkaufen im Chart-Menü (langes Drücken) die wartende Order sofort.
+
+</details>
 
 <details>
 <summary>Vorher in 1.75.3 — Zuverlässige Mitteilungen und wartende Orders</summary>
@@ -95,17 +103,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.75.2 — Klarere Saldokurve</summary>
 
 - 📈 Beim Durchfahren der Saldokurve siehst du das Ergebnis jedes Trades in Rot oder Grün, dazu die Summe seit Beginn.
-
-</details>
-
-<details>
-<summary>Vorher in 1.75.1 — Klügeres Order-Ticket</summary>
-
-- 🎚️ Orders in Lots oder nach Risiko %: die App berechnet die Lots aus dem Stop Loss.
-- ✅ Orders verlangen eine Bestätigung, außer Trading mit einem Tipp ist aktiv.
-- 🎯 „+ SL“ und „+ TP“ erscheinen gleich an der richtigen Stelle; beim Ziehen leuchtet der Preis auf der Skala.
-- 📈 Die Saldokurve wird rot, wo du verloren hast, und grün, wo du gewonnen hast.
-- ⚙️ Trading-Einstellungen mit einem Tipp neben dem X; Paper-Konten lassen sich umbenennen.
 
 </details>
 
@@ -279,7 +276,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.6):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.7):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

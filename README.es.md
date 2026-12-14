@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.75.6-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.75.7-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.75.6 — Paper trading a tu medida
+### 🆕 Novedades de la 1.75.7 — Líneas Bid/Ask y color de la línea de precio
+
+- 📈 Nuevo interruptor «Líneas Bid y Ask» en Aspecto del gráfico: ve en el gráfico los precios de compra y de venta, los mismos del paper trading.
+- 🎨 Elige el color de la línea y de la etiqueta de precio (azul, oro, naranja, rojo, verde, violeta o blanco).
+
+### Anteriormente, en la 1.75.6 — Paper trading a tu medida
 
 - ⚙️ Cambia el apalancamiento de la cuenta cuando quieras, filtra el historial por TP, SL o cierre manual y activa o desactiva la barra del gráfico en los ajustes.
 - 🔔 Los avisos de stop loss y take profit usan los mismos precios Bid/Ask que la app, como un bróker, con un texto más ordenado: primero el importe, luego precio y cuenta.
@@ -77,10 +82,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎯 Al volver a abrir la app, el stop loss y el take profit tocados mientras estaba cerrada se aplican siempre, aunque hayas salido solo unos segundos.
 - 🔔 Los avisos muestran el importe exacto, llegan a intervalos regulares y una posición cerrada por el stop loss ya no avisa también del take profit.
 
-### Anteriormente, en la 1.75.4 — Avisos del paper trading más rápidos
+<details>
+<summary>Anteriormente, en la 1.75.4 — Avisos del paper trading más rápidos</summary>
 
 - 🔔 Los niveles de stop loss, take profit y órdenes pendientes ahora se quedan siempre en el servidor, como las alertas de TradingView: los avisos llegan en medio minuto aproximadamente, incluso justo después de abrir una operación.
 - ⚡ Con el trading de un toque activado, Comprar/Vender desde el menú del gráfico (pulsación larga) coloca la orden pendiente al instante.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.75.3 — Avisos fiables y órdenes pendientes</summary>
@@ -95,17 +103,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.75.2 — Curva del saldo más clara</summary>
 
 - 📈 Al recorrer la curva del saldo ves el resultado de cada operación en rojo o verde, además del total desde el inicio.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.75.1 — Ticket más inteligente</summary>
-
-- 🎚️ Órdenes en lotes o en riesgo %: la app calcula los lotes desde el stop loss.
-- ✅ Las órdenes piden confirmación, salvo con el trading con un toque activo.
-- 🎯 «+ SL» y «+ TP» aparecen ya en su sitio; al arrastrarlos el precio se ilumina en la escala.
-- 📈 La curva del saldo se vuelve roja donde perdiste y verde donde ganaste.
-- ⚙️ Ajustes de trading a un toque, junto a la X; puedes cambiar el nombre de las cuentas paper.
 
 </details>
 
@@ -278,7 +275,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.75.6):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.75.7):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
