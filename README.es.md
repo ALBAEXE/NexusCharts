@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.75.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.75.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.75.0 — Opera desde el gráfico
+### 🆕 Novedades de la 1.75.1 — Ticket más inteligente
+
+- 🎚️ Órdenes en lotes o en riesgo %: la app calcula los lotes desde el stop loss.
+- ✅ Las órdenes piden confirmación, salvo con el trading con un toque activo.
+- 🎯 «+ SL» y «+ TP» aparecen ya en su sitio; al arrastrarlos el precio se ilumina en la escala.
+- 📈 La curva del saldo se vuelve roja donde perdiste y verde donde ganaste.
+- ⚙️ Ajustes de trading a un toque, junto a la X; puedes cambiar el nombre de las cuentas paper.
+
+### Anteriormente, en la 1.75.0 — Opera desde el gráfico
 
 - 👆 Toca una posición en el gráfico para cerrarla, o arrastra «+ SL» y «+ TP» para ponerlos.
 - 🟢 Compra y Vende a cualquier precio desde el menú de pulsación larga del gráfico.
@@ -79,9 +87,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎯 Las etiquetas del gráfico se quedan pegadas a sus líneas mientras mueves o amplías el gráfico.
 - ✨ La barra del paper trading muestra el logo de NexusCharts con sus órbitas.
 
-### Anteriormente, en la 1.74.2 — Paper trading en los planes
+<details>
+<summary>Anteriormente, en la 1.74.2 — Paper trading en los planes</summary>
 
 - 📋 La página del Plan muestra el paper trading en cada tarjeta de plan, en su propia pestaña de la comparación y en tu uso.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.74.1 — Paper trading a tu manera</summary>
@@ -99,14 +110,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎯 Líneas de entrada, SL y TP en el gráfico: arrastra la etiqueta para mover el SL, el TP o una orden pendiente.
 - 📊 Página de la cuenta con equity, historial y estadísticas (ganadoras, profit factor, drawdown).
 - 🔔 Aviso cuando salta un stop loss, un take profit o una orden pendiente, incluso con la app cerrada.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.73.0 — Notificaciones más ordenadas</summary>
-
-- 🔔 Página de Notificaciones reorganizada: arriba el interruptor general y una fila por cada tipo de notificación, con un resumen de lo activado.
-- 🌍 Las sesiones de mercado tienen su propia página con las cuatro ciudades y la elección apertura/cierre.
 
 </details>
 
@@ -279,7 +282,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.75.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.75.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

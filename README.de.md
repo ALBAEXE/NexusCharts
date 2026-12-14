@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.75.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.75.0 — Direkt im Chart handeln
+### 🆕 Neu in 1.75.1 — Klügeres Order-Ticket
+
+- 🎚️ Orders in Lots oder nach Risiko %: die App berechnet die Lots aus dem Stop Loss.
+- ✅ Orders verlangen eine Bestätigung, außer Trading mit einem Tipp ist aktiv.
+- 🎯 „+ SL“ und „+ TP“ erscheinen gleich an der richtigen Stelle; beim Ziehen leuchtet der Preis auf der Skala.
+- 📈 Die Saldokurve wird rot, wo du verloren hast, und grün, wo du gewonnen hast.
+- ⚙️ Trading-Einstellungen mit einem Tipp neben dem X; Paper-Konten lassen sich umbenennen.
+
+### Vorher in 1.75.0 — Direkt im Chart handeln
 
 - 👆 Tippe im Chart auf eine Position, um sie zu schließen, oder zieh „+ SL“ und „+ TP“, um sie zu setzen.
 - 🟢 Kaufen und Verkaufen zu jedem Preis über das Lang-Drück-Menü im Chart.
@@ -79,9 +87,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎯 Die Etiketten im Chart bleiben an ihren Linien, während du den Chart verschiebst oder zoomst.
 - ✨ Die Paper-Trading-Leiste zeigt das NexusCharts-Logo mit seinen Umlaufbahnen.
 
-### Vorher in 1.74.2 — Paper Trading in den Plänen
+<details>
+<summary>Vorher in 1.74.2 — Paper Trading in den Plänen</summary>
 
 - 📋 Die Planseite zeigt Paper Trading auf jeder Plankarte, in einem eigenen Reiter des Vergleichs und in deiner Nutzung.
+
+</details>
 
 <details>
 <summary>Vorher in 1.74.1 — Paper Trading nach deinem Geschmack</summary>
@@ -99,14 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎯 Einstiegs-, SL- und TP-Linien im Chart: Zieh das Etikett, um SL, TP oder eine wartende Order zu verschieben.
 - 📊 Kontoseite mit Equity, Verlauf und Statistiken (Gewinnquote, Profitfaktor, Drawdown).
 - 🔔 Mitteilung, wenn ein Stop Loss, Take Profit oder eine wartende Order auslöst, auch bei geschlossener App.
-
-</details>
-
-<details>
-<summary>Vorher in 1.73.0 — Aufgeräumte Mitteilungen</summary>
-
-- 🔔 Mitteilungsseite neu geordnet: oben der Hauptschalter und eine Zeile pro Mitteilungsart mit einer Zusammenfassung, was an ist.
-- 🌍 Marktsitzungen haben eine eigene Seite mit den vier Städten und der Wahl Öffnung/Schließung.
 
 </details>
 
@@ -280,7 +283,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

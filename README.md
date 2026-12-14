@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.75.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.75.0 — Trade from the chart
+### 🆕 New in 1.75.1 — Smarter tickets
+
+- 🎚️ Size orders in lots or by risk %: the app works out the lots from your stop loss.
+- ✅ Orders ask for confirmation unless one-tap trading is on.
+- 🎯 “+ SL” and “+ TP” appear in the right place; while dragging, the price lights up on the scale.
+- 📈 The balance curve turns red where you lost and green where you gained.
+- ⚙️ Trading settings one tap away, next to the close button; rename your paper accounts.
+
+### Previously in 1.75.0 — Trade from the chart
 
 - 👆 Tap a position on the chart to close it, or drag “+ SL” and “+ TP” to set them.
 - 🟢 Buy and Sell at any price from the long-press menu on the chart.
@@ -79,9 +87,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎯 Labels on the chart stay glued to their lines while you move or zoom the chart.
 - ✨ The paper trading bar shows the NexusCharts logo with its orbits.
 
-### Previously in 1.74.2 — Paper trading in the plans
+<details>
+<summary>Previously in 1.74.2 — Paper trading in the plans</summary>
 
 - 📋 The Plan page shows paper trading on every plan card, in its own tab of the comparison table and in your usage.
+
+</details>
 
 <details>
 <summary>Previously in 1.74.1 — Paper trading, your way</summary>
@@ -99,14 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎯 Entry, SL and TP lines on the chart: drag a label to move SL, TP or a pending order.
 - 📊 Account page with equity, history and statistics (win rate, profit factor, drawdown).
 - 🔔 Notifications when a stop loss, take profit or pending order triggers, even with the app closed.
-
-</details>
-
-<details>
-<summary>Previously in 1.73.0 — Tidier notifications</summary>
-
-- 🔔 Notifications page reorganised: the main switch at the top and one row per notification type, with a summary of what is on.
-- 🌍 Market sessions have their own page with the four cities and open/close choices.
 
 </details>
 
@@ -279,7 +282,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.
