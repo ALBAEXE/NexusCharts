@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.75.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.75.2 — Clearer balance curve
+### 🆕 New in 1.75.3 — Reliable alerts and pending orders
+
+- 🔔 Stop loss, take profit and pending order notifications now reach you reliably once you close the app.
+- 📍 Pending orders always start on the right side of the price, show Buy/Sell on the chart, and switch between limit and stop when dragged across the price.
+- ✕ Tap a pending order on the chart to cancel it.
+
+### Previously in 1.75.2 — Clearer balance curve
 
 - 📈 While you scroll the balance curve, you see the result of each trade in red or green, plus the total since the start.
 
@@ -79,12 +85,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📈 The balance curve turns red where you lost and green where you gained.
 - ⚙️ Trading settings one tap away, next to the close button; rename your paper accounts.
 
-### Previously in 1.75.0 — Trade from the chart
+<details>
+<summary>Previously in 1.75.0 — Trade from the chart</summary>
 
 - 👆 Tap a position on the chart to close it, or drag “+ SL” and “+ TP” to set them.
 - 🟢 Buy and Sell at any price from the long-press menu on the chart.
 - ⚙️ Trading settings: one-tap trading, default lots, automatic SL/TP, close confirmation.
 - 📈 Drag your finger along the balance curve to see each step.
+
+</details>
 
 <details>
 <summary>Previously in 1.74.3 — Smoother paper trading</summary>
@@ -98,15 +107,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.74.2 — Paper trading in the plans</summary>
 
 - 📋 The Plan page shows paper trading on every plan card, in its own tab of the comparison table and in your usage.
-
-</details>
-
-<details>
-<summary>Previously in 1.74.1 — Paper trading, your way</summary>
-
-- 🌍 Choose the account currency: dollar, euro, pound, yen, Swiss franc and 13 more, each with its symbol.
-- ⚖️ Leverage from 1:1 to 1:1000 with one slider, the same for every instrument.
-- ✨ Paper trading now opens from a banner at the top of the Chart Hub.
 
 </details>
 
@@ -279,7 +279,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.

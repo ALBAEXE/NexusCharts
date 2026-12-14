@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.75.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.75.2 — Klarere Saldokurve
+### 🆕 Neu in 1.75.3 — Zuverlässige Mitteilungen und wartende Orders
+
+- 🔔 Mitteilungen zu Stop Loss, Take Profit und wartenden Orders kommen jetzt zuverlässig an, wenn du die App schließt.
+- 📍 Wartende Orders starten immer auf der richtigen Seite des Preises, zeigen Kaufen/Verkaufen im Chart und wechseln zwischen Limit und Stop, wenn du sie über den Preis ziehst.
+- ✕ Tippe im Chart auf eine wartende Order, um sie zu stornieren.
+
+### Vorher in 1.75.2 — Klarere Saldokurve
 
 - 📈 Beim Durchfahren der Saldokurve siehst du das Ergebnis jedes Trades in Rot oder Grün, dazu die Summe seit Beginn.
 
@@ -79,12 +85,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📈 Die Saldokurve wird rot, wo du verloren hast, und grün, wo du gewonnen hast.
 - ⚙️ Trading-Einstellungen mit einem Tipp neben dem X; Paper-Konten lassen sich umbenennen.
 
-### Vorher in 1.75.0 — Direkt im Chart handeln
+<details>
+<summary>Vorher in 1.75.0 — Direkt im Chart handeln</summary>
 
 - 👆 Tippe im Chart auf eine Position, um sie zu schließen, oder zieh „+ SL“ und „+ TP“, um sie zu setzen.
 - 🟢 Kaufen und Verkaufen zu jedem Preis über das Lang-Drück-Menü im Chart.
 - ⚙️ Trading-Einstellungen: Trading mit einem Tipp, Standard-Lots, automatischer SL/TP, Bestätigung vor dem Schließen.
 - 📈 Zieh den Finger über die Saldokurve, um jeden Schritt zu sehen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.74.3 — Flüssigeres Paper Trading</summary>
@@ -98,15 +107,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.74.2 — Paper Trading in den Plänen</summary>
 
 - 📋 Die Planseite zeigt Paper Trading auf jeder Plankarte, in einem eigenen Reiter des Vergleichs und in deiner Nutzung.
-
-</details>
-
-<details>
-<summary>Vorher in 1.74.1 — Paper Trading nach deinem Geschmack</summary>
-
-- 🌍 Wähle die Kontowährung: Dollar, Euro, Pfund, Yen, Schweizer Franken und 13 weitere, jede mit ihrem Symbol.
-- ⚖️ Hebel von 1:1 bis 1:1000 mit einem Regler, gleich für alle Instrumente.
-- ✨ Paper Trading öffnest du jetzt über ein Banner oben im Chart-Hub.
 
 </details>
 
@@ -280,7 +280,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
