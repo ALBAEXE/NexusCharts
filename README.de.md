@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.75.7-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.8-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.75.7 — Bid/Ask-Linien und Farbe der Preislinie
+### 🆕 Neu in 1.75.8 — Jede Farbe, die du willst
+
+- 🎨 Die Farben von Preislinie, Bid und Ask öffnen jetzt die vollständige Farbauswahl (Raster, Spektrum, Regler und Pipette), wie bei den Kerzen.
+
+### Vorher in 1.75.7 — Bid/Ask-Linien und Farbe der Preislinie
 
 - 📈 Neuer Schalter „Bid- und Ask-Linien“ in der Chart-Darstellung: Kauf- und Verkaufspreise direkt im Chart, dieselben wie im Paper Trading.
 - 🎨 Wähle die Farbe von Preislinie und Preisetikett (Blau, Gold, Orange, Rot, Grün, Lila oder Weiß).
@@ -77,10 +81,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⚙️ Ändere den Hebel deines Kontos jederzeit, filtere den Verlauf nach TP, SL oder manuellem Schließen und schalte die Chart-Leiste in den Einstellungen ein oder aus.
 - 🔔 Stop-Loss- und Take-Profit-Mitteilungen nutzen dieselben Bid/Ask-Preise wie die App, wie ein Broker, mit klarerem Text: zuerst der Betrag, dann Preis und Konto.
 
-### Vorher in 1.75.5 — Präziseres Paper Trading
+<details>
+<summary>Vorher in 1.75.5 — Präziseres Paper Trading</summary>
 
 - 🎯 Beim erneuten Öffnen der App werden Stop Loss und Take Profit, die bei geschlossener App erreicht wurden, immer angewendet, auch nach nur wenigen Sekunden.
 - 🔔 Mitteilungen zeigen den genauen Betrag, kommen in gleichmäßigen Abständen, und eine per Stop Loss geschlossene Position meldet nicht zusätzlich ihren Take Profit.
+
+</details>
 
 <details>
 <summary>Vorher in 1.75.4 — Schnellere Paper-Trading-Mitteilungen</summary>
@@ -96,13 +103,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔔 Mitteilungen zu Stop Loss, Take Profit und wartenden Orders kommen jetzt zuverlässig an, wenn du die App schließt.
 - 📍 Wartende Orders starten immer auf der richtigen Seite des Preises, zeigen Kaufen/Verkaufen im Chart und wechseln zwischen Limit und Stop, wenn du sie über den Preis ziehst.
 - ✕ Tippe im Chart auf eine wartende Order, um sie zu stornieren.
-
-</details>
-
-<details>
-<summary>Vorher in 1.75.2 — Klarere Saldokurve</summary>
-
-- 📈 Beim Durchfahren der Saldokurve siehst du das Ergebnis jedes Trades in Rot oder Grün, dazu die Summe seit Beginn.
 
 </details>
 
@@ -276,7 +276,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.7):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.8):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

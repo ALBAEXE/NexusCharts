@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.75.7'
+const VERSION='1.75.8'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -1482,9 +1482,14 @@ rpStep()}
 $('rpspeed').onclick=rpSpeed
 var HUBT={it:{hub:"Hub del grafico",back:"Indietro",sec_layout:"Layout",sec_chart:"Grafico",sec_anal:"Analisi",sec_sym:"Simbolo",l_new:"Nuovo",l_save:"Salva",l_open:"Apri",c_type:"Tipologia di grafico",c_set:"Impostazioni grafico",a_ind:"Indicatori",a_cmp:"Confronta",a_rp:"Bar Replay",a_alert:"Alert",a_tech:"Tecnici",a_editor:"Editor script",s_det:"Dettagli simbolo",t_candles:"Candele",t_bars:"Barre",t_line:"Linea",t_area:"Area",t_ha:"Heikin Ashi",st_grid:"Griglia",st_pline:"Linea del prezzo",st_cd:"Conto alla rovescia della candela",st_wm:"Logo in filigrana",st_ba:"Linee Bid e Ask",st_plc:"Colore della linea del prezzo",st_pal:"Colori delle candele",pal_tv:"Verde e rosso",pal_classic:"Classici",pal_mono:"Bianco e grigio",dt_sym:"Simbolo",dt_desc:"Descrizione",dt_cat:"Categoria",dt_last:"Ultimo prezzo",dt_chg:"Variazione oggi",dt_open:"Apertura",dt_high:"Massimo",dt_low:"Minimo",dt_prev:"Chiusura precedente",dt_dec:"Decimali",al_new:"Nuovo alert",al_price:"Prezzo",al_add:"Crea alert",al_list:"Alert",al_none:"Nessun alert.",al_above:"sopra",al_below:"sotto",al_note:"Gli alert suonano solo mentre l'app è aperta.",al_fired:"Alert",al_done:"scattato",cm_hint:"Scegli un simbolo da confrontare: le due linee diventano in percentuale.",cm_off:"Togli il confronto",te_ssell:"Forte vendita",te_sell:"Vendita",te_neu:"Neutrale",te_buy:"Acquisto",te_sbuy:"Forte acquisto",te_osc:"Oscillatori",te_ma:"Medie mobili",te_few:"Servono più candele: prova un timeframe più basso.",te_sum:"Riepilogo",ly_name:"Nome del layout",ly_saved:"Layout salvato.",ly_none:"Nessun layout salvato.",ly_newq:"Cancellare i disegni di questo simbolo e tornare alle impostazioni iniziali del grafico?",ly_yes:"Sì, ricomincia",sh_fail:"Tieni premuta l'immagine per salvarla o condividerla.",draw:"Disegni",ed_soon:"L'editor per i tuoi script e gli indicatori arrivano nella prossima versione."},es:{hub:"Centro del gráfico",back:"Atrás",sec_layout:"Diseño",sec_chart:"Gráfico",sec_anal:"Análisis",sec_sym:"Símbolo",l_new:"Nuevo",l_save:"Guardar",l_open:"Abrir",c_type:"Tipo de gráfico",c_set:"Ajustes del gráfico",a_ind:"Indicadores",a_cmp:"Comparar",a_rp:"Bar Replay",a_alert:"Alertas",a_tech:"Técnicos",a_editor:"Editor de scripts",s_det:"Detalles del símbolo",t_candles:"Velas",t_bars:"Barras",t_line:"Línea",t_area:"Área",t_ha:"Heikin Ashi",st_grid:"Cuadrícula",st_pline:"Línea de precio",st_cd:"Cuenta atrás de la vela",st_wm:"Logo de fondo",st_ba:"Líneas Bid y Ask",st_plc:"Color de la línea de precio",st_pal:"Colores de las velas",pal_tv:"Verde y rojo",pal_classic:"Clásicos",pal_mono:"Blanco y gris",dt_sym:"Símbolo",dt_desc:"Descripción",dt_cat:"Categoría",dt_last:"Último precio",dt_chg:"Variación hoy",dt_open:"Apertura",dt_high:"Máximo",dt_low:"Mínimo",dt_prev:"Cierre anterior",dt_dec:"Decimales",al_new:"Nueva alerta",al_price:"Precio",al_add:"Crear alerta",al_list:"Alertas",al_none:"No hay alertas.",al_above:"por encima",al_below:"por debajo",al_note:"Las alertas solo suenan con la app abierta.",al_fired:"Alerta",al_done:"activada",cm_hint:"Elige un símbolo para comparar: las dos líneas pasan a porcentaje.",cm_off:"Quitar comparación",te_ssell:"Venta fuerte",te_sell:"Venta",te_neu:"Neutral",te_buy:"Compra",te_sbuy:"Compra fuerte",te_osc:"Osciladores",te_ma:"Medias móviles",te_few:"Hacen falta más velas: prueba una temporalidad más baja.",te_sum:"Resumen",ly_name:"Nombre del diseño",ly_saved:"Diseño guardado.",ly_none:"No hay diseños guardados.",ly_newq:"¿Borrar los dibujos de este símbolo y volver a los ajustes iniciales del gráfico?",ly_yes:"Sí, empezar de nuevo",sh_fail:"Mantén pulsada la imagen para guardarla o compartirla.",draw:"Dibujos",ed_soon:"El editor de scripts y los indicadores llegan en la próxima versión."},en:{hub:"Chart hub",back:"Back",sec_layout:"Layout",sec_chart:"Chart",sec_anal:"Analysis",sec_sym:"Symbol",l_new:"New",l_save:"Save",l_open:"Open",c_type:"Chart type",c_set:"Chart settings",a_ind:"Indicators",a_cmp:"Compare",a_rp:"Bar Replay",a_alert:"Alerts",a_tech:"Technicals",a_editor:"Script editor",s_det:"Symbol details",t_candles:"Candles",t_bars:"Bars",t_line:"Line",t_area:"Area",t_ha:"Heikin Ashi",st_grid:"Grid",st_pline:"Price line",st_cd:"Candle countdown",st_wm:"Watermark logo",st_ba:"Bid and Ask lines",st_plc:"Price line color",st_pal:"Candle colors",pal_tv:"Green and red",pal_classic:"Classic",pal_mono:"White and grey",dt_sym:"Symbol",dt_desc:"Description",dt_cat:"Category",dt_last:"Last price",dt_chg:"Change today",dt_open:"Open",dt_high:"High",dt_low:"Low",dt_prev:"Previous close",dt_dec:"Decimals",al_new:"New alert",al_price:"Price",al_add:"Create alert",al_list:"Alerts",al_none:"No alerts.",al_above:"above",al_below:"below",al_note:"Alerts only ring while the app is open.",al_fired:"Alert",al_done:"triggered",cm_hint:"Pick a symbol to compare: both lines switch to percent.",cm_off:"Remove comparison",te_ssell:"Strong sell",te_sell:"Sell",te_neu:"Neutral",te_buy:"Buy",te_sbuy:"Strong buy",te_osc:"Oscillators",te_ma:"Moving averages",te_few:"More candles needed: try a lower timeframe.",te_sum:"Summary",ly_name:"Layout name",ly_saved:"Layout saved.",ly_none:"No saved layouts.",ly_newq:"Delete this symbol's drawings and reset the chart settings?",ly_yes:"Yes, start over",sh_fail:"Press and hold the image to save or share it.",draw:"Drawings",ed_soon:"The script editor and indicators come in the next version."},fr:{hub:"Hub du graphique",back:"Retour",sec_layout:"Mise en page",sec_chart:"Graphique",sec_anal:"Analyse",sec_sym:"Symbole",l_new:"Nouveau",l_save:"Enregistrer",l_open:"Ouvrir",c_type:"Type de graphique",c_set:"Réglages du graphique",a_ind:"Indicateurs",a_cmp:"Comparer",a_rp:"Bar Replay",a_alert:"Alertes",a_tech:"Techniques",a_editor:"Éditeur de scripts",s_det:"Détails du symbole",t_candles:"Bougies",t_bars:"Barres",t_line:"Ligne",t_area:"Aire",t_ha:"Heikin Ashi",st_grid:"Grille",st_pline:"Ligne de prix",st_cd:"Compte à rebours de la bougie",st_wm:"Logo en filigrane",st_ba:"Lignes Bid et Ask",st_plc:"Couleur de la ligne de prix",st_pal:"Couleurs des bougies",pal_tv:"Vert et rouge",pal_classic:"Classiques",pal_mono:"Blanc et gris",dt_sym:"Symbole",dt_desc:"Description",dt_cat:"Catégorie",dt_last:"Dernier prix",dt_chg:"Variation du jour",dt_open:"Ouverture",dt_high:"Plus haut",dt_low:"Plus bas",dt_prev:"Clôture précédente",dt_dec:"Décimales",al_new:"Nouvelle alerte",al_price:"Prix",al_add:"Créer l'alerte",al_list:"Alertes",al_none:"Aucune alerte.",al_above:"au-dessus",al_below:"en dessous",al_note:"Les alertes ne sonnent que quand l'app est ouverte.",al_fired:"Alerte",al_done:"déclenchée",cm_hint:"Choisis un symbole à comparer : les deux lignes passent en pourcentage.",cm_off:"Retirer la comparaison",te_ssell:"Vente forte",te_sell:"Vente",te_neu:"Neutre",te_buy:"Achat",te_sbuy:"Achat fort",te_osc:"Oscillateurs",te_ma:"Moyennes mobiles",te_few:"Il faut plus de bougies : essaie une unité de temps plus basse.",te_sum:"Résumé",ly_name:"Nom de la mise en page",ly_saved:"Mise en page enregistrée.",ly_none:"Aucune mise en page enregistrée.",ly_newq:"Supprimer les dessins de ce symbole et revenir aux réglages initiaux ?",ly_yes:"Oui, recommencer",sh_fail:"Appuie longuement sur l'image pour l'enregistrer ou la partager.",draw:"Dessins",ed_soon:"L'éditeur de scripts et les indicateurs arrivent dans la prochaine version."},de:{hub:"Chart-Hub",back:"Zurück",sec_layout:"Layout",sec_chart:"Chart",sec_anal:"Analyse",sec_sym:"Symbol",l_new:"Neu",l_save:"Speichern",l_open:"Öffnen",c_type:"Chart-Typ",c_set:"Chart-Einstellungen",a_ind:"Indikatoren",a_cmp:"Vergleichen",a_rp:"Bar Replay",a_alert:"Alarme",a_tech:"Technische Analyse",a_editor:"Skript-Editor",s_det:"Symboldetails",t_candles:"Kerzen",t_bars:"Balken",t_line:"Linie",t_area:"Fläche",t_ha:"Heikin Ashi",st_grid:"Raster",st_pline:"Preislinie",st_cd:"Kerzen-Countdown",st_wm:"Logo als Wasserzeichen",st_ba:"Bid- und Ask-Linien",st_plc:"Farbe der Preislinie",st_pal:"Kerzenfarben",pal_tv:"Grün und Rot",pal_classic:"Klassisch",pal_mono:"Weiß und Grau",dt_sym:"Symbol",dt_desc:"Beschreibung",dt_cat:"Kategorie",dt_last:"Letzter Preis",dt_chg:"Veränderung heute",dt_open:"Eröffnung",dt_high:"Hoch",dt_low:"Tief",dt_prev:"Vorheriger Schluss",dt_dec:"Nachkommastellen",al_new:"Neuer Alarm",al_price:"Preis",al_add:"Alarm erstellen",al_list:"Alarme",al_none:"Keine Alarme.",al_above:"über",al_below:"unter",al_note:"Alarme klingeln nur, solange die App geöffnet ist.",al_fired:"Alarm",al_done:"ausgelöst",cm_hint:"Wähle ein Symbol zum Vergleichen: beide Linien wechseln auf Prozent.",cm_off:"Vergleich entfernen",te_ssell:"Starker Verkauf",te_sell:"Verkaufen",te_neu:"Neutral",te_buy:"Kaufen",te_sbuy:"Starker Kauf",te_osc:"Oszillatoren",te_ma:"Gleitende Durchschnitte",te_few:"Es braucht mehr Kerzen: probiere eine kleinere Zeiteinheit.",te_sum:"Zusammenfassung",ly_name:"Name des Layouts",ly_saved:"Layout gespeichert.",ly_none:"Keine gespeicherten Layouts.",ly_newq:"Zeichnungen dieses Symbols löschen und die Chart-Einstellungen zurücksetzen?",ly_yes:"Ja, neu beginnen",sh_fail:"Halte das Bild gedrückt, um es zu speichern oder zu teilen.",draw:"Zeichnungen",ed_soon:"Skript-Editor und Indikatoren kommen in der nächsten Version."}}
 function th(k){return HUBT[lang]&&HUBT[lang][k]||HUBT.it[k]||k}function lsGet(k,d){try{const v=JSON.parse(localStorage.getItem(k))
-return v==null?d:v}catch(e){return d}}function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}var CS_DEF={type:'candles',grid:true,pline:true,cd:true,wm:true,pal:'tv',ba:false,plc:null}
-const PLC_LIST=[null,'#c9a95c','#ff9800','#f23645','#22ab94','#9c27b0','#e0e0e0']
-function plCol(){try{return typeof CS!=='undefined'&&CS.plc||themeVar('--blue')||'#2962ff'}catch(e){return'#2962ff'}}function plcVars(){try{const c=CS.plc,r=document.documentElement.style
+return v==null?d:v}catch(e){return d}}function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}var CS_DEF={type:'candles',grid:true,pline:true,cd:true,wm:true,pal:'tv',ba:false,plc:null,bac:'#f23645',aac:'#22ab94'}
+function cssHex6(c){try{const x=document.createElement('canvas').getContext('2d')
+x.fillStyle='#000'
+x.fillStyle=c
+const v=x.fillStyle
+if(/^#[0-9a-f]{6}$/i.test(v))return v
+const m=v.match(/\d+(\.\d+)?/g)
+if(m)return'#'+m.slice(0,3).map((n=>(+n|0).toString(16).padStart(2,'0'))).join('')}catch(e){}return'#2962ff'}function plCol(){try{return typeof CS!=='undefined'&&CS.plc||themeVar('--blue')||'#2962ff'}catch(e){return'#2962ff'}}function plcVars(){try{const c=CS.plc,r=document.documentElement.style
 if(!c){r.removeProperty('--plc')
 r.removeProperty('--plcfg')
 return}r.setProperty('--plc',c)
@@ -1517,22 +1522,27 @@ if(series)series.applyOptions({priceLineColor:plCol()})
 if(window.nxMktLook)nxMktLook()}catch(e){}try{chart.applyOptions({grid:cvOpts().grid})}catch(e){}try{series.applyOptions({priceLineVisible:CS.pline})}catch(e){}$('wm').hidden=!CS.wm
 tagText()}function plcRow(){const r=document.createElement('div')
 r.className='swrow plcrow'
-r.innerHTML='<span></span><div class="plcs"></div>'
-r.firstChild.textContent=th('st_plc')
-const g=r.lastChild
-const paint=()=>[...g.children].forEach(((b,i)=>b.classList.toggle('on',(PLC_LIST[i]||null)===(CS.plc||null))))
-PLC_LIST.forEach((c=>{const b=document.createElement('button')
-b.type='button'
-b.style.background=c||'var(--blue)'
-b.setAttribute('aria-label',c||'default')
-b.onclick=()=>{CS.plc=c
+const l=document.createElement('span')
+l.textContent=th('st_plc')
+r.appendChild(l)
+const i=cvColor(cssHex6(plCol()),(v=>{CS.plc=v
 saveCS()
-applyCS()
-try{haptic()}catch(e){}paint()}
-g.appendChild(b)}))
-paint()
-return r}(function(){const st=document.createElement('style')
-st.textContent='.plcrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 18px 12px;font-size:16px}.plcrow>span{flex:1;min-width:0}.plcs{display:flex;gap:7px;flex:0 0 auto}.plcs button{width:24px;height:24px;min-width:0;padding:0;margin:0;border-radius:50%;border:2px solid transparent;box-shadow:inset 0 0 0 1px rgba(127,127,127,.35);cursor:pointer}.plcs button.on{border-color:var(--fg);box-shadow:inset 0 0 0 2px var(--bg)}@media(max-width:380px){.plcrow{flex-direction:column;align-items:flex-start}}'
+applyCS()}))
+i.setAttribute('aria-label',th('st_plc'))
+r.appendChild(i)
+return r}function baColors(row){try{const mk=k=>{const i=cvColor(cssHex6(CS[k]||CS_DEF[k]),(v=>{CS[k]=v
+saveCS()
+try{if(BA.b)BA.b.applyOptions({color:CS.bac})
+if(BA.a)BA.a.applyOptions({color:CS.aac})}catch(e){}}))
+i.setAttribute('aria-label',k==='bac'?'Bid':'Ask')
+return i}
+const w=document.createElement('span')
+w.className='bacols'
+w.appendChild(mk('bac'))
+w.appendChild(mk('aac'))
+row.appendChild(w)
+row.classList.add('barow')}catch(e){}}(function(){const st=document.createElement('style')
+st.textContent='.plcrow>span,.barow>span:first-child{flex:1;min-width:0}.plcrow .cvcol{flex:0 0 auto}.bacols{display:flex;gap:8px;flex:0 0 auto}.barow{gap:10px}'
 document.head.appendChild(st)})()
 function restyleSeries(){if(series&&chart&&CS.pal==='mono')rebuildSeries()}const BA={s:null,b:null,a:null}
 function baDrop(){try{if(BA.s&&BA.b)BA.s.removePriceLine(BA.b)}catch(e){}try{if(BA.s&&BA.a)BA.s.removePriceLine(BA.a)}catch(e){}BA.s=BA.b=BA.a=null}function baTick(){try{if(!CS.ba||!series||window.RP&&RP.on){if(BA.s)baDrop()
@@ -1540,8 +1550,8 @@ return}let q=null
 try{q=window.NXPAPER&&NXPAPER._bidAsk(cur)}catch(e){}if(!q||!isFinite(q.b)||!isFinite(q.a)){if(BA.s)baDrop()
 return}if(BA.s!==series){baDrop()
 BA.s=series
-BA.b=series.createPriceLine({price:q.b,color:'#f23645',lineWidth:1,lineStyle:1,axisLabelVisible:true,title:'Bid'})
-BA.a=series.createPriceLine({price:q.a,color:'#22ab94',lineWidth:1,lineStyle:1,axisLabelVisible:true,title:'Ask'})
+BA.b=series.createPriceLine({price:q.b,color:CS.bac||'#f23645',lineWidth:1,lineStyle:1,axisLabelVisible:true,title:'Bid'})
+BA.a=series.createPriceLine({price:q.a,color:CS.aac||'#22ab94',lineWidth:1,lineStyle:1,axisLabelVisible:true,title:'Ask'})
 return}BA.b.applyOptions({price:q.b})
 BA.a.applyOptions({price:q.a})}catch(e){}}setInterval(baTick,500)
 var ALERTS=lsGet('tc_alerts',[]),alertLines=[]
@@ -14004,8 +14014,8 @@ adv(p1,'c',advC)
 head(p1,lookT('on'))
 if(sw[1]){p1.appendChild(sw[1])
 try{p1.appendChild(plcRow())}catch(e){}}if(sw[2])p1.appendChild(sw[2])
-if(sw[4])p1.appendChild(sw[4])
-resetBtn(p1,rst)
+if(sw[4]){p1.appendChild(sw[4])
+baColors(sw[4])}resetBtn(p1,rst)
 const p2=pane(),cPre=C[1]?C[1][1]:[],cSty=C[2]?C[2][1]:[],cAx=C[3]?C[3][1]:[],cMg=C[4]?C[4][1]:[]
 if(C[1]){p2.appendChild(C[1][0])
 cPre.forEach((x=>p2.appendChild(x)))}head(p2,lookT('bg'))

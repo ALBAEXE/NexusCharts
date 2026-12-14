@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.75.7-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.8-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.75.7 — Bid/Ask lines and price line color
+### 🆕 New in 1.75.8 — Any color you like
+
+- 🎨 Price line, Bid and Ask colors now open the full color picker (grid, spectrum, sliders and eyedropper), just like candle colors.
+
+### Previously in 1.75.7 — Bid/Ask lines and price line color
 
 - 📈 New “Bid and Ask lines” switch in Chart appearance: see the buy and sell prices on the chart, the same used by paper trading.
 - 🎨 Choose the color of the price line and price label (blue, gold, orange, red, green, purple or white).
@@ -77,10 +81,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⚙️ Change the leverage of your account anytime, filter the history by TP, SL or manual close, and turn the chart bar on or off in the settings.
 - 🔔 Stop loss and take profit notifications use the same Bid/Ask prices as the app, like a broker, with a cleaner layout: amount first, then price and account.
 
-### Previously in 1.75.5 — More accurate paper trading
+<details>
+<summary>Previously in 1.75.5 — More accurate paper trading</summary>
 
 - 🎯 When you reopen the app, stop loss and take profit touched while it was closed are always applied, even after just a few seconds away.
 - 🔔 Notifications show the exact amount, arrive at even intervals, and a position closed by its stop loss no longer also notifies its take profit.
+
+</details>
 
 <details>
 <summary>Previously in 1.75.4 — Faster paper trading alerts</summary>
@@ -96,13 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔔 Stop loss, take profit and pending order notifications now reach you reliably once you close the app.
 - 📍 Pending orders always start on the right side of the price, show Buy/Sell on the chart, and switch between limit and stop when dragged across the price.
 - ✕ Tap a pending order on the chart to cancel it.
-
-</details>
-
-<details>
-<summary>Previously in 1.75.2 — Clearer balance curve</summary>
-
-- 📈 While you scroll the balance curve, you see the result of each trade in red or green, plus the total since the start.
 
 </details>
 
@@ -275,7 +275,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.7):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.8):
 
 - **First number**: big changes.
 - **Middle number**: new features.
