@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.75.5-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.6-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.75.5 — Paper trading plus précis
+### 🆕 Nouveautés de la 1.75.6 — Paper trading sur mesure
+
+- ⚙️ Modifie l’effet de levier du compte quand tu veux, filtre l’historique par TP, SL ou clôture manuelle et active ou désactive la barre du graphique dans les réglages.
+- 🔔 Les notifications de stop loss et take profit utilisent les mêmes prix Bid/Ask que l’app, comme un courtier, avec un texte plus clair : d’abord le montant, puis le prix et le compte.
+
+### Auparavant, dans la 1.75.5 — Paper trading plus précis
 
 - 🎯 À la réouverture de l’app, le stop loss et le take profit touchés pendant qu’elle était fermée sont toujours appliqués, même après quelques secondes d’absence.
 - 🔔 Les notifications affichent le montant exact, arrivent à intervalles réguliers et une position fermée par son stop loss ne notifie plus aussi son take profit.
@@ -77,11 +82,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔔 Les niveaux de stop loss, take profit et ordres en attente restent désormais toujours sur le serveur, comme les alertes TradingView : les notifications arrivent en une trentaine de secondes, même juste après l’ouverture d’une position.
 - ⚡ Avec le trading en un geste activé, Acheter/Vendre depuis le menu du graphique (appui long) place l’ordre en attente aussitôt.
 
-### Auparavant, dans la 1.75.3 — Alertes fiables et ordres en attente
+<details>
+<summary>Auparavant, dans la 1.75.3 — Alertes fiables et ordres en attente</summary>
 
 - 🔔 Les alertes de stop loss, take profit et ordres en attente arrivent désormais de façon fiable quand tu fermes l’app.
 - 📍 Les ordres en attente démarrent toujours du bon côté du prix, affichent Acheter/Vendre sur le graphique et passent de limite à stop quand tu les fais glisser de l’autre côté du prix.
 - ✕ Touche un ordre en attente sur le graphique pour l’annuler.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.75.2 — Courbe du solde plus claire</summary>
@@ -98,16 +106,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎯 « + SL » et « + TP » apparaissent déjà au bon endroit ; en les faisant glisser, le prix s’allume sur l’échelle.
 - 📈 La courbe du solde devient rouge là où tu as perdu et verte là où tu as gagné.
 - ⚙️ Réglages de trading à portée de main, à côté du X ; tu peux renommer les comptes paper.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.75.0 — Trade depuis le graphique</summary>
-
-- 👆 Touche une position sur le graphique pour la clôturer, ou fais glisser « + SL » et « + TP » pour les placer.
-- 🟢 Achète et Vends à n’importe quel prix depuis le menu d’appui long du graphique.
-- ⚙️ Réglages de trading : trading en un geste, lots par défaut, SL/TP automatiques, confirmation de clôture.
-- 📈 Fais glisser ton doigt sur la courbe du solde pour voir chaque étape.
 
 </details>
 
@@ -280,7 +278,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.75.5) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.75.6) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
