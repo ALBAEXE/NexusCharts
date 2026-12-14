@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.75.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.75.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.75.1 — Biglietto più furbo
+### 🆕 Novità della 1.75.2 — Curva del saldo più chiara
+
+- 📈 Mentre scorri la curva del saldo vedi il risultato di ogni operazione in rosso o verde, più il totale dall’inizio.
+
+### In precedenza, nella 1.75.1 — Biglietto più furbo
 
 - 🎚️ Ordini in lotti o in rischio %: l’app calcola i lotti dallo stop loss.
 - ✅ Gli ordini chiedono conferma, a meno che il trading con un tocco sia attivo.
@@ -82,10 +86,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚙️ Impostazioni di trading: trading con un tocco, lotti predefiniti, SL/TP automatici, conferma di chiusura.
 - 📈 Trascina il dito sulla curva del saldo per vedere ogni passo.
 
-### In precedenza, nella 1.74.3 — Paper trading più fluido
+<details>
+<summary>In precedenza, nella 1.74.3 — Paper trading più fluido</summary>
 
 - 🎯 Le etichette sul grafico restano incollate alle loro linee mentre sposti o ingrandisci il grafico.
 - ✨ La barra del paper trading mostra il logo NexusCharts con le sue orbite.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.74.2 — Paper trading nei piani</summary>
@@ -100,16 +107,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌍 Scegli la valuta del conto: dollaro, euro, sterlina, yen, franco svizzero e altre 13, ognuna col suo simbolo.
 - ⚖️ Leva da 1:1 a 1:1000 con un solo cursore, uguale per tutti gli strumenti.
 - ✨ Il paper trading ora si apre da un banner in cima all’Hub del grafico.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.74.0 — Paper trading</summary>
-
-- 📈 Paper trading: apri un conto simulato con il saldo che vuoi e fai trading con prezzi reali — ordini a mercato, limite e stop, lotti, leva, margine, stop loss e take profit.
-- 🎯 Linee di entrata, SL e TP sul grafico: trascini l’etichetta per spostare SL, TP o un ordine in attesa.
-- 📊 Pagina del conto con equity, storico e statistiche (vincenti, profit factor, drawdown).
-- 🔔 Notifica quando scatta uno stop loss, un take profit o un ordine in attesa, anche ad app chiusa.
 
 </details>
 
@@ -282,7 +279,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.75.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.75.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

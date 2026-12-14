@@ -1,18 +1,10 @@
-# v1.75.1 — Smarter tickets
-### Added
-- Order ticket: switch between lots and risk %; lots are calculated from the stop loss.
-- Glowing guide line and highlighted price on the scale while dragging SL, TP or pending orders.
-- Rename paper accounts.
-- Trading settings button next to the close button of the paper trading panel.
-
+# v1.75.2 — Clearer balance curve
 ### Changed
-- Orders ask for confirmation when one-tap trading is off.
-- "+ SL" and "+ TP" handles appear on the correct side of the position, within view.
-- Balance curve colors rises green and drops red, with green/red areas above/below the starting balance.
+- Balance curve: while scrolling, the headline shows the result of the selected trade (red or green), with the total since the start below.
+- Paper trading statistics use the number format of the app language.
 
 ### Fixed
-- Actions in the paper trading panel always use the latest account data, so an order can no longer be lost if the account syncs while the panel is open.
-- Compact panel header on narrow screens.
+- Save button alignment when renaming a paper account.
 
 ### Documentation
 - README updated in 5 languages.

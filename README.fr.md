@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.75.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.2-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.75.1 — Ticket plus malin
+### 🆕 Nouveautés de la 1.75.2 — Courbe du solde plus claire
+
+- 📈 En parcourant la courbe du solde, tu vois le résultat de chaque opération en rouge ou en vert, plus le total depuis le début.
+
+### Auparavant, dans la 1.75.1 — Ticket plus malin
 
 - 🎚️ Ordres en lots ou en risque % : l’app calcule les lots à partir du stop loss.
 - ✅ Les ordres demandent une confirmation, sauf si le trading en un geste est activé.
@@ -82,10 +86,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⚙️ Réglages de trading : trading en un geste, lots par défaut, SL/TP automatiques, confirmation de clôture.
 - 📈 Fais glisser ton doigt sur la courbe du solde pour voir chaque étape.
 
-### Auparavant, dans la 1.74.3 — Paper trading plus fluide
+<details>
+<summary>Auparavant, dans la 1.74.3 — Paper trading plus fluide</summary>
 
 - 🎯 Les étiquettes du graphique restent collées à leurs lignes quand tu déplaces ou zoomes le graphique.
 - ✨ La barre du paper trading affiche le logo NexusCharts avec ses orbites.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.74.2 — Paper trading dans les formules</summary>
@@ -100,16 +107,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🌍 Choisis la devise du compte : dollar, euro, livre, yen, franc suisse et 13 autres, chacune avec son symbole.
 - ⚖️ Levier de 1:1 à 1:1000 avec un seul curseur, le même pour tous les instruments.
 - ✨ Le paper trading s’ouvre maintenant depuis une bannière en haut du Hub du graphique.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.74.0 — Paper trading</summary>
-
-- 📈 Paper trading : ouvre un compte simulé avec le solde de ton choix et trade avec des prix réels — ordres au marché, limite et stop, lots, levier, marge, stop loss et take profit.
-- 🎯 Lignes d’entrée, de SL et de TP sur le graphique : fais glisser l’étiquette pour déplacer le SL, le TP ou un ordre en attente.
-- 📊 Page du compte avec équité, historique et statistiques (gagnantes, profit factor, drawdown).
-- 🔔 Notification quand un stop loss, un take profit ou un ordre en attente se déclenche, même avec l’app fermée.
 
 </details>
 
@@ -282,7 +279,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.75.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.75.2) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
