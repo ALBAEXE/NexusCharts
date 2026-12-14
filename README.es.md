@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.0 — El PDF de tu cuenta
+### 🆕 Novedades de la 1.76.1 — Un PDF de la cuenta más ligero
+
+- 📄 El PDF de la cuenta ahora es una sola página de resumen: equity, estadísticas principales, curva del saldo y resultados, sin la larga lista de operaciones.
+
+### Anteriormente, en la 1.76.0 — El PDF de tu cuenta
 
 - 📄 Exporta la cuenta paper en PDF: equity final, estadísticas principales, curva del saldo, P&L por instrumento y todo el historial de operaciones.
 - 👀 Primero ves cada página en vista previa y luego lo guardas o compartes con un toque. Todo se crea en tu teléfono.
@@ -76,10 +80,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🎨 Los colores de la línea de precio, Bid y Ask ahora abren el selector de color completo (cuadrícula, espectro, controles y cuentagotas), como en las velas.
 
-### Anteriormente, en la 1.75.7 — Líneas Bid/Ask y color de la línea de precio
+<details>
+<summary>Anteriormente, en la 1.75.7 — Líneas Bid/Ask y color de la línea de precio</summary>
 
 - 📈 Nuevo interruptor «Líneas Bid y Ask» en Aspecto del gráfico: ve en el gráfico los precios de compra y de venta, los mismos del paper trading.
 - 🎨 Elige el color de la línea y de la etiqueta de precio (azul, oro, naranja, rojo, verde, violeta o blanco).
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.75.6 — Paper trading a tu medida</summary>
@@ -94,14 +101,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🎯 Al volver a abrir la app, el stop loss y el take profit tocados mientras estaba cerrada se aplican siempre, aunque hayas salido solo unos segundos.
 - 🔔 Los avisos muestran el importe exacto, llegan a intervalos regulares y una posición cerrada por el stop loss ya no avisa también del take profit.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.75.4 — Avisos del paper trading más rápidos</summary>
-
-- 🔔 Los niveles de stop loss, take profit y órdenes pendientes ahora se quedan siempre en el servidor, como las alertas de TradingView: los avisos llegan en medio minuto aproximadamente, incluso justo después de abrir una operación.
-- ⚡ Con el trading de un toque activado, Comprar/Vender desde el menú del gráfico (pulsación larga) coloca la orden pendiente al instante.
 
 </details>
 
@@ -274,7 +273,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

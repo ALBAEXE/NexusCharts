@@ -1,11 +1,7 @@
-# v1.76.0 — Account PDF report
-### Added
-- "Export account PDF" in the paper trading Account tab.
-- Full-screen preview of every page before saving, with page numbers.
-- "Download PDF" uses the system share sheet when available (save to Files, send by message or email), otherwise a regular download.
-- Page 1: account details, final equity with result and max drawdown, six key statistics, balance curve, P&L by instrument and result of each trade.
-- Following pages: trade history with open time, duration, symbol, side, lots, close time, reason and P&L (latest 300 trades).
-- Generated entirely on the device, in 5 languages; no data is sent to any server.
+# v1.76.1 — A cleaner account PDF
+### Changed
+- The account PDF is now a single summary page; the trade history pages were removed.
+- Italian: "Vincenti" renamed to "Win rate" in the Account tab and in the PDF.
 
 ### Documentation
 - README updated in 5 languages.

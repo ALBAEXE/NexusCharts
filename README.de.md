@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.0 — Dein Konto als PDF
+### 🆕 Neu in 1.76.1 — Ein schlankeres Konto-PDF
+
+- 📄 Das Konto-PDF ist jetzt eine einzige Übersichtsseite: Equity, wichtigste Kennzahlen, Saldokurve und Ergebnisse, ohne die lange Liste der Trades.
+
+### Vorher in 1.76.0 — Dein Konto als PDF
 
 - 📄 Exportiere dein Paper-Konto als PDF: End-Equity, wichtigste Kennzahlen, Saldokurve, P&L je Instrument und den gesamten Trade-Verlauf.
 - 👀 Sieh dir zuerst jede Seite in der Vorschau an und speichere oder teile sie dann mit einem Tipp. Alles entsteht auf deinem Handy.
@@ -76,10 +80,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🎨 Die Farben von Preislinie, Bid und Ask öffnen jetzt die vollständige Farbauswahl (Raster, Spektrum, Regler und Pipette), wie bei den Kerzen.
 
-### Vorher in 1.75.7 — Bid/Ask-Linien und Farbe der Preislinie
+<details>
+<summary>Vorher in 1.75.7 — Bid/Ask-Linien und Farbe der Preislinie</summary>
 
 - 📈 Neuer Schalter „Bid- und Ask-Linien“ in der Chart-Darstellung: Kauf- und Verkaufspreise direkt im Chart, dieselben wie im Paper Trading.
 - 🎨 Wähle die Farbe von Preislinie und Preisetikett (Blau, Gold, Orange, Rot, Grün, Lila oder Weiß).
+
+</details>
 
 <details>
 <summary>Vorher in 1.75.6 — Paper Trading nach Maß</summary>
@@ -94,14 +101,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🎯 Beim erneuten Öffnen der App werden Stop Loss und Take Profit, die bei geschlossener App erreicht wurden, immer angewendet, auch nach nur wenigen Sekunden.
 - 🔔 Mitteilungen zeigen den genauen Betrag, kommen in gleichmäßigen Abständen, und eine per Stop Loss geschlossene Position meldet nicht zusätzlich ihren Take Profit.
-
-</details>
-
-<details>
-<summary>Vorher in 1.75.4 — Schnellere Paper-Trading-Mitteilungen</summary>
-
-- 🔔 Stop-Loss-, Take-Profit- und Order-Level bleiben jetzt immer auf dem Server, wie TradingView-Alarme: Mitteilungen kommen in etwa einer halben Minute, auch direkt nach dem Eröffnen eines Trades.
-- ⚡ Mit aktiviertem Ein-Tipp-Trading platziert Kaufen/Verkaufen im Chart-Menü (langes Drücken) die wartende Order sofort.
 
 </details>
 
@@ -275,7 +274,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

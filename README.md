@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.0 — Account PDF report
+### 🆕 New in 1.76.1 — A cleaner account PDF
+
+- 📄 The account PDF is now a single summary page: equity, key stats, balance curve and results, without the long list of trades.
+
+### Previously in 1.76.0 — Account PDF report
 
 - 📄 Export your paper account as a PDF: final equity, key stats, balance curve, P&L by instrument and the full trade history.
 - 👀 See every page in a preview first, then save or share it with one tap. Everything is created on your phone.
@@ -76,10 +80,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🎨 Price line, Bid and Ask colors now open the full color picker (grid, spectrum, sliders and eyedropper), just like candle colors.
 
-### Previously in 1.75.7 — Bid/Ask lines and price line color
+<details>
+<summary>Previously in 1.75.7 — Bid/Ask lines and price line color</summary>
 
 - 📈 New “Bid and Ask lines” switch in Chart appearance: see the buy and sell prices on the chart, the same used by paper trading.
 - 🎨 Choose the color of the price line and price label (blue, gold, orange, red, green, purple or white).
+
+</details>
 
 <details>
 <summary>Previously in 1.75.6 — Paper trading your way</summary>
@@ -94,14 +101,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🎯 When you reopen the app, stop loss and take profit touched while it was closed are always applied, even after just a few seconds away.
 - 🔔 Notifications show the exact amount, arrive at even intervals, and a position closed by its stop loss no longer also notifies its take profit.
-
-</details>
-
-<details>
-<summary>Previously in 1.75.4 — Faster paper trading alerts</summary>
-
-- 🔔 Stop loss, take profit and pending order levels now stay on the server at all times, like TradingView alerts: notifications arrive within about half a minute, even right after you place a trade.
-- ⚡ With one-tap trading on, Buy/Sell from the chart’s long-press menu places the pending order instantly.
 
 </details>
 
@@ -274,7 +273,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.
