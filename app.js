@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.75.3'
+const VERSION='1.75.4'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -3673,8 +3673,10 @@ return r&&NXReg.active(n)?r.k:null}catch(e){return null}}
 const list=alPushOn()?ALERTS.filter((a=>a.active&&BYN[a.sym])).map((a=>({id:a.id,sym:a.sym,tid:BYN[a.sym].tid,route:BYN[a.sym].route,k:nxk(a.sym),p:a.price,dir:a.dir,dec:alDec(a.sym),ts:a.ts}))).filter((x=>x.k||!BYN[x.sym].nx)).slice(0,50):[]
 const ack=AL_ACK.slice()
 let pp=[]
-try{if(document.hidden&&window.NXPAPER)pp=NXPAPER.pp()}catch(e){}try{window.__nxSub=s.toJSON()
-window.__nxAlList=()=>alPushOn()?ALERTS.filter((a=>a.active&&BYN[a.sym])).map((a=>({id:a.id,sym:a.sym,tid:BYN[a.sym].tid,route:BYN[a.sym].route,k:nxk(a.sym),p:a.price,dir:a.dir,dec:alDec(a.sym),ts:a.ts}))).filter((x=>x.k||!BYN[x.sym].nx)).slice(0,50):[]}catch(e){}const res=await fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:s.toJSON(),lang,alerts:list,ack,pp})})
+try{if(window.NXPAPER)pp=NXPAPER.pp()}catch(e){}const pq=Date.now()
+try{window.__nxSub=s.toJSON()
+window.__nxAlList=()=>alPushOn()?ALERTS.filter((a=>a.active&&BYN[a.sym])).map((a=>({id:a.id,sym:a.sym,tid:BYN[a.sym].tid,route:BYN[a.sym].route,k:nxk(a.sym),p:a.price,dir:a.dir,dec:alDec(a.sym),ts:a.ts}))).filter((x=>x.k||!BYN[x.sym].nx)).slice(0,50):[]}catch(e){}const res=await fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:s.toJSON(),lang,alerts:list,ack,pp,pq})})
+window.__nxPPsent=pp.length>0
 if(!res.ok)return
 AL_ACK=AL_ACK.filter((x=>!ack.includes(x)))
 const j=await res.json()
@@ -3691,9 +3693,14 @@ if(HUB.open)hubRender()}alSync(300)}}catch(e){}}setTimeout((()=>alSync(0)),7e3)
 function alSyncHidden(){try{if(!window.__nxSub||!window.NXPAPER)return
 const pp=NXPAPER.pp()
 if(!pp.length&&!window.__nxPPsent)return
-fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:window.__nxSub,lang,alerts:window.__nxAlList?window.__nxAlList():[],ack:AL_ACK.slice(),pp})}).catch((()=>{}))
-window.__nxPPsent=pp.length>0}catch(e){}}document.addEventListener('visibilitychange',(()=>{if(!document.hidden){window.__nxPPsent=false
-alSync(800)}else{clearTimeout(alSyncT)
+fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:window.__nxSub,lang,alerts:window.__nxAlList?window.__nxAlList():[],ack:AL_ACK.slice(),pp,pq:Date.now()})}).catch((()=>{}))
+window.__nxPPsent=pp.length>0}catch(e){}}let ppSig="[]",ppChkT=0
+window.nxPPChg=function(){if(ppChkT)return
+ppChkT=setTimeout((()=>{ppChkT=0
+try{const sig=JSON.stringify(NXPAPER.pp().map((a=>[a.id,a.p])))
+if(sig!==ppSig)alSync(600)
+ppSig=sig}catch(e){}}),700)}
+document.addEventListener('visibilitychange',(()=>{if(!document.hidden){alSync(800)}else{clearTimeout(alSyncT)
 alSyncHidden()}}))
 window.addEventListener('pagehide',(()=>{alSyncHidden()}))
 setTimeout((()=>{try{alSyncNow()}catch(e){}}),4e3)
@@ -18188,7 +18195,7 @@ RAW=r
 try{ST=JSON.parse(r||'null')}catch(e){ST=null}if(!ST||!Array.isArray(ST.acc))ST={v:1,act:null,acc:[],bar:true}
 if(ST.bar==null)ST.bar=true
 return ST}function save(){try{RAW=JSON.stringify(ST)
-localStorage.setItem(KEY,RAW)}catch(e){}}function acc(){load()
+localStorage.setItem(KEY,RAW)}catch(e){}try{window.nxPPChg&&window.nxPPChg()}catch(e){}}function acc(){load()
 var a=ST.acc.filter((function(x){return x.id===ST.act}))[0]
 if(!a&&ST.acc.length){a=ST.acc[0]
 ST.act=a.id}return a||null}function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)}function maxAcc(){try{var n=typeof window.nxLim==='function'?window.nxLim('ppa'):Infinity
@@ -18483,7 +18490,13 @@ b.innerHTML='<span></span><small></small>'
 b.firstChild.textContent=z[1]
 b.lastChild.textContent=T(typ)
 b.onclick=function(){try{closeSheet()}catch(e){}C.hp()
-prefill(side,typ,price)
+var st=C.SET()
+if(st.one){var a=C.acc()
+if(!a)return
+var pp=F.pip(sym),e=C.openPos(a,{sym,side,lots:st.lots||.1,type:typ,price:F.rnd(sym,price),sl:st.sl>0?F.rnd(sym,price-side*st.sl*pp):null,tp:st.tp>0?F.rnd(sym,price+side*st.tp*pp):null})
+if(e){C.notice(e,'bad')
+return}paint2(true)
+return}prefill(side,typ,price)
 setTimeout((function(){open('order')}),220)}
 row.appendChild(b)}))
 sh.insertBefore(row,sh.firstChild)}catch(e){}}

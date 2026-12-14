@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.75.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.4-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.75.3 — Alertes fiables et ordres en attente
+### 🆕 Nouveautés de la 1.75.4 — Alertes du paper trading plus rapides
+
+- 🔔 Les niveaux de stop loss, take profit et ordres en attente restent désormais toujours sur le serveur, comme les alertes TradingView : les notifications arrivent en une trentaine de secondes, même juste après l’ouverture d’une position.
+- ⚡ Avec le trading en un geste activé, Acheter/Vendre depuis le menu du graphique (appui long) place l’ordre en attente aussitôt.
+
+### Auparavant, dans la 1.75.3 — Alertes fiables et ordres en attente
 
 - 🔔 Les alertes de stop loss, take profit et ordres en attente arrivent désormais de façon fiable quand tu fermes l’app.
 - 📍 Les ordres en attente démarrent toujours du bon côté du prix, affichent Acheter/Vendre sur le graphique et passent de limite à stop quand tu les fais glisser de l’autre côté du prix.
@@ -77,13 +82,16 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📈 En parcourant la courbe du solde, tu vois le résultat de chaque opération en rouge ou en vert, plus le total depuis le début.
 
-### Auparavant, dans la 1.75.1 — Ticket plus malin
+<details>
+<summary>Auparavant, dans la 1.75.1 — Ticket plus malin</summary>
 
 - 🎚️ Ordres en lots ou en risque % : l’app calcule les lots à partir du stop loss.
 - ✅ Les ordres demandent une confirmation, sauf si le trading en un geste est activé.
 - 🎯 « + SL » et « + TP » apparaissent déjà au bon endroit ; en les faisant glisser, le prix s’allume sur l’échelle.
 - 📈 La courbe du solde devient rouge là où tu as perdu et verte là où tu as gagné.
 - ⚙️ Réglages de trading à portée de main, à côté du X ; tu peux renommer les comptes paper.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.75.0 — Trade depuis le graphique</summary>
@@ -100,13 +108,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🎯 Les étiquettes du graphique restent collées à leurs lignes quand tu déplaces ou zoomes le graphique.
 - ✨ La barre du paper trading affiche le logo NexusCharts avec ses orbites.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.74.2 — Paper trading dans les formules</summary>
-
-- 📋 La page Formule montre le paper trading sur chaque carte de formule, dans son propre onglet du comparatif et dans ton utilisation.
 
 </details>
 
@@ -279,7 +280,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.75.3) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.75.4) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

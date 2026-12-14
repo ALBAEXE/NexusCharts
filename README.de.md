@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.75.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.4-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.75.3 — Zuverlässige Mitteilungen und wartende Orders
+### 🆕 Neu in 1.75.4 — Schnellere Paper-Trading-Mitteilungen
+
+- 🔔 Stop-Loss-, Take-Profit- und Order-Level bleiben jetzt immer auf dem Server, wie TradingView-Alarme: Mitteilungen kommen in etwa einer halben Minute, auch direkt nach dem Eröffnen eines Trades.
+- ⚡ Mit aktiviertem Ein-Tipp-Trading platziert Kaufen/Verkaufen im Chart-Menü (langes Drücken) die wartende Order sofort.
+
+### Vorher in 1.75.3 — Zuverlässige Mitteilungen und wartende Orders
 
 - 🔔 Mitteilungen zu Stop Loss, Take Profit und wartenden Orders kommen jetzt zuverlässig an, wenn du die App schließt.
 - 📍 Wartende Orders starten immer auf der richtigen Seite des Preises, zeigen Kaufen/Verkaufen im Chart und wechseln zwischen Limit und Stop, wenn du sie über den Preis ziehst.
@@ -77,13 +82,16 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📈 Beim Durchfahren der Saldokurve siehst du das Ergebnis jedes Trades in Rot oder Grün, dazu die Summe seit Beginn.
 
-### Vorher in 1.75.1 — Klügeres Order-Ticket
+<details>
+<summary>Vorher in 1.75.1 — Klügeres Order-Ticket</summary>
 
 - 🎚️ Orders in Lots oder nach Risiko %: die App berechnet die Lots aus dem Stop Loss.
 - ✅ Orders verlangen eine Bestätigung, außer Trading mit einem Tipp ist aktiv.
 - 🎯 „+ SL“ und „+ TP“ erscheinen gleich an der richtigen Stelle; beim Ziehen leuchtet der Preis auf der Skala.
 - 📈 Die Saldokurve wird rot, wo du verloren hast, und grün, wo du gewonnen hast.
 - ⚙️ Trading-Einstellungen mit einem Tipp neben dem X; Paper-Konten lassen sich umbenennen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.75.0 — Direkt im Chart handeln</summary>
@@ -100,13 +108,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🎯 Die Etiketten im Chart bleiben an ihren Linien, während du den Chart verschiebst oder zoomst.
 - ✨ Die Paper-Trading-Leiste zeigt das NexusCharts-Logo mit seinen Umlaufbahnen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.74.2 — Paper Trading in den Plänen</summary>
-
-- 📋 Die Planseite zeigt Paper Trading auf jeder Plankarte, in einem eigenen Reiter des Vergleichs und in deiner Nutzung.
 
 </details>
 
@@ -280,7 +281,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.3):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.75.4):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -1,14 +1,11 @@
-# v1.75.3 — Reliable alerts and pending orders
-### Fixed
-- Paper trading levels (SL, TP, pending orders) are sent to the server immediately when the app goes to the background, so closed-app notifications are delivered on iPhone.
-- Pending order default price is always on the correct side of the market, also after switching Buy/Sell or order type.
+# v1.75.4 — Faster paper trading alerts
+### Changed
+- Paper trading levels (SL, TP, pending orders) are kept on the server at all times, not only when the app is closed, and are sent as soon as a trade is opened, modified or closed.
+- Each sync carries a sequence number, so an older sync can no longer overwrite newer levels.
+- Levels are checked twice per minute; a level that already triggered a notification is not notified again.
 
 ### Added
-- Tap a pending order on the chart to cancel it.
-- Dragging a pending order across the price switches it between limit and stop.
-
-### Changed
-- Pending order labels on the chart show side and type (e.g. Buy Limit).
+- With one-tap trading enabled, Buy/Sell in the chart long-press menu places the pending order immediately, using the default lots and automatic SL/TP.
 
 ### Documentation
 - README updated in 5 languages.
