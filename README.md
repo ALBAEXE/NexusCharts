@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.75.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.75.5-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.75.4 — Faster paper trading alerts
+### 🆕 New in 1.75.5 — More accurate paper trading
+
+- 🎯 When you reopen the app, stop loss and take profit touched while it was closed are always applied, even after just a few seconds away.
+- 🔔 Notifications show the exact amount, arrive at even intervals, and a position closed by its stop loss no longer also notifies its take profit.
+
+### Previously in 1.75.4 — Faster paper trading alerts
 
 - 🔔 Stop loss, take profit and pending order levels now stay on the server at all times, like TradingView alerts: notifications arrive within about half a minute, even right after you place a trade.
 - ⚡ With one-tap trading on, Buy/Sell from the chart’s long-press menu places the pending order instantly.
@@ -78,9 +83,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📍 Pending orders always start on the right side of the price, show Buy/Sell on the chart, and switch between limit and stop when dragged across the price.
 - ✕ Tap a pending order on the chart to cancel it.
 
-### Previously in 1.75.2 — Clearer balance curve
+<details>
+<summary>Previously in 1.75.2 — Clearer balance curve</summary>
 
 - 📈 While you scroll the balance curve, you see the result of each trade in red or green, plus the total since the start.
+
+</details>
 
 <details>
 <summary>Previously in 1.75.1 — Smarter tickets</summary>
@@ -100,14 +108,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🟢 Buy and Sell at any price from the long-press menu on the chart.
 - ⚙️ Trading settings: one-tap trading, default lots, automatic SL/TP, close confirmation.
 - 📈 Drag your finger along the balance curve to see each step.
-
-</details>
-
-<details>
-<summary>Previously in 1.74.3 — Smoother paper trading</summary>
-
-- 🎯 Labels on the chart stay glued to their lines while you move or zoom the chart.
-- ✨ The paper trading bar shows the NexusCharts logo with its orbits.
 
 </details>
 
@@ -280,7 +280,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.4):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.75.5):
 
 - **First number**: big changes.
 - **Middle number**: new features.

@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.75.4-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.75.5-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.75.4 — Avisos del paper trading más rápidos
+### 🆕 Novedades de la 1.75.5 — Paper trading más preciso
+
+- 🎯 Al volver a abrir la app, el stop loss y el take profit tocados mientras estaba cerrada se aplican siempre, aunque hayas salido solo unos segundos.
+- 🔔 Los avisos muestran el importe exacto, llegan a intervalos regulares y una posición cerrada por el stop loss ya no avisa también del take profit.
+
+### Anteriormente, en la 1.75.4 — Avisos del paper trading más rápidos
 
 - 🔔 Los niveles de stop loss, take profit y órdenes pendientes ahora se quedan siempre en el servidor, como las alertas de TradingView: los avisos llegan en medio minuto aproximadamente, incluso justo después de abrir una operación.
 - ⚡ Con el trading de un toque activado, Comprar/Vender desde el menú del gráfico (pulsación larga) coloca la orden pendiente al instante.
@@ -78,9 +83,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📍 Las órdenes pendientes empiezan siempre en el lado correcto del precio, muestran Comprar/Vender en el gráfico y cambian entre límite y stop al arrastrarlas al otro lado del precio.
 - ✕ Toca una orden pendiente en el gráfico para cancelarla.
 
-### Anteriormente, en la 1.75.2 — Curva del saldo más clara
+<details>
+<summary>Anteriormente, en la 1.75.2 — Curva del saldo más clara</summary>
 
 - 📈 Al recorrer la curva del saldo ves el resultado de cada operación en rojo o verde, además del total desde el inicio.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.75.1 — Ticket más inteligente</summary>
@@ -100,14 +108,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🟢 Compra y Vende a cualquier precio desde el menú de pulsación larga del gráfico.
 - ⚙️ Ajustes de trading: trading con un toque, lotes por defecto, SL/TP automáticos, confirmación de cierre.
 - 📈 Desliza el dedo por la curva del saldo para ver cada paso.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.74.3 — Paper trading más fluido</summary>
-
-- 🎯 Las etiquetas del gráfico se quedan pegadas a sus líneas mientras mueves o amplías el gráfico.
-- ✨ La barra del paper trading muestra el logo de NexusCharts con sus órbitas.
 
 </details>
 
@@ -280,7 +280,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.75.4):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.75.5):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

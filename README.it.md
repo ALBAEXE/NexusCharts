@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.75.4-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.75.5-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.75.4 — Avvisi del paper trading più veloci
+### 🆕 Novità della 1.75.5 — Paper trading più preciso
+
+- 🎯 Quando riapri l’app, stop loss e take profit toccati mentre era chiusa vengono sempre applicati, anche se sei stato fuori solo pochi secondi.
+- 🔔 Le notifiche mostrano l’importo esatto, arrivano a intervalli regolari e una posizione chiusa dallo stop loss non notifica più anche il take profit.
+
+### In precedenza, nella 1.75.4 — Avvisi del paper trading più veloci
 
 - 🔔 I livelli di stop loss, take profit e ordini in attesa ora restano sempre sul server, come gli alert di TradingView: le notifiche arrivano entro circa mezzo minuto, anche subito dopo aver aperto un’operazione.
 - ⚡ Con il trading a un tocco attivo, Compra/Vendi dal menu del grafico (pressione lunga) inserisce subito l’ordine in attesa.
@@ -78,9 +83,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📍 Gli ordini in attesa partono sempre dalla parte giusta del prezzo, mostrano Compra/Vendi sul grafico e passano da limite a stop quando li trascini oltre il prezzo.
 - ✕ Tocca un ordine in attesa sul grafico per annullarlo.
 
-### In precedenza, nella 1.75.2 — Curva del saldo più chiara
+<details>
+<summary>In precedenza, nella 1.75.2 — Curva del saldo più chiara</summary>
 
 - 📈 Mentre scorri la curva del saldo vedi il risultato di ogni operazione in rosso o verde, più il totale dall’inizio.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.75.1 — Biglietto più furbo</summary>
@@ -100,14 +108,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🟢 Compra e Vendi a qualsiasi prezzo dal menu del tocco lungo sul grafico.
 - ⚙️ Impostazioni di trading: trading con un tocco, lotti predefiniti, SL/TP automatici, conferma di chiusura.
 - 📈 Trascina il dito sulla curva del saldo per vedere ogni passo.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.74.3 — Paper trading più fluido</summary>
-
-- 🎯 Le etichette sul grafico restano incollate alle loro linee mentre sposti o ingrandisci il grafico.
-- ✨ La barra del paper trading mostra il logo NexusCharts con le sue orbite.
 
 </details>
 
@@ -280,7 +280,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.75.4):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.75.5):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

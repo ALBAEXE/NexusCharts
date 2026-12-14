@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.75.4'
+const VERSION='1.75.5'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -18282,7 +18282,7 @@ async function rebuild(){if(REB)return
 load()
 var from=getChk()
 var all=ST.acc.filter((function(a){return a.pos.length||a.ord.length}))
-if(!from||Date.now()-from<9e4||!all.length){setChk()
+if(!from||Date.now()-from<3e3||!all.length){setChk()
 GAP=false
 return}REB=true
 var n0=0
@@ -18299,14 +18299,14 @@ Object.keys(bars).forEach((function(s){bars[s].forEach((function(k){ev.push({s,k
 ev.sort((function(u,v){return u.k.t-v.k.t}))
 ev.forEach((function(e){var s=e.s,k=e.k,h=halfSp(s,k.c)
 a.ord.slice().forEach((function(o){if(o.sym!==s||o.ct>k.t+6e4)return
-var lo=k.l+(o.side>0?h:-h),hi=k.h+(o.side>0?h:-h)
+var pt=o.ct>k.t,lo=(pt?k.c:k.l)+(o.side>0?h:-h),hi=(pt?k.c:k.h)+(o.side>0?h:-h)
 var hit=o.type==='limit'?o.side>0?lo<=o.price:hi>=o.price:o.side>0?hi>=o.price:lo<=o.price
 if(!hit)return
 var gap=o.type==='stop'?o.side>0?Math.max(o.price,k.o+h):Math.min(o.price,k.o-h):o.price
 a.ord=a.ord.filter((function(x){return x!==o}))
 a.pos.push({id:o.id,sym:s,side:o.side,lots:o.lots,open:rnd(s,gap),ot:k.t,sl:o.sl,tp:o.tp})}))
 a.pos.slice().forEach((function(p){if(p.sym!==s||p.ot>k.t+6e4)return
-var lo=k.l-(p.side>0?h:-h),hi=k.h-(p.side>0?h:-h),op=k.o-(p.side>0?h:-h)
+var pt=p.ot>k.t,lo=(pt?k.c:k.l)-(p.side>0?h:-h),hi=(pt?k.c:k.h)-(p.side>0?h:-h),op=(pt?k.c:k.o)-(p.side>0?h:-h)
 var slh=p.sl!=null&&(p.side>0?lo<=p.sl:hi>=p.sl),tph=p.tp!=null&&(p.side>0?hi>=p.tp:lo<=p.tp)
 if(slh){var f=p.side>0?Math.min(p.sl,op):Math.max(p.sl,op)
 closePos(a,p,f,'sl',null,true)
