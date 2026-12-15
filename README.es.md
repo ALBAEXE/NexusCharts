@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.5-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.6-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.5 — Tu PDF, a tu manera
+### 🆕 Novedades de la 1.76.6 — Elección del periodo más clara
+
+- 📅 El menú del periodo del PDF tiene un nuevo aspecto: recuadros 1D, 7D, 1M, 3M, 6M y 1A con sus fechas exactas, más Personalizado.
+- 🖤 Al volver del fondo blanco al negro, el PDF ahora mantiene los colores correctos.
+
+### Anteriormente, en la 1.76.5 — Tu PDF, a tu manera
 
 - 🖤🤍 Elige fondo negro o blanco para el PDF de la cuenta, directamente en la vista previa.
 - 📅 Elige el periodo: hoy, última semana, mes, 3 o 6 meses, año, o fechas personalizadas con ruedas de día/mes/año.
@@ -77,9 +82,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📊 El PDF de la cuenta tiene una nueva página «Análisis de las operaciones»: resultado por día de la semana y por hora, Comprar frente a Vender, duración media de las operaciones ganadoras y perdedoras y rachas.
 
-### Anteriormente, en la 1.76.3 — Notificaciones siempre al día
+<details>
+<summary>Anteriormente, en la 1.76.3 — Notificaciones siempre al día</summary>
 
 - 🔔 Si desactivas las notificaciones de NexusCharts desde los Ajustes del iPhone, ahora la app también se lo comunica al servidor, así no sigues suscrito sin saberlo.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.2 — P&L exacto en cada instrumento</summary>
@@ -92,14 +100,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.76.1 — Un PDF de la cuenta más ligero</summary>
 
 - 📄 El PDF de la cuenta ahora es una sola página de resumen: equity, estadísticas principales, curva del saldo y resultados, sin la larga lista de operaciones.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.0 — El PDF de tu cuenta</summary>
-
-- 📄 Exporta la cuenta paper en PDF: equity final, estadísticas principales, curva del saldo, P&L por instrumento y todo el historial de operaciones.
-- 👀 Primero ves cada página en vista previa y luego lo guardas o compartes con un toque. Todo se crea en tu teléfono.
 
 </details>
 
@@ -272,7 +272,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.5):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.6):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

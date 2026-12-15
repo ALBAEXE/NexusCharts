@@ -1,11 +1,10 @@
-# v1.76.5 — Your PDF, your way
-### Added
-- Account PDF preview: black or white background switch (remembered on the device); the preview is rebuilt instantly and the download matches it.
-- Period selection for the PDF: Today, Last week, Last month, Last 3 months, Last 6 months, Last year (default) and Custom, with day/month/year wheels for "From" and "To". Only trades closed in the period are included; the starting balance is the balance at the start of the period.
+# v1.76.6 — A cleaner period picker
+### Fixed
+- Account PDF: switching from white back to black background kept some light colors (cards appeared white). Each theme now uses its own fixed palette.
 
 ### Changed
-- Dark PDF background is now true black.
-- Renaming an account opens a dialog at the top of the screen, above the keyboard.
+- Period picker redesigned in the app's style: tiles with timeframe-style shortcuts (1D, 7D, 1M, 3M, 6M, 1Y) and the exact dates of each period, a gold border and check on the selected one, and Custom with a calendar icon. Single column on narrow screens.
+- Italian: "Personale" renamed to "Personalizzato".
 
 ### Documentation
 - README updated in 5 languages.
