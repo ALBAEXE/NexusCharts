@@ -1,6 +1,11 @@
-# v1.76.7 — Period list
+# v1.76.8 — Chart above the panel
+
 ### Changed
-- PDF period menu shown as a single list: period name on the left, its dates on the right, gold check and tint on the selected period. Timeframe-style badges removed (they changed meaning across languages); Custom keeps a calendar icon and opens the date wheels.
+- Paper trading: while the panel is open, the chart resizes to the space above it and follows the panel while it is dragged; the watermark moves with the chart. The chart returns to full height when the panel closes.
+- Paper trading: the panel keeps its height when switching sections (History, Account, …), opening settings or after placing an order.
+
+### Fixed
+- Lots, SL and TP fields stay visible above the on-screen keyboard while typing.
 
 ### Documentation
 - README updated in 5 languages.

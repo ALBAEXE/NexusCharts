@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.7-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.8-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.7 — Zeitraum als Liste
+### 🆕 Neu in 1.76.8 — Chart über dem Panel
+
+- 📈 Bei geöffnetem Paper Trading rückt der Chart über das Panel und folgt ihm beim Ziehen; das Wasserzeichen wandert mit.
+- ⌨️ Lots, SL und TP bleiben beim Tippen über der Tastatur.
+- ✋ Das Panel vergrößert sich nicht mehr von selbst beim Wechsel des Bereichs oder in den Einstellungen.
+
+### Vorher in 1.76.7 — Zeitraum als Liste
 
 - 📅 Die Zeitraumwahl des PDFs ist jetzt eine einfache Liste: jeder Zeitraum mit seinen Daten rechts, goldenes Häkchen beim gewählten und Benutzerdefiniert mit Kalender.
 
@@ -76,11 +82,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📅 Die Zeitraumwahl des PDFs hat ein neues Aussehen: Kacheln 1T, 7T, 1M, 3M, 6M und 1J mit genauen Daten, dazu Benutzerdefiniert.
 - 🖤 Beim Zurückwechseln von weißem zu schwarzem Hintergrund behält das PDF jetzt die richtigen Farben.
 
-### Vorher in 1.76.5 — Dein PDF, wie du willst
+<details>
+<summary>Vorher in 1.76.5 — Dein PDF, wie du willst</summary>
 
 - 🖤🤍 Wähle schwarzen oder weißen Hintergrund für das Konto-PDF direkt in der Vorschau.
 - 📅 Wähle den Zeitraum: heute, Woche, Monat, 3 oder 6 Monate, Jahr oder eigene Daten mit Tag/Monat/Jahr-Rädern.
 - ✏️ Zum Umbenennen eines Kontos öffnet sich jetzt ein Feld über der Tastatur.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.4 — Trade-Analyse im PDF</summary>
@@ -93,13 +102,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.76.3 — Mitteilungen immer abgestimmt</summary>
 
 - 🔔 Wenn du die Mitteilungen von NexusCharts in den iPhone-Einstellungen ausschaltest, meldet die App das jetzt auch dem Server, damit du nicht unbemerkt angemeldet bleibst.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.2 — Exakter P&L bei jedem Instrument</summary>
-
-- 🧮 P&L und Margin im Paper Trading für alle 51 Instrumente geprüft: Gold und Silber in EUR, GBP oder AUD sowie die Indizes AUS200, FR40 und STOXX50 werden jetzt in ihrer eigenen Währung berechnet.
 
 </details>
 
@@ -273,7 +275,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.7):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.8):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

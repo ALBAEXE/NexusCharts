@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.7-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.8-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.7 — Periodo in elenco
+### 🆕 Novità della 1.76.8 — Grafico sopra il pannello
+
+- 📈 Con il paper trading aperto il grafico sale sopra il pannello e lo segue quando lo trascini; anche la filigrana si sposta.
+- ⌨️ Lotti, SL e TP restano sopra la tastiera mentre scrivi.
+- ✋ Il pannello non si alza più da solo quando cambi sezione o apri le impostazioni.
+
+### In precedenza, nella 1.76.7 — Periodo in elenco
 
 - 📅 Il menu del periodo del PDF ora è un elenco semplice: ogni periodo con le sue date a destra, spunta dorata su quello scelto e Personalizzato con il calendario.
 
@@ -76,11 +82,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📅 Il menu del periodo del PDF ha un nuovo aspetto: riquadri 1G, 7G, 1M, 3M, 6M e 1A con le date esatte, più Personalizzato.
 - 🖤 Tornando dallo sfondo bianco a quello nero, il PDF ora mantiene i colori giusti.
 
-### In precedenza, nella 1.76.5 — Il PDF come vuoi tu
+<details>
+<summary>In precedenza, nella 1.76.5 — Il PDF come vuoi tu</summary>
 
 - 🖤🤍 Scegli lo sfondo nero o bianco del PDF del conto, direttamente nell’anteprima.
 - 📅 Scegli il periodo: oggi, ultima settimana, mese, 3 o 6 mesi, anno, oppure date personali con le rotelle giorno/mese/anno.
 - ✏️ Per rinominare un conto ora si apre un riquadro sopra la tastiera.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.4 — Analisi delle operazioni nel PDF</summary>
@@ -93,13 +102,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.76.3 — Notifiche sempre allineate</summary>
 
 - 🔔 Se spegni le notifiche di NexusCharts dalle Impostazioni di iPhone, ora l’app lo comunica anche al server, così non resti iscritto senza saperlo.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.2 — P&L esatto su ogni strumento</summary>
-
-- 🧮 P&L e margine del paper trading controllati su tutti i 51 strumenti: oro e argento quotati in EUR, GBP o AUD e gli indici AUS200, FR40 e STOXX50 ora sono calcolati nella loro valuta.
 
 </details>
 
@@ -272,7 +274,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.7):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.8):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
