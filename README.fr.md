@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.12-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.13-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.12 — Fiabilité
+### 🆕 Nouveautés de la 1.76.13 — Corrections suite à vos signalements
+
+- 🔎 La recherche trouve aussi les instruments par leur nom (Bitcoin, Or, Euro, Nasdaq…).
+- 🌍 Alertes des indicateurs dans ta langue ; saisonnalité avec échelle en % et valeurs au toucher.
+- 💻 Sur ordinateur : Échap ferme les panneaux, les deux graphiques restent visibles pendant le dessin, étapes de dessin plus claires et de nombreuses petites corrections.
+
+### Auparavant, dans la 1.76.12 — Fiabilité
 
 - 🛠️ Des contrôles en coulisses pour que les codes de vérification et les e-mails du compte arrivent toujours.
 - 🔔 Les notifications générales ne sont comptées que sur les appareils des utilisateurs.
@@ -78,11 +84,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ✅ Sur l'écran du code, Confirmer reste actif : un code reçu avant reste valable.
 - 🧹 Le rappel s'efface tout seul à la fin de l'attente.
 
-### Auparavant, dans la 1.76.10 — Temps d'attente clairs
+<details>
+<summary>Auparavant, dans la 1.76.10 — Temps d'attente clairs</summary>
 
 - ⏳ Après trop de tentatives, la connexion et l'inscription indiquent combien de temps attendre, avec un compte à rebours.
 - 🔒 Le bouton reste désactivé jusqu'à ce que vous puissiez réessayer.
 - ✉️ Le lien de renvoi affiche aussi le temps réel restant.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.9 — SL et TP à portée de main</summary>
@@ -99,13 +108,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📈 Avec le paper trading ouvert, le graphique remonte au-dessus du panneau et le suit quand vous le faites glisser ; le filigrane suit aussi.
 - ⌨️ Lots, SL et TP restent au-dessus du clavier pendant la saisie.
 - ✋ Le panneau ne s'agrandit plus tout seul quand vous changez de section ou ouvrez les réglages.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.7 — Période en liste</summary>
-
-- 📅 Le menu de période du PDF est désormais une liste simple : chaque période avec ses dates à droite, une coche dorée sur celle choisie et Personnalisée avec le calendrier.
 
 </details>
 
@@ -278,7 +280,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.12) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.13) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
