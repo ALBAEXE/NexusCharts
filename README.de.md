@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.11-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.12-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.11 — Wartezeiten gemerkt
+### 🆕 Neu in 1.76.12 — Zuverlässigkeit
+
+- 🛠️ Prüfungen im Hintergrund, damit Bestätigungscodes und Konto-E-Mails immer ankommen.
+- 🔔 Allgemeine Mitteilungen werden nur auf Geräten der Nutzer gezählt.
+
+### Vorher in 1.76.11 — Wartezeiten gemerkt
 
 - ⏳ Wenn du die Seite während einer Wartezeit schließt und wieder öffnest, ist der Countdown schon mit der richtigen Zeit da.
 - ✅ Auf dem Code-Bildschirm bleibt Bestätigen aktiv: ein früher erhaltener Code gilt weiter.
@@ -79,11 +84,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔒 Die Taste bleibt aus, bis du es erneut versuchen kannst.
 - ✉️ Auch der Link zum erneuten Senden zeigt die echte Restzeit.
 
-### Vorher in 1.76.9 — SL und TP griffbereit
+<details>
+<summary>Vorher in 1.76.9 — SL und TP griffbereit</summary>
 
 - 🎯 Beim Tippen auf eine offene Position erscheinen + SL und + TP direkt über und unter ihrer Linie, neben der Preisskala.
 - ➕ Bei geöffnetem Paper Trading öffnet sich das +-Menü als kleines Fenster unter dem +; die +-Taste ist kleiner.
 - ✨ Die »»-Taste folgt dem Chart, und der Einstiegspunkt verschwindet wie die Kerzen unter der Preisskala.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.8 — Chart über dem Panel</summary>
@@ -98,14 +106,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.76.7 — Zeitraum als Liste</summary>
 
 - 📅 Die Zeitraumwahl des PDFs ist jetzt eine einfache Liste: jeder Zeitraum mit seinen Daten rechts, goldenes Häkchen beim gewählten und Benutzerdefiniert mit Kalender.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.6 — Klarere Zeitraumwahl</summary>
-
-- 📅 Die Zeitraumwahl des PDFs hat ein neues Aussehen: Kacheln 1T, 7T, 1M, 3M, 6M und 1J mit genauen Daten, dazu Benutzerdefiniert.
-- 🖤 Beim Zurückwechseln von weißem zu schwarzem Hintergrund behält das PDF jetzt die richtigen Farben.
 
 </details>
 
@@ -279,7 +279,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.11):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.12):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

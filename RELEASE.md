@@ -1,9 +1,8 @@
-# v1.76.11 — Wait times remembered
+# v1.76.12 — Reliability
 
 ### Changed
-- An active rate-limit wait is remembered on the device: reopening the page shows the countdown right away, with the button disabled, without pressing anything first.
-- On the verification screen the Confirm button stays active during a resend wait, so a code received earlier can still be used.
-- The stored wait clears itself once it expires.
+- Background checks make sure verification codes and account emails keep being delivered; failures are now detected automatically.
+- General notifications are sent to, and counted on, user devices only.
 
 ### Documentation
 - README updated in 5 languages.
