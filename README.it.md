@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.4-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.5-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.4 — Analisi delle operazioni nel PDF
+### 🆕 Novità della 1.76.5 — Il PDF come vuoi tu
+
+- 🖤🤍 Scegli lo sfondo nero o bianco del PDF del conto, direttamente nell’anteprima.
+- 📅 Scegli il periodo: oggi, ultima settimana, mese, 3 o 6 mesi, anno, oppure date personali con le rotelle giorno/mese/anno.
+- ✏️ Per rinominare un conto ora si apre un riquadro sopra la tastiera.
+
+### In precedenza, nella 1.76.4 — Analisi delle operazioni nel PDF
 
 - 📊 Il PDF del conto ha una nuova pagina «Analisi delle operazioni»: risultato per giorno della settimana e per ora, Compra contro Vendi, durata media delle operazioni vincenti e perdenti e serie di vincite e perdite.
 
@@ -75,9 +81,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔔 Se spegni le notifiche di NexusCharts dalle Impostazioni di iPhone, ora l’app lo comunica anche al server, così non resti iscritto senza saperlo.
 
-### In precedenza, nella 1.76.2 — P&L esatto su ogni strumento
+<details>
+<summary>In precedenza, nella 1.76.2 — P&L esatto su ogni strumento</summary>
 
 - 🧮 P&L e margine del paper trading controllati su tutti i 51 strumenti: oro e argento quotati in EUR, GBP o AUD e gli indici AUS200, FR40 e STOXX50 ora sono calcolati nella loro valuta.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.1 — Il PDF del conto più snello</summary>
@@ -92,13 +101,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📄 Esporta il conto paper in PDF: equity finale, statistiche principali, curva del saldo, P&L per strumento e tutto lo storico delle operazioni.
 - 👀 Prima vedi ogni pagina in anteprima, poi lo salvi o lo condividi con un tocco. Tutto viene creato sul telefono.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.75.8 — Tutti i colori che vuoi</summary>
-
-- 🎨 I colori della linea del prezzo, di Bid e di Ask ora aprono il selettore colori completo (griglia, spettro, cursori e contagocce), come per le candele.
 
 </details>
 
@@ -271,7 +273,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.4):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.5):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

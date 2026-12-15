@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.5-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.4 — Analyse des positions dans le PDF
+### 🆕 Nouveautés de la 1.76.5 — Ton PDF, comme tu veux
+
+- 🖤🤍 Choisis un fond noir ou blanc pour le PDF du compte, directement dans l’aperçu.
+- 📅 Choisis la période : aujourd’hui, semaine, mois, 3 ou 6 mois, année, ou des dates personnalisées avec les molettes jour/mois/année.
+- ✏️ Pour renommer un compte, une fenêtre s’ouvre désormais au-dessus du clavier.
+
+### Auparavant, dans la 1.76.4 — Analyse des positions dans le PDF
 
 - 📊 Le PDF du compte a une nouvelle page « Analyse des positions » : résultat par jour de la semaine et par heure, Achat contre Vente, durée moyenne des positions gagnantes et perdantes et séries.
 
@@ -75,9 +81,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔔 Si tu désactives les notifications de NexusCharts dans les Réglages de l’iPhone, l’app le signale désormais aussi au serveur : tu ne restes plus abonné sans le savoir.
 
-### Auparavant, dans la 1.76.2 — P&L exact sur chaque instrument
+<details>
+<summary>Auparavant, dans la 1.76.2 — P&L exact sur chaque instrument</summary>
 
 - 🧮 P&L et marge du paper trading vérifiés sur les 51 instruments : l’or et l’argent cotés en EUR, GBP ou AUD et les indices AUS200, FR40 et STOXX50 sont désormais calculés dans leur propre devise.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.1 — Un PDF du compte plus léger</summary>
@@ -91,13 +100,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📄 Exporte ton compte paper en PDF : équité finale, statistiques clés, courbe du solde, P&L par instrument et tout l’historique des positions.
 - 👀 Vois d’abord chaque page en aperçu, puis enregistre-le ou partage-le d’un geste. Tout est créé sur ton téléphone.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.75.8 — Toutes les couleurs que tu veux</summary>
-
-- 🎨 Les couleurs de la ligne de prix, du Bid et de l’Ask ouvrent maintenant le sélecteur de couleur complet (grille, spectre, curseurs et pipette), comme pour les bougies.
 
 </details>
 
@@ -270,7 +272,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.4) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.5) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
