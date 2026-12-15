@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.13-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.14-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.13 — Fixes from your reports
+### 🆕 New in 1.76.14 — Alert conditions
+
+- 🔔 Choose the alert condition: Crosses, Above or Below.
+- ✍️ Consistent typographic apostrophes in every language.
+
+### Previously in 1.76.13 — Fixes from your reports
 
 - 🔎 Search finds instruments by name too (Bitcoin, Gold, Euro, Nasdaq…).
 - 🌍 Indicator alerts in your language; seasonality with a % scale and values on touch.
@@ -78,11 +83,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🛠️ Behind-the-scenes checks so that verification codes and account emails keep arriving.
 - 🔔 General notifications are counted only on real user devices.
 
-### Previously in 1.76.11 — Wait times remembered
+<details>
+<summary>Previously in 1.76.11 — Wait times remembered</summary>
 
 - ⏳ If you close and reopen the page during a wait, the countdown is already there with the right time.
 - ✅ On the code screen, Confirm stays active: a code received earlier still works.
 - 🧹 The reminder clears itself when the wait is over.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.10 — Clear wait times</summary>
@@ -99,15 +107,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎯 When you tap an open trade, + SL and + TP appear right above and below its line, next to the price scale.
 - ➕ With paper trading open, the + menu opens as a small window under the +; the + button is smaller.
 - ✨ The »» button follows the chart, and the entry dot hides under the price scale like the candles.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.8 — Chart above the panel</summary>
-
-- 📈 With paper trading open, the chart moves above the panel and follows it when you drag it; the watermark moves too.
-- ⌨️ Lots, SL and TP stay above the keyboard while you type.
-- ✋ The panel no longer grows by itself when you switch sections or open settings.
 
 </details>
 
@@ -280,7 +279,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.13):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.14):
 
 - **First number**: big changes.
 - **Middle number**: new features.

@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.13-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.14-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.13 — Correcciones de vuestros reportes
+### 🆕 Novedades de la 1.76.14 — Condiciones de las alertas
+
+- 🔔 Elige la condición de la alerta: Cruza, Por encima o Por debajo.
+- ✍️ Apóstrofos tipográficos uniformes en todos los idiomas.
+
+### Anteriormente, en la 1.76.13 — Correcciones de vuestros reportes
 
 - 🔎 La búsqueda encuentra instrumentos también por nombre (Bitcoin, Oro, Euro, Nasdaq…).
 - 🌍 Avisos de los indicadores en tu idioma; estacionalidad con escala en % y valores al tocar.
@@ -78,11 +83,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🛠️ Controles internos para que los códigos de verificación y los emails de la cuenta lleguen siempre.
 - 🔔 Las notificaciones generales se cuentan solo en los dispositivos de los usuarios.
 
-### Anteriormente, en la 1.76.11 — Esperas recordadas
+<details>
+<summary>Anteriormente, en la 1.76.11 — Esperas recordadas</summary>
 
 - ⏳ Si cierras y vuelves a abrir la página durante una espera, la cuenta atrás ya aparece con el tiempo correcto.
 - ✅ En la pantalla del código, Confirmar sigue activo: un código recibido antes sigue siendo válido.
 - 🧹 El aviso se borra solo cuando termina la espera.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.10 — Tiempos de espera claros</summary>
@@ -99,15 +107,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎯 Al tocar una operación abierta, + SL y + TP aparecen justo encima y debajo de su línea, junto a la escala de precios.
 - ➕ Con el paper trading abierto, el menú del + se abre como una pequeña ventana bajo el +; el botón + es más pequeño.
 - ✨ El botón »» sigue al gráfico y el punto de entrada se oculta bajo la escala de precios como las velas.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.8 — Gráfico sobre el panel</summary>
-
-- 📈 Con el paper trading abierto, el gráfico sube sobre el panel y lo sigue al arrastrarlo; la marca de agua también se mueve.
-- ⌨️ Lotes, SL y TP quedan sobre el teclado mientras escribes.
-- ✋ El panel ya no se agranda solo al cambiar de sección o abrir los ajustes.
 
 </details>
 
@@ -280,7 +279,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.13):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.14):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
