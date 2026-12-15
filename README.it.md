@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.14-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.15-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.14 — Condizioni degli alert
+### 🆕 Novità della 1.76.15 — Avvisi degli indicatori
+
+- 🔔 Gli indicatori non avvisano più da soli: tocca la campanella sull’indicatore e accendi solo le condizioni che vuoi.
+- 🕯️ Scegli «Ogni chiusura candela» o «Una volta»; la campanella diventa dorata quando un avviso è acceso.
+
+### In precedenza, nella 1.76.14 — Condizioni degli alert
 
 - 🔔 Scegli la condizione dell’alert: Incrocia, Sopra o Sotto.
 - ✍️ Apostrofi tipografici uniformi in tutte le lingue.
@@ -78,10 +83,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌍 Avvisi degli indicatori nella tua lingua; stagionalità con scala in % e valori al tocco.
 - 💻 Sul computer: Esc chiude i pannelli, i due grafici restano visibili mentre disegni, passaggi del disegno più chiari e tante piccole correzioni.
 
-### In precedenza, nella 1.76.12 — Affidabilità
+<details>
+<summary>In precedenza, nella 1.76.12 — Affidabilità</summary>
 
 - 🛠️ Controlli dietro le quinte perché codici di verifica ed email dell'account arrivino sempre.
 - 🔔 Le notifiche generali si contano solo sui dispositivi degli utenti.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.11 — Attese ricordate</summary>
@@ -98,15 +106,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⏳ Dopo troppi tentativi, accesso e registrazione dicono esattamente quanto aspettare, con il conto alla rovescia.
 - 🔒 Il pulsante resta spento finché non puoi riprovare, così non premi a vuoto.
 - ✉️ Anche il link «Reinvia» mostra il tempo che manca davvero.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.9 — SL e TP a portata di mano</summary>
-
-- 🎯 Toccando un'operazione aperta, + SL e + TP compaiono subito sopra e sotto la sua linea, vicino alla scala dei prezzi.
-- ➕ Con il paper trading aperto il menu del + si apre come una piccola finestra sotto il +; il pulsante + è più piccolo.
-- ✨ Il tasto »» segue il grafico e il pallino di entrata sparisce sotto la scala dei prezzi come le candele.
 
 </details>
 
@@ -279,7 +278,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.14):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.15):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
