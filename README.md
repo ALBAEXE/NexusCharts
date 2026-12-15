@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.7-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.6 — A cleaner period picker
+### 🆕 New in 1.76.7 — Period list
+
+- 📅 The PDF period menu is now a simple list: each period with its dates on the right, a gold check on the selected one, and Custom with a calendar.
+
+### Previously in 1.76.6 — A cleaner period picker
 
 - 📅 The PDF period picker has a new look: tiles with 1D, 7D, 1M, 3M, 6M and 1Y shortcuts and their exact dates, plus Custom.
 - 🖤 Switching the PDF back from white to black background now keeps the right colors.
@@ -78,9 +82,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📅 Pick the period: today, last week, month, 3 or 6 months, year, or custom dates with day/month/year wheels.
 - ✏️ Renaming an account now opens a box above the keyboard.
 
-### Previously in 1.76.4 — Trade analysis in the PDF
+<details>
+<summary>Previously in 1.76.4 — Trade analysis in the PDF</summary>
 
 - 📊 The account PDF has a new “Trade analysis” page: results by day of the week and by hour, Buy vs Sell, average duration of winning and losing trades, and winning/losing streaks.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.3 — Notifications in sync</summary>
@@ -93,13 +100,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.76.2 — Exact P&L on every instrument</summary>
 
 - 🧮 Paper trading P&L and margin checked on all 51 instruments: gold and silver quoted in EUR, GBP or AUD and the AUS200, FR40 and STOXX50 indices are now calculated in their own currency.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.1 — A cleaner account PDF</summary>
-
-- 📄 The account PDF is now a single summary page: equity, key stats, balance curve and results, without the long list of trades.
 
 </details>
 
@@ -272,7 +272,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.6):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.7):
 
 - **First number**: big changes.
 - **Middle number**: new features.

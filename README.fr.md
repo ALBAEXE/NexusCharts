@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.7-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.6 — Choix de la période plus clair
+### 🆕 Nouveautés de la 1.76.7 — Période en liste
+
+- 📅 Le menu de période du PDF est désormais une liste simple : chaque période avec ses dates à droite, une coche dorée sur celle choisie et Personnalisée avec le calendrier.
+
+### Auparavant, dans la 1.76.6 — Choix de la période plus clair
 
 - 📅 Le menu de période du PDF a un nouveau look : tuiles 1J, 7J, 1M, 3M, 6M et 1A avec leurs dates exactes, plus Personnalisée.
 - 🖤 En repassant du fond blanc au fond noir, le PDF garde désormais les bonnes couleurs.
@@ -78,9 +82,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📅 Choisis la période : aujourd’hui, semaine, mois, 3 ou 6 mois, année, ou des dates personnalisées avec les molettes jour/mois/année.
 - ✏️ Pour renommer un compte, une fenêtre s’ouvre désormais au-dessus du clavier.
 
-### Auparavant, dans la 1.76.4 — Analyse des positions dans le PDF
+<details>
+<summary>Auparavant, dans la 1.76.4 — Analyse des positions dans le PDF</summary>
 
 - 📊 Le PDF du compte a une nouvelle page « Analyse des positions » : résultat par jour de la semaine et par heure, Achat contre Vente, durée moyenne des positions gagnantes et perdantes et séries.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.3 — Notifications toujours à jour</summary>
@@ -93,13 +100,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.76.2 — P&L exact sur chaque instrument</summary>
 
 - 🧮 P&L et marge du paper trading vérifiés sur les 51 instruments : l’or et l’argent cotés en EUR, GBP ou AUD et les indices AUS200, FR40 et STOXX50 sont désormais calculés dans leur propre devise.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.1 — Un PDF du compte plus léger</summary>
-
-- 📄 Le PDF du compte tient désormais sur une seule page de synthèse : équité, statistiques clés, courbe du solde et résultats, sans la longue liste des positions.
 
 </details>
 
@@ -272,7 +272,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.6) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.7) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
