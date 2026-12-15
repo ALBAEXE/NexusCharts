@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.8-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.9-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.8 — Grafico sopra il pannello
+### 🆕 Novità della 1.76.9 — SL e TP a portata di mano
+
+- 🎯 Toccando un'operazione aperta, + SL e + TP compaiono subito sopra e sotto la sua linea, vicino alla scala dei prezzi.
+- ➕ Con il paper trading aperto il menu del + si apre come una piccola finestra sotto il +; il pulsante + è più piccolo.
+- ✨ Il tasto »» segue il grafico e il pallino di entrata sparisce sotto la scala dei prezzi come le candele.
+
+### In precedenza, nella 1.76.8 — Grafico sopra il pannello
 
 - 📈 Con il paper trading aperto il grafico sale sopra il pannello e lo segue quando lo trascini; anche la filigrana si sposta.
 - ⌨️ Lotti, SL e TP restano sopra la tastiera mentre scrivi.
@@ -77,10 +83,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📅 Il menu del periodo del PDF ora è un elenco semplice: ogni periodo con le sue date a destra, spunta dorata su quello scelto e Personalizzato con il calendario.
 
-### In precedenza, nella 1.76.6 — Scelta del periodo più chiara
+<details>
+<summary>In precedenza, nella 1.76.6 — Scelta del periodo più chiara</summary>
 
 - 📅 Il menu del periodo del PDF ha un nuovo aspetto: riquadri 1G, 7G, 1M, 3M, 6M e 1A con le date esatte, più Personalizzato.
 - 🖤 Tornando dallo sfondo bianco a quello nero, il PDF ora mantiene i colori giusti.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.5 — Il PDF come vuoi tu</summary>
@@ -95,13 +104,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.76.4 — Analisi delle operazioni nel PDF</summary>
 
 - 📊 Il PDF del conto ha una nuova pagina «Analisi delle operazioni»: risultato per giorno della settimana e per ora, Compra contro Vendi, durata media delle operazioni vincenti e perdenti e serie di vincite e perdite.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.3 — Notifiche sempre allineate</summary>
-
-- 🔔 Se spegni le notifiche di NexusCharts dalle Impostazioni di iPhone, ora l’app lo comunica anche al server, così non resti iscritto senza saperlo.
 
 </details>
 
@@ -274,7 +276,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.8):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.9):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

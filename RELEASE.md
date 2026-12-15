@@ -1,11 +1,12 @@
-# v1.76.8 — Chart above the panel
+# v1.76.9 — SL and TP at hand
 
 ### Changed
-- Paper trading: while the panel is open, the chart resizes to the space above it and follows the panel while it is dragged; the watermark moves with the chart. The chart returns to full height when the panel closes.
-- Paper trading: the panel keeps its height when switching sections (History, Account, …), opening settings or after placing an order.
+- Paper trading: when an open position is selected, the + SL and + TP placeholders sit right above and below its line, next to the price scale, instead of a fixed distance away.
+- With the paper panel open, the + menu opens as a compact popover below the + button instead of a bottom sheet; the + button is smaller.
+- The return-to-latest (»») button moves up with the chart while the paper panel is open.
 
 ### Fixed
-- Lots, SL and TP fields stay visible above the on-screen keyboard while typing.
+- The entry dot of an open position no longer shows over the price scale when scrolling.
 
 ### Documentation
 - README updated in 5 languages.
