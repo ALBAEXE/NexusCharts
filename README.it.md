@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.3-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.4-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.3 — Notifiche sempre allineate
+### 🆕 Novità della 1.76.4 — Analisi delle operazioni nel PDF
+
+- 📊 Il PDF del conto ha una nuova pagina «Analisi delle operazioni»: risultato per giorno della settimana e per ora, Compra contro Vendi, durata media delle operazioni vincenti e perdenti e serie di vincite e perdite.
+
+### In precedenza, nella 1.76.3 — Notifiche sempre allineate
 
 - 🔔 Se spegni le notifiche di NexusCharts dalle Impostazioni di iPhone, ora l’app lo comunica anche al server, così non resti iscritto senza saperlo.
 
@@ -75,10 +79,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🧮 P&L e margine del paper trading controllati su tutti i 51 strumenti: oro e argento quotati in EUR, GBP o AUD e gli indici AUS200, FR40 e STOXX50 ora sono calcolati nella loro valuta.
 
-### In precedenza, nella 1.76.1 — Il PDF del conto più snello
+<details>
+<summary>In precedenza, nella 1.76.1 — Il PDF del conto più snello</summary>
 
 - 📄 Il PDF del conto ora è una sola pagina di riepilogo: equity, statistiche principali, curva del saldo e risultati, senza il lungo elenco delle operazioni.
 - 🏷️ «Vincenti» ora si chiama «Win rate».
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.0 — Il PDF del tuo conto</summary>
@@ -92,14 +99,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.75.8 — Tutti i colori che vuoi</summary>
 
 - 🎨 I colori della linea del prezzo, di Bid e di Ask ora aprono il selettore colori completo (griglia, spettro, cursori e contagocce), come per le candele.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.75.7 — Linee Bid/Ask e colore della linea del prezzo</summary>
-
-- 📈 Nuovo interruttore «Linee Bid e Ask» in Aspetto del grafico: vedi sul grafico i prezzi di acquisto e di vendita, gli stessi del paper trading.
-- 🎨 Scegli il colore della linea e dell’etichetta del prezzo (blu, oro, arancio, rosso, verde, viola o bianco).
 
 </details>
 
@@ -272,7 +271,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.3):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.4):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

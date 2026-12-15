@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.4-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.3 — Mitteilungen immer abgestimmt
+### 🆕 Neu in 1.76.4 — Trade-Analyse im PDF
+
+- 📊 Das Konto-PDF hat eine neue Seite „Trade-Analyse“: Ergebnis je Wochentag und je Stunde, Kaufen gegen Verkaufen, durchschnittliche Dauer von Gewinn- und Verlust-Trades sowie Serien.
+
+### Vorher in 1.76.3 — Mitteilungen immer abgestimmt
 
 - 🔔 Wenn du die Mitteilungen von NexusCharts in den iPhone-Einstellungen ausschaltest, meldet die App das jetzt auch dem Server, damit du nicht unbemerkt angemeldet bleibst.
 
@@ -75,9 +79,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🧮 P&L und Margin im Paper Trading für alle 51 Instrumente geprüft: Gold und Silber in EUR, GBP oder AUD sowie die Indizes AUS200, FR40 und STOXX50 werden jetzt in ihrer eigenen Währung berechnet.
 
-### Vorher in 1.76.1 — Ein schlankeres Konto-PDF
+<details>
+<summary>Vorher in 1.76.1 — Ein schlankeres Konto-PDF</summary>
 
 - 📄 Das Konto-PDF ist jetzt eine einzige Übersichtsseite: Equity, wichtigste Kennzahlen, Saldokurve und Ergebnisse, ohne die lange Liste der Trades.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.0 — Dein Konto als PDF</summary>
@@ -91,14 +98,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.75.8 — Jede Farbe, die du willst</summary>
 
 - 🎨 Die Farben von Preislinie, Bid und Ask öffnen jetzt die vollständige Farbauswahl (Raster, Spektrum, Regler und Pipette), wie bei den Kerzen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.75.7 — Bid/Ask-Linien und Farbe der Preislinie</summary>
-
-- 📈 Neuer Schalter „Bid- und Ask-Linien“ in der Chart-Darstellung: Kauf- und Verkaufspreise direkt im Chart, dieselben wie im Paper Trading.
-- 🎨 Wähle die Farbe von Preislinie und Preisetikett (Blau, Gold, Orange, Rot, Grün, Lila oder Weiß).
 
 </details>
 
@@ -272,7 +271,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.3):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.4):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

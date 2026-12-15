@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.3-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.4-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.3 — Notificaciones siempre al día
+### 🆕 Novedades de la 1.76.4 — Análisis de las operaciones en el PDF
+
+- 📊 El PDF de la cuenta tiene una nueva página «Análisis de las operaciones»: resultado por día de la semana y por hora, Comprar frente a Vender, duración media de las operaciones ganadoras y perdedoras y rachas.
+
+### Anteriormente, en la 1.76.3 — Notificaciones siempre al día
 
 - 🔔 Si desactivas las notificaciones de NexusCharts desde los Ajustes del iPhone, ahora la app también se lo comunica al servidor, así no sigues suscrito sin saberlo.
 
@@ -75,9 +79,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🧮 P&L y margen del paper trading comprobados en los 51 instrumentos: el oro y la plata cotizados en EUR, GBP o AUD y los índices AUS200, FR40 y STOXX50 ahora se calculan en su propia divisa.
 
-### Anteriormente, en la 1.76.1 — Un PDF de la cuenta más ligero
+<details>
+<summary>Anteriormente, en la 1.76.1 — Un PDF de la cuenta más ligero</summary>
 
 - 📄 El PDF de la cuenta ahora es una sola página de resumen: equity, estadísticas principales, curva del saldo y resultados, sin la larga lista de operaciones.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.0 — El PDF de tu cuenta</summary>
@@ -91,14 +98,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.75.8 — Todos los colores que quieras</summary>
 
 - 🎨 Los colores de la línea de precio, Bid y Ask ahora abren el selector de color completo (cuadrícula, espectro, controles y cuentagotas), como en las velas.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.75.7 — Líneas Bid/Ask y color de la línea de precio</summary>
-
-- 📈 Nuevo interruptor «Líneas Bid y Ask» en Aspecto del gráfico: ve en el gráfico los precios de compra y de venta, los mismos del paper trading.
-- 🎨 Elige el color de la línea y de la etiqueta de precio (azul, oro, naranja, rojo, verde, violeta o blanco).
 
 </details>
 
@@ -271,7 +270,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.3):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.4):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
