@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.15-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.16-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.15 — Avvisi degli indicatori
+### 🆕 Novità della 1.76.16 — Al meglio sul telefono
+
+- 📱 Dal computer, un codice QR ti fa aprire NexusCharts sul telefono con una sola inquadratura.
+- 💻 La versione per computer è in arrivo.
+
+### In precedenza, nella 1.76.15 — Avvisi degli indicatori
 
 - 🔔 Gli indicatori non avvisano più da soli: tocca la campanella sull’indicatore e accendi solo le condizioni che vuoi.
 - 🕯️ Scegli «Ogni chiusura candela» o «Una volta»; la campanella diventa dorata quando un avviso è acceso.
@@ -77,11 +82,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔔 Scegli la condizione dell’alert: Incrocia, Sopra o Sotto.
 - ✍️ Apostrofi tipografici uniformi in tutte le lingue.
 
-### In precedenza, nella 1.76.13 — Correzioni dalle vostre segnalazioni
+<details>
+<summary>In precedenza, nella 1.76.13 — Correzioni dalle vostre segnalazioni</summary>
 
 - 🔎 La ricerca trova gli strumenti anche per nome (Bitcoin, Oro, Euro, Nasdaq…).
 - 🌍 Avvisi degli indicatori nella tua lingua; stagionalità con scala in % e valori al tocco.
 - 💻 Sul computer: Esc chiude i pannelli, i due grafici restano visibili mentre disegni, passaggi del disegno più chiari e tante piccole correzioni.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.12 — Affidabilità</summary>
@@ -97,15 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⏳ Se chiudi e riapri la pagina durante un'attesa, il conto alla rovescia è già lì con il tempo giusto.
 - ✅ Nella pagina del codice «Conferma» resta attivo: un codice arrivato prima vale ancora.
 - 🧹 Il promemoria si cancella da solo quando l'attesa finisce.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.10 — Tempi di attesa chiari</summary>
-
-- ⏳ Dopo troppi tentativi, accesso e registrazione dicono esattamente quanto aspettare, con il conto alla rovescia.
-- 🔒 Il pulsante resta spento finché non puoi riprovare, così non premi a vuoto.
-- ✉️ Anche il link «Reinvia» mostra il tempo che manca davvero.
 
 </details>
 
@@ -278,7 +277,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.15):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.16):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

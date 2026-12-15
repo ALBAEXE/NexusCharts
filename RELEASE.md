@@ -1,8 +1,8 @@
-# v1.76.15 — Indicator alerts
+# v1.76.16 — Best on your phone
 
-### Changed
-- Indicators no longer fire alerts automatically when added to the chart.
-- A bell appears on indicators that define alert conditions (built-in and custom scripts); it opens a panel to turn on individual conditions, with "Every candle close" or "Once". Alerts are checked on closed candles while the app is open.
+### Added
+- On computers (wide screen with a mouse), the sign-in screen shows a short note with a QR code to open NexusCharts on a phone.
+- Users who arrive already signed in on a computer see the same note once in a small dialog; it does not appear on phones or tablets.
 
 ### Documentation
 - README updated in 5 languages.

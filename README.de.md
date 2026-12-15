@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.15-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.16-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.15 — Indikator-Hinweise
+### 🆕 Neu in 1.76.16 — Am besten auf dem Handy
+
+- 📱 Am Computer öffnet ein QR-Code NexusCharts mit einem Scan auf deinem Handy.
+- 💻 Die Computer-Version ist unterwegs.
+
+### Vorher in 1.76.15 — Indikator-Hinweise
 
 - 🔔 Indikatoren melden sich nicht mehr von selbst: Tippe auf die Glocke am Indikator und aktiviere nur die gewünschten Bedingungen.
 - 🕯️ Wähle „Bei jedem Kerzenschluss“ oder „Einmal“; die Glocke wird golden, wenn ein Hinweis aktiv ist.
@@ -77,11 +82,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔔 Wähle die Alarm-Bedingung: Kreuzt, Über oder Unter.
 - ✍️ Einheitliche typografische Apostrophe in allen Sprachen.
 
-### Vorher in 1.76.13 — Korrekturen aus euren Meldungen
+<details>
+<summary>Vorher in 1.76.13 — Korrekturen aus euren Meldungen</summary>
 
 - 🔎 Die Suche findet Instrumente auch nach Namen (Bitcoin, Gold, Euro, Nasdaq…).
 - 🌍 Indikator-Hinweise in deiner Sprache; Saisonalität mit %-Skala und Werten beim Tippen.
 - 💻 Am Computer: Esc schließt Fenster, beide Charts bleiben beim Zeichnen sichtbar, klarere Zeichenschritte und viele kleine Korrekturen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.12 — Zuverlässigkeit</summary>
@@ -97,15 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⏳ Wenn du die Seite während einer Wartezeit schließt und wieder öffnest, ist der Countdown schon mit der richtigen Zeit da.
 - ✅ Auf dem Code-Bildschirm bleibt Bestätigen aktiv: ein früher erhaltener Code gilt weiter.
 - 🧹 Der Hinweis löscht sich von selbst, wenn die Wartezeit vorbei ist.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.10 — Klare Wartezeiten</summary>
-
-- ⏳ Nach zu vielen Versuchen zeigen Anmeldung und Registrierung genau, wie lange du warten musst, mit Countdown.
-- 🔒 Die Taste bleibt aus, bis du es erneut versuchen kannst.
-- ✉️ Auch der Link zum erneuten Senden zeigt die echte Restzeit.
 
 </details>
 
@@ -279,7 +278,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.15):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.16):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

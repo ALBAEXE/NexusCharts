@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.15-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.16-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.15 — Indicator alerts
+### 🆕 New in 1.76.16 — Best on your phone
+
+- 📱 On a computer, a QR code lets you open NexusCharts on your phone in one scan.
+- 💻 The computer version is on its way.
+
+### Previously in 1.76.15 — Indicator alerts
 
 - 🔔 Indicators no longer alert on their own: tap the bell on an indicator to turn on only the conditions you want.
 - 🕯️ Choose Every candle close or Once; the bell turns gold when an alert is on.
@@ -77,11 +82,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔔 Choose the alert condition: Crosses, Above or Below.
 - ✍️ Consistent typographic apostrophes in every language.
 
-### Previously in 1.76.13 — Fixes from your reports
+<details>
+<summary>Previously in 1.76.13 — Fixes from your reports</summary>
 
 - 🔎 Search finds instruments by name too (Bitcoin, Gold, Euro, Nasdaq…).
 - 🌍 Indicator alerts in your language; seasonality with a % scale and values on touch.
 - 💻 On computer: Esc closes panels, both charts stay visible while drawing, clearer drawing steps and many small fixes.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.12 — Reliability</summary>
@@ -97,15 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⏳ If you close and reopen the page during a wait, the countdown is already there with the right time.
 - ✅ On the code screen, Confirm stays active: a code received earlier still works.
 - 🧹 The reminder clears itself when the wait is over.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.10 — Clear wait times</summary>
-
-- ⏳ After too many attempts, sign-in and sign-up show exactly how long to wait, with a live countdown.
-- 🔒 The button stays off until you can try again, so no taps go to waste.
-- ✉️ The resend link shows the real time left too.
 
 </details>
 
@@ -278,7 +277,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.15):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.16):
 
 - **First number**: big changes.
 - **Middle number**: new features.

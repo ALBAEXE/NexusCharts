@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.15-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.16-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.15 — Avisos de los indicadores
+### 🆕 Novedades de la 1.76.16 — Mejor en tu móvil
+
+- 📱 Desde el ordenador, un código QR te permite abrir NexusCharts en el móvil con un solo escaneo.
+- 💻 La versión para ordenador está en camino.
+
+### Anteriormente, en la 1.76.15 — Avisos de los indicadores
 
 - 🔔 Los indicadores ya no avisan solos: toca la campana del indicador y activa solo las condiciones que quieras.
 - 🕯️ Elige «Cada cierre de vela» o «Una vez»; la campana se vuelve dorada cuando hay un aviso activo.
@@ -77,11 +82,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔔 Elige la condición de la alerta: Cruza, Por encima o Por debajo.
 - ✍️ Apóstrofos tipográficos uniformes en todos los idiomas.
 
-### Anteriormente, en la 1.76.13 — Correcciones de vuestros reportes
+<details>
+<summary>Anteriormente, en la 1.76.13 — Correcciones de vuestros reportes</summary>
 
 - 🔎 La búsqueda encuentra instrumentos también por nombre (Bitcoin, Oro, Euro, Nasdaq…).
 - 🌍 Avisos de los indicadores en tu idioma; estacionalidad con escala en % y valores al tocar.
 - 💻 En el ordenador: Esc cierra los paneles, los dos gráficos siguen visibles mientras dibujas, pasos del dibujo más claros y muchas pequeñas correcciones.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.12 — Fiabilidad</summary>
@@ -97,15 +105,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⏳ Si cierras y vuelves a abrir la página durante una espera, la cuenta atrás ya aparece con el tiempo correcto.
 - ✅ En la pantalla del código, Confirmar sigue activo: un código recibido antes sigue siendo válido.
 - 🧹 El aviso se borra solo cuando termina la espera.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.10 — Tiempos de espera claros</summary>
-
-- ⏳ Tras demasiados intentos, el acceso y el registro indican cuánto esperar, con cuenta atrás.
-- 🔒 El botón queda desactivado hasta que puedas reintentar.
-- ✉️ El enlace de reenvío también muestra el tiempo real que falta.
 
 </details>
 
@@ -278,7 +277,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.15):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.16):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
