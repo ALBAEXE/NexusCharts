@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.76.16'
+const VERSION='1.76.17'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -18443,8 +18443,7 @@ bt.onclick=close
 bg.addEventListener('click',(function(e){if(e.target===bg)close()}))
 document.addEventListener('keydown',k,true)
 document.body.appendChild(bg)
-setTimeout((function(){try{bt.focus()}catch(e){}}),50)}catch(e){}}function chk(){banner()
-if(document.body.classList.contains('inapp'))sheet()}try{new MutationObserver(chk).observe(document.body,{attributes:true,attributeFilter:['class']})}catch(e){}window.addEventListener('resize',(function(){clearTimeout(chk._t)
+setTimeout((function(){try{bt.focus()}catch(e){}}),50)}catch(e){}}function chk(){banner()}try{new MutationObserver(chk).observe(document.body,{attributes:true,attributeFilter:['class']})}catch(e){}window.addEventListener('resize',(function(){clearTimeout(chk._t)
 chk._t=setTimeout(chk,300)}))
 setTimeout(chk,600)
 setTimeout(chk,2500)})();(function(){var KEY='tc_paper',SPREAD_OFF=false

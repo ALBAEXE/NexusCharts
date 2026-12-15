@@ -1,8 +1,7 @@
-# v1.76.16 — Best on your phone
+# v1.76.17 — Cleaner start on computer
 
-### Added
-- On computers (wide screen with a mouse), the sign-in screen shows a short note with a QR code to open NexusCharts on a phone.
-- Users who arrive already signed in on a computer see the same note once in a small dialog; it does not appear on phones or tablets.
+### Changed
+- The phone QR note for computer visitors now appears only on the sign-in and sign-up screens; the one-time dialog inside the app has been removed.
 
 ### Documentation
 - README updated in 5 languages.

@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.16-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.17-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.16 — Best on your phone
+### 🆕 New in 1.76.17 — Cleaner start on computer
+
+- 📱 The phone QR note now appears only on the sign-in and sign-up screens, never inside the app.
+
+### Previously in 1.76.16 — Best on your phone
 
 - 📱 On a computer, a QR code lets you open NexusCharts on your phone in one scan.
 - 💻 The computer version is on its way.
@@ -77,10 +81,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔔 Indicators no longer alert on their own: tap the bell on an indicator to turn on only the conditions you want.
 - 🕯️ Choose Every candle close or Once; the bell turns gold when an alert is on.
 
-### Previously in 1.76.14 — Alert conditions
+<details>
+<summary>Previously in 1.76.14 — Alert conditions</summary>
 
 - 🔔 Choose the alert condition: Crosses, Above or Below.
 - ✍️ Consistent typographic apostrophes in every language.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.13 — Fixes from your reports</summary>
@@ -96,15 +103,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🛠️ Behind-the-scenes checks so that verification codes and account emails keep arriving.
 - 🔔 General notifications are counted only on real user devices.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.11 — Wait times remembered</summary>
-
-- ⏳ If you close and reopen the page during a wait, the countdown is already there with the right time.
-- ✅ On the code screen, Confirm stays active: a code received earlier still works.
-- 🧹 The reminder clears itself when the wait is over.
 
 </details>
 
@@ -277,7 +275,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.16):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.17):
 
 - **First number**: big changes.
 - **Middle number**: new features.

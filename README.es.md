@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.16-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.17-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.16 — Mejor en tu móvil
+### 🆕 Novedades de la 1.76.17 — Inicio más limpio en el ordenador
+
+- 📱 El aviso con el QR para el móvil ahora aparece solo en las pantallas de acceso y registro, nunca dentro de la app.
+
+### Anteriormente, en la 1.76.16 — Mejor en tu móvil
 
 - 📱 Desde el ordenador, un código QR te permite abrir NexusCharts en el móvil con un solo escaneo.
 - 💻 La versión para ordenador está en camino.
@@ -77,10 +81,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔔 Los indicadores ya no avisan solos: toca la campana del indicador y activa solo las condiciones que quieras.
 - 🕯️ Elige «Cada cierre de vela» o «Una vez»; la campana se vuelve dorada cuando hay un aviso activo.
 
-### Anteriormente, en la 1.76.14 — Condiciones de las alertas
+<details>
+<summary>Anteriormente, en la 1.76.14 — Condiciones de las alertas</summary>
 
 - 🔔 Elige la condición de la alerta: Cruza, Por encima o Por debajo.
 - ✍️ Apóstrofos tipográficos uniformes en todos los idiomas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.13 — Correcciones de vuestros reportes</summary>
@@ -96,15 +103,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🛠️ Controles internos para que los códigos de verificación y los emails de la cuenta lleguen siempre.
 - 🔔 Las notificaciones generales se cuentan solo en los dispositivos de los usuarios.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.11 — Esperas recordadas</summary>
-
-- ⏳ Si cierras y vuelves a abrir la página durante una espera, la cuenta atrás ya aparece con el tiempo correcto.
-- ✅ En la pantalla del código, Confirmar sigue activo: un código recibido antes sigue siendo válido.
-- 🧹 El aviso se borra solo cuando termina la espera.
 
 </details>
 
@@ -277,7 +275,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.16):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.17):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

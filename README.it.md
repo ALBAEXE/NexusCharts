@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.16-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.17-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.16 — Al meglio sul telefono
+### 🆕 Novità della 1.76.17 — Avvio più pulito dal computer
+
+- 📱 L’avviso con il QR per il telefono ora compare solo nelle schermate di accesso e registrazione, mai dentro l’app.
+
+### In precedenza, nella 1.76.16 — Al meglio sul telefono
 
 - 📱 Dal computer, un codice QR ti fa aprire NexusCharts sul telefono con una sola inquadratura.
 - 💻 La versione per computer è in arrivo.
@@ -77,10 +81,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔔 Gli indicatori non avvisano più da soli: tocca la campanella sull’indicatore e accendi solo le condizioni che vuoi.
 - 🕯️ Scegli «Ogni chiusura candela» o «Una volta»; la campanella diventa dorata quando un avviso è acceso.
 
-### In precedenza, nella 1.76.14 — Condizioni degli alert
+<details>
+<summary>In precedenza, nella 1.76.14 — Condizioni degli alert</summary>
 
 - 🔔 Scegli la condizione dell’alert: Incrocia, Sopra o Sotto.
 - ✍️ Apostrofi tipografici uniformi in tutte le lingue.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.13 — Correzioni dalle vostre segnalazioni</summary>
@@ -96,15 +103,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🛠️ Controlli dietro le quinte perché codici di verifica ed email dell'account arrivino sempre.
 - 🔔 Le notifiche generali si contano solo sui dispositivi degli utenti.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.11 — Attese ricordate</summary>
-
-- ⏳ Se chiudi e riapri la pagina durante un'attesa, il conto alla rovescia è già lì con il tempo giusto.
-- ✅ Nella pagina del codice «Conferma» resta attivo: un codice arrivato prima vale ancora.
-- 🧹 Il promemoria si cancella da solo quando l'attesa finisce.
 
 </details>
 
@@ -277,7 +275,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.16):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.17):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
