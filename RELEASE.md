@@ -1,12 +1,9 @@
-# v1.76.9 — SL and TP at hand
+# v1.76.10 — Clear wait times
 
 ### Changed
-- Paper trading: when an open position is selected, the + SL and + TP placeholders sit right above and below its line, next to the price scale, instead of a fixed distance away.
-- With the paper panel open, the + menu opens as a compact popover below the + button instead of a bottom sheet; the + button is smaller.
-- The return-to-latest (»») button moves up with the chart while the paper panel is open.
-
-### Fixed
-- The entry dot of an open position no longer shows over the price scale when scrolling.
+- When sign-in, sign-up or code requests are rate-limited, the message shows the exact time left (minutes or seconds) with a live countdown, instead of "a few minutes".
+- The related button stays disabled until the wait is over.
+- The resend link on the verification screen shows the real time left.
 
 ### Documentation
 - README updated in 5 languages.

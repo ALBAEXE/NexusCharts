@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.9-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.10-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.9 — SL and TP at hand
+### 🆕 New in 1.76.10 — Clear wait times
+
+- ⏳ After too many attempts, sign-in and sign-up show exactly how long to wait, with a live countdown.
+- 🔒 The button stays off until you can try again, so no taps go to waste.
+- ✉️ The resend link shows the real time left too.
+
+### Previously in 1.76.9 — SL and TP at hand
 
 - 🎯 When you tap an open trade, + SL and + TP appear right above and below its line, next to the price scale.
 - ➕ With paper trading open, the + menu opens as a small window under the +; the + button is smaller.
@@ -79,9 +85,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⌨️ Lots, SL and TP stay above the keyboard while you type.
 - ✋ The panel no longer grows by itself when you switch sections or open settings.
 
-### Previously in 1.76.7 — Period list
+<details>
+<summary>Previously in 1.76.7 — Period list</summary>
 
 - 📅 The PDF period menu is now a simple list: each period with its dates on the right, a gold check on the selected one, and Custom with a calendar.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.6 — A cleaner period picker</summary>
@@ -97,13 +106,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🖤🤍 Choose a black or white background for the account PDF, right in the preview.
 - 📅 Pick the period: today, last week, month, 3 or 6 months, year, or custom dates with day/month/year wheels.
 - ✏️ Renaming an account now opens a box above the keyboard.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.4 — Trade analysis in the PDF</summary>
-
-- 📊 The account PDF has a new “Trade analysis” page: results by day of the week and by hour, Buy vs Sell, average duration of winning and losing trades, and winning/losing streaks.
 
 </details>
 
@@ -276,7 +278,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.9):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.10):
 
 - **First number**: big changes.
 - **Middle number**: new features.
