@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.76.10'
+const VERSION='1.76.11'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -12080,10 +12080,11 @@ document.body.classList.add('d3code','accgold')
 meter.upd(rP.inp.value,rU.inp.value,rE.inp.value)}try{msg('')}catch(e){}if(!noAnim&&!reduced.matches){login.classList.remove('swap-in')
 void login.offsetWidth
 login.classList.add('swap-in')
-setTimeout((function(){login.classList.remove('swap-in')}),500)}[errIn,errReg,errVer,errFg,okVer,okFg].forEach((function(x){x.textContent=''}))}function busy(b,on){b.classList.toggle('busy',!!on)
+setTimeout((function(){login.classList.remove('swap-in')}),500)}[errIn,errReg,errVer,errFg,okVer,okFg].forEach((function(x){x.textContent=''}))
+if(v!=='ver')limRestore(v)}function busy(b,on){b.classList.toggle('busy',!!on)
 b.disabled=!!on}function fmtLeft(n){n=Math.max(0,Math.ceil(n))
 return n>=90?Math.ceil(n/60)+' min':n+' s'}function limitTick(box){clearInterval(box._lt)
-var f=box.closest&&box.closest('form')||box.parentElement,bs=f?[].slice.call(f.querySelectorAll('button.accgo')):[]
+var f=box.closest&&box.closest('form')||box.parentElement,bs=f&&box!==errVer?[].slice.call(f.querySelectorAll('button.accgo')):[]
 var paint=function(){var l=((window.NXRETRY||0)-Date.now())/1e3
 if(l<=0||!box.isConnected){clearInterval(box._lt)
 if(box._lim)box.textContent=''
@@ -12093,10 +12094,16 @@ return}box._lim=1
 box.textContent=E('limitin').replace('{t}',fmtLeft(l))
 bs.forEach((function(b){b.disabled=true}))}
 paint()
-box._lt=setInterval(paint,1e3)}function err(box,code,row){clearInterval(box._lt)
+box._lt=setInterval(paint,1e3)}function limKey(box){return box===errIn?'in':box===errReg?'reg':box===errVer?'ver':box===errFg?'fg':''}function limRestore(v){try{var o=JSON.parse(localStorage.getItem('nx_lim')||'null')
+if(!o||!(o.u>Date.now())){localStorage.removeItem('nx_lim')
+return}if(o.b!==v)return
+window.NXRETRY=Math.max(window.NXRETRY||0,o.u)
+var bx={in:errIn,reg:errReg,ver:errVer,fg:errFg}[v]
+if(bx)limitTick(bx)
+if(v==='ver')startTimer(Math.ceil((o.u-Date.now())/1e3))}catch(e){}}function err(box,code,row){clearInterval(box._lt)
 box._lim=0
 if(code==='limit'&&(window.NXRETRY||0)>Date.now()){limitTick(box)
-if(row)row.classList.add('bad')
+try{localStorage.setItem('nx_lim',JSON.stringify({b:limKey(box),u:window.NXRETRY}))}catch(e){}if(row)row.classList.add('bad')
 if(typeof haptic==='function')try{haptic()}catch(e){}return}box.textContent=code?E(code):''
 if(row)row.classList.add('bad')
 if(typeof haptic==='function'&&code)try{haptic()}catch(e){}}var ACCT=null
@@ -12278,6 +12285,7 @@ b.textContent=pend.email
 nVer.appendChild(b)
 show('ver')
 startTimer(60)
+limRestore('ver')
 setTimeout((function(){cVer.inp.focus()}),120)}fVer.addEventListener('submit',(async function(ev){ev.preventDefault()
 errVer.textContent=''
 okVer.textContent=''

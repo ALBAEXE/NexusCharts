@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.10-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.11-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.10 — Tempi di attesa chiari
+### 🆕 Novità della 1.76.11 — Attese ricordate
+
+- ⏳ Se chiudi e riapri la pagina durante un'attesa, il conto alla rovescia è già lì con il tempo giusto.
+- ✅ Nella pagina del codice «Conferma» resta attivo: un codice arrivato prima vale ancora.
+- 🧹 Il promemoria si cancella da solo quando l'attesa finisce.
+
+### In precedenza, nella 1.76.10 — Tempi di attesa chiari
 
 - ⏳ Dopo troppi tentativi, accesso e registrazione dicono esattamente quanto aspettare, con il conto alla rovescia.
 - 🔒 Il pulsante resta spento finché non puoi riprovare, così non premi a vuoto.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ➕ Con il paper trading aperto il menu del + si apre come una piccola finestra sotto il +; il pulsante + è più piccolo.
 - ✨ Il tasto »» segue il grafico e il pallino di entrata sparisce sotto la scala dei prezzi come le candele.
 
-### In precedenza, nella 1.76.8 — Grafico sopra il pannello
+<details>
+<summary>In precedenza, nella 1.76.8 — Grafico sopra il pannello</summary>
 
 - 📈 Con il paper trading aperto il grafico sale sopra il pannello e lo segue quando lo trascini; anche la filigrana si sposta.
 - ⌨️ Lotti, SL e TP restano sopra la tastiera mentre scrivi.
 - ✋ Il pannello non si alza più da solo quando cambi sezione o apri le impostazioni.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.7 — Periodo in elenco</summary>
@@ -97,15 +106,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📅 Il menu del periodo del PDF ha un nuovo aspetto: riquadri 1G, 7G, 1M, 3M, 6M e 1A con le date esatte, più Personalizzato.
 - 🖤 Tornando dallo sfondo bianco a quello nero, il PDF ora mantiene i colori giusti.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.5 — Il PDF come vuoi tu</summary>
-
-- 🖤🤍 Scegli lo sfondo nero o bianco del PDF del conto, direttamente nell’anteprima.
-- 📅 Scegli il periodo: oggi, ultima settimana, mese, 3 o 6 mesi, anno, oppure date personali con le rotelle giorno/mese/anno.
-- ✏️ Per rinominare un conto ora si apre un riquadro sopra la tastiera.
 
 </details>
 
@@ -278,7 +278,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.10):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.11):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

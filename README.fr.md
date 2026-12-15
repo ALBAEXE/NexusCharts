@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.10-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.11-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.10 — Temps d'attente clairs
+### 🆕 Nouveautés de la 1.76.11 — Attentes mémorisées
+
+- ⏳ Si vous fermez et rouvrez la page pendant une attente, le compte à rebours est déjà là avec le bon temps.
+- ✅ Sur l'écran du code, Confirmer reste actif : un code reçu avant reste valable.
+- 🧹 Le rappel s'efface tout seul à la fin de l'attente.
+
+### Auparavant, dans la 1.76.10 — Temps d'attente clairs
 
 - ⏳ Après trop de tentatives, la connexion et l'inscription indiquent combien de temps attendre, avec un compte à rebours.
 - 🔒 Le bouton reste désactivé jusqu'à ce que vous puissiez réessayer.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ➕ Avec le paper trading ouvert, le menu du + s'ouvre en petite fenêtre sous le + ; le bouton + est plus petit.
 - ✨ Le bouton »» suit le graphique et le point d'entrée disparaît sous l'échelle des prix comme les bougies.
 
-### Auparavant, dans la 1.76.8 — Graphique au-dessus du panneau
+<details>
+<summary>Auparavant, dans la 1.76.8 — Graphique au-dessus du panneau</summary>
 
 - 📈 Avec le paper trading ouvert, le graphique remonte au-dessus du panneau et le suit quand vous le faites glisser ; le filigrane suit aussi.
 - ⌨️ Lots, SL et TP restent au-dessus du clavier pendant la saisie.
 - ✋ Le panneau ne s'agrandit plus tout seul quand vous changez de section ou ouvrez les réglages.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.7 — Période en liste</summary>
@@ -97,15 +106,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📅 Le menu de période du PDF a un nouveau look : tuiles 1J, 7J, 1M, 3M, 6M et 1A avec leurs dates exactes, plus Personnalisée.
 - 🖤 En repassant du fond blanc au fond noir, le PDF garde désormais les bonnes couleurs.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.5 — Ton PDF, comme tu veux</summary>
-
-- 🖤🤍 Choisis un fond noir ou blanc pour le PDF du compte, directement dans l’aperçu.
-- 📅 Choisis la période : aujourd’hui, semaine, mois, 3 ou 6 mois, année, ou des dates personnalisées avec les molettes jour/mois/année.
-- ✏️ Pour renommer un compte, une fenêtre s’ouvre désormais au-dessus du clavier.
 
 </details>
 
@@ -278,7 +278,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.10) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.11) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

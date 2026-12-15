@@ -1,9 +1,9 @@
-# v1.76.10 — Clear wait times
+# v1.76.11 — Wait times remembered
 
 ### Changed
-- When sign-in, sign-up or code requests are rate-limited, the message shows the exact time left (minutes or seconds) with a live countdown, instead of "a few minutes".
-- The related button stays disabled until the wait is over.
-- The resend link on the verification screen shows the real time left.
+- An active rate-limit wait is remembered on the device: reopening the page shows the countdown right away, with the button disabled, without pressing anything first.
+- On the verification screen the Confirm button stays active during a resend wait, so a code received earlier can still be used.
+- The stored wait clears itself once it expires.
 
 ### Documentation
 - README updated in 5 languages.

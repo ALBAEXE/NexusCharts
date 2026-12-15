@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.10-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.11-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.10 — Clear wait times
+### 🆕 New in 1.76.11 — Wait times remembered
+
+- ⏳ If you close and reopen the page during a wait, the countdown is already there with the right time.
+- ✅ On the code screen, Confirm stays active: a code received earlier still works.
+- 🧹 The reminder clears itself when the wait is over.
+
+### Previously in 1.76.10 — Clear wait times
 
 - ⏳ After too many attempts, sign-in and sign-up show exactly how long to wait, with a live countdown.
 - 🔒 The button stays off until you can try again, so no taps go to waste.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ➕ With paper trading open, the + menu opens as a small window under the +; the + button is smaller.
 - ✨ The »» button follows the chart, and the entry dot hides under the price scale like the candles.
 
-### Previously in 1.76.8 — Chart above the panel
+<details>
+<summary>Previously in 1.76.8 — Chart above the panel</summary>
 
 - 📈 With paper trading open, the chart moves above the panel and follows it when you drag it; the watermark moves too.
 - ⌨️ Lots, SL and TP stay above the keyboard while you type.
 - ✋ The panel no longer grows by itself when you switch sections or open settings.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.7 — Period list</summary>
@@ -97,15 +106,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📅 The PDF period picker has a new look: tiles with 1D, 7D, 1M, 3M, 6M and 1Y shortcuts and their exact dates, plus Custom.
 - 🖤 Switching the PDF back from white to black background now keeps the right colors.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.5 — Your PDF, your way</summary>
-
-- 🖤🤍 Choose a black or white background for the account PDF, right in the preview.
-- 📅 Pick the period: today, last week, month, 3 or 6 months, year, or custom dates with day/month/year wheels.
-- ✏️ Renaming an account now opens a box above the keyboard.
 
 </details>
 
@@ -278,7 +278,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.10):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.11):
 
 - **First number**: big changes.
 - **Middle number**: new features.
