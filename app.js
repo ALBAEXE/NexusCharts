@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.76.24'
+const VERSION='1.76.25'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -551,22 +551,43 @@ afterData.prev=last.c}renderLegend()
 renderMini()
 tint()
 tagText()
-if(last&&!(window.RP&&RP.on))checkAlerts(cur,last.c)}async function load(){const it=BYN[cur]
+if(last&&!(window.RP&&RP.on))checkAlerts(cur,last.c)}function planBarsN(){let v=1e4
+try{v=typeof window.nxLim==='function'?nxLim('hist'):1e4}catch(e){}const n=v===Infinity?1e4:v==null||!isFinite(v)?5e4:+v
+return Math.max(1e3,Math.min(5e4,n||1e4))}async function fillPlan(want,N){if(tfIsSec(res)||!window.HIST)return
+for(let k=0;k<4;k++){if(cur+'|'+res!==want||!lastBars.length||lastBars.length>=N||HIST.busy)return
+const it=BYN[cur]
+if(!it)return
+const first=lastBars[0].t
+if(HIST.end[want]&&first<=HIST.end[want])return
+HIST.busy=true
+let b=[]
+try{b=await barsFor(it,res,first-SECS[res]*1e3*Math.min(2e4,N-lastBars.length)*1.6,first-1)}catch(e){b=[]}finally{HIST.busy=false}if(cur+'|'+res!==want||!lastBars.length||lastBars[0].t!==first)return
+let add=b.filter((x=>x.t<first))
+if(!add.length){HIST.end[want]=first
+return}if(lastBars.length+add.length>N)add=add.slice(-(N-lastBars.length))
+const ts=chart.timeScale(),r=ts.getVisibleLogicalRange()
+lastBars=add.concat(lastBars)
+HIST.keep=lastBars.length+100
+setSeriesData(lastBars)
+if(r)ts.setVisibleLogicalRange({from:r.from+add.length,to:r.to+add.length})
+afterData()}}async function load(){const it=BYN[cur]
 if(!it||!series)return
-const want=cur+'|'+res
-const to=Date.now(),from=to-DAYS[res]*864e5
-const b=await barsFor(it,res,from,to)
+const want=cur+'|'+res,N=planBarsN()
+const to=Date.now(),from=to-(tfIsSec(res)?DAYS[res]*864e5:Math.max(DAYS[res]*864e5,SECS[res]*1e3*Math.min(N,2e4)*1.5))
+const b0=await barsFor(it,res,from,to)
 if(cur+'|'+res!==want)return
-if(!b.length)throw new Error(t('nobars'))
+if(!b0.length)throw new Error(t('nobars'))
+const b=b0.length>N?b0.slice(-N):b0
 lastBars=b
 afterData.prev=null
-try{HIST.keep=0}catch(e){}setDec(decOf(b.slice(-200).flatMap((x=>[x.o,x.h,x.l,x.c]))))
+try{HIST.keep=lastBars.length+100}catch(e){}setDec(decOf(b.slice(-200).flatMap((x=>[x.o,x.h,x.l,x.c]))))
 setSeriesData(b)
 refreshAlertLines()
 if(CMP.sym===cur)cmpSet(null)
 else if(CMP.sym)cmpLoad().catch((()=>{}))
 try{chart.priceScale('right').applyOptions({autoScale:true})
-nxRT()}catch(e){}afterData()}let tickFails=0
+nxRT()}catch(e){}afterData()
+if(lastBars.length<N)fillPlan(want,N).catch((()=>{}))}let tickFails=0
 var TICK={gap:1e3,ok:Date.now(),good:0,warned:0}
 function tickSlow(){TICK.gap=Math.min(3e3,TICK.gap+1e3)
 TICK.good=0}async function tick(){if(tick.busy||!series||!cur||!lastBars.length||paused()||document.hidden||window.RP&&RP.on)return
@@ -6805,7 +6826,7 @@ return}if(major){clearTimeout(INDS.tm)
 INDS.pend=true
 INDS.tm=setTimeout(indRunAll,80)
 return}if(INDS.pend)return
-const gap=Math.max(2500,(INDS.cost||0)*4)
+const c0=INDS.cost||0,gap=c0>300?Math.max(1e4,c0*4):Math.max(2500,c0*4)
 INDS.pend=true
 INDS.tm=setTimeout(indRunAll,Math.max(0,gap-(Date.now()-INDS.last)))}function indExt(ind,D){const out={}
 let miss=false

@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.24-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.25-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.24 — Klarerer Verbindungsstatus
+### 🆕 Neu in 1.76.25 — Indikatoren sehen die ganze Historie
+
+- 📚 Beim Öffnen lädt der Chart die Historie deines Plans (Gratis 10.000 Kerzen, Advanced 30.000, Premium bis 50.000): Indikatoren finden auch ältere, noch gültige Zonen.
+
+### Vorher in 1.76.24 — Klarerer Verbindungsstatus
 
 - 🛰️ Wenn die Live-Kurse ausfallen, zeigt eine kleine Pille oben die Wiederverbindung (oder dass du offline bist) und meldet, wenn sie zurück sind. Charts und Zeichnungen bleiben verfügbar.
 
@@ -75,9 +79,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🪙 Solana zeigt jetzt sein aktuelles Logo.
 
-### Vorher in 1.76.22 — Preisetikett so groß wie die Achsen
+<details>
+<summary>Vorher in 1.76.22 — Preisetikett so groß wie die Achsen</summary>
 
 - 🔠 Das Etikett des aktuellen Preises hat jetzt genau die Schriftgröße der Achsen, wie bei TradingView.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.21 — Preisetiketten wie die Achsenschrift</summary>
@@ -90,13 +97,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.76.20 — Chart-Ränder korrigiert</summary>
 
 - 📐 Die Ränder oben, unten und rechts (Darstellung › Achsen › Erweitert) wirken jetzt sofort auf den Chart.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.19 — Lesbare Box-Beschriftungen</summary>
-
-- 🏷️ Beschriftungen in Indikator-Boxen (FVG, OB…) bleiben beim Herauszoomen lesbar, auch wenn die Box schmal wird.
 
 </details>
 
@@ -270,7 +270,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.24):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.25):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.24-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.25-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.24 — Estado de conexión más claro
+### 🆕 Novedades de la 1.76.25 — Los indicadores ven todo el historial
+
+- 📚 Al abrir el gráfico se carga el historial de tu plan (Gratis 10.000 velas, Advanced 30.000, Premium hasta 50.000): los indicadores encuentran también las zonas antiguas aún válidas.
+
+### Anteriormente, en la 1.76.24 — Estado de conexión más claro
 
 - 🛰️ Si los precios en directo se cortan, una pequeña píldora arriba muestra la reconexión (o que estás sin conexión) y te avisa cuando vuelven. Mientras tanto, gráficos y dibujos siguen disponibles.
 
@@ -75,9 +79,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🪙 Solana ahora muestra su logotipo actual.
 
-### Anteriormente, en la 1.76.22 — Etiqueta de precio del tamaño de los ejes
+<details>
+<summary>Anteriormente, en la 1.76.22 — Etiqueta de precio del tamaño de los ejes</summary>
 
 - 🔠 La etiqueta del precio actual ahora tiene exactamente el mismo tamaño que el texto de los ejes, como en TradingView.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.21 — Etiquetas de precio como el texto de los ejes</summary>
@@ -90,13 +97,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.76.20 — Márgenes del gráfico corregidos</summary>
 
 - 📐 Los márgenes superior, inferior y derecho (Apariencia › Ejes › Avanzado) ahora se aplican al gráfico al instante.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.19 — Etiquetas de cajas legibles</summary>
-
-- 🏷️ Las etiquetas dentro de las cajas de los indicadores (FVG, OB…) siguen legibles al alejar el gráfico, aunque la caja se estreche.
 
 </details>
 
@@ -269,7 +269,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.24):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.25):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

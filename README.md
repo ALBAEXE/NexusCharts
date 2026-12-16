@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.24-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.25-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.24 — Clearer connection status
+### 🆕 New in 1.76.25 — Indicators see your full history
+
+- 📚 When you open a chart it now loads the history of your plan (Free 10,000 candles, Advanced 30,000, Premium up to 50,000), so indicators find older zones that are still valid.
+
+### Previously in 1.76.24 — Clearer connection status
 
 - 🛰️ If live prices drop, a small status pill shows the reconnection (or that you're offline) and tells you when prices are back. Charts and drawings stay available meanwhile.
 
@@ -75,9 +79,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🪙 Solana now shows its current logo.
 
-### Previously in 1.76.22 — Price label same size as axis text
+<details>
+<summary>Previously in 1.76.22 — Price label same size as axis text</summary>
 
 - 🔠 The current price label now uses exactly the axis text size, like on TradingView.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.21 — Price labels follow axis text size</summary>
@@ -90,13 +97,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.76.20 — Chart margins fixed</summary>
 
 - 📐 Top, bottom and right margins (Appearance › Axes › Advanced) now apply to the chart right away.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.19 — Readable box labels</summary>
-
-- 🏷️ Labels inside indicator boxes (FVG, OB…) stay readable when you zoom out, even when the box gets narrow.
 
 </details>
 
@@ -269,7 +269,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.24):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.25):
 
 - **First number**: big changes.
 - **Middle number**: new features.
