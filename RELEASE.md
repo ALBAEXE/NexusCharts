@@ -1,7 +1,7 @@
-# v1.76.17 — Cleaner start on computer
+# v1.76.18 — Keyboard-friendly panels
 
-### Changed
-- The phone QR note for computer visitors now appears only on the sign-in and sign-up screens; the one-time dialog inside the app has been removed.
+### Fixed
+- Text fields inside panels and sheets (for example chart margins under Appearance › Grid › Advanced) were hidden by the on-screen keyboard; the panel now adds room and scrolls the field above the keyboard.
 
 ### Documentation
 - README updated in 5 languages.

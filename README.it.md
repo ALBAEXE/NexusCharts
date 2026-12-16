@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.17-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.18-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.17 — Avvio più pulito dal computer
+### 🆕 Novità della 1.76.18 — Pannelli a prova di tastiera
+
+- ⌨️ Quando scrivi in un campo di un pannello (margini del grafico, alert, impostazioni), il campo sale sopra la tastiera.
+
+### In precedenza, nella 1.76.17 — Avvio più pulito dal computer
 
 - 📱 L’avviso con il QR per il telefono ora compare solo nelle schermate di accesso e registrazione, mai dentro l’app.
 
@@ -76,10 +80,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📱 Dal computer, un codice QR ti fa aprire NexusCharts sul telefono con una sola inquadratura.
 - 💻 La versione per computer è in arrivo.
 
-### In precedenza, nella 1.76.15 — Avvisi degli indicatori
+<details>
+<summary>In precedenza, nella 1.76.15 — Avvisi degli indicatori</summary>
 
 - 🔔 Gli indicatori non avvisano più da soli: tocca la campanella sull’indicatore e accendi solo le condizioni che vuoi.
 - 🕯️ Scegli «Ogni chiusura candela» o «Una volta»; la campanella diventa dorata quando un avviso è acceso.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.14 — Condizioni degli alert</summary>
@@ -95,14 +102,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔎 La ricerca trova gli strumenti anche per nome (Bitcoin, Oro, Euro, Nasdaq…).
 - 🌍 Avvisi degli indicatori nella tua lingua; stagionalità con scala in % e valori al tocco.
 - 💻 Sul computer: Esc chiude i pannelli, i due grafici restano visibili mentre disegni, passaggi del disegno più chiari e tante piccole correzioni.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.12 — Affidabilità</summary>
-
-- 🛠️ Controlli dietro le quinte perché codici di verifica ed email dell'account arrivino sempre.
-- 🔔 Le notifiche generali si contano solo sui dispositivi degli utenti.
 
 </details>
 
@@ -275,7 +274,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.17):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.18):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.17-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.18-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.17 — Sauberer Start am Computer
+### 🆕 Neu in 1.76.18 — Tastaturfreundliche Fenster
+
+- ⌨️ Wenn du in einem Feld eines Fensters tippst (Chart-Ränder, Alarme, Einstellungen), rückt das Feld über die Tastatur.
+
+### Vorher in 1.76.17 — Sauberer Start am Computer
 
 - 📱 Der Hinweis mit dem QR-Code fürs Handy erscheint jetzt nur auf den Anmelde- und Registrierungsseiten, nie in der App.
 
@@ -76,10 +80,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📱 Am Computer öffnet ein QR-Code NexusCharts mit einem Scan auf deinem Handy.
 - 💻 Die Computer-Version ist unterwegs.
 
-### Vorher in 1.76.15 — Indikator-Hinweise
+<details>
+<summary>Vorher in 1.76.15 — Indikator-Hinweise</summary>
 
 - 🔔 Indikatoren melden sich nicht mehr von selbst: Tippe auf die Glocke am Indikator und aktiviere nur die gewünschten Bedingungen.
 - 🕯️ Wähle „Bei jedem Kerzenschluss“ oder „Einmal“; die Glocke wird golden, wenn ein Hinweis aktiv ist.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.14 — Alarm-Bedingungen</summary>
@@ -95,14 +102,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔎 Die Suche findet Instrumente auch nach Namen (Bitcoin, Gold, Euro, Nasdaq…).
 - 🌍 Indikator-Hinweise in deiner Sprache; Saisonalität mit %-Skala und Werten beim Tippen.
 - 💻 Am Computer: Esc schließt Fenster, beide Charts bleiben beim Zeichnen sichtbar, klarere Zeichenschritte und viele kleine Korrekturen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.12 — Zuverlässigkeit</summary>
-
-- 🛠️ Prüfungen im Hintergrund, damit Bestätigungscodes und Konto-E-Mails immer ankommen.
-- 🔔 Allgemeine Mitteilungen werden nur auf Geräten der Nutzer gezählt.
 
 </details>
 
@@ -276,7 +275,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.17):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.18):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

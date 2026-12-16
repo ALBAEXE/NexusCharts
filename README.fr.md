@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.17-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.18-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.17 — Démarrage plus net sur ordinateur
+### 🆕 Nouveautés de la 1.76.18 — Panneaux adaptés au clavier
+
+- ⌨️ Quand tu écris dans un champ d’un panneau (marges du graphique, alertes, réglages), le champ remonte au-dessus du clavier.
+
+### Auparavant, dans la 1.76.17 — Démarrage plus net sur ordinateur
 
 - 📱 La note avec le QR pour le téléphone apparaît désormais seulement sur les écrans de connexion et d’inscription, jamais dans l’app.
 
@@ -76,10 +80,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📱 Depuis un ordinateur, un code QR ouvre NexusCharts sur ton téléphone en un seul scan.
 - 💻 La version ordinateur arrive.
 
-### Auparavant, dans la 1.76.15 — Alertes des indicateurs
+<details>
+<summary>Auparavant, dans la 1.76.15 — Alertes des indicateurs</summary>
 
 - 🔔 Les indicateurs n’alertent plus d’eux-mêmes : touche la cloche de l’indicateur et active seulement les conditions voulues.
 - 🕯️ Choisis « À chaque clôture de bougie » ou « Une fois » ; la cloche devient dorée quand une alerte est active.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.14 — Conditions des alertes</summary>
@@ -95,14 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔎 La recherche trouve aussi les instruments par leur nom (Bitcoin, Or, Euro, Nasdaq…).
 - 🌍 Alertes des indicateurs dans ta langue ; saisonnalité avec échelle en % et valeurs au toucher.
 - 💻 Sur ordinateur : Échap ferme les panneaux, les deux graphiques restent visibles pendant le dessin, étapes de dessin plus claires et de nombreuses petites corrections.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.12 — Fiabilité</summary>
-
-- 🛠️ Des contrôles en coulisses pour que les codes de vérification et les e-mails du compte arrivent toujours.
-- 🔔 Les notifications générales ne sont comptées que sur les appareils des utilisateurs.
 
 </details>
 
@@ -275,7 +274,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.17) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.18) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
