@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.23-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.24-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.23 — Icona di Solana aggiornata
+### 🆕 Novità della 1.76.24 — Stato del collegamento più chiaro
+
+- 🛰️ Se i prezzi in diretta si interrompono, una piccola pillola in alto mostra la riconnessione (o che sei offline) e ti avvisa quando tornano. Intanto grafici e disegni restano disponibili.
+
+### In precedenza, nella 1.76.23 — Icona di Solana aggiornata
 
 - 🪙 Solana ora mostra il suo logo attuale.
 
@@ -75,9 +79,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🔠 L’etichetta del prezzo attuale ora ha esattamente la stessa grandezza del testo degli assi, come su TradingView.
 
-### In precedenza, nella 1.76.21 — Etichette del prezzo come il testo degli assi
+<details>
+<summary>In precedenza, nella 1.76.21 — Etichette del prezzo come il testo degli assi</summary>
 
 - 🔠 L’etichetta del prezzo attuale (e quelle del secondo grafico e del paper trading) ora segue la grandezza del testo degli assi che scegli.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.20 — Margini del grafico corretti</summary>
@@ -90,13 +97,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.76.19 — Scritte dei riquadri leggibili</summary>
 
 - 🏷️ Le scritte dentro i riquadri degli indicatori (FVG, OB…) restano leggibili quando rimpicciolisci il grafico, anche se il riquadro diventa stretto.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.18 — Pannelli a prova di tastiera</summary>
-
-- ⌨️ Quando scrivi in un campo di un pannello (margini del grafico, alert, impostazioni), il campo sale sopra la tastiera.
 
 </details>
 
@@ -269,7 +269,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.23):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.24):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
