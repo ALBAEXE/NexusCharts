@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.20-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.21-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.20 — Chart margins fixed
+### 🆕 New in 1.76.21 — Price labels follow axis text size
+
+- 🔠 The current price label (and the second-chart and paper labels) now follow the axis text size you choose.
+
+### Previously in 1.76.20 — Chart margins fixed
 
 - 📐 Top, bottom and right margins (Appearance › Axes › Advanced) now apply to the chart right away.
 
@@ -75,9 +79,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🏷️ Labels inside indicator boxes (FVG, OB…) stay readable when you zoom out, even when the box gets narrow.
 
-### Previously in 1.76.18 — Keyboard-friendly panels
+<details>
+<summary>Previously in 1.76.18 — Keyboard-friendly panels</summary>
 
 - ⌨️ When you type in a panel field (chart margins, alerts, settings), the field moves above the keyboard.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.17 — Cleaner start on computer</summary>
@@ -91,14 +98,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📱 On a computer, a QR code lets you open NexusCharts on your phone in one scan.
 - 💻 The computer version is on its way.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.15 — Indicator alerts</summary>
-
-- 🔔 Indicators no longer alert on their own: tap the bell on an indicator to turn on only the conditions you want.
-- 🕯️ Choose Every candle close or Once; the bell turns gold when an alert is on.
 
 </details>
 
@@ -271,7 +270,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.20):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.21):
 
 - **First number**: big changes.
 - **Middle number**: new features.
