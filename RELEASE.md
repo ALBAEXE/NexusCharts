@@ -1,7 +1,7 @@
-# v1.76.21 — Price labels follow axis text size
+# v1.76.22 — Price label same size as axis text
 
 ### Fixed
-- The current-price label on the price scale (also on the second chart and the paper-trading axis labels) used a fixed font size. It now follows the axis text size set under Appearance › Axes, and stays centered on the price line.
+- The current-price label was 1 px larger than the axis text. It now uses exactly the axis text size (also on the second chart).
 
 ### Documentation
 - README updated in 5 languages.
