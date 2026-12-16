@@ -1,7 +1,7 @@
-# v1.76.22 — Price label same size as axis text
+# v1.76.23 — Updated Solana icon
 
-### Fixed
-- The current-price label was 1 px larger than the axis text. It now uses exactly the axis text size (also on the second chart).
+### Changed
+- The Solana (SOL) icon used an outdated design; it now shows the current logo (black circle with green, blue and purple bars).
 
 ### Documentation
 - README updated in 5 languages.

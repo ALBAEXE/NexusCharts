@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.22-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.23-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.22 — Étiquette du prix à la taille des axes
+### 🆕 Nouveautés de la 1.76.23 — Icône de Solana mise à jour
+
+- 🪙 Solana affiche maintenant son logo actuel.
+
+### Auparavant, dans la 1.76.22 — Étiquette du prix à la taille des axes
 
 - 🔠 L’étiquette du prix actuel a maintenant exactement la même taille que le texte des axes, comme sur TradingView.
 
@@ -75,9 +79,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔠 L’étiquette du prix actuel (et celles du second graphique et du paper trading) suit maintenant la taille du texte des axes que tu choisis.
 
-### Auparavant, dans la 1.76.20 — Marges du graphique corrigées
+<details>
+<summary>Auparavant, dans la 1.76.20 — Marges du graphique corrigées</summary>
 
 - 📐 Les marges en haut, en bas et à droite (Apparence › Axes › Avancé) s’appliquent maintenant tout de suite au graphique.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.19 — Étiquettes des boîtes lisibles</summary>
@@ -90,13 +97,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.76.18 — Panneaux adaptés au clavier</summary>
 
 - ⌨️ Quand tu écris dans un champ d’un panneau (marges du graphique, alertes, réglages), le champ remonte au-dessus du clavier.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.17 — Démarrage plus net sur ordinateur</summary>
-
-- 📱 La note avec le QR pour le téléphone apparaît désormais seulement sur les écrans de connexion et d’inscription, jamais dans l’app.
 
 </details>
 
@@ -269,7 +269,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.22) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.23) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
