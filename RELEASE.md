@@ -1,7 +1,7 @@
-# v1.76.18 — Keyboard-friendly panels
+# v1.76.19 — Readable box labels
 
 ### Fixed
-- Text fields inside panels and sheets (for example chart margins under Appearance › Grid › Advanced) were hidden by the on-screen keyboard; the panel now adds room and scrolls the field above the keyboard.
+- Text labels inside indicator boxes were clipped to the box width, so they were cut off when zooming out. Labels can now extend past the box horizontally (still clipped vertically and to the plot area), matching common charting behavior.
 
 ### Documentation
 - README updated in 5 languages.

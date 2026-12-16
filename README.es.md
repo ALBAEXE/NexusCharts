@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.18-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.19-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.18 — Paneles a prueba de teclado
+### 🆕 Novedades de la 1.76.19 — Etiquetas de cajas legibles
+
+- 🏷️ Las etiquetas dentro de las cajas de los indicadores (FVG, OB…) siguen legibles al alejar el gráfico, aunque la caja se estreche.
+
+### Anteriormente, en la 1.76.18 — Paneles a prueba de teclado
 
 - ⌨️ Al escribir en un campo de un panel (márgenes del gráfico, alertas, ajustes), el campo sube por encima del teclado.
 
@@ -75,10 +79,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📱 El aviso con el QR para el móvil ahora aparece solo en las pantallas de acceso y registro, nunca dentro de la app.
 
-### Anteriormente, en la 1.76.16 — Mejor en tu móvil
+<details>
+<summary>Anteriormente, en la 1.76.16 — Mejor en tu móvil</summary>
 
 - 📱 Desde el ordenador, un código QR te permite abrir NexusCharts en el móvil con un solo escaneo.
 - 💻 La versión para ordenador está en camino.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.15 — Avisos de los indicadores</summary>
@@ -93,15 +100,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🔔 Elige la condición de la alerta: Cruza, Por encima o Por debajo.
 - ✍️ Apóstrofos tipográficos uniformes en todos los idiomas.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.13 — Correcciones de vuestros reportes</summary>
-
-- 🔎 La búsqueda encuentra instrumentos también por nombre (Bitcoin, Oro, Euro, Nasdaq…).
-- 🌍 Avisos de los indicadores en tu idioma; estacionalidad con escala en % y valores al tocar.
-- 💻 En el ordenador: Esc cierra los paneles, los dos gráficos siguen visibles mientras dibujas, pasos del dibujo más claros y muchas pequeñas correcciones.
 
 </details>
 
@@ -274,7 +272,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.18):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.19):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

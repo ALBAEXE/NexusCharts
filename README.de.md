@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.18-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.19-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.18 — Tastaturfreundliche Fenster
+### 🆕 Neu in 1.76.19 — Lesbare Box-Beschriftungen
+
+- 🏷️ Beschriftungen in Indikator-Boxen (FVG, OB…) bleiben beim Herauszoomen lesbar, auch wenn die Box schmal wird.
+
+### Vorher in 1.76.18 — Tastaturfreundliche Fenster
 
 - ⌨️ Wenn du in einem Feld eines Fensters tippst (Chart-Ränder, Alarme, Einstellungen), rückt das Feld über die Tastatur.
 
@@ -75,10 +79,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📱 Der Hinweis mit dem QR-Code fürs Handy erscheint jetzt nur auf den Anmelde- und Registrierungsseiten, nie in der App.
 
-### Vorher in 1.76.16 — Am besten auf dem Handy
+<details>
+<summary>Vorher in 1.76.16 — Am besten auf dem Handy</summary>
 
 - 📱 Am Computer öffnet ein QR-Code NexusCharts mit einem Scan auf deinem Handy.
 - 💻 Die Computer-Version ist unterwegs.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.15 — Indikator-Hinweise</summary>
@@ -93,15 +100,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🔔 Wähle die Alarm-Bedingung: Kreuzt, Über oder Unter.
 - ✍️ Einheitliche typografische Apostrophe in allen Sprachen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.13 — Korrekturen aus euren Meldungen</summary>
-
-- 🔎 Die Suche findet Instrumente auch nach Namen (Bitcoin, Gold, Euro, Nasdaq…).
-- 🌍 Indikator-Hinweise in deiner Sprache; Saisonalität mit %-Skala und Werten beim Tippen.
-- 💻 Am Computer: Esc schließt Fenster, beide Charts bleiben beim Zeichnen sichtbar, klarere Zeichenschritte und viele kleine Korrekturen.
 
 </details>
 
@@ -275,7 +273,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.18):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.19):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.18-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.19-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.18 — Keyboard-friendly panels
+### 🆕 New in 1.76.19 — Readable box labels
+
+- 🏷️ Labels inside indicator boxes (FVG, OB…) stay readable when you zoom out, even when the box gets narrow.
+
+### Previously in 1.76.18 — Keyboard-friendly panels
 
 - ⌨️ When you type in a panel field (chart margins, alerts, settings), the field moves above the keyboard.
 
@@ -75,10 +79,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📱 The phone QR note now appears only on the sign-in and sign-up screens, never inside the app.
 
-### Previously in 1.76.16 — Best on your phone
+<details>
+<summary>Previously in 1.76.16 — Best on your phone</summary>
 
 - 📱 On a computer, a QR code lets you open NexusCharts on your phone in one scan.
 - 💻 The computer version is on its way.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.15 — Indicator alerts</summary>
@@ -93,15 +100,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🔔 Choose the alert condition: Crosses, Above or Below.
 - ✍️ Consistent typographic apostrophes in every language.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.13 — Fixes from your reports</summary>
-
-- 🔎 Search finds instruments by name too (Bitcoin, Gold, Euro, Nasdaq…).
-- 🌍 Indicator alerts in your language; seasonality with a % scale and values on touch.
-- 💻 On computer: Esc closes panels, both charts stay visible while drawing, clearer drawing steps and many small fixes.
 
 </details>
 
@@ -274,7 +272,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.18):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.19):
 
 - **First number**: big changes.
 - **Middle number**: new features.
