@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.33-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.34-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.33 — Aufgeräumter Chart-Kopf
+### 🆕 Neu in 1.76.34 — Markt-Umlaufbahn und besseres Bar Replay
+
+- 🛰️ Neuer Marktstatus: Ein kleiner Planet mit Satellit zeigt, ob der Markt geöffnet ist. Tippe darauf für eine 24-Stunden-Umlaufbahn in der Zeit deines Telefons mit der verbleibenden Zeit bis zur Öffnung oder Schließung.
+- ✏️ Du kannst während des Bar Replay zeichnen, auch im Bereich der noch kommenden Kerzen. Die Zeichnungen bleiben an ihrem Platz.
+- 🎯 Die Auswahl einer neuen Kerze startet dort, wo das Replay stand, und die Beschriftungen überlappen nicht mehr.
+
+### Vorher in 1.76.33 — Aufgeräumter Chart-Kopf
 
 - 🏷️ Der Name des Instruments ist immer vollständig zu sehen, in zwei kompakten Zeilen und in gleichbleibender Größe.
 - 📏 Die OHLC-Zeile ist leichter und lässt mehr Platz für die Kerzen.
@@ -77,11 +83,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - ✨ Einfachere Texte auf dem Anmeldebildschirm, in allen 5 Sprachen.
 
-### Vorher in 1.76.31 — Planwechsel klarer gelöst
+<details>
+<summary>Vorher in 1.76.31 — Planwechsel klarer gelöst</summary>
 
 - ⏸️ Paper Trading: Ändert sich dein Plan, werden Konten über dem Limit pausiert und nicht gelöscht. Du wählst, welches aktiv bleibt, und schließt offene Trades, wann du willst.
 - 🔔 Indikator-Alarme folgen dem Limit deines Plans und stehen unter „Deine Nutzung“.
 - 🔒 Volume Profile, eigene Zeitrahmen und Skripte auf dem Chart werden mit dem Plan pausiert und kommen beim Upgrade von selbst zurück.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.30 — Datumsauswahl im Replay verbessert</summary>
@@ -94,14 +103,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.76.29 — Face-ID-Zeile korrigiert</summary>
 
 - 🙂 Konto: Die Face-ID-Zeile behält ihre normale Form, auch nach der Auswahl der Profil-Kacheln.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.28 — Die Startsprache folgt dem Telefon</summary>
-
-- 🌍 Beim ersten Start nutzt die App die erste bevorzugte Sprache des Telefons, die sie kennt.
-- 🇬🇧 Ist noch keine deiner Sprachen verfügbar, startet die App auf Englisch.
 
 </details>
 
@@ -273,7 +274,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.33):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.34):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

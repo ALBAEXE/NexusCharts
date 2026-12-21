@@ -1,12 +1,12 @@
-# v1.76.33 — Cleaner chart header
+# v1.76.34 — Market orbit and better Bar Replay
 
-### Changed
-- Chart header: symbol and description are now on two compact lines, always shown in full and taking much less width.
-- The OHLC row is narrower and lighter.
-- Chart settings › Legend: "Chart values" is now called "OHLC values" (5 languages).
+### New
+- Market status: a small planet with a satellite replaces the dot next to the symbol. Its sheet shows a 24-hour orbit in local time, the countdown to the next open or close and the week.
+- Bar Replay: drawing tools are available during the replay, also beyond the last visible candle.
 
 ### Fixed
-- The instrument name could become large and cut off after switching between screens. Its size is now fixed.
+- Bar Replay: choosing a new candle restarts from the replay position instead of the latest candle.
+- Bar Replay: labels no longer overlap the time axis, the date label or the scroll button.
 
 ### Documentation
 - README updated in 5 languages.
