@@ -1,10 +1,8 @@
-# v1.76.26 — Smoother details, Compare and panels
+# v1.76.27 — Lost code request through the NexusCharts channel
 
-### Fixed
-- Symbol details: Bid and Ask are now taken from the same live price shown on the page, so they update together instead of lagging a few seconds behind.
-- Watchlist: the category tabs now scroll to their section even when the list already contains instruments.
-- Compare: besides the Watchlist symbols, the panel now lists every other instrument with a search field, so it is no longer empty when the Watchlist holds a single symbol.
-- Desktop: Esc now also closes the symbol and timeframe wheel without changing the selection; the Timeframe sheet has a close button.
+### Changed
+- "Lost your code?" on the sign-in screen now opens the direct messages of the official NexusCharts Telegram channel, with the request message in the user's language (it, en, es, fr, de).
+- The request message is also copied to the clipboard, with a short note, so it can be pasted if Telegram does not pre-fill it.
 
 ### Documentation
 - README updated in 5 languages.
