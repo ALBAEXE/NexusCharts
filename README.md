@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.25-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.26-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.25 — Indicators see your full history
+### 🆕 New in 1.76.26 — Smoother details, Compare and panels
+
+- 💹 Symbol details: Bid and Ask now update together with the live price.
+- 🗂️ Watchlist: the category tabs take you straight to their section.
+- 🔀 Compare: search any symbol, even with only one symbol in your Watchlist.
+- ⌨️ On computer: Esc closes every panel and the Timeframe sheet has an X to close it.
+
+### Previously in 1.76.25 — Indicators see your full history
 
 - 📚 When you open a chart it now loads the history of your plan (Free 10,000 candles, Advanced 30,000, Premium up to 50,000), so indicators find older zones that are still valid.
 
@@ -75,9 +82,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🛰️ If live prices drop, a small status pill shows the reconnection (or that you're offline) and tells you when prices are back. Charts and drawings stay available meanwhile.
 
-### Previously in 1.76.23 — Updated Solana icon
+<details>
+<summary>Previously in 1.76.23 — Updated Solana icon</summary>
 
 - 🪙 Solana now shows its current logo.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.22 — Price label same size as axis text</summary>
@@ -90,13 +100,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.76.21 — Price labels follow axis text size</summary>
 
 - 🔠 The current price label (and the second-chart and paper labels) now follow the axis text size you choose.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.20 — Chart margins fixed</summary>
-
-- 📐 Top, bottom and right margins (Appearance › Axes › Advanced) now apply to the chart right away.
 
 </details>
 
@@ -269,7 +272,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.25):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.26):
 
 - **First number**: big changes.
 - **Middle number**: new features.

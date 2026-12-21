@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.25-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.26-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.25 — Les indicateurs voient tout l’historique
+### 🆕 Nouveautés de la 1.76.26 — Détails, Comparer et panneaux plus pratiques
+
+- 💹 Détails du symbole : Bid et Ask se mettent à jour avec le prix en direct.
+- 🗂️ Watchlist : les onglets de catégorie mènent directement à leur section.
+- 🔀 Comparer : recherche n’importe quel symbole, même avec un seul symbole dans la Watchlist.
+- ⌨️ Sur ordinateur : Échap ferme tous les panneaux et la fenêtre des unités de temps a un X pour la fermer.
+
+### Auparavant, dans la 1.76.25 — Les indicateurs voient tout l’historique
 
 - 📚 À l’ouverture, le graphique charge l’historique de ta formule (Gratuit 10 000 bougies, Advanced 30 000, Premium jusqu’à 50 000) : les indicateurs trouvent aussi les anciennes zones encore valides.
 
@@ -75,9 +82,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🛰️ Si les prix en direct s’interrompent, une petite pastille en haut montre la reconnexion (ou que tu es hors ligne) et te prévient quand ils reviennent. Graphiques et dessins restent disponibles.
 
-### Auparavant, dans la 1.76.23 — Icône de Solana mise à jour
+<details>
+<summary>Auparavant, dans la 1.76.23 — Icône de Solana mise à jour</summary>
 
 - 🪙 Solana affiche maintenant son logo actuel.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.22 — Étiquette du prix à la taille des axes</summary>
@@ -90,13 +100,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.76.21 — Étiquettes de prix comme le texte des axes</summary>
 
 - 🔠 L’étiquette du prix actuel (et celles du second graphique et du paper trading) suit maintenant la taille du texte des axes que tu choisis.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.20 — Marges du graphique corrigées</summary>
-
-- 📐 Les marges en haut, en bas et à droite (Apparence › Axes › Avancé) s’appliquent maintenant tout de suite au graphique.
 
 </details>
 
@@ -269,7 +272,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.25) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.26) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
