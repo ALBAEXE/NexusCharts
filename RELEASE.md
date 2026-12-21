@@ -1,8 +1,9 @@
-# v1.76.27 — Lost code request through the NexusCharts channel
+# v1.76.28 — Starting language follows your phone
 
 ### Changed
-- "Lost your code?" on the sign-in screen now opens the direct messages of the official NexusCharts Telegram channel, with the request message in the user's language (it, en, es, fr, de).
-- The request message is also copied to the clipboard, with a short note, so it can be pasted if Telegram does not pre-fill it.
+- When no language has been chosen, the app now goes through the phone's preferred languages in order and uses the first one it supports (it, en, es, fr, de). New languages are picked up automatically when they are added.
+- If none of the phone's languages is supported, the app starts in English instead of Italian.
+- A language chosen manually still takes priority.
 
 ### Documentation
 - README updated in 5 languages.
