@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.30-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.76.31-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.76.30 — Selector de fecha del Replay mejorado
+### 🆕 Novedades de la 1.76.31 — Cambio de plan más claro
+
+- ⏸️ Paper trading: si cambia tu plan, las cuentas que superan el límite quedan en pausa y no se borran. Tú eliges cuál mantener activa y cierras las operaciones abiertas cuando quieras.
+- 🔔 Las alertas de indicadores siguen el límite del plan y aparecen en «Tu uso».
+- 🔒 Volume Profile, temporalidades personalizadas y scripts ya en el gráfico quedan en pausa con el plan y vuelven solos al subir de plan.
+
+### Anteriormente, en la 1.76.30 — Selector de fecha del Replay mejorado
 
 - 📅 Bar Replay: el campo de fecha se queda dentro de su panel y la fecha aparece centrada.
 
@@ -75,10 +81,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🙂 Cuenta: la fila de Face ID mantiene su forma normal, incluso después de elegir los recuadros del Perfil.
 
-### Anteriormente, en la 1.76.28 — El idioma inicial sigue al teléfono
+<details>
+<summary>Anteriormente, en la 1.76.28 — El idioma inicial sigue al teléfono</summary>
 
 - 🌍 En el primer inicio la app usa el primero de los idiomas preferidos del teléfono que conoce.
 - 🇬🇧 Si ninguno de tus idiomas está disponible todavía, la app empieza en inglés.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.27 — Solicitud del código a través del canal NexusCharts</summary>
@@ -95,13 +104,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🗂️ Watchlist: las pestañas de categoría llevan directamente a su sección.
 - 🔀 Comparar: busca cualquier símbolo, incluso con un solo símbolo en la Watchlist.
 - ⌨️ En ordenador: Esc cierra todos los paneles y la hoja de Temporalidad tiene una X para cerrarla.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.25 — Los indicadores ven todo el historial</summary>
-
-- 📚 Al abrir el gráfico se carga el historial de tu plan (Gratis 10.000 velas, Advanced 30.000, Premium hasta 50.000): los indicadores encuentran también las zonas antiguas aún válidas.
 
 </details>
 
@@ -274,7 +276,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.30):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.76.31):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

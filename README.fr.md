@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.30-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.31-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.30 — Choix de la date du Replay corrigé
+### 🆕 Nouveautés de la 1.76.31 — Changement de formule plus clair
+
+- ⏸️ Paper trading : si ta formule change, les comptes au-delà de la limite passent en pause et ne sont pas supprimés. Tu choisis lequel garder actif et tu clôtures les positions ouvertes quand tu veux.
+- 🔔 Les alertes d’indicateurs suivent la limite de la formule et apparaissent dans « Ton utilisation ».
+- 🔒 Volume Profile, unités de temps personnalisées et scripts déjà sur le graphique passent en pause avec la formule et reviennent tout seuls.
+
+### Auparavant, dans la 1.76.30 — Choix de la date du Replay corrigé
 
 - 📅 Bar Replay : le champ de date reste dans son panneau et la date est centrée.
 
@@ -75,10 +81,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🙂 Compte : la ligne Face ID garde sa forme normale, même après avoir choisi les cases du Profil.
 
-### Auparavant, dans la 1.76.28 — La langue de départ suit le téléphone
+<details>
+<summary>Auparavant, dans la 1.76.28 — La langue de départ suit le téléphone</summary>
 
 - 🌍 Au premier lancement, l’app utilise la première des langues préférées du téléphone qu’elle connaît.
 - 🇬🇧 Si aucune de tes langues n’est encore disponible, l’app démarre en anglais.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.27 — Demande de code via la chaîne NexusCharts</summary>
@@ -95,13 +104,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🗂️ Watchlist : les onglets de catégorie mènent directement à leur section.
 - 🔀 Comparer : recherche n’importe quel symbole, même avec un seul symbole dans la Watchlist.
 - ⌨️ Sur ordinateur : Échap ferme tous les panneaux et la fenêtre des unités de temps a un X pour la fermer.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.25 — Les indicateurs voient tout l’historique</summary>
-
-- 📚 À l’ouverture, le graphique charge l’historique de ta formule (Gratuit 10 000 bougies, Advanced 30 000, Premium jusqu’à 50 000) : les indicateurs trouvent aussi les anciennes zones encore valides.
 
 </details>
 
@@ -274,7 +276,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.30) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.31) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

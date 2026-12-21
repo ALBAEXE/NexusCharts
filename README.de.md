@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.30-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.31-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.30 — Datumsauswahl im Replay verbessert
+### 🆕 Neu in 1.76.31 — Planwechsel klarer gelöst
+
+- ⏸️ Paper Trading: Ändert sich dein Plan, werden Konten über dem Limit pausiert und nicht gelöscht. Du wählst, welches aktiv bleibt, und schließt offene Trades, wann du willst.
+- 🔔 Indikator-Alarme folgen dem Limit deines Plans und stehen unter „Deine Nutzung“.
+- 🔒 Volume Profile, eigene Zeitrahmen und Skripte auf dem Chart werden mit dem Plan pausiert und kommen beim Upgrade von selbst zurück.
+
+### Vorher in 1.76.30 — Datumsauswahl im Replay verbessert
 
 - 📅 Bar Replay: Das Datumsfeld bleibt in seinem Fenster und das Datum ist zentriert.
 
@@ -75,10 +81,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🙂 Konto: Die Face-ID-Zeile behält ihre normale Form, auch nach der Auswahl der Profil-Kacheln.
 
-### Vorher in 1.76.28 — Die Startsprache folgt dem Telefon
+<details>
+<summary>Vorher in 1.76.28 — Die Startsprache folgt dem Telefon</summary>
 
 - 🌍 Beim ersten Start nutzt die App die erste bevorzugte Sprache des Telefons, die sie kennt.
 - 🇬🇧 Ist noch keine deiner Sprachen verfügbar, startet die App auf Englisch.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.27 — Code-Anfrage über den NexusCharts-Kanal</summary>
@@ -95,13 +104,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🗂️ Watchlist: Die Kategorie-Tabs springen direkt zu ihrem Abschnitt.
 - 🔀 Vergleichen: Suche jedes Symbol, auch mit nur einem Symbol in der Watchlist.
 - ⌨️ Am Computer: Esc schließt alle Fenster und das Zeiteinheit-Fenster hat ein X zum Schließen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.25 — Indikatoren sehen die ganze Historie</summary>
-
-- 📚 Beim Öffnen lädt der Chart die Historie deines Plans (Gratis 10.000 Kerzen, Advanced 30.000, Premium bis 50.000): Indikatoren finden auch ältere, noch gültige Zonen.
 
 </details>
 
@@ -275,7 +277,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.30):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.31):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
