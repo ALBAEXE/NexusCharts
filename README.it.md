@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.31-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.32-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.31 — Cambio di piano più chiaro
+### 🆕 Novità della 1.76.32 — Schermata di accesso più chiara
+
+- ✨ Testi più semplici nella schermata di accesso, in tutte e 5 le lingue.
+
+### In precedenza, nella 1.76.31 — Cambio di piano più chiaro
 
 - ⏸️ Paper trading: se il piano cambia, i conti oltre il limite vanno in pausa e non si cancellano. Scegli tu quale tenere attivo e chiudi le operazioni aperte quando vuoi.
 - 🔔 Gli alert degli indicatori seguono il limite del piano e compaiono in «Il tuo utilizzo».
@@ -77,9 +81,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📅 Bar Replay: il campo di «Scegli data» resta dentro il suo riquadro e la data è centrata.
 
-### In precedenza, nella 1.76.29 — Riga del Face ID corretta
+<details>
+<summary>In precedenza, nella 1.76.29 — Riga del Face ID corretta</summary>
 
 - 🙂 Account: la riga del Face ID mantiene la sua forma normale, anche dopo aver scelto i riquadri del Profilo.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.28 — La lingua iniziale segue il telefono</summary>
@@ -94,16 +101,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 💬 «Codice perso?» ora apre i messaggi diretti del canale Telegram ufficiale NexusCharts.
 - 📋 Il messaggio di richiesta viene anche copiato, così puoi incollarlo se non è già scritto.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.26 — Dettagli, Confronta e pannelli più comodi</summary>
-
-- 💹 Dettagli simbolo: Bid e Ask si aggiornano insieme al prezzo in diretta.
-- 🗂️ Watchlist: le schede delle categorie portano subito alla loro sezione.
-- 🔀 Confronta: cerca qualsiasi simbolo, anche con un solo simbolo in Watchlist.
-- ⌨️ Su computer: Esc chiude tutti i pannelli e il foglio Timeframe ha la X per chiuderlo.
 
 </details>
 
@@ -230,8 +227,6 @@ Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pi
 
 Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere con username o email e password: ritrovi watchlist, disegni, indicatori, script, layout e alert.
 
-Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX-XXXX`): funziona su un solo dispositivo.
-
 > 💬 Serve aiuto? Scrivi a **support@nexuscharts.app**.
 
 ---
@@ -255,7 +250,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 - 👤 Per l'account servono solo **username, email e password**. La password non la vediamo mai: sul server c'è solo una sua impronta cifrata.
 - 📜 Tutti i dettagli sono nell'**[Informativa Privacy](https://nexuscharts.app/privacy.html)**.
-- ☁️ Con l'account watchlist, disegni, layout, indicatori, script, alert e impostazioni sono salvati **nel tuo account** e li ritrovi su ogni dispositivo; quando esci spariscono dal dispositivo. Lingua, tema e notifiche restano sul dispositivo. Con il codice amico tutto resta solo sul dispositivo.
+- ☁️ Con l'account watchlist, disegni, layout, indicatori, script, alert e impostazioni sono salvati **nel tuo account** e li ritrovi su ogni dispositivo; quando esci spariscono dal dispositivo. Lingua, tema e notifiche restano sul dispositivo.
 - 🙂 **Face ID** usa una passkey: il tuo volto non lascia mai il telefono, al server arriva solo una firma.
 - 🖥️ Per ogni accesso salviamo tipo di dispositivo, app o browser, sistema e **città approssimativa** (dalla connessione, niente GPS): li vedi in **Sessioni attive** e puoi disconnettere gli altri dispositivi.
 - 📡 Il server dati conserva solo i prezzi di mercato: nessun indirizzo IP e nessun dato personale.
@@ -269,14 +264,14 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 ## 🏗️ Come è fatta
 
 - 🖥️ **L'app** (quello che vedi sullo schermo) sta in questo repository ed è pubblicata come web app.
-- ⚙️ **Il motore** gira su Cloudflare: un **server degli account** (registrazione, accesso, email e i dati del tuo account), un **server dati** che manda i prezzi in diretta e conserva lo storico delle candele, e un server per i codici amico e gli alert. Sono gestiti a parte e non fanno parte di questo repository.
+- ⚙️ **Il motore** gira su Cloudflare: un **server degli account** (registrazione, accesso, email e i dati del tuo account), un **server dati** che manda i prezzi in diretta e conserva lo storico delle candele, e un server per gli alert. Sono gestiti a parte e non fanno parte di questo repository.
 - 🔐 Chiavi e password stanno solo nelle impostazioni cifrate del motore, mai nel codice.
 
 ---
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.31):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.32):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -309,11 +304,6 @@ Sì. Incolla lo script nell'Editor script, salvalo e aggiungilo da I miei script
 <details>
 <summary><b>Gli alert funzionano ad app chiusa?</b></summary>
 Sì, con le notifiche push attive. Su iPhone l'app deve essere installata sulla schermata Home.
-</details>
-
-<details>
-<summary><b>Il codice amico dice che è già usato su un altro dispositivo.</b></summary>
-Ogni codice amico funziona su un solo dispositivo. Su un altro dispositivo entra con un account NexusCharts gratuito: funziona su tutti i tuoi dispositivi.
 </details>
 
 <details>

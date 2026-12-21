@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.31-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.32-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.31 — Clearer plan changes
+### 🆕 New in 1.76.32 — Clearer sign-in screen
+
+- ✨ Simpler texts on the sign-in screen, in all 5 languages.
+
+### Previously in 1.76.31 — Clearer plan changes
 
 - ⏸️ Paper trading: if your plan changes, accounts over the limit are paused, never deleted. Choose which one to keep active and close open trades whenever you want.
 - 🔔 Indicator alerts now follow your plan's limit and appear in "Your usage".
@@ -77,9 +81,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 📅 Bar Replay: the date field in "Choose date" stays inside its panel and the date is centred.
 
-### Previously in 1.76.29 — Face ID row fixed
+<details>
+<summary>Previously in 1.76.29 — Face ID row fixed</summary>
 
 - 🙂 Account: the Face ID row keeps its normal shape, even after choosing the Profile tiles.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.28 — Starting language follows your phone</summary>
@@ -94,16 +101,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 💬 "Lost your code?" now opens the direct messages of the official NexusCharts Telegram channel.
 - 📋 The request message is also copied, so you can paste it if it isn't already typed.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.26 — Smoother details, Compare and panels</summary>
-
-- 💹 Symbol details: Bid and Ask now update together with the live price.
-- 🗂️ Watchlist: the category tabs take you straight to their section.
-- 🔀 Compare: search any symbol, even with only one symbol in your Watchlist.
-- ⌨️ On computer: Esc closes every panel and the Timeframe sheet has an X to close it.
 
 </details>
 
@@ -230,8 +227,6 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 
 From then on the app signs you in by itself. On a new phone just sign in with your username or email and password: you'll find your watchlists, drawings, indicators, scripts, layouts and alerts.
 
-Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it works on one device only.
-
 > 💬 Need help? Write to **support@nexuscharts.app**.
 
 ---
@@ -255,7 +250,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 - 👤 An account needs only a **username, email and password**. We never see your password: the server keeps only an encrypted fingerprint of it.
 - 📜 All the details are in the **[Privacy Policy](https://nexuscharts.app/privacy.html)**.
-- ☁️ With an account, watchlists, drawings, layouts, indicators, scripts, alerts and settings are saved **in your account** and you find them on every device; when you sign out they are removed from the device. Language, theme and notifications stay on the device. With a friend code everything stays only on the device.
+- ☁️ With an account, watchlists, drawings, layouts, indicators, scripts, alerts and settings are saved **in your account** and you find them on every device; when you sign out they are removed from the device. Language, theme and notifications stay on the device.
 - 🙂 **Face ID** uses a passkey: your face never leaves your phone, the server only receives a signature.
 - 🖥️ For each sign-in we store the device type, app or browser, system and **approximate city** (from the connection, no GPS): you see them in **Active sessions** and can sign out your other devices.
 - 📡 The data server stores only market prices: no IP addresses and no personal data.
@@ -269,14 +264,14 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 ## 🏗️ How it's built
 
 - 🖥️ **The app** (what you see on your screen) lives in this repository and is published as a web app.
-- ⚙️ **The engine** runs on Cloudflare: an **account server** (sign-up, sign-in, emails and your account data), a **data server** that streams live prices and keeps the candle history, and a server for friend codes and alerts. They are managed separately and are not part of this repository.
+- ⚙️ **The engine** runs on Cloudflare: an **account server** (sign-up, sign-in, emails and your account data), a **data server** that streams live prices and keeps the candle history, and a server for alerts. They are managed separately and are not part of this repository.
 - 🔐 Keys and passwords live only in the engine's encrypted settings, never in the code.
 
 ---
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.31):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.32):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -309,11 +304,6 @@ Yes. Paste your script in the Script editor, save it and add it from My scripts.
 <details>
 <summary><b>Do price alerts work when the app is closed?</b></summary>
 Yes, with push notifications on. On iPhone the app must be installed on the Home Screen.
-</details>
-
-<details>
-<summary><b>My friend code says it's already used on another device.</b></summary>
-Each friend code works on one device only. On another device, sign in with a free NexusCharts account: it works on all your devices.
 </details>
 
 <details>

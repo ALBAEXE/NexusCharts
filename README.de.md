@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.31-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.32-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.31 — Planwechsel klarer gelöst
+### 🆕 Neu in 1.76.32 — Klarerer Anmeldebildschirm
+
+- ✨ Einfachere Texte auf dem Anmeldebildschirm, in allen 5 Sprachen.
+
+### Vorher in 1.76.31 — Planwechsel klarer gelöst
 
 - ⏸️ Paper Trading: Ändert sich dein Plan, werden Konten über dem Limit pausiert und nicht gelöscht. Du wählst, welches aktiv bleibt, und schließt offene Trades, wann du willst.
 - 🔔 Indikator-Alarme folgen dem Limit deines Plans und stehen unter „Deine Nutzung“.
@@ -77,9 +81,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📅 Bar Replay: Das Datumsfeld bleibt in seinem Fenster und das Datum ist zentriert.
 
-### Vorher in 1.76.29 — Face-ID-Zeile korrigiert
+<details>
+<summary>Vorher in 1.76.29 — Face-ID-Zeile korrigiert</summary>
 
 - 🙂 Konto: Die Face-ID-Zeile behält ihre normale Form, auch nach der Auswahl der Profil-Kacheln.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.28 — Die Startsprache folgt dem Telefon</summary>
@@ -94,16 +101,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 💬 „Code verloren?“ öffnet jetzt die Direktnachrichten des offiziellen NexusCharts-Telegram-Kanals.
 - 📋 Die Anfragenachricht wird auch kopiert, damit du sie einfügen kannst, falls sie noch nicht dasteht.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.26 — Details, Vergleichen und Fenster einfacher</summary>
-
-- 💹 Symboldetails: Bid und Ask aktualisieren sich zusammen mit dem Live-Kurs.
-- 🗂️ Watchlist: Die Kategorie-Tabs springen direkt zu ihrem Abschnitt.
-- 🔀 Vergleichen: Suche jedes Symbol, auch mit nur einem Symbol in der Watchlist.
-- ⌨️ Am Computer: Esc schließt alle Fenster und das Zeiteinheit-Fenster hat ein X zum Schließen.
 
 </details>
 
@@ -231,8 +228,6 @@ Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips,
 
 Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich einfach mit Benutzername oder E-Mail und Passwort an: Watchlist, Zeichnungen, Indikatoren, Skripte, Layouts und Alarme sind alle wieder da.
 
-Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein (Format `XXXX-XXXX`): Er funktioniert auf nur einem Gerät.
-
 > 💬 Brauchst du Hilfe? Schreib an **support@nexuscharts.app**.
 
 ---
@@ -256,7 +251,7 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 
 - 👤 Für ein Konto braucht es nur **Benutzername, E-Mail und Passwort**. Dein Passwort sehen wir nie: Auf dem Server liegt nur ein verschlüsselter Fingerabdruck davon.
 - 📜 Alle Details stehen in der **[Datenschutzerklärung](https://nexuscharts.app/privacy.html)**.
-- ☁️ Mit einem Konto werden Watchlist, Zeichnungen, Layouts, Indikatoren, Skripte, Alarme und Einstellungen **in deinem Konto** gespeichert und du findest sie auf jedem Gerät; beim Abmelden werden sie vom Gerät entfernt. Sprache, Design und Benachrichtigungen bleiben auf dem Gerät. Mit einem Freundescode bleibt alles nur auf dem Gerät.
+- ☁️ Mit einem Konto werden Watchlist, Zeichnungen, Layouts, Indikatoren, Skripte, Alarme und Einstellungen **in deinem Konto** gespeichert und du findest sie auf jedem Gerät; beim Abmelden werden sie vom Gerät entfernt. Sprache, Design und Benachrichtigungen bleiben auf dem Gerät.
 - 🙂 **Face ID** nutzt einen Passkey: Dein Gesicht verlässt nie das Telefon, der Server erhält nur eine Signatur.
 - 🖥️ Für jede Anmeldung speichern wir Gerätetyp, App oder Browser, System und **ungefähre Stadt** (aus der Verbindung, kein GPS): du siehst sie unter **Aktive Sitzungen** und kannst deine anderen Geräte abmelden.
 - 📡 Der Datenserver speichert nur Marktpreise: keine IP-Adressen und keine persönlichen Daten.
@@ -270,14 +265,14 @@ Du hast einen **Freundescode**? Tippe auf **Mit Code eintreten** und gib ihn ein
 ## 🏗️ Wie es gebaut ist
 
 - 🖥️ **Die App** (was du auf dem Bildschirm siehst) liegt in diesem Repository und wird als Web-App veröffentlicht.
-- ⚙️ **Die Engine** läuft auf Cloudflare: ein **Kontoserver** (Registrierung, Anmeldung, E-Mails und die Daten deines Kontos), ein **Datenserver**, der die Live-Preise liefert und den Kerzenverlauf speichert, und ein Server für Freundescodes und Alarme. Sie werden getrennt verwaltet und sind nicht Teil dieses Repositorys.
+- ⚙️ **Die Engine** läuft auf Cloudflare: ein **Kontoserver** (Registrierung, Anmeldung, E-Mails und die Daten deines Kontos), ein **Datenserver**, der die Live-Preise liefert und den Kerzenverlauf speichert, und ein Server für Alarme. Sie werden getrennt verwaltet und sind nicht Teil dieses Repositorys.
 - 🔐 Schlüssel und Passwörter liegen nur in den verschlüsselten Einstellungen der Engine, nie im Code.
 
 ---
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.31):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.32):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -310,11 +305,6 @@ Ja. Füge dein Skript im Skript-Editor ein, speichere es und füge es über Mein
 <details>
 <summary><b>Funktionieren Preisalarme bei geschlossener App?</b></summary>
 Ja, mit aktiven Push-Benachrichtigungen. Auf dem iPhone muss die App auf dem Home-Bildschirm installiert sein.
-</details>
-
-<details>
-<summary><b>Mein Freundescode wird angeblich schon auf einem anderen Gerät verwendet.</b></summary>
-Jeder Freundescode gilt nur auf einem Gerät. Auf einem anderen Gerät meldest du dich mit einem kostenlosen NexusCharts-Konto an: Es funktioniert auf allen deinen Geräten.
 </details>
 
 <details>

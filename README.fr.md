@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.31-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.32-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.31 — Changement de formule plus clair
+### 🆕 Nouveautés de la 1.76.32 — Écran de connexion plus clair
+
+- ✨ Des textes plus simples sur l’écran de connexion, dans les 5 langues.
+
+### Auparavant, dans la 1.76.31 — Changement de formule plus clair
 
 - ⏸️ Paper trading : si ta formule change, les comptes au-delà de la limite passent en pause et ne sont pas supprimés. Tu choisis lequel garder actif et tu clôtures les positions ouvertes quand tu veux.
 - 🔔 Les alertes d’indicateurs suivent la limite de la formule et apparaissent dans « Ton utilisation ».
@@ -77,9 +81,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 📅 Bar Replay : le champ de date reste dans son panneau et la date est centrée.
 
-### Auparavant, dans la 1.76.29 — Ligne Face ID corrigée
+<details>
+<summary>Auparavant, dans la 1.76.29 — Ligne Face ID corrigée</summary>
 
 - 🙂 Compte : la ligne Face ID garde sa forme normale, même après avoir choisi les cases du Profil.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.28 — La langue de départ suit le téléphone</summary>
@@ -94,16 +101,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 💬 « Code perdu ? » ouvre maintenant les messages directs de la chaîne Telegram officielle NexusCharts.
 - 📋 Le message de demande est aussi copié, pour le coller s’il n’est pas déjà écrit.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.26 — Détails, Comparer et panneaux plus pratiques</summary>
-
-- 💹 Détails du symbole : Bid et Ask se mettent à jour avec le prix en direct.
-- 🗂️ Watchlist : les onglets de catégorie mènent directement à leur section.
-- 🔀 Comparer : recherche n’importe quel symbole, même avec un seul symbole dans la Watchlist.
-- ⌨️ Sur ordinateur : Échap ferme tous les panneaux et la fenêtre des unités de temps a un X pour la fermer.
 
 </details>
 
@@ -230,8 +227,6 @@ La **Règle** mesure entre deux points l'écart de prix et en %, ticks et pips, 
 
 Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi avec ton pseudo ou ton e-mail et ton mot de passe : tu retrouves ta watchlist, tes dessins, indicateurs, scripts, mises en page et alertes.
 
-Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXXX-XXXX`) : il fonctionne sur un seul appareil.
-
 > 💬 Besoin d'aide ? Écris à **support@nexuscharts.app**.
 
 ---
@@ -255,7 +250,7 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 
 - 👤 Un compte demande seulement un **pseudo, un e-mail et un mot de passe**. Nous ne voyons jamais ton mot de passe : le serveur n'en garde qu'une empreinte chiffrée.
 - 📜 Tous les détails sont dans la **[Politique de Confidentialité](https://nexuscharts.app/privacy.html)**.
-- ☁️ Avec un compte, watchlist, dessins, mises en page, indicateurs, scripts, alertes et réglages sont enregistrés **dans ton compte** et tu les retrouves sur chaque appareil ; quand tu te déconnectes, ils disparaissent de l'appareil. La langue, le thème et les notifications restent sur l'appareil. Avec un code ami, tout reste uniquement sur l'appareil.
+- ☁️ Avec un compte, watchlist, dessins, mises en page, indicateurs, scripts, alertes et réglages sont enregistrés **dans ton compte** et tu les retrouves sur chaque appareil ; quand tu te déconnectes, ils disparaissent de l'appareil. La langue, le thème et les notifications restent sur l'appareil.
 - 🙂 **Face ID** utilise une clé d'identification : ton visage ne quitte jamais le téléphone, le serveur ne reçoit qu'une signature.
 - 🖥️ Pour chaque connexion nous enregistrons le type d'appareil, l'app ou le navigateur, le système et la **ville approximative** (depuis la connexion, sans GPS) : tu les vois dans **Sessions actives** et tu peux déconnecter tes autres appareils.
 - 📡 Le serveur de données ne conserve que les prix du marché : aucune adresse IP ni donnée personnelle.
@@ -269,14 +264,14 @@ Tu as un **code ami** ? Touche **Entrer avec un code** et saisis-le (format `XXX
 ## 🏗️ Comment elle est faite
 
 - 🖥️ **L'app** (ce que tu vois à l'écran) se trouve dans ce dépôt et est publiée comme web app.
-- ⚙️ **Le moteur** tourne sur Cloudflare : un **serveur des comptes** (inscription, connexion, e-mails et données de ton compte), un **serveur de données** qui diffuse les prix en direct et conserve l'historique des bougies, et un serveur pour les codes ami et les alertes. Ils sont gérés à part et ne font pas partie de ce dépôt.
+- ⚙️ **Le moteur** tourne sur Cloudflare : un **serveur des comptes** (inscription, connexion, e-mails et données de ton compte), un **serveur de données** qui diffuse les prix en direct et conserve l'historique des bougies, et un serveur pour les alertes. Ils sont gérés à part et ne font pas partie de ce dépôt.
 - 🔐 Les clés et mots de passe se trouvent uniquement dans les réglages chiffrés du moteur, jamais dans le code.
 
 ---
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.31) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.32) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -309,11 +304,6 @@ Oui. Colle le script dans l'Éditeur de scripts, enregistre-le et ajoute-le depu
 <details>
 <summary><b>Les alertes fonctionnent-elles quand l'app est fermée ?</b></summary>
 Oui, avec les notifications push activées. Sur iPhone, l'app doit être installée sur l'écran d'accueil.
-</details>
-
-<details>
-<summary><b>Mon code ami est déjà utilisé sur un autre appareil.</b></summary>
-Chaque code ami ne fonctionne que sur un seul appareil. Sur un autre appareil, connecte-toi avec un compte NexusCharts gratuit : il fonctionne sur tous tes appareils.
 </details>
 
 <details>
