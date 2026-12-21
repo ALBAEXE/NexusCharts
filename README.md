@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.28-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.29-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.28 — Starting language follows your phone
+### 🆕 New in 1.76.29 — Face ID row fixed
+
+- 🙂 Account: the Face ID row keeps its normal shape, even after choosing the Profile tiles.
+
+### Previously in 1.76.28 — Starting language follows your phone
 
 - 🌍 On first launch the app uses the first of your phone's preferred languages that it supports.
 - 🇬🇧 If none of your languages is available yet, the app starts in English.
@@ -77,12 +81,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 💬 "Lost your code?" now opens the direct messages of the official NexusCharts Telegram channel.
 - 📋 The request message is also copied, so you can paste it if it isn't already typed.
 
-### Previously in 1.76.26 — Smoother details, Compare and panels
+<details>
+<summary>Previously in 1.76.26 — Smoother details, Compare and panels</summary>
 
 - 💹 Symbol details: Bid and Ask now update together with the live price.
 - 🗂️ Watchlist: the category tabs take you straight to their section.
 - 🔀 Compare: search any symbol, even with only one symbol in your Watchlist.
 - ⌨️ On computer: Esc closes every panel and the Timeframe sheet has an X to close it.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.25 — Indicators see your full history</summary>
@@ -95,13 +102,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.76.24 — Clearer connection status</summary>
 
 - 🛰️ If live prices drop, a small status pill shows the reconnection (or that you're offline) and tells you when prices are back. Charts and drawings stay available meanwhile.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.23 — Updated Solana icon</summary>
-
-- 🪙 Solana now shows its current logo.
 
 </details>
 
@@ -274,7 +274,7 @@ Have a **friend code**? Tap **Use a code** and type it (format `XXXX-XXXX`): it 
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.28):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.29):
 
 - **First number**: big changes.
 - **Middle number**: new features.

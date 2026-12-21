@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.28-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.29-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.28 — La lingua iniziale segue il telefono
+### 🆕 Novità della 1.76.29 — Riga del Face ID corretta
+
+- 🙂 Account: la riga del Face ID mantiene la sua forma normale, anche dopo aver scelto i riquadri del Profilo.
+
+### In precedenza, nella 1.76.28 — La lingua iniziale segue il telefono
 
 - 🌍 Al primo avvio l'app usa la prima delle lingue preferite del telefono che conosce.
 - 🇬🇧 Se nessuna delle tue lingue è ancora disponibile, l'app parte in inglese.
@@ -77,12 +81,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 💬 «Codice perso?» ora apre i messaggi diretti del canale Telegram ufficiale NexusCharts.
 - 📋 Il messaggio di richiesta viene anche copiato, così puoi incollarlo se non è già scritto.
 
-### In precedenza, nella 1.76.26 — Dettagli, Confronta e pannelli più comodi
+<details>
+<summary>In precedenza, nella 1.76.26 — Dettagli, Confronta e pannelli più comodi</summary>
 
 - 💹 Dettagli simbolo: Bid e Ask si aggiornano insieme al prezzo in diretta.
 - 🗂️ Watchlist: le schede delle categorie portano subito alla loro sezione.
 - 🔀 Confronta: cerca qualsiasi simbolo, anche con un solo simbolo in Watchlist.
 - ⌨️ Su computer: Esc chiude tutti i pannelli e il foglio Timeframe ha la X per chiuderlo.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.25 — Gli indicatori vedono tutto lo storico</summary>
@@ -95,13 +102,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.76.24 — Stato del collegamento più chiaro</summary>
 
 - 🛰️ Se i prezzi in diretta si interrompono, una piccola pillola in alto mostra la riconnessione (o che sei offline) e ti avvisa quando tornano. Intanto grafici e disegni restano disponibili.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.23 — Icona di Solana aggiornata</summary>
-
-- 🪙 Solana ora mostra il suo logo attuale.
 
 </details>
 
@@ -274,7 +274,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.28):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.29):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
