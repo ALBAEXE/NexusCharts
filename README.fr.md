@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.32-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.33-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.32 — Écran de connexion plus clair
+### 🆕 Nouveautés de la 1.76.33 — En-tête du graphique plus clair
+
+- 🏷️ Le nom de l’instrument s’affiche toujours en entier, sur deux lignes compactes, et garde la même taille.
+- 📏 La ligne OHLC est plus légère et laisse plus de place aux bougies.
+- ⚙️ Réglages du graphique › Légende : l’option s’appelle maintenant « Valeurs OHLC ».
+
+### Auparavant, dans la 1.76.32 — Écran de connexion plus clair
 
 - ✨ Des textes plus simples sur l’écran de connexion, dans les 5 langues.
 
@@ -77,9 +83,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔔 Les alertes d’indicateurs suivent la limite de la formule et apparaissent dans « Ton utilisation ».
 - 🔒 Volume Profile, unités de temps personnalisées et scripts déjà sur le graphique passent en pause avec la formule et reviennent tout seuls.
 
-### Auparavant, dans la 1.76.30 — Choix de la date du Replay corrigé
+<details>
+<summary>Auparavant, dans la 1.76.30 — Choix de la date du Replay corrigé</summary>
 
 - 📅 Bar Replay : le champ de date reste dans son panneau et la date est centrée.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.29 — Ligne Face ID corrigée</summary>
@@ -93,14 +102,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🌍 Au premier lancement, l’app utilise la première des langues préférées du téléphone qu’elle connaît.
 - 🇬🇧 Si aucune de tes langues n’est encore disponible, l’app démarre en anglais.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.27 — Demande de code via la chaîne NexusCharts</summary>
-
-- 💬 « Code perdu ? » ouvre maintenant les messages directs de la chaîne Telegram officielle NexusCharts.
-- 📋 Le message de demande est aussi copié, pour le coller s’il n’est pas déjà écrit.
 
 </details>
 
@@ -271,7 +272,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.32) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.33) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
