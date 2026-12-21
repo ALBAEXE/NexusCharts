@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.29-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.30-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.29 — Riga del Face ID corretta
+### 🆕 Novità della 1.76.30 — Scelta della data nel Replay sistemata
+
+- 📅 Bar Replay: il campo di «Scegli data» resta dentro il suo riquadro e la data è centrata.
+
+### In precedenza, nella 1.76.29 — Riga del Face ID corretta
 
 - 🙂 Account: la riga del Face ID mantiene la sua forma normale, anche dopo aver scelto i riquadri del Profilo.
 
@@ -76,10 +80,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌍 Al primo avvio l'app usa la prima delle lingue preferite del telefono che conosce.
 - 🇬🇧 Se nessuna delle tue lingue è ancora disponibile, l'app parte in inglese.
 
-### In precedenza, nella 1.76.27 — Richiesta del codice tramite il canale NexusCharts
+<details>
+<summary>In precedenza, nella 1.76.27 — Richiesta del codice tramite il canale NexusCharts</summary>
 
 - 💬 «Codice perso?» ora apre i messaggi diretti del canale Telegram ufficiale NexusCharts.
 - 📋 Il messaggio di richiesta viene anche copiato, così puoi incollarlo se non è già scritto.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.26 — Dettagli, Confronta e pannelli più comodi</summary>
@@ -95,13 +102,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.76.25 — Gli indicatori vedono tutto lo storico</summary>
 
 - 📚 All'apertura il grafico carica lo storico del tuo piano (Gratis 10.000 candele, Advanced 30.000, Premium fino a 50.000): gli indicatori trovano anche le zone vecchie ancora valide.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.24 — Stato del collegamento più chiaro</summary>
-
-- 🛰️ Se i prezzi in diretta si interrompono, una piccola pillola in alto mostra la riconnessione (o che sei offline) e ti avvisa quando tornano. Intanto grafici e disegni restano disponibili.
 
 </details>
 
@@ -274,7 +274,7 @@ Hai un **codice amico**? Tocca **Entra con un codice** e scrivilo (formato `XXXX
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.29):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.30):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

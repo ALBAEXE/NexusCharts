@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.76.29'
+const VERSION='1.76.30'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -17440,7 +17440,7 @@ function R(k,o){var L=RT[lang]||RT.it,s=L[k]||RT.it[k]
 if(o)Object.keys(o).forEach((function(q){s=s.replace('{'+q+'}',o[q])}))
 return s}function loc(){return typeof LOC!=='undefined'&&LOC[lang]||'it-IT'}var CAL='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:5px;vertical-align:-2px"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>'
 try{var st=document.createElement('style')
-st.textContent='#rpline #rpdate{pointer-events:auto;cursor:pointer}'+'#rpdsh{position:fixed;inset:0;z-index:9000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;transition:opacity .18s}#rpdsh.on{opacity:1}'+'#rpdsh .bx{width:100%;max-width:520px;background:var(--bg);border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom));transform:translateY(20px);transition:transform .2s}#rpdsh.on .bx{transform:none}'+'#rpdsh h3{margin:0 0 6px;font-size:20px;font-weight:700}#rpdsh p{margin:0 0 14px;font-size:13.5px;line-height:1.45;color:var(--muted)}'+'#rpdsh input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--fg);color-scheme:inherit;min-height:52px}'+'#rpdsh .bt{display:flex;gap:10px;margin-top:16px}#rpdsh .bt button{flex:1;font:inherit;font-size:16px;font-weight:600;padding:14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--fg)}#rpdsh .bt .go{background:#c9a95c;border-color:#c9a95c;color:#111}'
+st.textContent='#rpline #rpdate{pointer-events:auto;cursor:pointer}'+'#rpdsh{position:fixed;inset:0;z-index:9000;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.45);opacity:0;transition:opacity .18s}#rpdsh.on{opacity:1}'+'#rpdsh .bx{width:100%;max-width:520px;background:var(--bg);border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom));transform:translateY(20px);transition:transform .2s}#rpdsh.on .bx{transform:none}'+'#rpdsh h3{margin:0 0 6px;font-size:20px;font-weight:700}#rpdsh p{margin:0 0 14px;font-size:13.5px;line-height:1.45;color:var(--muted)}'+'#rpdsh .rpdt{display:flex;align-items:center;width:100%;min-width:0;box-sizing:border-box;padding:0 16px;height:52px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--fg);overflow:hidden}'+'#rpdsh .rpdt input{-webkit-appearance:none;appearance:none;display:flex;align-items:center;justify-content:center;flex:1 1 0;width:100%;min-width:0;max-width:100%;height:50px;min-height:0;margin:0;padding:0;border:0;outline:0;background:transparent;color:inherit;color-scheme:inherit;font:inherit;font-size:17px;line-height:50px;text-align:center}'+'#rpdsh .rpdt input::-webkit-date-and-time-value{margin:0;height:50px;line-height:50px;text-align:center}'+'#rpdsh .bt{display:flex;gap:10px;margin-top:16px}#rpdsh .bt button{flex:1;font:inherit;font-size:16px;font-weight:600;padding:14px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--fg)}#rpdsh .bt .go{background:#c9a95c;border-color:#c9a95c;color:#111}'
 document.head.appendChild(st)}catch(e){}function two(n){return String(n).padStart(2,'0')}function localVal(ms){var d=new Date(ms)
 return d.getFullYear()+'-'+two(d.getMonth()+1)+'-'+two(d.getDate())+'T'+two(d.getHours())+':'+two(d.getMinutes())}function openPicker(){if(!(window.RP&&RP.on&&dMode==='pick'))return
 if(window.nxGate&&!nxGate('rpdate'))return
@@ -17449,7 +17449,7 @@ if(old)old.remove()
 var cur0=RPG&&RPG.t||Date.now()
 var w=document.createElement('div')
 w.id='rpdsh'
-w.innerHTML='<div class="bx" role="dialog"><h3></h3><p></p><input type="datetime-local"><div class="bt"><button class="no" type="button"></button><button class="go" type="button"></button></div></div>'
+w.innerHTML='<div class="bx" role="dialog"><h3></h3><p></p><label class="rpdt"><input type="datetime-local"></label><div class="bt"><button class="no" type="button"></button><button class="go" type="button"></button></div></div>'
 w.querySelector('h3').textContent=R('t')
 w.querySelector('p').textContent=R('s')
 var inp=w.querySelector('input')
