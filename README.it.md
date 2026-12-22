@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.77.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.77.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.77.1 — Termini, Privacy e fondo pagina più ordinati
+### 🆕 Novità della 1.77.2 — Termini e Privacy più completi
+
+- 📜 Termini: di chi sono i contenuti, i tuoi script restano tuoi, quando un account può essere sospeso, servizi di altri.
+- 🔒 Privacy: cosa resta sul tuo dispositivo, come proteggiamo i dati, nessuna decisione automatica su di te.
+- 🌍 Tutto in 5 lingue, con un breve avviso nell'app.
+
+### In precedenza, nella 1.77.1 — Termini, Privacy e fondo pagina più ordinati
 
 - 📜 Termini e Privacy hanno lo stesso stile della pagina iniziale: tema scuro e chiaro, menu lingua, indice e passaggio rapido tra i due.
 - 🧭 Nuovo fondo pagina con i collegamenti a sezioni, installazione, domande, recensioni e pagine legali.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌗 È in 5 lingue, con tema scuro e chiaro, e spiega come installare l'app su iPhone, Android e computer.
 - 📜 Termini e Privacy aggiornati, con punti numerati e indice.
 
-### In precedenza, nella 1.76.36 — Calendario della Borsa australiana
+<details>
+<summary>In precedenza, nella 1.76.36 — Calendario della Borsa australiana</summary>
 
 - 🇦🇺 AUS200 segue il calendario ufficiale della Borsa australiana: Australia Day, Compleanno del Re, Anzac Day e Lunedì di Pasqua.
 - ⏸️ La pausa giornaliera di AUS200 risulta chiusa e gli orari seguono l'ora legale dei due paesi.
 - 🛰️ La schermata del mercato avvisa quando un mercato apre più tardi del solito.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.35 — Festività dei mercati sempre aggiornate</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🛰️ Nuovo stato del mercato: un piccolo pianeta con il suo satellite mostra se il mercato è aperto. Toccalo per vedere un'orbita di 24 ore con l'orario del tuo telefono e il tempo che manca ad apertura o chiusura.
 - ✏️ Puoi disegnare durante il Bar Replay, anche dove le candele devono ancora arrivare. I disegni restano al loro posto mentre il replay avanza.
 - 🎯 La scelta di una nuova candela riparte dal punto in cui era il replay e le scritte non si accavallano più.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.33 — Intestazione del grafico più pulita</summary>
-
-- 🏷️ Il nome dello strumento si legge sempre intero, su due righe compatte, e non cambia più dimensione.
-- 📏 La riga OHLC è più leggera e lascia più spazio alle candele.
-- ⚙️ Impostazioni del grafico › Legenda: la voce ora si chiama «Valori OHLC».
 
 </details>
 
@@ -279,7 +279,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.77.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.77.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

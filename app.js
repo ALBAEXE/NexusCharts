@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.77.1'
+const VERSION='1.77.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -18790,10 +18790,10 @@ window.addEventListener('online',upd)
 window.addEventListener('offline',(function(){bad=Date.now()-4e3
 upd()}))
 document.addEventListener('visibilitychange',(function(){bad=0
-if(document.hidden&&cur!=='ok')hide()}))})();(function(){var K='nx_legal',V='2026-12-22'
+if(document.hidden&&cur!=='ok')hide()}))})();(function(){var K='nx_legal',V='2026-12-22b'
 try{if(localStorage.getItem(K)===V)return
 if(window.NXFRESH){localStorage.setItem(K,V)
-return}}catch(e){return}var TX={it:['Termini e Privacy aggiornati','Ora spiegano anche il paper trading, le offerte a tempo e cosa succede quando cambi piano. I punti sono numerati e c’è un indice.','Termini di servizio','Informativa Privacy','Ho capito'],en:['Updated Terms and Privacy','They now also cover paper trading, limited-time offers and what happens when you change plan. Every point is numbered and there is an index.','Terms of Service','Privacy Policy','Got it'],es:['Términos y Privacidad actualizados','Ahora explican también el paper trading, las ofertas por tiempo limitado y qué ocurre al cambiar de plan. Los puntos están numerados y hay un índice.','Términos del servicio','Política de Privacidad','Entendido'],fr:['Conditions et Confidentialité mises à jour','Elles expliquent aussi le paper trading, les offres limitées et ce qui se passe quand tu changes de formule. Les points sont numérotés et il y a un sommaire.','Conditions d’utilisation','Politique de Confidentialité','Compris'],de:['Bedingungen und Datenschutz aktualisiert','Sie erklären jetzt auch Paper Trading, zeitlich begrenzte Angebote und was beim Planwechsel passiert. Alle Punkte sind nummeriert, dazu gibt es ein Inhaltsverzeichnis.','Nutzungsbedingungen','Datenschutzerklärung','Verstanden']}
+return}}catch(e){return}var TX={it:['Termini e Privacy aggiornati','Ora spiegano anche di chi sono i contenuti e i tuoi script, quando un account può essere sospeso, come proteggiamo i dati e cosa resta sul tuo dispositivo.','Termini di servizio','Informativa Privacy','Ho capito'],en:['Updated Terms and Privacy','They now also cover who owns the content and your scripts, when an account can be suspended, how we protect your data and what stays on your device.','Terms of Service','Privacy Policy','Got it'],es:['Términos y Privacidad actualizados','Ahora explican también de quién son los contenidos y tus scripts, cuándo se puede suspender una cuenta, cómo protegemos los datos y qué queda en tu dispositivo.','Términos del servicio','Política de Privacidad','Entendido'],fr:['Conditions et Confidentialité mises à jour','Elles expliquent aussi à qui appartiennent les contenus et tes scripts, quand un compte peut être suspendu, comment nous protégeons les données et ce qui reste sur ton appareil.','Conditions d’utilisation','Politique de Confidentialité','Compris'],de:['Bedingungen und Datenschutz aktualisiert','Sie erklären jetzt auch, wem die Inhalte und deine Skripte gehören, wann ein Konto gesperrt werden kann, wie wir deine Daten schützen und was auf deinem Gerät bleibt.','Nutzungsbedingungen','Datenschutzerklärung','Verstanden']}
 function open(){var T=TX[lang]||TX.en,w=document.createElement('div')
 w.id='nxlgl'
 w.innerHTML='<div class="bx" role="dialog" aria-modal="true" aria-labelledby="nxlglt"><h3 id="nxlglt"></h3><p></p><button type="button" class="r"></button><button type="button" class="r"></button><button type="button" class="ok"></button></div>'
