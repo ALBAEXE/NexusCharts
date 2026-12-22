@@ -3,6 +3,32 @@
 <head>
 <meta charset="utf-8">
 <script>
+/* 1.77.0: chi arriva per la prima volta vede la presentazione; chi ha gia' usato l'app, chi l'ha nella Home
+   e chi torna da un pagamento entra dritto nell'app. Nel dubbio si apre l'app. ?intro mostra sempre la presentazione. */
+(function(){
+  var W=window;W.NXLAND=false;W.NXFRESH=false;
+  try{
+    var S=localStorage,q=new URLSearchParams(location.search),known=false,i,go=q.get('app');
+    for(i=0;i<S.length;i++)if(!/^(lang|theme|nx_errsent|nx_terms_lang|nx_privacy_lang)$/.test(S.key(i)))known=true;
+    var home=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: minimal-ui)').matches;
+    W.NXFRESH=!known;
+    W.NXLAND=!home&&(q.has('intro')||!(known||q.has('app')||q.has('piano')||q.has('desk')||/piano=/.test(location.hash)));
+    if(!W.NXLAND){
+      S.setItem('nx_app','1');
+      if(q.has('app')){
+        W.NXGO=go;
+        if(go&&!S.getItem('nexuscharts.design3.onboarding'))S.setItem('nexuscharts.design3.onboarding',JSON.stringify({stato:'presentazione',quando:new Date().toISOString()}));
+        q.delete('app');var r=q.toString();history.replaceState(null,'',location.pathname+(r?'?'+r:'')+location.hash);
+      }
+    }else{
+      if(S.getItem('theme')==='light')document.documentElement.dataset.theme='light';
+      W.NXLP=fetch('land/page.html?v=1.77.0').then(function(r){if(!r.ok)throw new Error('page '+r.status);return r.text()});
+      W.NXLP.catch(function(){});
+    }
+  }catch(e){W.NXLAND=false}
+})();
+</script>
+<script>
 /* 1.8.0: controllo automatico degli errori (parte prima di tutto: benvenuto, accesso, iscrizione e tutta l'app).
    Manda al server solo dati tecnici: messaggio, punto del codice, schermata, versione, tipo di dispositivo e browser.
    Lo stesso errore dallo stesso dispositivo si manda al massimo una volta al giorno; al massimo 10 per apertura. */
@@ -17,7 +43,7 @@
     if(m=u.match(/(?:FxiOS|Firefox)\/(\d+)/))return 'Firefox '+m[1];
     if(m=u.match(/Version\/(\d+)[^ ]* (?:Mobile\/\S+ )?Safari/))return 'Safari '+m[1];
     if(/AppleWebKit/.test(u))return 'WebKit';return 'altro'}
-  function scr(){try{var l=document.getElementById('login');if(l&&!l.hidden&&l.offsetParent!==null)return 'accesso';
+  function scr(){if(window.NXLAND)return 'presentazione';try{var l=document.getElementById('login');if(l&&!l.hidden&&l.offsetParent!==null)return 'accesso';
     var t=typeof tab!=='undefined'?tab:'';var p=(typeof PF!=='undefined'&&PF&&PF.page)?'/'+PF.page:'';return (t||'avvio')+p}catch(e){return 'avvio'}}
   function h(s){var x=5381;for(var i=0;i<s.length;i++)x=((x*33)^s.charCodeAt(i))>>>0;return x.toString(36)}
   function clean(s){return String(s||'').replace(/https?:\/\/[^\s)]*?\/([^\/\s)?#]+)(\?[^\s)]*)?/g,'$1').slice(0,1500)}
@@ -115,8 +141,8 @@ html,body{margin:0;background:#000}
 
 <script>
 /* 1.49.0: motore del grafico NexusCharts Engine, con 3 tentativi; l'errore si segnala solo se fallisce anche l'ultimo */
-(function(){var n=0;function add(){var s=document.createElement('script');s.async=true;s.id='nxeng';s.dataset.left=String(3-n);
-  s.src='nexus-engine.js?v=1.0.6'+(n?'&r='+n:'');s.onerror=function(){s.remove();if(n<3){n++;setTimeout(add,[800,2000,4000][n-1])}};document.head.appendChild(s)}add()})();
+(function(){var n=0;window.NXENG=add;if(!window.NXLAND)add();function add(){var s=document.createElement('script');s.async=true;s.id='nxeng';s.dataset.left=String(3-n);
+  s.src='nexus-engine.js?v=1.0.6'+(n?'&r='+n:'');s.onerror=function(){s.remove();if(n<3){n++;setTimeout(add,[800,2000,4000][n-1])}};document.head.appendChild(s)}})();
 </script>
 <script>
 /* Guscio fisso: mostra subito il logo al centro e scarica app.js nuovo a ogni apertura.
@@ -146,7 +172,20 @@ html,body{margin:0;background:#000}
       .then(function(code){var s=document.createElement('script');s.textContent=code;document.body.appendChild(s)})
       .catch(function(e){if(n<3)setTimeout(function(){load(n+1)},[800,2000,4000][n]);else fail(e)});
   }
-  load(0);
+  /* presentazione: testo e stile da land/page.html, poi il codice; se non si carica si apre l'app */
+  function land(html){
+    var d=new DOMParser().parseFromString(html,'text/html'),i,e;
+    e=[].slice.call(d.querySelectorAll('style'));for(i=0;i<e.length;i++)document.head.appendChild(e[i]);
+    var r=document.getElementById('root');if(r)r.remove();
+    e=[].slice.call(d.body.childNodes);for(i=0;i<e.length;i++)document.body.appendChild(e[i]);
+    return new Promise(function(ok,no){var s=document.createElement('script');s.src='land/land.js?v=1.77.0';s.onload=ok;s.onerror=function(){no(new Error('land.js'))};document.body.appendChild(s)});
+  }
+  if(window.NXLAND){
+    if(document.documentElement.dataset.theme==='light')document.getElementById('splash').style.background='#f4f5f9';
+    NXLP.catch(function(){return fetch('land/page.html?r='+Date.now()).then(function(r){if(!r.ok)throw new Error('page '+r.status);return r.text()})})
+      .then(land).then(function(){var sp=document.getElementById('splash');if(sp)sp.remove()})
+      .catch(function(){location.replace('/?app')});
+  }else load(0);
 })();
 </script>
 </body>

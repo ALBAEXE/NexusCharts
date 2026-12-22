@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.36-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.77.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -54,7 +54,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 ## ✨ Cos'è NexusCharts
 
 NexusCharts è una **web app** che si installa sulla schermata Home e funziona come un'app vera: a tutto schermo, con la sua icona, senza passare dall'App Store.
-È pensata per i trader che vogliono **grafici puliti, prezzi in tempo reale, indicatori e strumenti di disegno** sul telefono, senza limiti, pubblicità o abbonamenti.
+È pensata per i trader che vogliono **grafici puliti, prezzi in tempo reale, indicatori e strumenti di disegno** sul telefono. Il piano Free è gratis per sempre, senza pubblicità.
 
 | | |
 |---|---|
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.36 — Calendario della Borsa australiana
+### 🆕 Novità della 1.77.0 — La nuova pagina iniziale
+
+- 🪐 Chi arriva per la prima volta trova una pagina di presentazione: logo 3D, una giornata di candele da scorrere, tutte le funzioni in movimento, piani e risposte.
+- 🌗 È in 5 lingue, con tema scuro e chiaro, e spiega come installare l'app su iPhone, Android e computer.
+- 📜 Termini e Privacy aggiornati, con punti numerati e indice.
+
+### In precedenza, nella 1.76.36 — Calendario della Borsa australiana
 
 - 🇦🇺 AUS200 segue il calendario ufficiale della Borsa australiana: Australia Day, Compleanno del Re, Anzac Day e Lunedì di Pasqua.
 - ⏸️ La pausa giornaliera di AUS200 risulta chiusa e gli orari seguono l'ora legale dei due paesi.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🛰️ La schermata del mercato mostra il nome della festa e quelle in arrivo nei prossimi 7 giorni.
 - ⚡ Se un mercato chiude all'improvviso l'app se ne accorge, lo segna chiuso e lo riapre appena tornano i prezzi.
 
-### In precedenza, nella 1.76.34 — Orbita del mercato e Bar Replay migliorato
+<details>
+<summary>In precedenza, nella 1.76.34 — Orbita del mercato e Bar Replay migliorato</summary>
 
 - 🛰️ Nuovo stato del mercato: un piccolo pianeta con il suo satellite mostra se il mercato è aperto. Toccalo per vedere un'orbita di 24 ore con l'orario del tuo telefono e il tempo che manca ad apertura o chiusura.
 - ✏️ Puoi disegnare durante il Bar Replay, anche dove le candele devono ancora arrivare. I disegni restano al loro posto mentre il replay avanza.
 - 🎯 La scelta di una nuova candela riparte dal punto in cui era il replay e le scritte non si accavallano più.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.33 — Intestazione del grafico più pulita</summary>
@@ -98,15 +107,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.76.32 — Schermata di accesso più chiara</summary>
 
 - ✨ Testi più semplici nella schermata di accesso, in tutte e 5 le lingue.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.31 — Cambio di piano più chiaro</summary>
-
-- ⏸️ Paper trading: se il piano cambia, i conti oltre il limite vanno in pausa e non si cancellano. Scegli tu quale tenere attivo e chiudi le operazioni aperte quando vuoi.
-- 🔔 Gli alert degli indicatori seguono il limite del piano e compaiono in «Il tuo utilizzo».
-- 🔒 Volume Profile, timeframe personalizzati e script già sul grafico vanno in pausa con il piano e tornano da soli quando sali.
 
 </details>
 
@@ -277,7 +277,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.36):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.77.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.36-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.77.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -54,7 +54,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 ## ✨ Qu'est-ce que NexusCharts
 
 NexusCharts est une **web app** qui s'installe sur l'écran d'accueil et fonctionne comme une vraie app : en plein écran, avec sa propre icône, sans passer par l'App Store.
-Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix en temps réel, des indicateurs et des outils de dessin** sur leur téléphone, sans limites, publicités ni abonnements.
+Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix en temps réel, des indicateurs et des outils de dessin** sur leur téléphone. La formule Free est gratuite pour toujours, sans publicité.
 
 | | |
 |---|---|
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.36 — Calendrier de la Bourse australienne
+### 🆕 Nouveautés de la 1.77.0 — La nouvelle page d’accueil
+
+- 🪐 Les nouveaux visiteurs découvrent une page de présentation : logo en 3D, une journée de bougies à faire défiler, toutes les fonctions en mouvement, formules et réponses.
+- 🌗 Elle existe en 5 langues, en thème sombre et clair, et explique comment installer l’app sur iPhone, Android et ordinateur.
+- 📜 Conditions et Confidentialité mises à jour, avec des points numérotés et un sommaire.
+
+### Auparavant, dans la 1.76.36 — Calendrier de la Bourse australienne
 
 - 🇦🇺 AUS200 suit le calendrier officiel de la Bourse australienne : Australia Day, Anniversaire du Roi, Anzac Day et Lundi de Pâques.
 - ⏸️ La pause quotidienne d’AUS200 est indiquée comme fermée et les horaires suivent l’heure d’été des deux pays.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🛰️ L’écran du marché affiche le nom du jour férié et ceux des 7 prochains jours.
 - ⚡ Si un marché ferme de façon imprévue, l’app le détecte, l’indique fermé et le rouvre dès que les prix reviennent.
 
-### Auparavant, dans la 1.76.34 — Orbite du marché et Bar Replay amélioré
+<details>
+<summary>Auparavant, dans la 1.76.34 — Orbite du marché et Bar Replay amélioré</summary>
 
 - 🛰️ Nouvel état du marché : une petite planète et son satellite indiquent si le marché est ouvert. Touchez-la pour voir une orbite de 24 heures à l’heure de votre téléphone et le temps restant avant l’ouverture ou la clôture.
 - ✏️ Vous pouvez dessiner pendant le Bar Replay, même dans la zone des bougies à venir. Les dessins restent en place pendant la lecture.
 - 🎯 Le choix d’une nouvelle bougie repart de l’endroit où se trouvait le replay et les textes ne se chevauchent plus.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.33 — En-tête du graphique plus clair</summary>
@@ -98,15 +107,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.76.32 — Écran de connexion plus clair</summary>
 
 - ✨ Des textes plus simples sur l’écran de connexion, dans les 5 langues.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.31 — Changement de formule plus clair</summary>
-
-- ⏸️ Paper trading : si ta formule change, les comptes au-delà de la limite passent en pause et ne sont pas supprimés. Tu choisis lequel garder actif et tu clôtures les positions ouvertes quand tu veux.
-- 🔔 Les alertes d’indicateurs suivent la limite de la formule et apparaissent dans « Ton utilisation ».
-- 🔒 Volume Profile, unités de temps personnalisées et scripts déjà sur le graphique passent en pause avec la formule et reviennent tout seuls.
 
 </details>
 
@@ -277,7 +277,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.36) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.77.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

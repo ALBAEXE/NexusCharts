@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.36-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.77.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -54,7 +54,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 ## ✨ Was ist NexusCharts
 
 NexusCharts ist eine **Web-App**, die du auf deinem Home-Bildschirm installierst und die wie eine echte App funktioniert: Vollbild, mit eigenem Symbol, ohne App Store.
-Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und Zeichenwerkzeuge** auf dem Telefon wollen, ohne Grenzen, Werbung oder Abos.
+Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und Zeichenwerkzeuge** auf dem Telefon wollen. Der Free-Plan ist für immer kostenlos, ohne Werbung.
 
 | | |
 |---|---|
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.36 — Kalender der australischen Börse
+### 🆕 Neu in 1.77.0 — Die neue Startseite
+
+- 🪐 Wer zum ersten Mal kommt, findet eine Präsentationsseite: 3D-Logo, ein Tag voller Kerzen zum Durchscrollen, alle Funktionen in Bewegung, Pläne und Antworten.
+- 🌗 Sie ist in 5 Sprachen verfügbar, mit dunklem und hellem Design, und erklärt die Installation auf iPhone, Android und Computer.
+- 📜 Nutzungsbedingungen und Datenschutz aktualisiert, mit nummerierten Punkten und Inhaltsverzeichnis.
+
+### Vorher in 1.76.36 — Kalender der australischen Börse
 
 - 🇦🇺 AUS200 folgt dem offiziellen Kalender der australischen Börse: Australia Day, Geburtstag des Königs, Anzac Day und Ostermontag.
 - ⏸️ Die tägliche Pause von AUS200 wird als geschlossen angezeigt, und die Zeiten folgen der Sommerzeit beider Länder.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🛰️ Die Marktansicht zeigt den Namen des Feiertags und die Feiertage der nächsten 7 Tage.
 - ⚡ Schließt ein Markt unerwartet, erkennt die App das, zeigt ihn als geschlossen und öffnet ihn wieder, sobald Kurse kommen.
 
-### Vorher in 1.76.34 — Markt-Umlaufbahn und besseres Bar Replay
+<details>
+<summary>Vorher in 1.76.34 — Markt-Umlaufbahn und besseres Bar Replay</summary>
 
 - 🛰️ Neuer Marktstatus: Ein kleiner Planet mit Satellit zeigt, ob der Markt geöffnet ist. Tippe darauf für eine 24-Stunden-Umlaufbahn in der Zeit deines Telefons mit der verbleibenden Zeit bis zur Öffnung oder Schließung.
 - ✏️ Du kannst während des Bar Replay zeichnen, auch im Bereich der noch kommenden Kerzen. Die Zeichnungen bleiben an ihrem Platz.
 - 🎯 Die Auswahl einer neuen Kerze startet dort, wo das Replay stand, und die Beschriftungen überlappen nicht mehr.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.33 — Aufgeräumter Chart-Kopf</summary>
@@ -98,15 +107,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.76.32 — Klarerer Anmeldebildschirm</summary>
 
 - ✨ Einfachere Texte auf dem Anmeldebildschirm, in allen 5 Sprachen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.31 — Planwechsel klarer gelöst</summary>
-
-- ⏸️ Paper Trading: Ändert sich dein Plan, werden Konten über dem Limit pausiert und nicht gelöscht. Du wählst, welches aktiv bleibt, und schließt offene Trades, wann du willst.
-- 🔔 Indikator-Alarme folgen dem Limit deines Plans und stehen unter „Deine Nutzung“.
-- 🔒 Volume Profile, eigene Zeitrahmen und Skripte auf dem Chart werden mit dem Plan pausiert und kommen beim Upgrade von selbst zurück.
 
 </details>
 
@@ -278,7 +278,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.36):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.77.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
