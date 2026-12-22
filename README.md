@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.77.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.77.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.77.0 — The new home page
+### 🆕 New in 1.77.1 — Tidier Terms, Privacy and footer
+
+- 📜 Terms and Privacy share the look of the home page: dark and light theme, language menu, index and quick switch between the two.
+- 🧭 New footer with links to every section, install steps, questions, reviews and legal pages.
+- ✍️ More consistent wording in Italian and French.
+
+### Previously in 1.77.0 — The new home page
 
 - 🪐 New visitors now find a presentation page: live 3D logo, a day of candles you can scroll through, every feature in motion, plans and answers.
 - 🌗 It comes in 5 languages, with dark and light theme, and shows how to install the app on iPhone, Android and computer.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⏸️ The daily break of AUS200 is shown as closed, and its hours follow daylight saving time in both countries.
 - 🛰️ The market screen tells you when a market opens later than usual.
 
-### Previously in 1.76.35 — Market holidays, always up to date
+<details>
+<summary>Previously in 1.76.35 — Market holidays, always up to date</summary>
 
 - 📅 Market holidays and early closes are worked out automatically every year, for each market: gold, Forex, indices, oil, copper and stocks.
 - 🛰️ The market screen shows the name of the holiday and the ones coming up in the next 7 days.
 - ⚡ If a market closes unexpectedly, the app notices and shows it as closed, then reopens it as soon as prices return.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.34 — Market orbit and better Bar Replay</summary>
@@ -100,13 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🏷️ The instrument name is always shown in full, on two compact lines, and keeps the same size.
 - 📏 The OHLC row is lighter and leaves more room for the candles.
 - ⚙️ Chart settings › Legend: the switch is now called "OHLC values".
-
-</details>
-
-<details>
-<summary>Previously in 1.76.32 — Clearer sign-in screen</summary>
-
-- ✨ Simpler texts on the sign-in screen, in all 5 languages.
 
 </details>
 
@@ -277,7 +279,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.77.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.77.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.

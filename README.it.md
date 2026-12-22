@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.77.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.77.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.77.0 — La nuova pagina iniziale
+### 🆕 Novità della 1.77.1 — Termini, Privacy e fondo pagina più ordinati
+
+- 📜 Termini e Privacy hanno lo stesso stile della pagina iniziale: tema scuro e chiaro, menu lingua, indice e passaggio rapido tra i due.
+- 🧭 Nuovo fondo pagina con i collegamenti a sezioni, installazione, domande, recensioni e pagine legali.
+- ✍️ Testi più coerenti in italiano e francese.
+
+### In precedenza, nella 1.77.0 — La nuova pagina iniziale
 
 - 🪐 Chi arriva per la prima volta trova una pagina di presentazione: logo 3D, una giornata di candele da scorrere, tutte le funzioni in movimento, piani e risposte.
 - 🌗 È in 5 lingue, con tema scuro e chiaro, e spiega come installare l'app su iPhone, Android e computer.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⏸️ La pausa giornaliera di AUS200 risulta chiusa e gli orari seguono l'ora legale dei due paesi.
 - 🛰️ La schermata del mercato avvisa quando un mercato apre più tardi del solito.
 
-### In precedenza, nella 1.76.35 — Festività dei mercati sempre aggiornate
+<details>
+<summary>In precedenza, nella 1.76.35 — Festività dei mercati sempre aggiornate</summary>
 
 - 📅 Festività e chiusure anticipate si calcolano da sole ogni anno, per ogni mercato: oro, Forex, indici, petrolio, rame e azioni.
 - 🛰️ La schermata del mercato mostra il nome della festa e quelle in arrivo nei prossimi 7 giorni.
 - ⚡ Se un mercato chiude all'improvviso l'app se ne accorge, lo segna chiuso e lo riapre appena tornano i prezzi.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.34 — Orbita del mercato e Bar Replay migliorato</summary>
@@ -100,13 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🏷️ Il nome dello strumento si legge sempre intero, su due righe compatte, e non cambia più dimensione.
 - 📏 La riga OHLC è più leggera e lascia più spazio alle candele.
 - ⚙️ Impostazioni del grafico › Legenda: la voce ora si chiama «Valori OHLC».
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.32 — Schermata di accesso più chiara</summary>
-
-- ✨ Testi più semplici nella schermata di accesso, in tutte e 5 le lingue.
 
 </details>
 
@@ -277,7 +279,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.77.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.77.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

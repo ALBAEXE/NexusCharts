@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.77.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.77.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.77.0 — La nueva página de inicio
+### 🆕 Novedades de la 1.77.1 — Términos, Privacidad y pie de página más ordenados
+
+- 📜 Términos y Privacidad tienen el mismo estilo que la página de inicio: tema oscuro y claro, menú de idioma, índice y cambio rápido entre ambos.
+- 🧭 Nuevo pie de página con enlaces a secciones, instalación, preguntas, opiniones y páginas legales.
+- ✍️ Textos más coherentes en italiano y francés.
+
+### Anteriormente, en la 1.77.0 — La nueva página de inicio
 
 - 🪐 Quien llega por primera vez encuentra una página de presentación: logo en 3D, un día de velas para recorrer, todas las funciones en movimiento, planes y respuestas.
 - 🌗 Está en 5 idiomas, con tema oscuro y claro, y explica cómo instalar la app en iPhone, Android y ordenador.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⏸️ La pausa diaria de AUS200 aparece como cerrada y los horarios siguen el horario de verano de ambos países.
 - 🛰️ La pantalla del mercado avisa cuando un mercado abre más tarde de lo habitual.
 
-### Anteriormente, en la 1.76.35 — Festivos de los mercados siempre al día
+<details>
+<summary>Anteriormente, en la 1.76.35 — Festivos de los mercados siempre al día</summary>
 
 - 📅 Los festivos y los cierres anticipados se calculan solos cada año, para cada mercado: oro, Forex, índices, petróleo, cobre y acciones.
 - 🛰️ La pantalla del mercado muestra el nombre del festivo y los que llegan en los próximos 7 días.
 - ⚡ Si un mercado cierra de forma imprevista, la app lo detecta, lo marca como cerrado y lo reabre en cuanto vuelven los precios.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.34 — Órbita del mercado y Bar Replay mejorado</summary>
@@ -100,13 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🏷️ El nombre del instrumento se ve siempre completo, en dos líneas compactas, y ya no cambia de tamaño.
 - 📏 La fila OHLC es más ligera y deja más espacio a las velas.
 - ⚙️ Ajustes del gráfico › Leyenda: la opción ahora se llama «Valores OHLC».
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.32 — Pantalla de acceso más clara</summary>
-
-- ✨ Textos más sencillos en la pantalla de acceso, en los 5 idiomas.
 
 </details>
 
@@ -277,7 +279,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.77.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.77.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
