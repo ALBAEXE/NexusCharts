@@ -1,12 +1,11 @@
-# v1.76.35 — Market holidays, always up to date
+# v1.76.36 — Australian market calendar
 
 ### New
-- Market holidays and early closes are calculated automatically for every year and every market group.
-- The market screen shows the current holiday and those in the next 7 days.
-- Unexpected closures are detected from live data and shown in the app; the market reopens by itself when prices return.
+- AUS200 follows the official ASX 24 calendar: Australia Day, King's Birthday, Anzac Day, Easter Monday and the early closes before Easter, Christmas and New Year.
+- The market screen shows late openings.
 
 ### Fixed
-- Regular trading hours corrected for copper, Brent, the dollar index and the European and Australian indices.
+- AUS200: the daily break is shown as closed, and trading hours follow daylight saving time in both countries.
 
 ### Documentation
 - README updated in 5 languages.

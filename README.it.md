@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.35-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.36-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.35 — Festività dei mercati sempre aggiornate
+### 🆕 Novità della 1.76.36 — Calendario della Borsa australiana
+
+- 🇦🇺 AUS200 segue il calendario ufficiale della Borsa australiana: Australia Day, Compleanno del Re, Anzac Day e Lunedì di Pasqua.
+- ⏸️ La pausa giornaliera di AUS200 risulta chiusa e gli orari seguono l'ora legale dei due paesi.
+- 🛰️ La schermata del mercato avvisa quando un mercato apre più tardi del solito.
+
+### In precedenza, nella 1.76.35 — Festività dei mercati sempre aggiornate
 
 - 📅 Festività e chiusure anticipate si calcolano da sole ogni anno, per ogni mercato: oro, Forex, indici, petrolio, rame e azioni.
 - 🛰️ La schermata del mercato mostra il nome della festa e quelle in arrivo nei prossimi 7 giorni.
@@ -79,11 +85,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✏️ Puoi disegnare durante il Bar Replay, anche dove le candele devono ancora arrivare. I disegni restano al loro posto mentre il replay avanza.
 - 🎯 La scelta di una nuova candela riparte dal punto in cui era il replay e le scritte non si accavallano più.
 
-### In precedenza, nella 1.76.33 — Intestazione del grafico più pulita
+<details>
+<summary>In precedenza, nella 1.76.33 — Intestazione del grafico più pulita</summary>
 
 - 🏷️ Il nome dello strumento si legge sempre intero, su due righe compatte, e non cambia più dimensione.
 - 📏 La riga OHLC è più leggera e lascia più spazio alle candele.
 - ⚙️ Impostazioni del grafico › Legenda: la voce ora si chiama «Valori OHLC».
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.32 — Schermata di accesso più chiara</summary>
@@ -98,13 +107,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⏸️ Paper trading: se il piano cambia, i conti oltre il limite vanno in pausa e non si cancellano. Scegli tu quale tenere attivo e chiudi le operazioni aperte quando vuoi.
 - 🔔 Gli alert degli indicatori seguono il limite del piano e compaiono in «Il tuo utilizzo».
 - 🔒 Volume Profile, timeframe personalizzati e script già sul grafico vanno in pausa con il piano e tornano da soli quando sali.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.30 — Scelta della data nel Replay sistemata</summary>
-
-- 📅 Bar Replay: il campo di «Scegli data» resta dentro il suo riquadro e la data è centrata.
 
 </details>
 
@@ -275,7 +277,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.35):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.36):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

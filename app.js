@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.76.35'
+const VERSION='1.76.36'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2509,7 +2509,12 @@ if(/^(FR40|FRA40)/.test(b))return'fr'
 if(/^UK100/.test(b))return'uk'
 if(/^AUS200/.test(b))return'au'
 if(cat==='idx')return'us'
-return'daily'}const CALY={}
+return'daily'}const SYF=new Intl.DateTimeFormat('en-US',{timeZone:'Australia/Sydney',hourCycle:'h23',day:'2-digit',hour:'2-digit'}),AUO={}
+function auOff(y,mo,d){const k=y*1e4+mo*100+d
+if(AUO[k])return AUO[k]
+const t=Date.UTC(y,mo-1,d,12),q={}
+SYF.formatToParts(new Date(t)).forEach((p=>q[p.type]=+p.value))
+return AUO[k]=q.hour+(q.day===d?0:24)-nyParts(t).h}const CALY={}
 function calYear(y){if(CALY[y])return CALY[y]
 const M={},D=864e5,U=(m,d)=>Date.UTC(y,m-1,d),wd=t=>new Date(t).getUTCDay(),K=t=>new Date(t).toISOString().slice(0,10)
 const nth=(m,w,n)=>{const f=U(m,1)
@@ -2525,13 +2530,21 @@ add(ny,'ny','fx daily oil br us stk de fr uk au cu',0)
 if(wd(ny)===0)add(ny+D,'ny','daily oil br us stk uk au cu',0)
 if(wd(ny)===6)add(ny+2*D,'ny','uk au cu',0)
 add(E-2*D,'gf',US+' stk '+EU+' au cu',0)
-add(E+D,'em','cu',0)
+add(E+D,'em','cu au',0)
+const au=t=>{const x=new Date(t)
+return auOff(x.getUTCFullYear(),x.getUTCMonth()+1,x.getUTCDate())}
+add(E-3*D,'gf','au',1440-au(E-3*D)*60)
+const lo=(t,n)=>add(t,n,'auo',17*60+10-au(t)*60),az=U(4,25)
+lo(uk(U(1,26)),'aud')
+lo(nth(6,1,2),'kb')
+if(wd(az)>0&&wd(az)<6)lo(az,'anz')
 const usH=(t,n)=>{const f=wd(t)===5
 add(t,n,'stk',0)
 add(t,n,'us',H1)
 add(t,n,'daily',f?H1:14*60+30)
 add(t,n,'oil br',f?H1:13*60+30)
-add(t,n,EU+' au',16*60)}
+add(t,n,EU,16*60)
+if(au(t)>14)add(t,n,'au',16*60)}
 usH(nth(1,1,3),'mlk')
 usH(nth(2,1,3),'pres')
 usH(last(5,1),'mem')
@@ -2559,7 +2572,9 @@ add(xe,'xeve','daily oil br',H1+45)
 add(xe,'xeve','de',0)
 add(xe,'xeve','fr',8*60)
 add(xe,'xeve','uk',7*60+45)
-add(xe,'xeve','au',-90)
+const lb=t=>{while(wd(t)===0||wd(t)===6)t-=D
+return t}
+add(lb(xe),'xeve','au',-90)
 const bx=uk(U(12,26))
 add(xw===6?bx+0:xw===0?x+2*D:bx,'box','uk au cu',0)
 if(xw===6||xw===0)add(xw===6?x+3*D:x+D,'box','uk au cu',0)
@@ -2567,9 +2582,11 @@ const ne=U(12,31)
 add(ne,'nye','de',0)
 add(ne,'nye','fr',8*60)
 add(ne,'nye','uk',7*60+45)
-add(ne,'nye','au',-90)
+add(lb(ne),'nye','au',-90)
 return CALY[y]=M}function mktCal(kind,y,mo,d){const k=y+'-'+String(mo).padStart(2,'0')+'-'+String(d).padStart(2,'0'),o=calYear(y)[k]
-return o&&o[kind]!==undefined?{k,n:o.n,c:o[kind]}:null}function mktHol(kind,p){if(!p.y||kind==='always')return null
+if(!o)return null
+if(kind==='au'&&o.auo!==undefined&&o.au===undefined)return{k,n:o.n,c:17*60,o:o.auo}
+return o[kind]!==undefined?{k,n:o.n,c:o[kind]}:null}function mktHol(kind,p){if(!p.y||kind==='always')return null
 if(kind!=='stk'&&p.h>=17){const t=new Date(Date.UTC(p.y,p.mo-1,p.d+1))
 return mktCal(kind,t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate())}return mktCal(kind,p.y,p.mo,p.d)}function nyDay(p){return p.y?p.y+'-'+String(p.mo).padStart(2,'0')+'-'+String(p.d).padStart(2,'0'):''}function stkHol(p){const h=mktHol('stk',p)
 return p.wd>=1&&p.wd<=5&&!!h&&h.c===0}function stkClose(p){const h=mktHol('stk',p)
@@ -2581,11 +2598,17 @@ if(stkPre(p))return'pre'}return'closed'}function mktBase(kind,p){if(kind==='alwa
 const mins=p.h*60+p.mi
 if(kind==='stk')return p.wd>=1&&p.wd<=5&&mins>=9*60+30&&mins<16*60
 if(p.wd===6)return false
-const eu=kind==='de'||kind==='fr'||kind==='uk'||kind==='au',late=kind==='cu'||kind==='br'
+if(kind==='au'){const h=auOff(p.y,p.mo,p.d),a=Math.max(18*60,2030-h*60),b=990-h*60
+if(p.wd===0)return mins>=a
+if(mins>=b&&mins<b+40)return false
+if(p.wd===5)return mins<(h===14?17:16)*60
+return mins<17*60||mins>=a}const eu=kind==='de'||kind==='fr'||kind==='uk',late=kind==='cu'||kind==='br'
 if(p.wd===0){if(mins<(kind==='fx'?17:kind==='cu'?20:18)*60)return false}else if(p.wd===5){if(mins>=(eu?16:kind==='cu'?14:17)*60)return false}else if(kind!=='fx'&&mins>=(kind==='cu'?14:17)*60&&mins<(late?20:18)*60)return false
 return true}function mktOpenAt(kind,p){if(!mktBase(kind,p))return false
 const hd=mktHol(kind,p),mins=p.h*60+p.mi
-return!hd||hd.c!==0&&(mins>=17*60?mins-1440:mins)<hd.c}let MKX={}
+if(!hd)return true
+const m=mins>=17*60?mins-1440:mins
+return hd.c!==0&&m<hd.c&&!(hd.o!==undefined&&m<hd.o)}let MKX={}
 function mktXset(m){MKX=m&&typeof m==='object'?m:{}
 try{mktDot()}catch(e){}}function mktX(name,k){const x=MKX[k||mktKind(name)]
 if(!x)return null
@@ -2615,7 +2638,7 @@ b.classList.toggle('off',!o&&!pre)
 b.classList.toggle('pre',pre)
 b.setAttribute('aria-label',o?mk('open'):pre?mk2('pre'):mk('closed'))}setInterval((()=>{if(tab==='ch')mktDot()}),3e4)
 var MKO={it:{open:'Aperto',closed:'Chiuso',pre:'Pre-market',toC:'alla chiusura',toO:'all’apertura',c1:'Chiude',c2:'Riapre',o1:'Apre',o2:'Chiude',today:'oggi',tom:'domani',alw:'sempre aperto',d:'g',h:'h',m:'min',tz:'Orari del tuo telefono · a New York sono le {t}'},en:{open:'Open',closed:'Closed',pre:'Pre-market',toC:'to the close',toO:'to the open',c1:'Closes',c2:'Reopens',o1:'Opens',o2:'Closes',today:'today',tom:'tomorrow',alw:'always open',d:'d',h:'h',m:'min',tz:'Your phone’s time · in New York it’s {t}'},es:{open:'Abierto',closed:'Cerrado',pre:'Pre-market',toC:'para el cierre',toO:'para la apertura',c1:'Cierra',c2:'Reabre',o1:'Abre',o2:'Cierra',today:'hoy',tom:'mañana',alw:'siempre abierto',d:'d',h:'h',m:'min',tz:'Hora de tu teléfono · en Nueva York son las {t}'},fr:{open:'Ouvert',closed:'Fermé',pre:'Pré-marché',toC:'avant la clôture',toO:'avant l’ouverture',c1:'Ferme',c2:'Rouvre',o1:'Ouvre',o2:'Ferme',today:'aujourd’hui',tom:'demain',alw:'toujours ouvert',d:'j',h:'h',m:'min',tz:'Heure de ton téléphone · à New York il est {t}'},de:{open:'Geöffnet',closed:'Geschlossen',pre:'Vorbörse',toC:'bis Handelsschluss',toO:'bis zur Öffnung',c1:'Schließt',c2:'Öffnet wieder',o1:'Öffnet',o2:'Schließt',today:'heute',tom:'morgen',alw:'immer geöffnet',d:'T',h:'h',m:'min',tz:'Zeit deines Telefons · in New York ist es {t}'}}
-var MKF={it:{lt:"ultimo scambio",xc:"Chiusura imprevista: su questo mercato non arrivano scambi. Riapre da solo appena tornano i prezzi.",xo:"Giorno di festa, ma su questo mercato si scambia: i prezzi si muovono.",hc:"Chiuso per festività: {n}.",he:"Chiusura anticipata alle {t}: {n}.",nx:"Festività in arrivo",cl:"chiuso",ec:"chiude alle {t}",n:{ny:"Capodanno",gf:"Venerdì Santo",em:"Lunedì di Pasqua",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"Festa dell’Indipendenza USA",lab:"Labor Day",thx:"Ringraziamento USA",bank:"Festa nazionale inglese",xeve:"Vigilia di Natale",xmas:"Natale",box:"Santo Stefano",nye:"San Silvestro"}},en:{lt:"last trade",xc:"Unexpected closure: no trades are coming in on this market. It reopens by itself as soon as prices return.",xo:"It’s a holiday, but this market is trading: prices are moving.",hc:"Closed for a holiday: {n}.",he:"Early close at {t}: {n}.",nx:"Upcoming holidays",cl:"closed",ec:"closes at {t}",n:{ny:"New Year’s Day",gf:"Good Friday",em:"Easter Monday",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"US Independence Day",lab:"Labor Day",thx:"Thanksgiving",bank:"UK bank holiday",xeve:"Christmas Eve",xmas:"Christmas",box:"Boxing Day",nye:"New Year’s Eve"}},es:{lt:"última operación",xc:"Cierre imprevisto: no llegan operaciones en este mercado. Se reabre solo en cuanto vuelvan los precios.",xo:"Es festivo, pero este mercado está operando: los precios se mueven.",hc:"Cerrado por festivo: {n}.",he:"Cierre anticipado a las {t}: {n}.",nx:"Próximos festivos",cl:"cerrado",ec:"cierra a las {t}",n:{ny:"Año Nuevo",gf:"Viernes Santo",em:"Lunes de Pascua",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"Independencia de EE. UU.",lab:"Labor Day",thx:"Acción de Gracias",bank:"Festivo británico",xeve:"Nochebuena",xmas:"Navidad",box:"San Esteban",nye:"Nochevieja"}},fr:{lt:"dernier échange",xc:"Fermeture imprévue : aucun échange n’arrive sur ce marché. Il rouvre tout seul dès que les prix reviennent.",xo:"Jour férié, mais ce marché est actif : les prix bougent.",hc:"Fermé (jour férié) : {n}.",he:"Clôture anticipée à {t} : {n}.",nx:"Prochains jours fériés",cl:"fermé",ec:"ferme à {t}",n:{ny:"Jour de l’an",gf:"Vendredi saint",em:"Lundi de Pâques",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"Fête de l’Indépendance US",lab:"Labor Day",thx:"Thanksgiving",bank:"Jour férié britannique",xeve:"Veille de Noël",xmas:"Noël",box:"Boxing Day",nye:"Saint-Sylvestre"}},de:{lt:"letzter Handel",xc:"Unerwartete Schließung: Auf diesem Markt kommen keine Kurse an. Er öffnet automatisch, sobald wieder Kurse kommen.",xo:"Feiertag, aber dieser Markt wird gehandelt: Die Kurse bewegen sich.",hc:"Wegen Feiertag geschlossen: {n}.",he:"Vorzeitiger Handelsschluss um {t}: {n}.",nx:"Nächste Feiertage",cl:"geschlossen",ec:"schließt um {t}",n:{ny:"Neujahr",gf:"Karfreitag",em:"Ostermontag",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"US-Unabhängigkeitstag",lab:"Labor Day",thx:"Thanksgiving",bank:"Britischer Feiertag",xeve:"Heiligabend",xmas:"Weihnachten",box:"Zweiter Weihnachtstag",nye:"Silvester"}}}
+var MKF={it:{hl:"Apre in ritardo, alle {t}: {n}.",lo:"apre alle {t}",lt:"ultimo scambio",xc:"Chiusura imprevista: su questo mercato non arrivano scambi. Riapre da solo appena tornano i prezzi.",xo:"Giorno di festa, ma su questo mercato si scambia: i prezzi si muovono.",hc:"Chiuso per festività: {n}.",he:"Chiusura anticipata alle {t}: {n}.",nx:"Festività in arrivo",cl:"chiuso",ec:"chiude alle {t}",n:{aud:"Australia Day",anz:"Anzac Day",kb:"Compleanno del Re (Australia)",ny:"Capodanno",gf:"Venerdì Santo",em:"Lunedì di Pasqua",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"Festa dell’Indipendenza USA",lab:"Labor Day",thx:"Ringraziamento USA",bank:"Festa nazionale inglese",xeve:"Vigilia di Natale",xmas:"Natale",box:"Santo Stefano",nye:"San Silvestro"}},en:{hl:"Late open at {t}: {n}.",lo:"opens at {t}",lt:"last trade",xc:"Unexpected closure: no trades are coming in on this market. It reopens by itself as soon as prices return.",xo:"It’s a holiday, but this market is trading: prices are moving.",hc:"Closed for a holiday: {n}.",he:"Early close at {t}: {n}.",nx:"Upcoming holidays",cl:"closed",ec:"closes at {t}",n:{aud:"Australia Day",anz:"Anzac Day",kb:"King’s Birthday (Australia)",ny:"New Year’s Day",gf:"Good Friday",em:"Easter Monday",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"US Independence Day",lab:"Labor Day",thx:"Thanksgiving",bank:"UK bank holiday",xeve:"Christmas Eve",xmas:"Christmas",box:"Boxing Day",nye:"New Year’s Eve"}},es:{hl:"Apertura retrasada a las {t}: {n}.",lo:"abre a las {t}",lt:"última operación",xc:"Cierre imprevisto: no llegan operaciones en este mercado. Se reabre solo en cuanto vuelvan los precios.",xo:"Es festivo, pero este mercado está operando: los precios se mueven.",hc:"Cerrado por festivo: {n}.",he:"Cierre anticipado a las {t}: {n}.",nx:"Próximos festivos",cl:"cerrado",ec:"cierra a las {t}",n:{aud:"Día de Australia",anz:"Anzac Day",kb:"Cumpleaños del Rey (Australia)",ny:"Año Nuevo",gf:"Viernes Santo",em:"Lunes de Pascua",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"Independencia de EE. UU.",lab:"Labor Day",thx:"Acción de Gracias",bank:"Festivo británico",xeve:"Nochebuena",xmas:"Navidad",box:"San Esteban",nye:"Nochevieja"}},fr:{hl:"Ouverture retardée à {t} : {n}.",lo:"ouvre à {t}",lt:"dernier échange",xc:"Fermeture imprévue : aucun échange n’arrive sur ce marché. Il rouvre tout seul dès que les prix reviennent.",xo:"Jour férié, mais ce marché est actif : les prix bougent.",hc:"Fermé (jour férié) : {n}.",he:"Clôture anticipée à {t} : {n}.",nx:"Prochains jours fériés",cl:"fermé",ec:"ferme à {t}",n:{aud:"Australia Day",anz:"Anzac Day",kb:"Anniversaire du Roi (Australie)",ny:"Jour de l’an",gf:"Vendredi saint",em:"Lundi de Pâques",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"Fête de l’Indépendance US",lab:"Labor Day",thx:"Thanksgiving",bank:"Jour férié britannique",xeve:"Veille de Noël",xmas:"Noël",box:"Boxing Day",nye:"Saint-Sylvestre"}},de:{hl:"Spätere Öffnung um {t}: {n}.",lo:"öffnet um {t}",lt:"letzter Handel",xc:"Unerwartete Schließung: Auf diesem Markt kommen keine Kurse an. Er öffnet automatisch, sobald wieder Kurse kommen.",xo:"Feiertag, aber dieser Markt wird gehandelt: Die Kurse bewegen sich.",hc:"Wegen Feiertag geschlossen: {n}.",he:"Vorzeitiger Handelsschluss um {t}: {n}.",nx:"Nächste Feiertage",cl:"geschlossen",ec:"schließt um {t}",n:{aud:"Australia Day",anz:"Anzac Day",kb:"Geburtstag des Königs (Australien)",ny:"Neujahr",gf:"Karfreitag",em:"Ostermontag",mlk:"Martin Luther King Day",pres:"Presidents’ Day",mem:"Memorial Day",jun:"Juneteenth",jul:"US-Unabhängigkeitstag",lab:"Labor Day",thx:"Thanksgiving",bank:"Britischer Feiertag",xeve:"Heiligabend",xmas:"Weihnachten",box:"Zweiter Weihnachtstag",nye:"Silvester"}}}
 function mkf(k){return(MKF[lang]||MKF.en)[k]}function mktEc(k,c){const b=Date.parse(k+'T12:00:00Z'),p=nyParts(b)
 return b+(c-(p.h*60+p.mi))*6e4}function mktSoon(kind,now){const o=[]
 if(kind==='always')return o
@@ -2623,9 +2646,9 @@ const p=nyParts(now+(kind==='stk'?0:7*36e5))
 for(let i=1;i<=7&&o.length<3;i++){const t=new Date(Date.UTC(p.y,p.mo-1,p.d+i)),w=t.getUTCDay()
 if(w===0||w===6)continue
 const h=mktCal(kind,t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate())
-if(h)o.push(h)}return o}function mko(k){return(MKO[lang]||MKO.en)[k]}function mktTurns(k,now,n){const Q=9e5,out=[]
+if(h)o.push(h)}return o}function mko(k){return(MKO[lang]||MKO.en)[k]}function mktTurns(k,now,n){const Q=k==='au'?6e5:9e5,out=[]
 let st=mktOpenAt(k,nyParts(now))
-for(let t=Math.floor(now/Q)*Q+Q,i=0;i<96*9&&out.length<n;i++,t+=Q){const v=mktOpenAt(k,nyParts(t))
+for(let t=Math.floor(now/Q)*Q+Q,i=0;i<864e5/Q*9&&out.length<n;i++,t+=Q){const v=mktOpenAt(k,nyParts(t))
 if(v!==st){out.push(t)
 st=v}}return out}function mktDaySegs(k,d0,d1,step){const o=[]
 let a=null
@@ -2670,7 +2693,7 @@ let g='<ellipse class="dc" cx="132" cy="132" rx="78" ry="30" transform="rotate(-
 for(let i=0;i<24;i++){const a=i/24*2*Math.PI-Math.PI/2,b=i%6===0,r1=108,r2=b?114:112
 g+='<path class="tk'+(b?' b':'')+'" d="M'+(C+r1*Math.cos(a)).toFixed(1)+' '+(C+r1*Math.sin(a)).toFixed(1)+'L'+(C+r2*Math.cos(a)).toFixed(1)+' '+(C+r2*Math.sin(a)).toFixed(1)+'"/>'
 if(b)g+='<text class="hl" x="'+(C+124*Math.cos(a)).toFixed(1)+'" y="'+(C+124*Math.sin(a)).toFixed(1)+'">'+two(i)+'</text>'}g+='<circle class="rg" cx="132" cy="132" r="'+R+'"/>'
-mktDaySegs(k,d0,d1,9e5).forEach((([a,b])=>{const e=.007,A=a+(a>0?e:0),B=b-(b<1?e:0)
+mktDaySegs(k,d0,d1,k==='au'?6e5:9e5).forEach((([a,b])=>{const e=.007,A=a+(a>0?e:0),B=b-(b<1?e:0)
 if(f>A)g+='<path class="ar p" d="'+mktArc(C,R,A,Math.min(B,f))+'"/>'
 if(f<B)g+='<path class="ar'+(X&&X.s==='c'?' p':'')+'" d="'+mktArc(C,R,Math.max(A,f),B)+'"/>'}))
 const q=f*2*Math.PI-Math.PI/2,sx=(C+R*Math.cos(q)).toFixed(1),sy=(C+R*Math.sin(q)).toFixed(1)
@@ -2698,7 +2721,7 @@ const b=new Date(a)
 b.setDate(b.getDate()+1)
 const c=document.createElement('div')
 if(+a===d0)c.className='td'
-c.innerHTML='<svg viewBox="0 0 26 26" aria-hidden="true"><circle class="rg" cx="13" cy="13" r="10"/>'+mktDaySegs(k,+a,+b,18e5).map((([x,y])=>'<path class="ar" style="stroke-width:3" d="'+mktArc(13,10,x,y)+'"/>')).join('')+'</svg><span></span>'
+c.innerHTML='<svg viewBox="0 0 26 26" aria-hidden="true"><circle class="rg" cx="13" cy="13" r="10"/>'+mktDaySegs(k,+a,+b,k==='au'?6e5:18e5).map((([x,y])=>'<path class="ar" style="stroke-width:3" d="'+mktArc(13,10,x,y)+'"/>')).join('')+'</svg><span></span>'
 c.lastChild.textContent=a.toLocaleDateString(L,{weekday:'short'}).replace('.','').slice(0,3)
 wk.appendChild(c)}const fe=w.querySelector('.fes'),sn=mktSoon(k,now)
 fe.hidden=!sn.length
@@ -2710,10 +2733,11 @@ r.innerHTML='<i></i><span><b></b><small></small></span><em></em>'
 r.className=h.c?'ec':''
 r.querySelector('b').textContent=mkf('n')[h.n]
 r.querySelector('small').textContent=new Date(h.k+'T12:00:00Z').toLocaleDateString(L,{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'})
-r.querySelector('em').textContent=h.c?mkf('ec').replace('{t}',hm(mktEc(h.k,h.c))):mkf('cl')
+r.querySelector('em').textContent=h.o!==undefined?mkf('lo').replace('{t}',hm(mktEc(h.k,h.o))):h.c?mkf('ec').replace('{t}',hm(mktEc(h.k,h.c))):mkf('cl')
 fe.appendChild(r)}))}const N=[],hd0=mktHol(k,p),wkd=p.wd>=1&&p.wd<=5
 if(X)N.push(mkf(X.s==='c'?'xc':'xo'))
 else if(hd0&&wkd&&hd0.c===0&&!o)N.push(mkf('hc').replace('{n}',mkf('n')[hd0.n]))
+else if(hd0&&wkd&&hd0.o!==undefined)N.push(mkf('hl').replace('{t}',hm(mktEc(hd0.k,hd0.o))).replace('{n}',mkf('n')[hd0.n]))
 else if(hd0&&wkd&&hd0.c)N.push(mkf('he').replace('{t}',hm(mktEc(hd0.k,hd0.c))).replace('{n}',mkf('n')[hd0.n]))
 else if(k==='stk')N.push(pre?mk2('okPre'):mk2('hrs'))
 N.push(mko('tz').replace('{t}',two(p.h)+':'+two(p.mi)))

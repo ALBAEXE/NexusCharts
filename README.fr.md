@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.35-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.36-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.76.35 — Jours fériés des marchés toujours à jour
+### 🆕 Nouveautés de la 1.76.36 — Calendrier de la Bourse australienne
+
+- 🇦🇺 AUS200 suit le calendrier officiel de la Bourse australienne : Australia Day, Anniversaire du Roi, Anzac Day et Lundi de Pâques.
+- ⏸️ La pause quotidienne d’AUS200 est indiquée comme fermée et les horaires suivent l’heure d’été des deux pays.
+- 🛰️ L’écran du marché indique quand un marché ouvre plus tard que d’habitude.
+
+### Auparavant, dans la 1.76.35 — Jours fériés des marchés toujours à jour
 
 - 📅 Les jours fériés et les clôtures anticipées se calculent tout seuls chaque année, pour chaque marché : or, Forex, indices, pétrole, cuivre et actions.
 - 🛰️ L’écran du marché affiche le nom du jour férié et ceux des 7 prochains jours.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ✏️ Vous pouvez dessiner pendant le Bar Replay, même dans la zone des bougies à venir. Les dessins restent en place pendant la lecture.
 - 🎯 Le choix d’une nouvelle bougie repart de l’endroit où se trouvait le replay et les textes ne se chevauchent plus.
 
-### Auparavant, dans la 1.76.33 — En-tête du graphique plus clair
+<details>
+<summary>Auparavant, dans la 1.76.33 — En-tête du graphique plus clair</summary>
 
 - 🏷️ Le nom de l’instrument s’affiche toujours en entier, sur deux lignes compactes, et garde la même taille.
 - 📏 La ligne OHLC est plus légère et laisse plus de place aux bougies.
 - ⚙️ Réglages du graphique › Légende : l’option s’appelle maintenant « Valeurs OHLC ».
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.76.32 — Écran de connexion plus clair</summary>
@@ -98,13 +107,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⏸️ Paper trading : si ta formule change, les comptes au-delà de la limite passent en pause et ne sont pas supprimés. Tu choisis lequel garder actif et tu clôtures les positions ouvertes quand tu veux.
 - 🔔 Les alertes d’indicateurs suivent la limite de la formule et apparaissent dans « Ton utilisation ».
 - 🔒 Volume Profile, unités de temps personnalisées et scripts déjà sur le graphique passent en pause avec la formule et reviennent tout seuls.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.30 — Choix de la date du Replay corrigé</summary>
-
-- 📅 Bar Replay : le champ de date reste dans son panneau et la date est centrée.
 
 </details>
 
@@ -275,7 +277,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.35) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.76.36) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

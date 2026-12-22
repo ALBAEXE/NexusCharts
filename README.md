@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.76.35-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.36-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.76.35 — Market holidays, always up to date
+### 🆕 New in 1.76.36 — Australian market calendar
+
+- 🇦🇺 AUS200 now follows the official Australian exchange calendar: Australia Day, King's Birthday, Anzac Day and Easter Monday.
+- ⏸️ The daily break of AUS200 is shown as closed, and its hours follow daylight saving time in both countries.
+- 🛰️ The market screen tells you when a market opens later than usual.
+
+### Previously in 1.76.35 — Market holidays, always up to date
 
 - 📅 Market holidays and early closes are worked out automatically every year, for each market: gold, Forex, indices, oil, copper and stocks.
 - 🛰️ The market screen shows the name of the holiday and the ones coming up in the next 7 days.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ✏️ You can draw during Bar Replay, also in the area of the candles still to come. Drawings stay in place while the replay moves on.
 - 🎯 Choosing a new candle now restarts from where the replay was, and the labels no longer overlap.
 
-### Previously in 1.76.33 — Cleaner chart header
+<details>
+<summary>Previously in 1.76.33 — Cleaner chart header</summary>
 
 - 🏷️ The instrument name is always shown in full, on two compact lines, and keeps the same size.
 - 📏 The OHLC row is lighter and leaves more room for the candles.
 - ⚙️ Chart settings › Legend: the switch is now called "OHLC values".
+
+</details>
 
 <details>
 <summary>Previously in 1.76.32 — Clearer sign-in screen</summary>
@@ -98,13 +107,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⏸️ Paper trading: if your plan changes, accounts over the limit are paused, never deleted. Choose which one to keep active and close open trades whenever you want.
 - 🔔 Indicator alerts now follow your plan's limit and appear in "Your usage".
 - 🔒 Volume Profile, custom timeframes and scripts already on the chart are paused with the plan and come back on their own when you upgrade.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.30 — Replay date picker tidied up</summary>
-
-- 📅 Bar Replay: the date field in "Choose date" stays inside its panel and the date is centred.
 
 </details>
 
@@ -275,7 +277,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.35):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.76.36):
 
 - **First number**: big changes.
 - **Middle number**: new features.
