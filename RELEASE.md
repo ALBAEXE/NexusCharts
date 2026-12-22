@@ -1,11 +1,14 @@
-# v1.77.2 — More complete Terms and Privacy
+# v1.78.0 — 16 new drawing tools
 
 ### New
-- Terms of Service: content and ownership, your scripts and content, suspending and closing accounts, services run by others, final provisions.
-- Privacy Policy: what stays on your device, how we protect your data, automated decisions, more detail on your rights.
+- Fibonacci retracement and extension: editable levels and colours, prices next to each level, percentages, extension to the right, your own defaults.
+- Lines: ray, extended line, horizontal ray, vertical line, Andrews' pitchfork.
+- Analysis: anchored VWAP and Volume Profile on a range you choose.
+- Patterns: head and shoulders, ABCD, XABCD, Elliott impulse and correction.
+- Triangle and price label.
 
 ### Changed
-- The app shows a short notice about the update, once.
+- Drawing tools: new Fibonacci and Patterns categories.
 
 ### Documentation
-- README updated in 5 languages.
+- README and home page updated in 5 languages.

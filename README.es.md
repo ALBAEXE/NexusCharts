@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.77.2-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.78.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.77.2 — Términos y Privacidad más completos
+### 🆕 Novedades de la 1.78.0 — 16 dibujos nuevos
+
+- 🌀 Retroceso y extensión de Fibonacci, con niveles y colores editables y los precios escritos al lado.
+- 📐 Rayo, línea extendida, rayo horizontal, línea vertical, tridente de Andrews, triángulo y etiqueta de precio.
+- 📊 VWAP anclado y perfil de volumen en el rango que elijas, también en el Bar Replay.
+- 🔎 Patrones: hombro cabeza hombro, ABCD, XABCD y ondas de Elliott.
+
+### Anteriormente, en la 1.77.2 — Términos y Privacidad más completos
 
 - 📜 Términos: de quién son los contenidos, tus scripts siguen siendo tuyos, cuándo se puede suspender una cuenta, servicios de terceros.
 - 🔒 Privacidad: qué queda en tu dispositivo, cómo protegemos los datos, ninguna decisión automática sobre ti.
@@ -79,11 +86,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧭 Nuevo pie de página con enlaces a secciones, instalación, preguntas, opiniones y páginas legales.
 - ✍️ Textos más coherentes en italiano y francés.
 
-### Anteriormente, en la 1.77.0 — La nueva página de inicio
+<details>
+<summary>Anteriormente, en la 1.77.0 — La nueva página de inicio</summary>
 
 - 🪐 Quien llega por primera vez encuentra una página de presentación: logo en 3D, un día de velas para recorrer, todas las funciones en movimiento, planes y respuestas.
 - 🌗 Está en 5 idiomas, con tema oscuro y claro, y explica cómo instalar la app en iPhone, Android y ordenador.
 - 📜 Términos y Privacidad actualizados, con puntos numerados e índice.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.76.36 — Calendario de la bolsa australiana</summary>
@@ -100,15 +110,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📅 Los festivos y los cierres anticipados se calculan solos cada año, para cada mercado: oro, Forex, índices, petróleo, cobre y acciones.
 - 🛰️ La pantalla del mercado muestra el nombre del festivo y los que llegan en los próximos 7 días.
 - ⚡ Si un mercado cierra de forma imprevista, la app lo detecta, lo marca como cerrado y lo reabre en cuanto vuelven los precios.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.34 — Órbita del mercado y Bar Replay mejorado</summary>
-
-- 🛰️ Nuevo estado del mercado: un pequeño planeta con su satélite muestra si el mercado está abierto. Tócalo para ver una órbita de 24 horas con la hora de tu teléfono y el tiempo que falta para la apertura o el cierre.
-- ✏️ Puedes dibujar durante el Bar Replay, también en la zona de las velas que aún no han llegado. Los dibujos se quedan en su sitio mientras avanza.
-- 🎯 Al elegir otra vela se vuelve a empezar desde donde estaba el replay y los textos ya no se superponen.
 
 </details>
 
@@ -156,14 +157,18 @@ Se guardan automáticamente para cada símbolo.
 
 | Grupo | Herramientas |
 |---|---|
-| Tendencia | Línea de tendencia · Línea horizontal · Canal paralelo |
-| Previsión y medición | Posición larga · Posición corta (con objetivo, stop y R:R) · Regla |
-| Formas | Pincel · Flecha · Rectángulo · Trayectoria · Elipse |
-| Anotaciones | Texto · Nota |
+| Tendencia | Línea de tendencia · Rayo · Línea extendida · Línea horizontal · Rayo horizontal · Línea vertical · Canal paralelo · Tridente de Andrews |
+| Fibonacci | Retroceso · Extensión |
+| Previsión y medición | Posición larga · Posición corta (con objetivo, stop y R:R) · VWAP anclado · Perfil de volumen por rango · Regla |
+| Formas | Pincel · Flecha · Rectángulo · Trayectoria · Elipse · Triángulo |
+| Patrones | Hombro cabeza hombro · ABCD · XABCD · Elliott impulso · Elliott corrección |
+| Anotaciones | Texto · Nota · Etiqueta de precio |
 
 Selecciona un dibujo para moverlo, cambiarle el color con una **paleta completa con opacidad**, **el grosor y el estilo**, o eliminarlo. La papelera elimina el dibujo para siempre; el botón **Deshacer** vuelve atrás hasta 30 cambios en los dibujos que quedan. «Eliminar todos los dibujos» también los borra para siempre, tras una confirmación.
 
-La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, barras, tiempo y volumen, y desaparece al siguiente toque. Mantén pulsada una herramienta para añadirla a **Favoritos**, arriba en la ventana de dibujos. Arriba también tienes la **búsqueda** y las **categorías** (Todos, Favoritos, Tendencia, Medición, Formas, Notas).
+La **Regla** mide entre dos puntos la diferencia de precio y %, ticks y pips, barras, tiempo y volumen, y desaparece al siguiente toque. Mantén pulsada una herramienta para añadirla a **Favoritos**, arriba en la ventana de dibujos. Arriba también tienes la **búsqueda** y las **categorías** (Todos, Favoritos, Tendencia, Fibonacci, Medición, Formas, Patrones, Notas).
+
+Los niveles de **Fibonacci** los decides tú: actívalos o desactívalos, cambia valores y colores, añade otros, muestra precios o porcentajes, extiende a la derecha y guárdalos como predeterminados.
 
 ### 🔔 Alertas
 - Crea una alerta de precio desde el **"+"** de la retícula o desde el gestor de **Alertas**
@@ -279,7 +284,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.77.2):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.78.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

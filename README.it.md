@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.77.2-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.78.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.77.2 — Termini e Privacy più completi
+### 🆕 Novità della 1.78.0 — 16 nuovi disegni
+
+- 🌀 Fibonacci ritracciamento ed estensione, con livelli e colori modificabili e i prezzi scritti accanto.
+- 📐 Raggio, linea estesa, raggio orizzontale, linea verticale, forchetta di Andrews, triangolo ed etichetta prezzo.
+- 📊 VWAP ancorato e Volume Profile sul tratto che scegli tu, anche nel Bar Replay.
+- 🔎 Pattern: testa e spalle, ABCD, XABCD e onde di Elliott.
+
+### In precedenza, nella 1.77.2 — Termini e Privacy più completi
 
 - 📜 Termini: di chi sono i contenuti, i tuoi script restano tuoi, quando un account può essere sospeso, servizi di altri.
 - 🔒 Privacy: cosa resta sul tuo dispositivo, come proteggiamo i dati, nessuna decisione automatica su di te.
@@ -79,11 +86,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🧭 Nuovo fondo pagina con i collegamenti a sezioni, installazione, domande, recensioni e pagine legali.
 - ✍️ Testi più coerenti in italiano e francese.
 
-### In precedenza, nella 1.77.0 — La nuova pagina iniziale
+<details>
+<summary>In precedenza, nella 1.77.0 — La nuova pagina iniziale</summary>
 
 - 🪐 Chi arriva per la prima volta trova una pagina di presentazione: logo 3D, una giornata di candele da scorrere, tutte le funzioni in movimento, piani e risposte.
 - 🌗 È in 5 lingue, con tema scuro e chiaro, e spiega come installare l'app su iPhone, Android e computer.
 - 📜 Termini e Privacy aggiornati, con punti numerati e indice.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.36 — Calendario della Borsa australiana</summary>
@@ -100,15 +110,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📅 Festività e chiusure anticipate si calcolano da sole ogni anno, per ogni mercato: oro, Forex, indici, petrolio, rame e azioni.
 - 🛰️ La schermata del mercato mostra il nome della festa e quelle in arrivo nei prossimi 7 giorni.
 - ⚡ Se un mercato chiude all'improvviso l'app se ne accorge, lo segna chiuso e lo riapre appena tornano i prezzi.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.34 — Orbita del mercato e Bar Replay migliorato</summary>
-
-- 🛰️ Nuovo stato del mercato: un piccolo pianeta con il suo satellite mostra se il mercato è aperto. Toccalo per vedere un'orbita di 24 ore con l'orario del tuo telefono e il tempo che manca ad apertura o chiusura.
-- ✏️ Puoi disegnare durante il Bar Replay, anche dove le candele devono ancora arrivare. I disegni restano al loro posto mentre il replay avanza.
-- 🎯 La scelta di una nuova candela riparte dal punto in cui era il replay e le scritte non si accavallano più.
 
 </details>
 
@@ -156,14 +157,18 @@ Salvati in automatico per ogni simbolo.
 
 | Gruppo | Strumenti |
 |---|---|
-| Trend | Trendline · Linea orizzontale · Canale parallelo |
-| Previsione e misurazione | Posizione long · Posizione short (con target, stop e R:R) · Righello |
-| Figure | Pennello · Freccia · Rettangolo · Percorso · Ellisse |
-| Annotazioni | Testo · Nota |
+| Trend | Trendline · Raggio · Linea estesa · Linea orizzontale · Raggio orizzontale · Linea verticale · Canale parallelo · Forchetta di Andrews |
+| Fibonacci | Ritracciamento · Estensione |
+| Previsione e misurazione | Posizione long · Posizione short (con target, stop e R:R) · VWAP ancorato · Volume Profile intervallo · Righello |
+| Figure | Pennello · Freccia · Rettangolo · Percorso · Ellisse · Triangolo |
+| Pattern | Testa e spalle · ABCD · XABCD · Elliott impulso · Elliott correzione |
+| Annotazioni | Testo · Nota · Etichetta prezzo |
 
 Seleziona un disegno per spostarlo, cambiargli colore da una **tavolozza completa con opacità**, **spessore e stile**, o eliminarlo. Il cestino elimina il disegno per sempre; il pulsante **Annulla** torna indietro fino a 30 modifiche sui disegni che restano. Anche «Elimina tutti i disegni» li cancella per sempre, dopo una conferma.
 
-Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pip, barre, tempo e volume, e sparisce al tocco successivo. Tieni premuto uno strumento per aggiungerlo ai **Preferiti**, in cima alla finestra dei disegni. In alto trovi la **ricerca** e le **categorie** (Tutti, Preferiti, Trend, Misura, Figure, Note).
+Il **Righello** misura da un punto all'altro differenza di prezzo e %, tick e pip, barre, tempo e volume, e sparisce al tocco successivo. Tieni premuto uno strumento per aggiungerlo ai **Preferiti**, in cima alla finestra dei disegni. In alto trovi la **ricerca** e le **categorie** (Tutti, Preferiti, Trend, Fibonacci, Misura, Figure, Pattern, Note).
+
+I livelli di **Fibonacci** li decidi tu: accendili o spegnili, cambia valori e colori, aggiungine altri, mostra prezzi o percentuali, estendi a destra e salvali come predefiniti.
 
 ### 🔔 Alert
 - Crea un alert sul prezzo dal **"+"** del mirino o dalla gestione **Alert**
@@ -279,7 +284,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.77.2):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.78.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

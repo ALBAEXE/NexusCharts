@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.77.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.77.2 — Vollständigere Bedingungen und Datenschutz
+### 🆕 Neu in 1.78.0 — 16 neue Zeichnungen
+
+- 🌀 Fibonacci-Retracement und -Extension mit anpassbaren Leveln und Farben und den Preisen daneben.
+- 📐 Strahl, verlängerte Linie, horizontaler Strahl, vertikale Linie, Andrews-Pitchfork, Dreieck und Preisschild.
+- 📊 Verankerter VWAP und Volumenprofil im gewählten Bereich, auch im Bar Replay.
+- 🔎 Muster: Kopf-Schulter, ABCD, XABCD und Elliott-Wellen.
+
+### Vorher in 1.77.2 — Vollständigere Bedingungen und Datenschutz
 
 - 📜 Bedingungen: wem die Inhalte gehören, deine Skripte bleiben deine, wann ein Konto gesperrt werden kann, Dienste anderer Anbieter.
 - 🔒 Datenschutz: was auf deinem Gerät bleibt, wie wir die Daten schützen, keine automatischen Entscheidungen über dich.
@@ -79,11 +86,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🧭 Neue Fußzeile mit Links zu Bereichen, Installation, Fragen, Bewertungen und rechtlichen Seiten.
 - ✍️ Einheitlichere Texte auf Italienisch und Französisch.
 
-### Vorher in 1.77.0 — Die neue Startseite
+<details>
+<summary>Vorher in 1.77.0 — Die neue Startseite</summary>
 
 - 🪐 Wer zum ersten Mal kommt, findet eine Präsentationsseite: 3D-Logo, ein Tag voller Kerzen zum Durchscrollen, alle Funktionen in Bewegung, Pläne und Antworten.
 - 🌗 Sie ist in 5 Sprachen verfügbar, mit dunklem und hellem Design, und erklärt die Installation auf iPhone, Android und Computer.
 - 📜 Nutzungsbedingungen und Datenschutz aktualisiert, mit nummerierten Punkten und Inhaltsverzeichnis.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.36 — Kalender der australischen Börse</summary>
@@ -100,15 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📅 Feiertage und verkürzte Handelstage werden jedes Jahr automatisch berechnet, für jeden Markt: Gold, Forex, Indizes, Öl, Kupfer und Aktien.
 - 🛰️ Die Marktansicht zeigt den Namen des Feiertags und die Feiertage der nächsten 7 Tage.
 - ⚡ Schließt ein Markt unerwartet, erkennt die App das, zeigt ihn als geschlossen und öffnet ihn wieder, sobald Kurse kommen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.34 — Markt-Umlaufbahn und besseres Bar Replay</summary>
-
-- 🛰️ Neuer Marktstatus: Ein kleiner Planet mit Satellit zeigt, ob der Markt geöffnet ist. Tippe darauf für eine 24-Stunden-Umlaufbahn in der Zeit deines Telefons mit der verbleibenden Zeit bis zur Öffnung oder Schließung.
-- ✏️ Du kannst während des Bar Replay zeichnen, auch im Bereich der noch kommenden Kerzen. Die Zeichnungen bleiben an ihrem Platz.
-- 🎯 Die Auswahl einer neuen Kerze startet dort, wo das Replay stand, und die Beschriftungen überlappen nicht mehr.
 
 </details>
 
@@ -157,14 +158,18 @@ Werden für jedes Symbol automatisch gespeichert.
 
 | Gruppe | Werkzeuge |
 |---|---|
-| Trend | Trendlinie · Horizontale Linie · Paralleler Kanal |
-| Prognose & Messung | Long-Position · Short-Position (mit Ziel, Stop und R:R) · Lineal |
-| Formen | Pinsel · Pfeil · Rechteck · Pfad · Ellipse |
-| Anmerkungen | Text · Notiz |
+| Trend | Trendlinie · Strahl · Verlängerte Linie · Horizontale Linie · Horizontaler Strahl · Vertikale Linie · Paralleler Kanal · Andrews-Pitchfork |
+| Fibonacci | Retracement · Extension |
+| Prognose & Messung | Long-Position · Short-Position (mit Ziel, Stop und R:R) · Verankerter VWAP · Volumenprofil im Bereich · Lineal |
+| Formen | Pinsel · Pfeil · Rechteck · Pfad · Ellipse · Dreieck |
+| Muster | Kopf-Schulter · ABCD · XABCD · Elliott-Impuls · Elliott-Korrektur |
+| Anmerkungen | Text · Notiz · Preisschild |
 
 Wähle eine Zeichnung aus, um sie zu verschieben, ihre Farbe aus einer **vollen Farbpalette mit Deckkraft**, **Linienstärke und Stil** zu ändern oder sie zu löschen. Der Papierkorb löscht die Zeichnung endgültig; die Taste **Rückgängig** nimmt bis zu 30 Änderungen an den verbleibenden Zeichnungen zurück. Auch „Alle Zeichnungen löschen“ entfernt sie nach einer Bestätigung endgültig.
 
-Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips, Balken, Zeit und Volumen und verschwindet beim nächsten Tippen. Halte ein Werkzeug gedrückt, um es zu den **Favoriten** oben im Zeichenfenster hinzuzufügen. Oben findest du außerdem die **Suche** und die **Kategorien** (Alle, Favoriten, Trend, Messen, Formen, Notizen).
+Das **Lineal** misst zwischen zwei Punkten Preisänderung und %, Ticks und Pips, Balken, Zeit und Volumen und verschwindet beim nächsten Tippen. Halte ein Werkzeug gedrückt, um es zu den **Favoriten** oben im Zeichenfenster hinzuzufügen. Oben findest du außerdem die **Suche** und die **Kategorien** (Alle, Favoriten, Trend, Fibonacci, Messen, Formen, Muster, Notizen).
+
+Die **Fibonacci**-Level bestimmst du: ein- oder ausschalten, Werte und Farben ändern, weitere hinzufügen, Preise oder Prozente anzeigen, nach rechts verlängern und als Standard speichern.
 
 ### 🔔 Alarme
 - Erstelle einen Preisalarm über das **„+“** am Fadenkreuz oder in der Alarmverwaltung
@@ -280,7 +285,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.77.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.78.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

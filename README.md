@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.77.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.77.2 — More complete Terms and Privacy
+### 🆕 New in 1.78.0 — 16 new drawing tools
+
+- 🌀 Fibonacci retracement and extension, with levels and colours you can edit and prices written next to them.
+- 📐 Ray, extended line, horizontal ray, vertical line, Andrews' pitchfork, triangle and price label.
+- 📊 Anchored VWAP and Volume Profile on the range you choose, also in Bar Replay.
+- 🔎 Patterns: head and shoulders, ABCD, XABCD and Elliott waves.
+
+### Previously in 1.77.2 — More complete Terms and Privacy
 
 - 📜 Terms: who owns the content, your scripts stay yours, when an account can be suspended, services run by others.
 - 🔒 Privacy: what stays on your device, how we protect your data, no automated decisions about you.
@@ -79,11 +86,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧭 New footer with links to every section, install steps, questions, reviews and legal pages.
 - ✍️ More consistent wording in Italian and French.
 
-### Previously in 1.77.0 — The new home page
+<details>
+<summary>Previously in 1.77.0 — The new home page</summary>
 
 - 🪐 New visitors now find a presentation page: live 3D logo, a day of candles you can scroll through, every feature in motion, plans and answers.
 - 🌗 It comes in 5 languages, with dark and light theme, and shows how to install the app on iPhone, Android and computer.
 - 📜 Terms and Privacy updated, with numbered points and an index.
+
+</details>
 
 <details>
 <summary>Previously in 1.76.36 — Australian market calendar</summary>
@@ -100,15 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📅 Market holidays and early closes are worked out automatically every year, for each market: gold, Forex, indices, oil, copper and stocks.
 - 🛰️ The market screen shows the name of the holiday and the ones coming up in the next 7 days.
 - ⚡ If a market closes unexpectedly, the app notices and shows it as closed, then reopens it as soon as prices return.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.34 — Market orbit and better Bar Replay</summary>
-
-- 🛰️ New market status: a small planet with its satellite shows whether the market is open. Tap it for a 24-hour orbit in your phone's time, with the countdown to the next open or close.
-- ✏️ You can draw during Bar Replay, also in the area of the candles still to come. Drawings stay in place while the replay moves on.
-- 🎯 Choosing a new candle now restarts from where the replay was, and the labels no longer overlap.
 
 </details>
 
@@ -156,14 +157,18 @@ Saved automatically for each symbol.
 
 | Group | Tools |
 |---|---|
-| Trend | Trend line · Horizontal line · Parallel channel |
-| Forecasting & measurement | Long position · Short position (with target, stop and R:R) · Ruler |
-| Shapes | Brush · Arrow · Rectangle · Path · Ellipse |
-| Annotations | Text · Note |
+| Trend | Trend line · Ray · Extended line · Horizontal line · Horizontal ray · Vertical line · Parallel channel · Andrews' pitchfork |
+| Fibonacci | Retracement · Extension |
+| Forecasting & measurement | Long position · Short position (with target, stop and R:R) · Anchored VWAP · Range Volume Profile · Ruler |
+| Shapes | Brush · Arrow · Rectangle · Path · Ellipse · Triangle |
+| Patterns | Head and shoulders · ABCD · XABCD · Elliott impulse · Elliott correction |
+| Annotations | Text · Note · Price label |
 
 Select a drawing to move it, change its color from a **full palette with opacity**, its **line width and style**, or delete it. The trash can removes the drawing for good; the **Undo** button takes back up to 30 changes on the drawings you keep. "Delete all drawings" also removes them for good, after a confirmation.
 
-The **Ruler** measures price change and %, ticks and pips, bars, time and volume between two points, and disappears on the next tap. Long-press a tool to add it to **Favourites**, at the top of the drawing tools. At the top you also find **search** and **categories** (All, Favourites, Trend, Measure, Shapes, Notes).
+The **Ruler** measures price change and %, ticks and pips, bars, time and volume between two points, and disappears on the next tap. Long-press a tool to add it to **Favourites**, at the top of the drawing tools. At the top you also find **search** and **categories** (All, Favourites, Trend, Fibonacci, Measure, Shapes, Patterns, Notes).
+
+**Fibonacci** levels are yours: turn them on or off, change values and colours, add new ones, show prices or percentages, extend to the right and save them as default.
 
 ### 🔔 Alerts
 - Create a price alert from the crosshair **"+"** or from the **Alerts** manager
@@ -279,7 +284,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.77.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.78.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
