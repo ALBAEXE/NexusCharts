@@ -1,11 +1,11 @@
-# v1.78.1 — Symbol search from the chart
+# v1.78.2 — Your script code, one tap away
 
 ### New
-- Search row in the symbol wheel: open any instrument without leaving the chart and without changing the watchlist.
+- Code button in the indicator row for your own scripts: opens the editor with the full code.
 
-### Fixed
-- The symbol on screen is always shown in the wheel, even when it isn't in the watchlist.
-- On Android the symbol wheel no longer closes right after a tap.
+### Improved
+- When an indicator is selected, its name has more room and every button fits on small screens.
+- Simpler Create menu in the script editor: Indicator, Strategy, Library.
 
 ### Documentation
 - README updated in 5 languages.

@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.78.1'
+const VERSION='1.78.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -4471,7 +4471,8 @@ ED.sc.scrollTop=0
 ED.sc.scrollLeft=0
 if(!ED.con.hidden)edRunCheck(false)}function openEditor(){edBuild()
 ED.w.querySelector('.sedh b').textContent=edt('title')
-if(!ED.cur){const d=lsGet('tc_sdraft',null)
+if(!ED.cur){let d=lsGet('tc_sdraft',null)
+if(d&&!d.id&&edIsBuiltin(d.code))d=null
 if(d&&d.code!=null){const base=d.id?ED.list.find((x=>x.id===d.id)):null
 edLoad({id:base?base.id:null,name:d.name||edt('untitled'),kind:d.kind||edKindOf(d.code),code:d.code,saved:base?base.code:d.saved||''})}else if(ED.list.length){const s=ED.list[0]
 edLoad({id:s.id,name:s.name,kind:s.kind,code:s.code,saved:s.code})}else edLoad(edNew('indicator'))}ED.open=true
@@ -4670,10 +4671,7 @@ smItem(m,edt('open'),{ic:'folder',sub:true,keep:true,on:()=>edOpenMenu()})
 smItem(m,edt('create'),{ic:'plus',sub:true,keep:true,on:()=>edCreateMenu()})}))}function edCreateMenu(){edMenu((m=>{smHead(m,edt('create'),edNameMenu)
 smItem(m,edt('ind'),{ic:'ind',on:()=>edCreate('indicator')})
 smItem(m,edt('strat'),{ic:'strat',on:()=>edCreate('strategy')})
-smItem(m,edt('lib'),{ic:'lib',on:()=>edCreate('library')})
-smSep(m)
-smItem(m,edt('builtin'),{ic:'builtin',sub:true,keep:true,on:()=>edBuiltinMenu()})}))}function edBuiltinMenu(){edMenu((m=>{smHead(m,edt('builtin').replace('…',''),edCreateMenu)
-ED_BUILTIN.forEach((([n,code])=>smItem(m,n,{ic:'builtin',on:()=>edCreate('indicator',code,n)})))}))}function edOpenMenu(){edMenu((m=>{smHead(m,edt('mine'),edNameMenu)
+smItem(m,edt('lib'),{ic:'lib',on:()=>edCreate('library')})}))}function edIsBuiltin(code){return IND_LIB.some((x=>x[3]===code))}function edOpenMenu(){edMenu((m=>{smHead(m,edt('mine'),edNameMenu)
 if(!ED.list.length){smNote(m,edt('empty'))
 return}ED.list.forEach((s=>{const d=new Date(s.ts).toLocaleDateString(LOC[lang]||'it-IT',{day:'2-digit',month:'short'})
 const it=smItem(m,s.name,{ic:s.kind==='strategy'?'strat':s.kind==='library'?'lib':'ind',note:edt(s.kind==='strategy'?'strat':s.kind==='library'?'lib':'ind')+' · '+(s.code||'').split('\n').length+' '+edt('lines')+' · '+d,on:()=>{if(ED.cur&&ED.cur.id===s.id)return
@@ -8132,10 +8130,18 @@ $('inds').onclick=openInd
 const oH=hubRoot
 hubRoot=function(b){oH(b)
 b.querySelectorAll('.htile[data-k="ind"]').forEach((t=>t.remove()))}})();(function(){const st=document.createElement('style')
-st.textContent=`#lgind{gap:1px;margin-top:4px}\n#lgind .lgr{display:inline-flex;align-items:center;align-self:flex-start;max-width:100%;height:22px;padding:0 6px;margin-left:-6px;border:1px solid transparent;border-radius:6px;font-size:11.5px;font-weight:500;color:var(--fg);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;pointer-events:auto;white-space:nowrap;transition:border-color .15s,background .15s}\n#lgind .lgr .lgn{overflow:hidden;text-overflow:ellipsis;min-width:0}\n#lgind .lgr .lgp{color:var(--muted);margin-left:5px}\n#lgind .lgr.off .lgn,#lgind .lgr.off .lgp{opacity:.45}\n#lgind .lgr.err .lgn{color:var(--down)}\n#lgind .lgr.sel{border-color:#2962ff;background:color-mix(in srgb,var(--bg) 70%,transparent);height:26px}\n#lgind .lgb{display:none;align-items:center;gap:2px;margin-left:8px}\n#lgind .lgr.sel .lgb{display:inline-flex}\n#lgind .lgb button{width:28px;height:24px;margin:0;padding:0;border:0;background:none;color:var(--fg);display:flex;align-items:center;justify-content:center;border-radius:5px}\n#lgind .lgb button:active{background:var(--glasssel)}\n#lgind .lgb svg{width:16px;height:16px}#lgind .lgb button.alon,.plg .lgb button.alon{color:var(--gold)}`
+st.textContent=`#lgind{gap:1px;margin-top:4px}\n#lgind .lgr{display:inline-flex;align-items:center;align-self:flex-start;max-width:100%;height:22px;padding:0 6px;margin-left:-6px;border:1px solid transparent;border-radius:6px;font-size:11.5px;font-weight:500;color:var(--fg);-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;pointer-events:auto;white-space:nowrap;transition:border-color .15s,background .15s}\n#lgind .lgr .lgn{overflow:hidden;text-overflow:ellipsis;min-width:0}\n#lgind .lgr .lgp{color:var(--muted);margin-left:5px}\n#lgind .lgr.off .lgn,#lgind .lgr.off .lgp{opacity:.45}\n#lgind .lgr.err .lgn{color:var(--down)}\n#lgind .lgr.sel{border-color:#2962ff;background:color-mix(in srgb,var(--bg) 70%,transparent);height:26px}\n#lgind .lgb{display:none;align-items:center;gap:2px;margin-left:8px}\n#lgind .lgr.sel .lgb{display:inline-flex}\n#lgind .lgr.sel .lgb{flex:none}\n#lgind .lgr.sel .lgn{flex:0 1 auto!important;min-width:24px!important}\n#lgind .lgr.sel .lgp,#lgind .lgr.sel .lgv{display:none!important}\n@media (max-width:374px){#lgind .lgr.sel .lgb{gap:0;margin-left:5px}#lgind .lgr.sel .lgb button{width:26px}}\n#lgind .lgb button{width:28px;height:24px;margin:0;padding:0;border:0;background:none;color:var(--fg);display:flex;align-items:center;justify-content:center;border-radius:5px}\n#lgind .lgb button:active{background:var(--glasssel)}\n#lgind .lgb svg{width:16px;height:16px}#lgind .lgb button.alon,.plg .lgb button.alon{color:var(--gold)}`
 document.head.appendChild(st)
 const S='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'
 const IC={eye:S+'<path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg>',eyeoff:S+'<path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/><path d="M4 4l16 16"/></svg>',set:S+'<path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><circle cx="12" cy="12" r="3"/></svg>',del:S+'<path d="M4.5 6.5h15M9.5 6.5V4.5h5v2M6.5 6.5l1 13h9l1-13M10.2 10v6.5M13.8 10v6.5"/></svg>'}
+IC.code=S+'<path d="M8.3 7L3.3 12l5 5M15.7 7l5 5-5 5M13.6 4.8l-3.2 14.4"/></svg>'
+const CODE_T={it:'Codice dello script',en:'Script code',es:'Código del script',fr:'Code du script',de:'Skriptcode'}
+const canCode=ind=>!!ind.code&&!/^b:/.test(ind.sid||'')&&!(!ind.sid&&edIsBuiltin(ind.code))
+const openIndCode=ind=>{if(!canCode(ind))return
+const s=ind.sid?ED.list.find((x=>x.id===ind.sid)):null,code=String(ind.code)
+openEditor()
+if(s){if(!(ED.cur&&ED.cur.id===s.id))edLeave((()=>edLoad({id:s.id,name:s.name,kind:s.kind,code:s.code,saved:s.code})))
+return}if(!(ED.cur&&!ED.cur.id&&ED.ta.value===code))edLeave((()=>edLoad(edNew(edKindOf(code),code,edTitleOf(code)||ind.name))))}
 window.LGSEL=null
 const btn=(ic,lab,fn)=>{const b=document.createElement('button')
 b.innerHTML=ic
@@ -8178,6 +8184,9 @@ indLegend()})))
 bar.appendChild(btn(IC.set,itx('settings'),(()=>{LGSEL=null
 indLegend()
 openIndSet(ind)})))
+if(canCode(ind))bar.appendChild(btn(IC.code,CODE_T[lang]||CODE_T.en,(()=>{LGSEL=null
+indLegend()
+openIndCode(ind)})))
 if(indAlHas(ind,r)){const bl=btn('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 5 2 6.5 2 6.5H4s2-1.5 2-6.5"/><path d="M10 19.5a2.2 2.2 0 0 0 4 0"/></svg>',ialx('bell'),(()=>{LGSEL=null
 indLegend()
 openHub()

@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.78.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.2-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.78.1 — Symbolsuche direkt im Chart
+### 🆕 Neu in 1.78.2 — Der Code deiner Skripte mit einem Tipp
+
+- 🧩 Tippe im Chart auf den Namen eines deiner Skripte und dann auf `</>`: Der Editor öffnet sich mit dem vollständigen Code, bereit zum Bearbeiten oder Kopieren.
+- 👆 Tippst du auf einen Indikator, hat sein Name mehr Platz und die Tasten passen immer, auch auf kleinen Bildschirmen.
+
+### Vorher in 1.78.1 — Symbolsuche direkt im Chart
 
 - 🔎 Tippe auf das Symbol unter dem Chart und du findest Suchen: Öffne jedes der 79 Instrumente, ohne den Chart zu verlassen. Deine Watchlist bleibt, wie sie ist.
 - 🎯 Das angezeigte Symbol steht immer oben im Rad, auch wenn es nicht in deiner Watchlist ist.
@@ -80,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📊 Verankerter VWAP und Volumenprofil im gewählten Bereich, auch im Bar Replay.
 - 🔎 Muster: Kopf-Schulter, ABCD, XABCD und Elliott-Wellen.
 
-### Vorher in 1.77.2 — Vollständigere Bedingungen und Datenschutz
+<details>
+<summary>Vorher in 1.77.2 — Vollständigere Bedingungen und Datenschutz</summary>
 
 - 📜 Bedingungen: wem die Inhalte gehören, deine Skripte bleiben deine, wann ein Konto gesperrt werden kann, Dienste anderer Anbieter.
 - 🔒 Datenschutz: was auf deinem Gerät bleibt, wie wir die Daten schützen, keine automatischen Entscheidungen über dich.
 - 🌍 Alles in 5 Sprachen, mit einem kurzen Hinweis in der App.
+
+</details>
 
 <details>
 <summary>Vorher in 1.77.1 — Übersichtlichere Bedingungen, Datenschutz und Fußzeile</summary>
@@ -101,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🪐 Wer zum ersten Mal kommt, findet eine Präsentationsseite: 3D-Logo, ein Tag voller Kerzen zum Durchscrollen, alle Funktionen in Bewegung, Pläne und Antworten.
 - 🌗 Sie ist in 5 Sprachen verfügbar, mit dunklem und hellem Design, und erklärt die Installation auf iPhone, Android und Computer.
 - 📜 Nutzungsbedingungen und Datenschutz aktualisiert, mit nummerierten Punkten und Inhaltsverzeichnis.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.36 — Kalender der australischen Börse</summary>
-
-- 🇦🇺 AUS200 folgt dem offiziellen Kalender der australischen Börse: Australia Day, Geburtstag des Königs, Anzac Day und Ostermontag.
-- ⏸️ Die tägliche Pause von AUS200 wird als geschlossen angezeigt, und die Zeiten folgen der Sommerzeit beider Länder.
-- 🛰️ Die Marktansicht zeigt an, wenn ein Markt später als üblich öffnet.
 
 </details>
 
@@ -149,6 +148,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 ### 🧩 Skript-Editor
 - Schreibe eigene Indikatoren in einer mit **Pine Script™ kompatiblen** Sprache (v5/v6)
 - Code-Editor mit Zeilennummern, Fehlerprüfung und Konsole
+- Öffne den Code eines deiner Skripte direkt im Chart: Tippe auf den Namen und dann auf `</>`
 - Unterstützt Plots, Formen, Boxen, Linien, Beschriftungen, Tabellen, Füllungen, Eingaben, Alarme, höhere Zeiteinheiten und Sessions
 - Speichere deine Skripte und füge sie über **Meine Skripte** zum Chart hinzu
 - **Minimap** des Codes rechts: tippen oder ziehen, um durch lange Skripte zu springen
@@ -286,7 +286,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.78.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.78.2):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

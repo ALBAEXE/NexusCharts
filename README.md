@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.78.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.78.1 — Symbol search from the chart
+### 🆕 New in 1.78.2 — Your script code, one tap away
+
+- 🧩 Tap the name of one of your scripts on the chart, then `</>`: the editor opens with its full code, ready to edit or copy.
+- 👆 When you tap an indicator, its name gets more room and the buttons always fit, even on small screens.
+
+### Previously in 1.78.1 — Symbol search from the chart
 
 - 🔎 Tap the symbol under the chart and you find Search: open any of the 79 instruments without leaving the chart. Your watchlist stays as it is.
 - 🎯 The symbol you're watching is always at the top of the wheel, even when it isn't in your watchlist.
@@ -80,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📊 Anchored VWAP and Volume Profile on the range you choose, also in Bar Replay.
 - 🔎 Patterns: head and shoulders, ABCD, XABCD and Elliott waves.
 
-### Previously in 1.77.2 — More complete Terms and Privacy
+<details>
+<summary>Previously in 1.77.2 — More complete Terms and Privacy</summary>
 
 - 📜 Terms: who owns the content, your scripts stay yours, when an account can be suspended, services run by others.
 - 🔒 Privacy: what stays on your device, how we protect your data, no automated decisions about you.
 - 🌍 Everything in 5 languages, with a short notice in the app.
+
+</details>
 
 <details>
 <summary>Previously in 1.77.1 — Tidier Terms, Privacy and footer</summary>
@@ -101,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🪐 New visitors now find a presentation page: live 3D logo, a day of candles you can scroll through, every feature in motion, plans and answers.
 - 🌗 It comes in 5 languages, with dark and light theme, and shows how to install the app on iPhone, Android and computer.
 - 📜 Terms and Privacy updated, with numbered points and an index.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.36 — Australian market calendar</summary>
-
-- 🇦🇺 AUS200 now follows the official Australian exchange calendar: Australia Day, King's Birthday, Anzac Day and Easter Monday.
-- ⏸️ The daily break of AUS200 is shown as closed, and its hours follow daylight saving time in both countries.
-- 🛰️ The market screen tells you when a market opens later than usual.
 
 </details>
 
@@ -149,6 +148,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 ### 🧩 Script editor
 - Write your own indicators in a **Pine Script™-compatible** language (v5/v6)
 - Code editor with line numbers, error check and console
+- Open the code of one of your scripts right from the chart: tap its name, then `</>`
 - Supports plots, shapes, boxes, lines, labels, tables, fills, inputs, alerts, higher timeframes and sessions
 - Save your scripts and add them to the chart from **My scripts**
 - **Minimap** of the code on the right: tap or drag to move through long scripts
@@ -285,7 +285,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.78.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.78.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.

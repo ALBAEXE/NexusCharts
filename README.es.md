@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.78.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.78.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.78.1 — Busca un símbolo desde el gráfico
+### 🆕 Novedades de la 1.78.2 — El código de tus scripts a un toque
+
+- 🧩 Toca el nombre de un script tuyo en el gráfico y luego `</>`: se abre el editor con el código completo, listo para editar o copiar.
+- 👆 Al tocar un indicador, su nombre tiene más espacio y los botones caben siempre, también en pantallas pequeñas.
+
+### Anteriormente, en la 1.78.1 — Busca un símbolo desde el gráfico
 
 - 🔎 Toca el símbolo debajo del gráfico y encontrarás Buscar: abre cualquiera de los 79 instrumentos sin salir del gráfico. Tu watchlist queda como está.
 - 🎯 El símbolo que estás mirando siempre está arriba en la rueda, aunque no esté en tu watchlist.
@@ -80,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📊 VWAP anclado y perfil de volumen en el rango que elijas, también en el Bar Replay.
 - 🔎 Patrones: hombro cabeza hombro, ABCD, XABCD y ondas de Elliott.
 
-### Anteriormente, en la 1.77.2 — Términos y Privacidad más completos
+<details>
+<summary>Anteriormente, en la 1.77.2 — Términos y Privacidad más completos</summary>
 
 - 📜 Términos: de quién son los contenidos, tus scripts siguen siendo tuyos, cuándo se puede suspender una cuenta, servicios de terceros.
 - 🔒 Privacidad: qué queda en tu dispositivo, cómo protegemos los datos, ninguna decisión automática sobre ti.
 - 🌍 Todo en 5 idiomas, con un breve aviso en la app.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.77.1 — Términos, Privacidad y pie de página más ordenados</summary>
@@ -101,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🪐 Quien llega por primera vez encuentra una página de presentación: logo en 3D, un día de velas para recorrer, todas las funciones en movimiento, planes y respuestas.
 - 🌗 Está en 5 idiomas, con tema oscuro y claro, y explica cómo instalar la app en iPhone, Android y ordenador.
 - 📜 Términos y Privacidad actualizados, con puntos numerados e índice.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.76.36 — Calendario de la bolsa australiana</summary>
-
-- 🇦🇺 AUS200 sigue el calendario oficial de la bolsa australiana: Día de Australia, Cumpleaños del Rey, Anzac Day y Lunes de Pascua.
-- ⏸️ La pausa diaria de AUS200 aparece como cerrada y los horarios siguen el horario de verano de ambos países.
-- 🛰️ La pantalla del mercado avisa cuando un mercado abre más tarde de lo habitual.
 
 </details>
 
@@ -149,6 +148,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 ### 🧩 Editor de scripts
 - Escribe tus propios indicadores en un lenguaje **compatible con Pine Script™** (v5/v6)
 - Editor de código con números de línea, comprobación de errores y consola
+- Abre el código de un script tuyo directamente desde el gráfico: toca su nombre y luego `</>`
 - Admite plots, formas, cajas, líneas, etiquetas, tablas, rellenos, entradas, alertas, temporalidades superiores y sesiones
 - Guarda tus scripts y añádelos al gráfico desde **Mis scripts**
 - **Minimapa** del código a la derecha: toca o arrastra para moverte por scripts largos
@@ -285,7 +285,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.78.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.78.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

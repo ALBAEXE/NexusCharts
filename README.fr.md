@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.78.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.2-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.78.1 — Recherche d’un symbole depuis le graphique
+### 🆕 Nouveautés de la 1.78.2 — Le code de tes scripts en un toucher
+
+- 🧩 Touche le nom d’un de tes scripts sur le graphique, puis `</>` : l’éditeur s’ouvre avec le code complet, prêt à modifier ou à copier.
+- 👆 Quand tu touches un indicateur, son nom a plus de place et les boutons tiennent toujours, même sur les petits écrans.
+
+### Auparavant, dans la 1.78.1 — Recherche d’un symbole depuis le graphique
 
 - 🔎 Touche le symbole sous le graphique pour trouver Rechercher : ouvre l’un des 79 instruments sans quitter le graphique. Ta watchlist ne change pas.
 - 🎯 Le symbole affiché est toujours en haut de la roue, même s’il n’est pas dans ta watchlist.
@@ -80,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📊 VWAP ancré et profil de volume sur l’intervalle de ton choix, aussi dans le Bar Replay.
 - 🔎 Figures : tête et épaules, ABCD, XABCD et vagues d’Elliott.
 
-### Auparavant, dans la 1.77.2 — Conditions et Confidentialité plus complètes
+<details>
+<summary>Auparavant, dans la 1.77.2 — Conditions et Confidentialité plus complètes</summary>
 
 - 📜 Conditions : à qui appartiennent les contenus, tes scripts restent à toi, quand un compte peut être suspendu, services de tiers.
 - 🔒 Confidentialité : ce qui reste sur ton appareil, comment nous protégeons les données, aucune décision automatique sur toi.
 - 🌍 Le tout en 5 langues, avec un bref avis dans l’app.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.77.1 — Conditions, Confidentialité et pied de page plus soignés</summary>
@@ -101,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🪐 Les nouveaux visiteurs découvrent une page de présentation : logo en 3D, une journée de bougies à faire défiler, toutes les fonctions en mouvement, formules et réponses.
 - 🌗 Elle existe en 5 langues, en thème sombre et clair, et explique comment installer l’app sur iPhone, Android et ordinateur.
 - 📜 Conditions et Confidentialité mises à jour, avec des points numérotés et un sommaire.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.36 — Calendrier de la Bourse australienne</summary>
-
-- 🇦🇺 AUS200 suit le calendrier officiel de la Bourse australienne : Australia Day, Anniversaire du Roi, Anzac Day et Lundi de Pâques.
-- ⏸️ La pause quotidienne d’AUS200 est indiquée comme fermée et les horaires suivent l’heure d’été des deux pays.
-- 🛰️ L’écran du marché indique quand un marché ouvre plus tard que d’habitude.
 
 </details>
 
@@ -149,6 +148,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 ### 🧩 Éditeur de scripts
 - Écris tes propres indicateurs dans un langage **compatible Pine Script™** (v5/v6)
 - Éditeur de code avec numéros de ligne, vérification des erreurs et console
+- Ouvre le code d’un de tes scripts directement depuis le graphique : touche son nom, puis `</>`
 - Prend en charge plots, formes, boîtes, lignes, étiquettes, tableaux, remplissages, paramètres, alertes, unités de temps supérieures et sessions
 - Enregistre tes scripts et ajoute-les au graphique depuis **Mes scripts**
 - **Minicarte** du code à droite : touche ou fais glisser pour parcourir les longs scripts
@@ -285,7 +285,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.78.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.78.2) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
