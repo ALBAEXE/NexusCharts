@@ -1,14 +1,11 @@
-# v1.78.0 — 16 new drawing tools
+# v1.78.1 — Symbol search from the chart
 
 ### New
-- Fibonacci retracement and extension: editable levels and colours, prices next to each level, percentages, extension to the right, your own defaults.
-- Lines: ray, extended line, horizontal ray, vertical line, Andrews' pitchfork.
-- Analysis: anchored VWAP and Volume Profile on a range you choose.
-- Patterns: head and shoulders, ABCD, XABCD, Elliott impulse and correction.
-- Triangle and price label.
+- Search row in the symbol wheel: open any instrument without leaving the chart and without changing the watchlist.
 
-### Changed
-- Drawing tools: new Fibonacci and Patterns categories.
+### Fixed
+- The symbol on screen is always shown in the wheel, even when it isn't in the watchlist.
+- On Android the symbol wheel no longer closes right after a tap.
 
 ### Documentation
-- README and home page updated in 5 languages.
+- README updated in 5 languages.

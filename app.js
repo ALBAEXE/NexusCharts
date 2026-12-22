@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.78.0'
+const VERSION='1.78.1'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2055,6 +2055,8 @@ $('stg1').textContent=i>0?L[i-1]:''
 $('stg2').textContent=i>=0&&i<L.length-1?L[i+1]:''}function wheelBuild(kind){const w=$('wheel'),list=$('whl')
 WH.kind=kind
 WH.items=kind==='sym'?WATCH.filter((n=>BYN[n])):tfList()
+if(kind==='sym'&&cur&&BYN[cur]&&WH.items.indexOf(cur)<0)WH.items.unshift(cur)
+w.classList.remove('ws')
 WH.idx=Math.max(0,WH.items.indexOf(kind==='sym'?cur:res))
 WH.start=WH.idx
 WH.last=WH.idx
@@ -2108,9 +2110,29 @@ if(i!==WH.idx){WH.idx=i
 wheelMark()
 if(i!==WH.last){WH.last=i
 haptic()}}}),{passive:true})
-$('wheelbg').addEventListener('click',(()=>wheelClose(true)))
+$('wheelbg').addEventListener('click',(()=>{if(WH.upT&&performance.now()-WH.upT<350)return
+wheelClose(true)}))
 document.addEventListener('keydown',(e=>{if(e.key==='Escape'&&WH.open){e.preventDefault()
-wheelClose(false)}}));['spsym','sptf'].forEach((id=>{const z=$(id),kind=id==='spsym'?'sym':'tf'
+wheelClose(false)}}))
+var WHS={it:'Cerca',en:'Search',es:'Buscar',fr:'Rechercher',de:'Suchen'}
+function wheelSearchRow(){const w=$('wheel')
+let b=$('whsr')
+if(!b){b=document.createElement('button')
+b.type='button'
+b.id='whsr'
+b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4 20.5 20.5"/></svg><span></span>'
+b.onclick=e=>{e.stopPropagation()
+haptic()
+wheelClose(false)
+NXSearch.open()
+const q=$('d3sq')
+if(q)try{q.focus({preventScroll:true})}catch(_){}}
+w.insertBefore(b,w.firstChild)
+const st=document.createElement('style')
+st.textContent='#whsr{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:0;min-height:0;margin:0;padding:0 18px;border:0;border-radius:0;background:transparent;color:var(--fg);font:inherit;font-size:16px;font-weight:600;overflow:hidden;opacity:0;visibility:hidden;transition:height .2s cubic-bezier(.2,.8,.2,1),opacity .16s}#whsr svg{flex:0 0 19px;width:19px;height:19px;fill:none;stroke:var(--gold);stroke-width:2.1;stroke-linecap:round}#wheel.ws #whsr{height:50px;opacity:1;visibility:visible;border-bottom:1px solid color-mix(in srgb,var(--fg) 12%,transparent)}#whsr:active{background:color-mix(in srgb,var(--fg) 8%,transparent)}#whsr:focus-visible{outline:2px solid var(--gold);outline-offset:-4px;border-radius:20px}#wheel #whband{top:auto!important;bottom:84px}@media (prefers-reduced-motion:reduce){#whsr{transition:none}}'
+document.head.appendChild(st)
+void b.offsetHeight}b.lastChild.textContent=WHS[lang]||WHS.en
+w.classList.add('ws')}['spsym','sptf'].forEach((id=>{const z=$(id),kind=id==='spsym'?'sym':'tf'
 z.addEventListener('pointerdown',(e=>{if(e.button>0)return
 if(WH.open&&WH.kind===kind){wheelClose(true)
 WH.pid=null
@@ -2142,10 +2164,11 @@ if(!WH.drag&&Math.abs(dy)>8)WH.drag=true
 if(WH.drag)wheelTo(WH.start+Math.round(-dy/(WROW*.75)),false)}))
 const up=e=>{if(WH.pid!==e.pointerId)return
 WH.pid=null
+WH.upT=performance.now()
 if(WH.pend){WH.pend=false
 clearTimeout(WH.ht)
 try{openTF()}catch(_){}return}if(WH.drag){WH.drag=false
-setTimeout((()=>wheelClose(true)),120)}}
+setTimeout((()=>wheelClose(true)),120)}else if(kind==='sym'&&WH.open)wheelSearchRow()}
 z.addEventListener('pointerup',up)
 z.addEventListener('pointercancel',(e=>{if(WH.pid===e.pointerId){WH.pid=null
 WH.drag=false

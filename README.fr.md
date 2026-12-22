@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.78.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.78.0 — 16 nouveaux dessins
+### 🆕 Nouveautés de la 1.78.1 — Recherche d’un symbole depuis le graphique
+
+- 🔎 Touche le symbole sous le graphique pour trouver Rechercher : ouvre l’un des 79 instruments sans quitter le graphique. Ta watchlist ne change pas.
+- 🎯 Le symbole affiché est toujours en haut de la roue, même s’il n’est pas dans ta watchlist.
+- 📱 Sur Android, la roue des symboles reste ouverte d’un simple toucher.
+
+### Auparavant, dans la 1.78.0 — 16 nouveaux dessins
 
 - 🌀 Retracement et extension de Fibonacci, avec niveaux et couleurs modifiables et les prix affichés à côté.
 - 📐 Demi-droite, ligne prolongée, demi-droite horizontale, ligne verticale, fourchette d’Andrews, triangle et étiquette de prix.
@@ -80,11 +86,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔒 Confidentialité : ce qui reste sur ton appareil, comment nous protégeons les données, aucune décision automatique sur toi.
 - 🌍 Le tout en 5 langues, avec un bref avis dans l’app.
 
-### Auparavant, dans la 1.77.1 — Conditions, Confidentialité et pied de page plus soignés
+<details>
+<summary>Auparavant, dans la 1.77.1 — Conditions, Confidentialité et pied de page plus soignés</summary>
 
 - 📜 Conditions et Confidentialité reprennent le style de la page d’accueil : thème sombre et clair, menu des langues, sommaire et passage rapide de l’une à l’autre.
 - 🧭 Nouveau pied de page avec les liens vers les sections, l’installation, les questions, les avis et les pages légales.
 - ✍️ Textes plus cohérents en italien et en français.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.77.0 — La nouvelle page d’accueil</summary>
@@ -101,15 +110,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🇦🇺 AUS200 suit le calendrier officiel de la Bourse australienne : Australia Day, Anniversaire du Roi, Anzac Day et Lundi de Pâques.
 - ⏸️ La pause quotidienne d’AUS200 est indiquée comme fermée et les horaires suivent l’heure d’été des deux pays.
 - 🛰️ L’écran du marché indique quand un marché ouvre plus tard que d’habitude.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.76.35 — Jours fériés des marchés toujours à jour</summary>
-
-- 📅 Les jours fériés et les clôtures anticipées se calculent tout seuls chaque année, pour chaque marché : or, Forex, indices, pétrole, cuivre et actions.
-- 🛰️ L’écran du marché affiche le nom du jour férié et ceux des 7 prochains jours.
-- ⚡ Si un marché ferme de façon imprévue, l’app le détecte, l’indique fermé et le rouvre dès que les prix reviennent.
 
 </details>
 
@@ -130,6 +130,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - **Unités de temps :** minutes 1m · 3m · 5m · 15m · 30m · 45m — heures 1H · 2H · 3H · 4H — jours 1D · 1W · 1M · 3M · 6M · 12M — plus tes **unités personnalisées** (ex. 7m, 90m, 2D) et tes **favoris**
 - **Types de graphique (18) :** Bougies · Bougies creuses · Heikin Ashi · Barres · Colonnes · Bougies de volume · Haut-bas · Ligne · Ligne avec points · Ligne en escalier · Aire · Aire HLC · Ligne de base · et basés sur le prix : Renko · Line Break · Kagi · Point & Figure · Range (box ATR ou fixe)
 - **Apparence du graphique :** bougies, fond, grille et légende sur une seule page avec aperçu en direct
+- **Roue des symboles :** touche le symbole sous le graphique pour parcourir ta watchlist, ou touche **Rechercher** pour ouvrir n’importe quel instrument sans l’ajouter
 - **Fenêtre des unités de temps :** touche l'unité pour les voir toutes ; maintiens-la sur le graphique pour la roue de tes favoris
 - **Réticule** avec étiquettes de prix et d'heure et **bouton « + »** pour créer des alertes rapides
 - **Compare** un second symbole en pourcentage
@@ -284,7 +285,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.78.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.78.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

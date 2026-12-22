@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.78.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.78.0 — 16 neue Zeichnungen
+### 🆕 Neu in 1.78.1 — Symbolsuche direkt im Chart
+
+- 🔎 Tippe auf das Symbol unter dem Chart und du findest Suchen: Öffne jedes der 79 Instrumente, ohne den Chart zu verlassen. Deine Watchlist bleibt, wie sie ist.
+- 🎯 Das angezeigte Symbol steht immer oben im Rad, auch wenn es nicht in deiner Watchlist ist.
+- 📱 Auf Android bleibt das Symbolrad mit einem Tipp geöffnet.
+
+### Vorher in 1.78.0 — 16 neue Zeichnungen
 
 - 🌀 Fibonacci-Retracement und -Extension mit anpassbaren Leveln und Farben und den Preisen daneben.
 - 📐 Strahl, verlängerte Linie, horizontaler Strahl, vertikale Linie, Andrews-Pitchfork, Dreieck und Preisschild.
@@ -80,11 +86,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔒 Datenschutz: was auf deinem Gerät bleibt, wie wir die Daten schützen, keine automatischen Entscheidungen über dich.
 - 🌍 Alles in 5 Sprachen, mit einem kurzen Hinweis in der App.
 
-### Vorher in 1.77.1 — Übersichtlichere Bedingungen, Datenschutz und Fußzeile
+<details>
+<summary>Vorher in 1.77.1 — Übersichtlichere Bedingungen, Datenschutz und Fußzeile</summary>
 
 - 📜 Nutzungsbedingungen und Datenschutz haben jetzt den Stil der Startseite: dunkles und helles Design, Sprachmenü, Inhaltsverzeichnis und schneller Wechsel zwischen beiden.
 - 🧭 Neue Fußzeile mit Links zu Bereichen, Installation, Fragen, Bewertungen und rechtlichen Seiten.
 - ✍️ Einheitlichere Texte auf Italienisch und Französisch.
+
+</details>
 
 <details>
 <summary>Vorher in 1.77.0 — Die neue Startseite</summary>
@@ -101,15 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🇦🇺 AUS200 folgt dem offiziellen Kalender der australischen Börse: Australia Day, Geburtstag des Königs, Anzac Day und Ostermontag.
 - ⏸️ Die tägliche Pause von AUS200 wird als geschlossen angezeigt, und die Zeiten folgen der Sommerzeit beider Länder.
 - 🛰️ Die Marktansicht zeigt an, wenn ein Markt später als üblich öffnet.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.35 — Marktfeiertage immer aktuell</summary>
-
-- 📅 Feiertage und verkürzte Handelstage werden jedes Jahr automatisch berechnet, für jeden Markt: Gold, Forex, Indizes, Öl, Kupfer und Aktien.
-- 🛰️ Die Marktansicht zeigt den Namen des Feiertags und die Feiertage der nächsten 7 Tage.
-- ⚡ Schließt ein Markt unerwartet, erkennt die App das, zeigt ihn als geschlossen und öffnet ihn wieder, sobald Kurse kommen.
 
 </details>
 
@@ -130,6 +130,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - **Zeiteinheiten:** Minuten 1m · 3m · 5m · 15m · 30m · 45m — Stunden 1H · 2H · 3H · 4H — Tage 1D · 1W · 1M · 3M · 6M · 12M — dazu deine **eigenen Zeiteinheiten** (z. B. 7m, 90m, 2D) und **Favoriten**
 - **Chart-Typen (18):** Kerzen · Hohle Kerzen · Heikin Ashi · Balken · Säulen · Volumenkerzen · Hoch-Tief · Linie · Linie mit Punkten · Stufenlinie · Fläche · HLC-Fläche · Basislinie · und preisbasiert: Renko · Line Break · Kagi · Point & Figure · Range (ATR- oder feste Box)
 - **Chart-Darstellung:** Kerzen, Hintergrund, Raster und Legende auf einer Seite mit Live-Vorschau
+- **Symbolrad:** tippe auf das Symbol unter dem Chart, um durch deine Watchlist zu scrollen, oder tippe auf **Suchen**, um jedes Instrument zu öffnen, ohne es hinzuzufügen
 - **Zeiteinheiten-Fenster:** tippe auf die Zeiteinheit für alle; halte sie im Chart gedrückt für das Rad deiner Favoriten
 - **Fadenkreuz** mit Preis- und Zeitangabe und einer **„+“-Taste** für schnelle Alarme
 - **Vergleiche** ein zweites Symbol in Prozent
@@ -285,7 +286,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.78.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.78.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

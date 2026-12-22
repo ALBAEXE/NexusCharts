@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.78.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.78.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.78.0 — 16 new drawing tools
+### 🆕 New in 1.78.1 — Symbol search from the chart
+
+- 🔎 Tap the symbol under the chart and you find Search: open any of the 79 instruments without leaving the chart. Your watchlist stays as it is.
+- 🎯 The symbol you're watching is always at the top of the wheel, even when it isn't in your watchlist.
+- 📱 On Android the symbol wheel stays open with a single tap.
+
+### Previously in 1.78.0 — 16 new drawing tools
 
 - 🌀 Fibonacci retracement and extension, with levels and colours you can edit and prices written next to them.
 - 📐 Ray, extended line, horizontal ray, vertical line, Andrews' pitchfork, triangle and price label.
@@ -80,11 +86,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔒 Privacy: what stays on your device, how we protect your data, no automated decisions about you.
 - 🌍 Everything in 5 languages, with a short notice in the app.
 
-### Previously in 1.77.1 — Tidier Terms, Privacy and footer
+<details>
+<summary>Previously in 1.77.1 — Tidier Terms, Privacy and footer</summary>
 
 - 📜 Terms and Privacy share the look of the home page: dark and light theme, language menu, index and quick switch between the two.
 - 🧭 New footer with links to every section, install steps, questions, reviews and legal pages.
 - ✍️ More consistent wording in Italian and French.
+
+</details>
 
 <details>
 <summary>Previously in 1.77.0 — The new home page</summary>
@@ -101,15 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🇦🇺 AUS200 now follows the official Australian exchange calendar: Australia Day, King's Birthday, Anzac Day and Easter Monday.
 - ⏸️ The daily break of AUS200 is shown as closed, and its hours follow daylight saving time in both countries.
 - 🛰️ The market screen tells you when a market opens later than usual.
-
-</details>
-
-<details>
-<summary>Previously in 1.76.35 — Market holidays, always up to date</summary>
-
-- 📅 Market holidays and early closes are worked out automatically every year, for each market: gold, Forex, indices, oil, copper and stocks.
-- 🛰️ The market screen shows the name of the holiday and the ones coming up in the next 7 days.
-- ⚡ If a market closes unexpectedly, the app notices and shows it as closed, then reopens it as soon as prices return.
 
 </details>
 
@@ -130,6 +130,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - **Timeframes:** minutes 1m · 3m · 5m · 15m · 30m · 45m — hours 1H · 2H · 3H · 4H — days 1D · 1W · 1M · 3M · 6M · 12M — plus your own **custom timeframes** (e.g. 7m, 90m, 2D) and **favourites**
 - **Chart types (18):** Candles · Hollow candles · Heikin Ashi · Bars · Columns · Volume candles · High-low · Line · Line with markers · Step line · Area · HLC area · Baseline · and price-based: Renko · Line Break · Kagi · Point & Figure · Range (ATR or fixed box)
 - **Chart appearance:** candles, background, grid and legend in one page with a live preview
+- **Symbol wheel:** tap the symbol under the chart to scroll your watchlist, or tap **Search** to open any instrument without adding it
 - **Timeframe window:** tap the timeframe for every timeframe; press and hold it on the chart for the wheel of your favourites
 - **Crosshair** with price and time labels and a **"+" button** for quick alerts
 - **Compare** a second symbol in percentage mode
@@ -284,7 +285,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.78.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.78.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.
