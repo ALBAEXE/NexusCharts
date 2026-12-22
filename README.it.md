@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.76.34-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.76.35-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.76.34 — Orbita del mercato e Bar Replay migliorato
+### 🆕 Novità della 1.76.35 — Festività dei mercati sempre aggiornate
+
+- 📅 Festività e chiusure anticipate si calcolano da sole ogni anno, per ogni mercato: oro, Forex, indici, petrolio, rame e azioni.
+- 🛰️ La schermata del mercato mostra il nome della festa e quelle in arrivo nei prossimi 7 giorni.
+- ⚡ Se un mercato chiude all'improvviso l'app se ne accorge, lo segna chiuso e lo riapre appena tornano i prezzi.
+
+### In precedenza, nella 1.76.34 — Orbita del mercato e Bar Replay migliorato
 
 - 🛰️ Nuovo stato del mercato: un piccolo pianeta con il suo satellite mostra se il mercato è aperto. Toccalo per vedere un'orbita di 24 ore con l'orario del tuo telefono e il tempo che manca ad apertura o chiusura.
 - ✏️ Puoi disegnare durante il Bar Replay, anche dove le candele devono ancora arrivare. I disegni restano al loro posto mentre il replay avanza.
@@ -79,9 +85,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📏 La riga OHLC è più leggera e lascia più spazio alle candele.
 - ⚙️ Impostazioni del grafico › Legenda: la voce ora si chiama «Valori OHLC».
 
-### In precedenza, nella 1.76.32 — Schermata di accesso più chiara
+<details>
+<summary>In precedenza, nella 1.76.32 — Schermata di accesso più chiara</summary>
 
 - ✨ Testi più semplici nella schermata di accesso, in tutte e 5 le lingue.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.76.31 — Cambio di piano più chiaro</summary>
@@ -96,13 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.76.30 — Scelta della data nel Replay sistemata</summary>
 
 - 📅 Bar Replay: il campo di «Scegli data» resta dentro il suo riquadro e la data è centrata.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.76.29 — Riga del Face ID corretta</summary>
-
-- 🙂 Account: la riga del Face ID mantiene la sua forma normale, anche dopo aver scelto i riquadri del Profilo.
 
 </details>
 
@@ -273,7 +275,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.34):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.76.35):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

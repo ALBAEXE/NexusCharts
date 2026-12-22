@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.76.34-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.76.35-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.76.34 — Markt-Umlaufbahn und besseres Bar Replay
+### 🆕 Neu in 1.76.35 — Marktfeiertage immer aktuell
+
+- 📅 Feiertage und verkürzte Handelstage werden jedes Jahr automatisch berechnet, für jeden Markt: Gold, Forex, Indizes, Öl, Kupfer und Aktien.
+- 🛰️ Die Marktansicht zeigt den Namen des Feiertags und die Feiertage der nächsten 7 Tage.
+- ⚡ Schließt ein Markt unerwartet, erkennt die App das, zeigt ihn als geschlossen und öffnet ihn wieder, sobald Kurse kommen.
+
+### Vorher in 1.76.34 — Markt-Umlaufbahn und besseres Bar Replay
 
 - 🛰️ Neuer Marktstatus: Ein kleiner Planet mit Satellit zeigt, ob der Markt geöffnet ist. Tippe darauf für eine 24-Stunden-Umlaufbahn in der Zeit deines Telefons mit der verbleibenden Zeit bis zur Öffnung oder Schließung.
 - ✏️ Du kannst während des Bar Replay zeichnen, auch im Bereich der noch kommenden Kerzen. Die Zeichnungen bleiben an ihrem Platz.
@@ -79,9 +85,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📏 Die OHLC-Zeile ist leichter und lässt mehr Platz für die Kerzen.
 - ⚙️ Chart-Einstellungen › Legende: Die Option heißt jetzt „OHLC-Werte“.
 
-### Vorher in 1.76.32 — Klarerer Anmeldebildschirm
+<details>
+<summary>Vorher in 1.76.32 — Klarerer Anmeldebildschirm</summary>
 
 - ✨ Einfachere Texte auf dem Anmeldebildschirm, in allen 5 Sprachen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.76.31 — Planwechsel klarer gelöst</summary>
@@ -96,13 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.76.30 — Datumsauswahl im Replay verbessert</summary>
 
 - 📅 Bar Replay: Das Datumsfeld bleibt in seinem Fenster und das Datum ist zentriert.
-
-</details>
-
-<details>
-<summary>Vorher in 1.76.29 — Face-ID-Zeile korrigiert</summary>
-
-- 🙂 Konto: Die Face-ID-Zeile behält ihre normale Form, auch nach der Auswahl der Profil-Kacheln.
 
 </details>
 
@@ -274,7 +276,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.34):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.76.35):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

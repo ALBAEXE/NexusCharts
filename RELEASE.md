@@ -1,12 +1,12 @@
-# v1.76.34 — Market orbit and better Bar Replay
+# v1.76.35 — Market holidays, always up to date
 
 ### New
-- Market status: a small planet with a satellite replaces the dot next to the symbol. Its sheet shows a 24-hour orbit in local time, the countdown to the next open or close and the week.
-- Bar Replay: drawing tools are available during the replay, also beyond the last visible candle.
+- Market holidays and early closes are calculated automatically for every year and every market group.
+- The market screen shows the current holiday and those in the next 7 days.
+- Unexpected closures are detected from live data and shown in the app; the market reopens by itself when prices return.
 
 ### Fixed
-- Bar Replay: choosing a new candle restarts from the replay position instead of the latest candle.
-- Bar Replay: labels no longer overlap the time axis, the date label or the scroll button.
+- Regular trading hours corrected for copper, Brent, the dollar index and the European and Australian indices.
 
 ### Documentation
 - README updated in 5 languages.
