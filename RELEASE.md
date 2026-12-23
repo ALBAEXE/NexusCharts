@@ -1,12 +1,13 @@
-# v1.83.0 — A new Chart hub, and your own time zone
+# v1.84.0 — Drawings you can see at work, and a cleaner Profile
 
 ### New
-- Chart hub redesigned: live mini chart with layouts, and tiles showing the state of each tool.
-- Chart type: 18 types drawn with the current prices. Chart appearance: one list of sections with a live preview.
-- Date and time: time zone with search, 24/12-hour clock, four date formats. Applies to the chart, drawings, Bar Replay, alerts and paper trading.
+- Drawings: compact list where each of the 29 tools is shown at work on the price.
+- Profile tiles: a single window with live values and instrument search.
+- Account: redesigned pages for email, password, active sessions and account deletion.
+- Notifications: a switch for each type and an example of how it arrives.
 
 ### Fixed
-- Candles from the other half of the year no longer shift by one hour when daylight saving time changes. Existing drawings are adjusted automatically.
+- Drawing icons were off centre.
 
 ### Documentation
 - README updated in 5 languages.

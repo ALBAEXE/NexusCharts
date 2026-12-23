@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.83.0'
+const VERSION='1.84.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -13064,28 +13064,36 @@ d.style.cssText='color:#e06860;font-size:13.5px;line-height:1.4;padding:8px 2px 
 g.appendChild(d)
 return d}function renderAcc(p,page){var u=NXAuth.user()||ACCT||{}
 if(page==='acc_email'){pfSub(p,T('cet'))
-var g=pfGroup(p,'')
-g.classList.add('pfpad')
-shEl(g,'pfnote',T('cenote'))
-if(!PF.accStep){var e=input(g,T('newem'),'email','email')
-var pw=input(g,T('curpw'),'password','current-password')
-var b=pbtn(g,T('send'))
+acHero(p,'umail','#5b8def')
+var g=acWrap(p)
+acSteps(g,PF.accStep?2:1)
+if(!PF.accStep)shEl(g,'pfnote',T('cenote'))
+if(!PF.accStep){if(u.email)acShow(g,acT('now'),u.email)
+var e=acField(g,T('newem'),'email','email')
+e.inputMode='email'
+var pw=acField(g,T('curpw'),'password','current-password')
+var b=acBtn(g,T('send'))
 var er=line(g)
+acReady(b,[e,pw])
 b.onclick=async function(){er.textContent=''
 b.disabled=true
 var r=await NXAuth.changeEmail({email:e.value.trim(),password:pw.value})
 b.disabled=false
 if(r.ok){PF.accStep=e.value.trim()
 PF.keep=true
-renderProfile()}else er.textContent=E(r.error)}}else{shEl(g,'pfnote',T('cecode')+': '+PF.accStep)
-var c=input(g,'000000','text','one-time-code')
+renderProfile()}else er.textContent=E(r.error)}}else{shEl(g,'pfnote',T('versub')+' '+PF.accStep)
+var c=acField(g,T('cecode'),'text','one-time-code')
 c.inputMode='numeric'
 c.maxLength=6
-c.style.letterSpacing='.4em'
-c.style.textAlign='center'
-c.style.fontSize='22px'
-var b2=pbtn(g,T('confirm'))
+c.placeholder='000000'
+c.closest('.acf').classList.add('cd')
+c.setAttribute('aria-label',T('cecode'))
+var b2=acBtn(g,T('confirm'))
+var b2x=acBtn(g,T('chg'),'b2')
+b2x.onclick=function(){PF.accStep=null
+renderProfile()}
 var er2=line(g)
+acReady(b2,[c],(function(){return c.value.replace(/\D/g,'').length===6}))
 b2.onclick=async function(){er2.textContent=''
 b2.disabled=true
 var r=await NXAuth.changeEmail({code:c.value.replace(/\D/g,'')})
@@ -13095,12 +13103,14 @@ ACCT=r.user||ACCT
 msg('✓ '+T('emok'))
 PF.page='account'
 renderProfile()}else er2.textContent=E(r.error)}}return}if(page==='acc_pw'){pfSub(p,T('cpt'))
-var g2=pfGroup(p,'')
-g2.classList.add('pfpad')
+acHero(p,'ulock','#f5b301')
+var g2=acWrap(p)
 shEl(g2,'pfnote',T('cpnote'))
-var o=input(g2,T('oldpw'),'password','current-password'),n=input(g2,T('newpw2'),'password','new-password'),n2=input(g2,T('newpw3'),'password','new-password')
-var b3=pbtn(g2,T('savebtn'))
+var o=acField(g2,T('oldpw'),'password','current-password'),n=acField(g2,T('newpw2'),'password','new-password'),n2=acField(g2,T('newpw3'),'password','new-password')
+acRules(g2,n,n2)
+var b3=acBtn(g2,T('savebtn'))
 var er3=line(g2)
+acReady(b3,[o,n,n2])
 b3.onclick=async function(){er3.textContent=''
 if(!strength(n.value,u.username,u.email).ok){er3.textContent=E('weak')
 return}if(n.value!==n2.value){er3.textContent=E('mismatch')
@@ -13111,11 +13121,13 @@ if(r.ok){msg('✓ '+T('pwok'))
 PF.page='account'
 renderProfile()}else er3.textContent=E(r.error)}
 return}if(page==='acc_del'){pfSub(p,T('dt'))
-var g3=pfGroup(p,'')
-g3.classList.add('pfpad')
-shEl(g3,'pfnote',T('dnote'))
-var dp=input(g3,T('dpw'),'password','current-password')
-var b4=pbtn(g3,T('dbtn'),true)
+acHero(p,'utrash','#e5484d')
+var g3=acWrap(p)
+shEl(g3,'pfnote',T('dnote').replace(/\s*\([^)]*\)/,''))
+acLose(g3)
+var dp=acField(g3,T('dpw'),'password','current-password')
+var b4=acBtn(g3,T('dbtn'),'red')
+acReady(b4,[dp])
 var er4=line(g3),armed=false
 b4.onclick=async function(){er4.textContent=''
 if(!dp.value){er4.textContent=E('bad_password')
@@ -14139,9 +14151,9 @@ hi=Math.max(hi,b[i].h)
 lo=Math.min(lo,b[i].l)}return{hi,lo}}var USDP=[['EURUSD',-1],['GBPUSD',-1],['AUDUSD',-1],['NZDUSD',-1],['USDJPY',1],['USDCHF',1],['USDCAD',1]]
 function nm(s){var it=BYN[s]
 try{return it?info(it).short||norm(it.name):s}catch(e){return s}}function val(sl){var k=sl.k,s=sl.s,now=Date.now()
-if(k==='wl')return{l:tx('wl'),v:'★ '+WATCH.length,go:function(){showTab('wl')}}
+if(k==='wl')return{l:tx('wl'),v:String(WATCH.length),go:function(){showTab('wl')}}
 if(k==='al'){var n=ALERTS.filter((function(a){return a.active})).length
-return{l:tx('al'),v:'🔔 '+n,go:function(){if(!cur)return showTab('wl')
+return{l:tx('al'),v:String(n),go:function(){if(!cur)return showTab('wl')
 showTab('ch')
 setTimeout((function(){try{openHub('hub')
 hubPage(th('a_alert'),pageAlert)}catch(e){}}),60)}}}if(NEEDSYM[k]&&!BYN[s])return{l:tx(k),v:tx('noData')}
@@ -14190,79 +14202,9 @@ function css2(){if(document.getElementById('pfpkcss'))return
 var st=document.createElement('style')
 st.id='pfpkcss'
 st.textContent='.pkhd{padding:4px 18px 6px}.pkhd b{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em}.pkhd small{display:block;color:var(--muted);font-size:13px;margin-top:2px}'+'.pkslots{display:flex;gap:6px;margin:10px 0 2px}.pkslots i{width:28px;height:6px;border-radius:3px;background:var(--line)}.pkslots i.full{background:var(--muted);opacity:.6}.pkslots i.on{background:var(--gold);box-shadow:0 0 8px var(--gold)}'+'.pkrow .pkic,.pksym .pkic{width:44px;height:44px;flex:0 0 44px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--c);background:color-mix(in srgb,var(--c) 15%,transparent);margin-right:4px}'+'.pkrow .pkic svg{width:24px;height:24px;overflow:visible}.pkrow .pkic svg *{transform-box:fill-box}'+'.pkrow>span:not(.pkic):not(.pkv){flex:1;min-width:0}.pkrow .pkv,.pksym .pkv{margin-left:auto;padding-left:10px;font-variant-numeric:tabular-nums;font-weight:650;font-size:14px;white-space:nowrap;color:var(--fg)}'+'.pkv.up{color:var(--up)}.pkv.dn{color:var(--down)}.pkv.hot{color:#f97316}'+'.pkv.chev{width:8px;height:8px;padding:0;margin-right:6px;border-right:2px solid var(--muted);border-top:2px solid var(--muted);transform:rotate(45deg);opacity:.7}'+'.pkrow.cur{border-color:var(--gold)!important}.pktag{display:inline-block;margin-top:5px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;color:var(--muted);border:1px solid var(--line)}'+'@keyframes pkV{0%,100%{transform:translateY(-4px)}50%{transform:translateY(4px)}}@keyframes pkX{0%,100%{transform:scaleX(.25)}60%{transform:scaleX(1)}}'+'.pkic[data-k=wl] .s{transform-origin:center;animation:ncPulse 1.6s ease-in-out infinite}.pkic[data-k=al] .b{transform-origin:center top;animation:ncRing 2.4s ease-in-out infinite}'+'.pkic[data-k=adr] .f{transform-origin:left center;animation:pkX 2.4s ease-in-out infinite}.pkic[data-k=chg] .a{animation:ncDiag 1.8s ease-in-out infinite}'+'.pkic[data-k=wk] .d{animation:pkV 2.2s ease-in-out infinite}.pkic[data-k=mkt] .d{animation:ncBreath 1.8s ease-in-out infinite}'+'.pkic[data-k=dcl] .h{transform-origin:center bottom;animation:ncSpin 4s linear infinite}.pkic[data-k=wcl] .d{transform-origin:center;animation:ncPulse 1.6s ease-in-out infinite}'+'.pkic[data-k=nses] .o{transform-origin:center;animation:ncSqueeze 2.6s ease-in-out infinite}.pkic[data-k=top] .z{transform-origin:center;animation:ncPulse 1.4s ease-in-out infinite}'+'.pkic[data-k=usd] .u{transform-origin:center;animation:ncTilt 2.4s ease-in-out infinite}'+'@media (prefers-reduced-motion:reduce){.pkic svg *{animation:none!important}}'
-document.head.appendChild(st)}function picker(i,step,kind){var a=load()
-css2()
-if(step!=='sym'){openSheet((function(s){var hd=document.createElement('div')
-hd.className='pkhd'
-hd.innerHTML='<b></b><div class="pkslots"></div><small></small>'
-hd.firstChild.textContent=tx('pick')
-hd.lastChild.textContent=tx('slot').replace('{n}',i+1)
-for(var j=0;j<3;j++){var dt=document.createElement('i')
-dt.className=j===i?'on':a[j]?'full':''
-hd.children[1].appendChild(dt)}s.appendChild(hd)
-var g=''
-KINDS.forEach((function(k){if(k[1]!==g){g=k[1]
-shEl(s,'sh-l',tx(g))}var ic=document.createElement('span')
-ic.className='pkic'
-ic.dataset.k=k[0]
-ic.innerHTML=PKI[k[0]]||''
-ic.style.setProperty('--c',PKC[k[0]]||'var(--gold)')
-var rt=document.createElement('span')
-rt.className='pkv'
-if(k[2])rt.classList.add('chev')
-else{try{var pv=val({k:k[0]})
-if(pv&&pv.v&&pv.v!==tx('noData')){rt.textContent=pv.v
-if(pv.c)rt.classList.add(pv.c)}}catch(e){}}var b=shItem(s,tx(k[0]),{left:ic,right:rt,on:function(){hap()
-if(k[2])return picker(i,'sym',k[0])
-a[i]={k:k[0]}
-save(a)
-closeSheet()
-draw()}})
-b.classList.add('pkrow')
-if(a[i]&&a[i].k===k[0])b.classList.add('cur')
-var sp=ic.nextSibling
-if(sp&&sp.tagName==='SPAN'){var d=document.createElement('small')
-d.textContent=tx(k[0]+'D')
-d.style.cssText='display:block;font-size:12px;color:var(--muted);font-weight:400;margin-top:2px;white-space:normal'
-sp.appendChild(d)
-if(!k[2]){var used=-1
-a.forEach((function(x,j){if(x&&j!==i&&x.k===k[0])used=j}))
-if(used>=0){var tg=document.createElement('span')
-tg.className='pktag'
-tg.textContent=tx('inuse').replace('{n}',used+1)
-sp.appendChild(tg)}}}}))}))
-return}openSheet((function(s){var hd=document.createElement('div')
-hd.className='pkhd'
-hd.innerHTML='<b></b><small></small>'
-hd.firstChild.textContent=tx('pickSym')
-hd.lastChild.textContent=tx(kind)
-s.appendChild(hd)
-var mine=WATCH.filter((function(n){return BYN[n]})),rest=INST.map((function(x){return x.name})).filter((function(n){return mine.indexOf(n)<0}))
-var put=function(n){var it=BYN[n],lf=null
-try{if(it){lf=iconEl(it,30)}}catch(e){}var rt=document.createElement('span')
-rt.className='pkv'
-try{var c=chgOf(n)
-if(c!=null){rt.textContent=pct(c)
-rt.classList.add(c>=0?'up':'dn')}}catch(e){}var b=shItem(s,nm(n),{left:lf||undefined,right:rt,on:function(){hap()
-a[i]={k:kind,s:n}
-save(a)
-closeSheet()
-draw()}})
-b.classList.add('pksym')
-if(a[i]&&a[i].k===kind&&a[i].s===n)b.classList.add('pkrow','cur')}
-if(mine.length){shEl(s,'sh-l',tx('mine'))
-mine.forEach(put)}if(rest.length){shEl(s,'sh-l',tx('others'))
-rest.forEach(put)}}))}function slotMenu(i){var a=load()
-if(!a[i])return picker(i)
-openSheet((function(s){shEl(s,'sh-l',tx(a[i].k)+(a[i].s?' · '+nm(a[i].s):''))
-shItem(s,tx('change'),{on:function(){hap()
-picker(i)}})
-shItem(s,tx('remove'),{danger:true,on:function(){hap()
-a[i]=null
-save(a)
-closeSheet()
-draw()}})
-shItem(s,tx('cancel'),{on:closeSheet})}))}function wire(el,i){var t=0,fired=false,x0=0,y0=0
+document.head.appendChild(st)}function picker(i){css2()
+pkSheet({i,a:load(),tx,val,KINDS,PKI,PKC,nm,chgOf,pct,setA:function(a){save(a)
+draw()}})}function slotMenu(i){picker(i)}function wire(el,i){var t=0,fired=false,x0=0,y0=0
 var stop=function(){if(t){clearTimeout(t)
 t=0}el.classList.remove('hold')}
 el.addEventListener('pointerdown',(function(e){fired=false
@@ -16637,20 +16579,21 @@ const st2=document.createElement('style')
 st2.textContent='#hubbody .dthd{position:sticky;top:-4px;z-index:3;background:var(--bg);padding:8px 0 8px;margin-top:-4px;border-bottom:1px solid color-mix(in srgb,var(--fg) 8%,transparent)}'+'#hubbody .dthd{display:block}#hubbody .dtq{display:flex;box-sizing:border-box;width:auto;align-items:center;gap:8px;margin:0 18px 8px;height:38px;padding:0 12px;border-radius:12px;background:var(--glasssel);border:1px solid var(--glassline)}'+'#hubbody .dtq svg{flex:0 0 16px;width:16px;height:16px;color:var(--muted)}'+'#hubbody .dtq input{flex:1 1 auto;min-width:0;height:100%;border:0;outline:0;background:transparent;color:var(--fg);font:inherit;font-size:16px;padding:0}'+'#hubbody .dtq input::placeholder{color:var(--muted)}'+'#hubbody .dtq .x{flex:0 0 22px;width:22px;height:22px;border:0;border-radius:50%;padding:0;background:color-mix(in srgb,var(--fg) 14%,transparent);color:var(--fg);font-size:13px;line-height:22px}'+'#hubbody .dtcats{display:flex;gap:6px;overflow-x:auto;padding:0 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}#hubbody .dtcats::-webkit-scrollbar{display:none}'+'#hubbody .dtcats button{flex:0 0 auto;width:auto!important;min-width:0!important;max-width:none;margin:0;height:30px;padding:0 13px;border-radius:999px;border:1px solid var(--glassline);background:transparent;color:var(--fg);font:inherit;font-size:13px;font-weight:500;opacity:.78;transition:background .2s,color .2s,opacity .2s}'+'#hubbody .dtcats button.on{background:var(--gold);border-color:var(--gold);color:#111;opacity:1;font-weight:600}'+'#hubbody .dtcats button .n{margin-left:5px;font-size:11px;opacity:.6}'+'#hubbody .tgrid.dtg{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:4px 18px 6px}'+'#hubbody .tgrid.dtg .tile{gap:5px;padding:10px 2px 9px;border-radius:14px;font-size:11.5px;line-height:1.2;min-height:78px;justify-content:flex-start}'+'#hubbody .tgrid.dtg .tile span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word;hyphens:auto}'+'#hubbody .tgrid.dtg .tile .hic{width:36px!important;height:36px!important}#hubbody .tgrid.dtg .tile .hic svg{width:24px!important;height:24px!important}'+'#hubbody .tgrid.dtg .tile .hic::before{left:-6px;right:-6px;top:10px;bottom:10px}'+'#hubbody .tgrid.dtg .tile .dfst{top:6px;right:7px}'+'#hubbody .dtfav{display:flex;gap:8px;overflow-x:auto;padding:4px 18px 6px;scrollbar-width:none}#hubbody .dtfav::-webkit-scrollbar{display:none}'+'#hubbody .dtfav .tile{flex:0 0 calc((100% - 24px)/4);min-width:64px}'+'#hubbody .dtfe{display:flex;align-items:center;gap:12px;margin:4px 18px 6px;padding:14px 14px;border-radius:14px;border:1px dashed color-mix(in srgb,var(--gold) 45%,transparent);color:var(--muted);font-size:13px;line-height:1.35}#hubbody .dtfe i{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,transparent)}#hubbody .dtfe i svg{width:18px;height:18px}'+'#hubbody .dttip,#hubbody .dtnone{margin:2px 18px 4px;font-size:12px;color:var(--muted);line-height:1.35}#hubbody .dtnone{padding:28px 0;text-align:center;font-size:13px}'+'@media (max-width:340px){#hubbody .tgrid.dtg .tile{font-size:10.5px}#hubbody .dtcats button{padding:0 11px;font-size:12.5px}}'
 document.head.appendChild(st2)
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')
-function tileOf(k){const x=document.createElement('button')
+function tileOf(k,sh){const x=document.createElement('button')
 x.className='tile'
 x.dataset.k=k
-x.innerHTML='<i class="hic">'+DICON[k]+'</i><span></span>'
-x.lastChild.textContent=t('d_'+k)
+x.innerHTML=dsScene(k)+'<span></span>'
+x.lastChild.textContent=dsName(k,sh)
+x.setAttribute('aria-label',t('d_'+k))
 try{icTint(x,DCOL2[k])}catch(e){}x.onclick=()=>startTool(k)
 wire(x)
 return x}function favEmpty(){const e=document.createElement('div')
 e.className='dtfe'
 e.innerHTML='<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8L3.6 9.6l5.8-.8z"/></svg></i><span></span>'
 e.lastChild.textContent=dtt('tip')
-return e}function gridOf(keys){const g=document.createElement('div')
+return e}function gridOf(keys,sh){const g=document.createElement('div')
 g.className='tgrid dtg'
-keys.forEach((k=>g.appendChild(tileOf(k))))
+keys.forEach((k=>g.appendChild(tileOf(k,sh))))
 return g}drawRoot=function(b){const f=favs()
 const head=document.createElement('div')
 head.className='dthd'
@@ -16685,11 +16628,13 @@ e.textContent=dtt('none')
 list.appendChild(e)}return}if(cat==='all'){sec(rult('fav'))
 if(fv.length)list.appendChild(gridOf(fv))
 else list.appendChild(favEmpty())
-if(window.nxStripRow)list.appendChild(nxStripRow())
-DTOOLS.forEach((g=>{sec(dtt(g.sec))
-list.appendChild(gridOf(g.items))}))}else if(cat==='fav'){list.appendChild(fv.length?gridOf(fv):favEmpty())
+let sOn=false
+try{sOn=!!(JSON.parse(localStorage.getItem('tc_dstrip')||'{}')||{}).on}catch(e){}if(window.nxStripRow&&(fv.length||sOn)){const sr=nxStripRow()
+sr.classList.add('sl')
+list.appendChild(sr)}DTOOLS.forEach((g=>{sec(dtt(g.sec))
+list.appendChild(gridOf(g.items,1))}))}else if(cat==='fav'){list.appendChild(fv.length?gridOf(fv):favEmpty())
 if(window.nxStripRow)list.appendChild(nxStripRow())}else{const g=DTOOLS.find((x=>x.sec===cat))||DTOOLS[0]
-list.appendChild(gridOf(g.items))}if(drawings.some((d=>d&&d.type!=='ruler'))){shEl(list,'sh-sep','')
+list.appendChild(gridOf(g.items,1))}if(drawings.some((d=>d&&d.type!=='ruler'))){shEl(list,'sh-sep','')
 shItem(list,t('delall')+' ('+cur+')',{danger:true,on:()=>nxDelAll(closeHub)})}}inp.addEventListener('input',(()=>{q=inp.value.trim()
 xb.hidden=!q
 paint()}))
@@ -16877,6 +16822,10 @@ window.nxAxis2=()=>{if(ch)ch.applyOptions(nxAxis((()=>SECS[s2().res]||60)))}
 nxAxis2()
 window.nxAxis2=()=>{if(ch)ch.applyOptions(nxAxis((()=>SECS[s2().res]||60)))}
 nxAxis2()
+window.nxAxis2=()=>{if(ch)ch.applyOptions(nxAxis((()=>SECS[s2().res]||60)))}
+nxAxis2()
+window.nxAxis2=()=>{if(ch)ch.applyOptions(nxAxis((()=>SECS[s2().res]||60)))}
+nxAxis2()
 {const cv=document.createElement('canvas')
 cv.className='mcpcv'
 cv.style.cssText='position:absolute;left:0;top:0;z-index:2;pointer-events:none'
@@ -16931,7 +16880,7 @@ const b=await barsFor(it,s.res,from,to)
 if(my!==seq||key!==s2().sym+'|'+s2().res||!b.length)return
 if(full){bars=b
 fullKey=key
-try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}IR2.clear()
+try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}try{nxAxis2()}catch(e){}IR2.clear()
 dec2=decOf(b.slice(-200).flatMap((x=>[x.o,x.h,x.l,x.c])))
 restyle()
 se.setData(b.map(toChart))
@@ -18026,12 +17975,12 @@ p.classList.add('pfout')
 setTimeout((function(){p.classList.remove('pfout')}),400)}}}catch(e){}var w=document.createElement('div')
 w.className='sswrap'
 p.appendChild(w)
+var box=document.createElement('div')
+w.appendChild(box)
 var n=document.createElement('div')
 n.className='ssnote'
 n.textContent=S('note')
 w.appendChild(n)
-var box=document.createElement('div')
-w.appendChild(box)
 var ld=document.createElement('div')
 ld.className='ssnote'
 ld.textContent=S('load')
@@ -18048,12 +17997,9 @@ return}var L=r.list||[],cur=L.filter((function(x){return x.cur})),oth=L.filter((
 function lbl(t){var d=document.createElement('div')
 d.className='sslbl'
 d.textContent=t
-box.appendChild(d)}if(cur.length){lbl(S('cur'))
-cur.forEach((function(x){card(box,x)}))}lbl(S('others'))
-if(!oth.length){var e2=document.createElement('div')
-e2.className='ssnote'
-e2.textContent=S('none')
-box.appendChild(e2)
+box.appendChild(d)}cur.forEach((function(x){acDevice(box,x,S,day,city)}))
+lbl(S('others'))
+if(!oth.length){acNone(box,S('none'))
 return}oth.forEach((function(x){card(box,x,(function(x,btn){ncConfirm({title:S('q1'),text:S('q1x'),ok:S('out'),cancel:S('no'),red:true}).then((async function(y){if(!y)return
 btn.disabled=true
 var q=await NXAuth.sessEnd({id:x.id})
@@ -19182,34 +19128,26 @@ bk.lastChild.textContent=label
 bk.onclick=function(){PF.page=to
 renderProfile()
 p.classList.add('pfout')
-setTimeout((function(){p.classList.remove('pfout')}),400)}}function cat(box,k,title,sum,on,dis){var b=document.createElement('button')
-b.type='button'
-b.className='ntc'+(dis?' dis':'')
-b.style.setProperty('--c',k==='al'?'#ff9800':k==='pp'?'#c9a95c':'#5b8def')
-b.innerHTML='<i class="ic">'+IC[k]+'</i><span class="tx"><b></b><small></small></span><em class="st"></em><span class="cv">'+IC.chev+'</span>'
-b.querySelector('b').textContent=title
-b.querySelector('small').textContent=sum
-var s=b.querySelector('.st')
-s.textContent=on?T('on'):T('off')
-s.classList.toggle('on',!!on)
-b.onclick=function(){try{haptic()}catch(e){}PF.page=k==='al'?'ntal':k==='pp'?'ntpp':'ntses'
+setTimeout((function(){p.classList.remove('pfout')}),400)}}function cat(box,k,title,sum,on,dis){return ntRow(box,k,title,sum,on,dis,(function(){try{haptic()}catch(e){}PF.page=k==='al'?'ntal':k==='pp'?'ntpp':'ntses'
 renderProfile()
 var p=$('pf-screen')
 p.classList.add('pfin')
-setTimeout((function(){p.classList.remove('pfin')}),400)}
-box.appendChild(b)
-return b}renderNotif=function(p){pfSub(p,nt('n'))
+setTimeout((function(){p.classList.remove('pfin')}),400)}),(function(v){if(k==='ses'){var c=sespCfg()
+c.on=v
+sespSave(c)}else{try{localStorage.setItem(k==='al'?'tc_alpush':'tc_pppush',v?'1':'0')}catch(e){}if(k==='al')alSync(0)}var sm=box.children[k==='al'?0:k==='ses'?1:2].querySelector('small')
+sm.textContent=!v?T('off'):k==='al'?T('alsum'):k==='pp'?T('ppsub'):sesSum()||T('off')}))}renderNotif=function(p){pfSub(p,nt('n'))
+acHero(p,'bell','#c9a95c')
 var card=document.createElement('div')
-card.className='ntcard nt3'
-card.innerHTML='<i>'+PIC.bell+'</i><b>…</b><span></span>'
-card.children[2].textContent=nt('why')
+card.className='nth3'
+card.innerHTML='<h3>…</h3><p></p>'
+card.children[1].textContent=nt('why')
 p.appendChild(card)
 var wrap=document.createElement('div')
 wrap.className='nt3w'
 p.appendChild(wrap)
 pushState().then((function(stt){var on=stt==='on'
 card.classList.toggle('on',on)
-card.children[1].textContent=on?nt('on'):nt('off')
+card.children[0].textContent=on?nt('on'):nt('off')
 wrap.innerHTML=''
 shEl(wrap,'sh-l',nt3('sec'))
 if(stt==='old'||stt==='home'||stt==='denied'){shEl(wrap,'pfnote',nt(stt))
@@ -19220,7 +19158,7 @@ else await pushDisable()}catch(e){}try{haptic()}catch(e){}PF.keep=true
 renderProfile()}))
 shEl(wrap,'sh-l',T('types'))
 var box=document.createElement('div')
-box.className='ntcs'
+box.className='ntl'
 wrap.appendChild(box)
 var alOn=on&&alPushOn()
 cat(box,'al',T('alT'),on?alOn?T('alsum'):T('off'):T('need'),alOn,!on)
@@ -19233,6 +19171,7 @@ back(p,'notif',nt('n'))
 var wrap=document.createElement('div')
 wrap.className='nt3w'
 p.appendChild(wrap)
+ntExample(wrap,'al')
 shEl(wrap,'ntdx',T('alx'))
 pushState().then((function(stt){var on=stt==='on'
 swRow(wrap,alt('alpush'),on?alt('alpushsub'):alt('alneed'),on&&alPushOn(),!on,(function(v){try{localStorage.setItem('tc_alpush',v?'1':'0')}catch(e){}try{haptic()}catch(e){}alSync(0)}))})).catch((function(){}))}function detSes(p){pfSub(p,sesp('sec'))
@@ -19240,6 +19179,7 @@ back(p,'notif',nt('n'))
 var wrap=document.createElement('div')
 wrap.className='nt3w'
 p.appendChild(wrap)
+ntExample(wrap,'ses')
 shEl(wrap,'ntdx',T('sesx'))
 pushState().then((function(stt){var on=stt==='on',c=sespCfg()
 var sub=document.createElement('div')
@@ -19288,6 +19228,7 @@ back(p,'notif',nt('n'))
 var wrap=document.createElement('div')
 wrap.className='nt3w'
 p.appendChild(wrap)
+ntExample(wrap,'pp')
 shEl(wrap,'ntdx',T('ppx'))
 pushState().then((function(stt){var on=stt==='on'
 swRow(wrap,T('ppsw'),on?T('ppsub'):T('need'),on&&ppOnK(),!on,(function(v){try{localStorage.setItem('tc_pppush',v?'1':'0')}catch(e){}try{haptic()}catch(e){}}))})).catch((function(){}))}var oRP=renderProfile
@@ -19439,7 +19380,7 @@ d+='M'+P(r0,-h0)+'L'+P(r1,-h1)+'L'+P(r1,h1)+'L'+P(r0,h0)+'Z'}return d}
 const star=(()=>{let d=''
 for(let i=0;i<10;i++){const r=i%2?4.9:12.6,a=(-90+i*36)*Math.PI/180
 d+=(i?'L':'M')+(24+r*Math.cos(a)).toFixed(2)+' '+(25+r*Math.sin(a)).toFixed(2)}return d+'Z'})()
-const G={acc:'<g class="a"><circle class="k" cx="24" cy="18.3" r="5"/><path class="h" d="M24 13.3A5 5 0 0 1 24 23.3Z"/></g><path class="k" d="M12.5 36C15 24.5 33 24.5 35.5 36"/><path class="h" d="M24 27.4C29.6 27.4 34 30 35.5 36L24 34Z"/><path class="f" d="M12 36.6C16.5 32.9 31.5 32.9 36 36.6C31 35.7 17 35.7 12 36.6Z"/>',gear:'<g class="a"><path class="f" d="'+w(8,8.4,12.4,2.3,1.35)+'"/><circle class="k" cx="24" cy="24" r="8.6"/></g><path class="h" d="M24 15.4A8.6 8.6 0 0 1 24 32.6Z"/><circle class="f b" cx="24" cy="24" r="2.7"/>',bell:'<g class="a"><path class="f c" d="M19.6 33.5C21.4 37.9 26.6 37.9 28.4 33.5Z"/><path class="k" d="M24 11.4C18.3 11.4 16.6 15.7 16.3 20.7C16 26.2 14.3 29 11.3 32.4C19 31 29 31 36.7 32.4C33.7 29 32 26.2 31.7 20.7C31.4 15.7 29.7 11.4 24 11.4Z"/><path class="h" d="M24 11.4C29.7 11.4 31.4 15.7 31.7 20.7C32 26.2 33.7 29 36.7 32.4C32.8 31.7 28.4 31.3 24 31.3Z"/><path class="n" d="M24 11.4V9"/></g>',social:'<path class="f a" d="M17.2 24.3L31.3 15.2L32.1 16.5L17.5 25.6Z"/><path class="f b" d="M17.2 24.6L30.2 33.4L29.4 34.6L17 25.8Z"/><circle class="k" cx="15.8" cy="25" r="4.3"/><path class="h" d="M15.8 20.7A4.3 4.3 0 0 1 15.8 29.3Z"/><circle class="f p1" cx="32.3" cy="15.5" r="3.5"/><circle class="k p2" cx="30.7" cy="34.3" r="3"/>',star:'<g class="a"><path class="k" d="'+star+'"/><path class="f" d="M24 25L24.00 12.40L26.88 21.04ZM24 25L35.98 21.11L28.66 26.51ZM24 25L31.41 35.19L24.00 29.90ZM24 25L16.59 35.19L19.34 26.51ZM24 25L12.02 21.11L21.12 21.04Z"/></g>',fb:'<g class="a"><path class="k" d="M24 12.5C16.7 12.5 11.6 16.7 11.6 22.5C11.6 26 13.4 28.9 16.3 30.7L13.8 36.8L21.7 32.3C22.4 32.4 23.2 32.5 24 32.5C31.3 32.5 36.4 28.3 36.4 22.5C36.4 16.7 31.3 12.5 24 12.5Z"/><path class="h" d="M24 12.5C31.3 12.5 36.4 16.7 36.4 22.5C36.4 28.3 31.3 32.5 24 32.5Z"/><path class="f b" d="M22.3 16.6H25.7L24.5 24.6H23.5Z"/><circle class="f c" cx="24" cy="27.7" r="1.5"/></g>',info:'<circle class="k" cx="24" cy="24" r="12"/><path class="h" d="M24 12A12 12 0 0 1 24 36Z"/><path class="f b" d="M22.7 21.6H25.3L24.9 31.6H23.1Z"/><circle class="f a" cx="24" cy="17.3" r="1.9"/>',hnew:'<rect class="k" x="11.5" y="13" width="21" height="17.5" rx="3"/><path class="h" d="M22 13H29.5A3 3 0 0 1 32.5 16V27.5A3 3 0 0 1 29.5 30.5H22Z"/><path class="n a" pathLength="1" d="M15.5 25.5L19.5 20.7L23 23.3L28.5 17"/><circle class="q" cx="32.5" cy="31.3" r="5.6"/><path class="n b" d="M32.5 26.6V36M27.8 31.3H37.2"/>',hsave:'<path class="k" d="M17 31.5A6 6 0 0 1 16.3 19.6A8.4 8.4 0 0 1 32.3 21.3A5.2 5.2 0 0 1 31.5 31.5Z"/><path class="h" d="M24 13.9A8.4 8.4 0 0 1 32.3 21.3A5.2 5.2 0 0 1 31.5 31.5H24Z"/><g class="a"><path class="q" d="M24 21L29 27.3L25 25.9V36.5H23V25.9L19 27.3Z"/><path class="f" d="M24 21L29 27.3L25 25.9V36.5H23V25.9L19 27.3Z"/></g>',hopen:'<path class="k" d="M11.5 16.5A2 2 0 0 1 13.5 14.5H20L23 17.5H34.5A2 2 0 0 1 36.5 19.5V31.5A2 2 0 0 1 34.5 33.5H13.5A2 2 0 0 1 11.5 31.5Z"/><g class="a"><path class="k" d="M11.5 22H36.5V31.5A2 2 0 0 1 34.5 33.5H13.5A2 2 0 0 1 11.5 31.5Z"/><path class="h" d="M24 22H36.5V31.5A2 2 0 0 1 34.5 33.5H24Z"/></g>',htype:'<g class="a"><path class="n" d="M17.5 12V17M17.5 29V35"/><rect class="k" x="14" y="17" width="7" height="12" rx="1"/><path class="h" d="M17.5 17H20A1 1 0 0 1 21 18V28A1 1 0 0 1 20 29H17.5Z"/></g><g class="b"><path class="n" d="M30.5 13V18M30.5 31V36"/><rect class="f" x="26.2" y="18" width="8.6" height="13" rx="1.4"/></g>',hset:'<g class="a"><path class="k" d="M24 11.5L34.8 17.7V30.3L24 36.5L13.2 30.3V17.7Z"/></g><path class="h" d="M24 11.5L34.8 17.7V30.3L24 36.5Z"/><circle class="k b" cx="24" cy="24" r="4.4"/>',hdet:'<rect class="k" x="12.5" y="12.5" width="23" height="23" rx="3.4"/><path class="h" d="M24 12.5H32.1A3.4 3.4 0 0 1 35.5 15.9V32.1A3.4 3.4 0 0 1 32.1 35.5H24Z"/><circle class="f b" cx="18.4" cy="18.8" r="2.7"/><path class="n a1" pathLength="1" d="M24 18.8H31"/><path class="n a2" pathLength="1" d="M16.7 25H31"/><path class="n a3" pathLength="1" d="M16.7 30.2H26.5"/>',hmulti:'<g class="b"><rect class="k" x="12.5" y="25.6" width="23" height="10.4" rx="2.4"/><path class="h" d="M24 25.6H33.1A2.4 2.4 0 0 1 35.5 28V33.6A2.4 2.4 0 0 1 33.1 36H24Z"/></g><g class="a"><rect class="k" x="12.5" y="12" width="23" height="10.4" rx="2.4"/><path class="h" d="M24 12H33.1A2.4 2.4 0 0 1 35.5 14.4V20A2.4 2.4 0 0 1 33.1 22.4H24Z"/></g>',hfull:'<rect class="k" x="19" y="19" width="10" height="10" rx="1.6"/><path class="h" d="M24 19H27.4A1.6 1.6 0 0 1 29 20.6V27.4A1.6 1.6 0 0 1 27.4 29H24Z"/><path class="n a" d="M12.5 19V12.5H19M29 12.5H35.5V19M35.5 29V35.5H29M19 35.5H12.5V29"/>',hcmp:'<circle class="q" cx="19.5" cy="24" r="8"/><circle class="q" cx="28.5" cy="24" r="8"/><circle class="n a" cx="19.3" cy="24" r="8.2"/><circle class="n b" cx="28.7" cy="24" r="8.2"/><path class="f c" d="M24 17.2A8.2 8.2 0 0 1 24 30.8A8.2 8.2 0 0 1 24 17.2Z"/>',hrp:'<g class="b"><path class="k" d="M36 15.8V32.2L24.6 24Z"/><path class="h" d="M36 24V32.2L24.6 24Z"/></g><g class="a"><path class="k" d="M23 15.8V32.2L11.6 24Z"/><path class="h" d="M23 24V32.2L11.6 24Z"/></g>',halert:'<g class="a"><path class="n" d="M17.4 32.6L15 35.8M30.6 32.6L33 35.8M13.2 17.6L17.8 13.4M34.8 17.6L30.2 13.4"/><circle class="k" cx="24" cy="25" r="10"/><path class="h" d="M24 15A10 10 0 0 1 24 35Z"/><path class="f" d="M23.2 18H24.8L25.3 24.8L30 28.3L28.9 29.7L22.8 25.8Z"/></g>',htech:'<path class="k" d="M12 31A12 12 0 0 1 36 31Z"/><path class="h" d="M24 19A12 12 0 0 1 36 31H24Z"/><g class="a"><path class="q" d="M22.4 30L31.4 20.6L25.8 32Z"/><path class="f" d="M22.4 30L31.4 20.6L25.8 32Z"/></g><circle class="f" cx="24" cy="31" r="2.5"/>',hed:'<path class="n a" d="M18.3 17L11.3 24L18.3 31"/><path class="n b" d="M29.7 17L36.7 24L29.7 31"/><path class="q" d="M27.6 13L25.2 26.6L20.4 35L22.8 21.4Z"/><path class="f c" d="M27.6 13L25.2 26.6L20.4 35L22.8 21.4Z"/>',hprice:'<path class="k" d="M11.5 19.5L15.5 15H33.5A3 3 0 0 1 36.5 18V26A3 3 0 0 1 33.5 29H15.5L11.5 24.5Z"/><path class="h" d="M24 15H33.5A3 3 0 0 1 36.5 18V26A3 3 0 0 1 33.5 29H24Z"/><circle class="f b" cx="17" cy="22" r="1.7"/><path class="n a" pathLength="1" d="M12 34.5H36"/>',hbg:'<rect class="k" x="11.5" y="13.5" width="25" height="21" rx="3.2"/><g class="a"><path class="h" d="M11.5 31L19 23L25 28.5L29.5 24.5L36.5 30.5V31.3A3.2 3.2 0 0 1 33.3 34.5H14.7A3.2 3.2 0 0 1 11.5 31.3Z"/><path class="n" d="M11.5 31L19 23L25 28.5L29.5 24.5L36.5 30.5"/></g><circle class="f b" cx="29.5" cy="19" r="2.1"/>',hgrid:'<rect class="k" x="12.5" y="12.5" width="23" height="23" rx="3"/><path class="h" d="M20.2 20.2H27.8V27.8H20.2Z"/><path class="n a" pathLength="1" d="M20.2 12.5V35.5M27.8 12.5V35.5"/><path class="n a" pathLength="1" d="M12.5 20.2H35.5M12.5 27.8H35.5"/>',hleg:'<rect class="k" x="12" y="13.5" width="24" height="21" rx="3.2"/><path class="h" d="M24 13.5H32.8A3.2 3.2 0 0 1 36 16.7V31.3A3.2 3.2 0 0 1 32.8 34.5H24Z"/><circle class="f b" cx="17" cy="19.5" r="1.8"/><path class="n a" pathLength="1" d="M21.5 19.5H31M16 25H31M16 29.8H26"/>',hclock:'<circle class="k" cx="24" cy="24" r="12"/><path class="h" d="M24 12A12 12 0 0 1 24 36Z"/><g class="a"><path class="n" d="M24 16.5V24L29.2 27.2"/></g><circle class="f" cx="24" cy="24" r="1.5"/>',umail:'<rect class="k" x="12" y="15" width="24" height="18" rx="2.6"/><path class="h" d="M24 15H33.4A2.6 2.6 0 0 1 36 17.6V30.4A2.6 2.6 0 0 1 33.4 33H24Z"/><path class="k a" d="M12.8 16.2L24 25.8L35.2 16.2"/>',ulock:'<path class="n a" d="M18.2 22V17.8A5.8 5.8 0 0 1 29.8 17.8V22"/><rect class="k" x="14" y="21.6" width="20" height="14" rx="2.8"/><path class="h" d="M24 21.6H31.2A2.8 2.8 0 0 1 34 24.4V32.8A2.8 2.8 0 0 1 31.2 35.6H24Z"/><path class="f b" d="M22.2 25.6H25.8L24.6 32H23.4Z"/>',uface:'<path class="n a" d="M12.5 18.5V15.5A3 3 0 0 1 15.5 12.5H18.5M29.5 12.5H32.5A3 3 0 0 1 35.5 15.5V18.5M35.5 29.5V32.5A3 3 0 0 1 32.5 35.5H29.5M18.5 35.5H15.5A3 3 0 0 1 12.5 32.5V29.5"/><g class="b"><path class="n" d="M19.2 19.4V21.6M28.8 19.4V21.6M24.2 19.4V25H22.8"/><path class="f" d="M18.4 27.6C21.4 30 26.6 30 29.6 27.6C27.6 32 20.4 32 18.4 27.6Z"/></g>',udev:'<rect class="k" x="11.5" y="13.5" width="20" height="14.5" rx="2.2"/><path class="h" d="M21.5 13.5H29.3A2.2 2.2 0 0 1 31.5 15.7V25.8A2.2 2.2 0 0 1 29.3 28H21.5Z"/><path class="n" d="M17 33H24"/><g class="a"><rect class="q" x="28.5" y="19.5" width="8.4" height="15" rx="2"/><rect class="k" x="28.5" y="19.5" width="8.4" height="15" rx="2"/><path class="h" d="M32.7 19.5H34.9A2 2 0 0 1 36.9 21.5V32.5A2 2 0 0 1 34.9 34.5H32.7Z"/></g>',utrash:'<path class="k" d="M15 18.5L16.4 33.2A2.6 2.6 0 0 0 19 35.5H29A2.6 2.6 0 0 0 31.6 33.2L33 18.5Z"/><path class="h" d="M24 18.5H33L31.6 33.2A2.6 2.6 0 0 1 29 35.5H24Z"/><path class="n a" d="M12.5 18.2H35.5M20 17.8L21 13.5H27L28 17.8"/>',umus:'<g class="a"><path class="f" d="M19 15.2L34.4 11.8V16L19 19.4Z"/><path class="n" d="M19 15.5V32M34.4 12V28.5"/><circle class="k" cx="15.8" cy="32" r="3.6"/><path class="h" d="M15.8 28.4A3.6 3.6 0 0 1 15.8 35.6Z"/><circle class="k" cx="31.2" cy="28.6" r="3.6"/><path class="h" d="M31.2 25A3.6 3.6 0 0 1 31.2 32.2Z"/></g>',uvol:'<path class="k" d="M12 20.5H17L24 14V34L17 27.5H12Z"/><path class="h" d="M17 20.5L24 14V34L17 27.5Z"/><path class="n a" d="M28 20A5.6 5.6 0 0 1 28 28"/><path class="n b" d="M31.4 16.4A10.7 10.7 0 0 1 31.4 31.6"/>',ualert:'<path class="n a" pathLength="1" d="M12 31.5L19.5 23.5L25 28L33 18.5"/><path class="f b" d="M36.5 14.2L34.8 22.4L28.7 17.2Z"/><circle class="k" cx="19.5" cy="23.5" r="2.7"/>',uglobe:'<circle class="k" cx="24" cy="24" r="12"/><path class="h" d="M24 12A12 12 0 0 1 24 36Z"/><g class="a"><path class="n" d="M24 12C17 18.5 17 29.5 24 36C31 29.5 31 18.5 24 12Z"/></g><path class="n" d="M12 24H36"/>',upaper:'<rect class="k" x="12" y="13.5" width="24" height="21" rx="3.2"/><path class="h" d="M24 13.5H32.8A3.2 3.2 0 0 1 36 16.7V31.3A3.2 3.2 0 0 1 32.8 34.5H24Z"/><path class="n a" pathLength="1" d="M16.5 28.5L21 23L25 26L31.5 19"/>',uwarn:'<path class="k" d="M24 12.5L36.5 34.5H11.5Z"/><path class="h" d="M24 12.5L36.5 34.5H24Z"/><path class="f b" d="M22.2 20H25.8L24.6 27.6H23.4Z"/><circle class="f c" cx="24" cy="30.7" r="1.5"/>',udoc:'<path class="k" d="M27.5 12H17A2.5 2.5 0 0 0 14.5 14.5V33.5A2.5 2.5 0 0 0 17 36H31A2.5 2.5 0 0 0 33.5 33.5V18Z"/><path class="h" d="M24 12H27.5L33.5 18V33.5A2.5 2.5 0 0 1 31 36H24Z"/><path class="f" d="M27.5 12L33.5 18H27.5Z"/><path class="n a1" pathLength="1" d="M18.5 23H29.5"/><path class="n a2" pathLength="1" d="M18.5 27.2H29.5"/><path class="n a3" pathLength="1" d="M18.5 31.4H25"/>',ushield:'<path class="k" d="M24 11.5L34.5 15.3V23.5C34.5 30 30 34.7 24 36.5C18 34.7 13.5 30 13.5 23.5V15.3Z"/><path class="h" d="M24 11.5L34.5 15.3V23.5C34.5 30 30 34.7 24 36.5Z"/><path class="n a" pathLength="1" d="M19 24L22.7 27.7L29.5 20.3"/>',uchat:'<g class="a"><path class="k" d="M24 12.5C16.7 12.5 11.6 16.7 11.6 22.5C11.6 26 13.4 28.9 16.3 30.7L13.8 36.8L21.7 32.3C22.4 32.4 23.2 32.5 24 32.5C31.3 32.5 36.4 28.3 36.4 22.5C36.4 16.7 31.3 12.5 24 12.5Z"/><path class="h" d="M24 12.5C31.3 12.5 36.4 16.7 36.4 22.5C36.4 28.3 31.3 32.5 24 32.5Z"/><circle class="f b" cx="18.8" cy="22.5" r="1.6"/><circle class="f b2" cx="24" cy="22.5" r="1.6"/><circle class="f c" cx="29.2" cy="22.5" r="1.6"/></g>',uidea:'<path class="k" d="M24 11.5A9 9 0 0 1 29.4 27.7C28.6 28.4 28.2 29.2 28.2 30.2H19.8C19.8 29.2 19.4 28.4 18.6 27.7A9 9 0 0 1 24 11.5Z"/><path class="h" d="M24 11.5A9 9 0 0 1 29.4 27.7C28.6 28.4 28.2 29.2 28.2 30.2H24Z"/><path class="f b" d="M24.9 15.6L20.6 22H23.5L22.7 26.4L27.4 19.6H24.4Z"/><path class="n" d="M20.4 33.4H27.6M22.2 36.4H25.8"/>',out:'<path class="n" d="M25.5 12.5H31A4 4 0 0 1 35 16.5V31.5A4 4 0 0 1 31 35.5H25.5"/><g class="a"><path class="f" d="M10.5 24L19.3 17.6L17.3 23.2H29V24.8H17.3L19.3 30.4Z"/></g>'}
+const G={acc:'<g class="a"><circle class="k" cx="24" cy="18.3" r="5"/><path class="h" d="M24 13.3A5 5 0 0 1 24 23.3Z"/></g><path class="k" d="M12.5 36C15 24.5 33 24.5 35.5 36"/><path class="h" d="M24 27.4C29.6 27.4 34 30 35.5 36L24 34Z"/><path class="f" d="M12 36.6C16.5 32.9 31.5 32.9 36 36.6C31 35.7 17 35.7 12 36.6Z"/>',gear:'<g class="a"><path class="f" d="'+w(8,8.4,12.4,2.3,1.35)+'"/><circle class="k" cx="24" cy="24" r="8.6"/></g><path class="h" d="M24 15.4A8.6 8.6 0 0 1 24 32.6Z"/><circle class="f b" cx="24" cy="24" r="2.7"/>',bell:'<g class="a"><path class="f c" d="M19.6 33.5C21.4 37.9 26.6 37.9 28.4 33.5Z"/><path class="k" d="M24 11.4C18.3 11.4 16.6 15.7 16.3 20.7C16 26.2 14.3 29 11.3 32.4C19 31 29 31 36.7 32.4C33.7 29 32 26.2 31.7 20.7C31.4 15.7 29.7 11.4 24 11.4Z"/><path class="h" d="M24 11.4C29.7 11.4 31.4 15.7 31.7 20.7C32 26.2 33.7 29 36.7 32.4C32.8 31.7 28.4 31.3 24 31.3Z"/><path class="n" d="M24 11.4V9"/></g>',social:'<path class="f a" d="M17.2 24.3L31.3 15.2L32.1 16.5L17.5 25.6Z"/><path class="f b" d="M17.2 24.6L30.2 33.4L29.4 34.6L17 25.8Z"/><circle class="k" cx="15.8" cy="25" r="4.3"/><path class="h" d="M15.8 20.7A4.3 4.3 0 0 1 15.8 29.3Z"/><circle class="f p1" cx="32.3" cy="15.5" r="3.5"/><circle class="k p2" cx="30.7" cy="34.3" r="3"/>',star:'<g class="a"><path class="k" d="'+star+'"/><path class="f" d="M24 25L24.00 12.40L26.88 21.04ZM24 25L35.98 21.11L28.66 26.51ZM24 25L31.41 35.19L24.00 29.90ZM24 25L16.59 35.19L19.34 26.51ZM24 25L12.02 21.11L21.12 21.04Z"/></g>',fb:'<g class="a"><path class="k" d="M24 12.5C16.7 12.5 11.6 16.7 11.6 22.5C11.6 26 13.4 28.9 16.3 30.7L13.8 36.8L21.7 32.3C22.4 32.4 23.2 32.5 24 32.5C31.3 32.5 36.4 28.3 36.4 22.5C36.4 16.7 31.3 12.5 24 12.5Z"/><path class="h" d="M24 12.5C31.3 12.5 36.4 16.7 36.4 22.5C36.4 28.3 31.3 32.5 24 32.5Z"/><path class="f b" d="M22.3 16.6H25.7L24.5 24.6H23.5Z"/><circle class="f c" cx="24" cy="27.7" r="1.5"/></g>',info:'<circle class="k" cx="24" cy="24" r="12"/><path class="h" d="M24 12A12 12 0 0 1 24 36Z"/><path class="f b" d="M22.7 21.6H25.3L24.9 31.6H23.1Z"/><circle class="f a" cx="24" cy="17.3" r="1.9"/>',hnew:'<rect class="k" x="11.5" y="13" width="21" height="17.5" rx="3"/><path class="h" d="M22 13H29.5A3 3 0 0 1 32.5 16V27.5A3 3 0 0 1 29.5 30.5H22Z"/><path class="n a" pathLength="1" d="M15.5 25.5L19.5 20.7L23 23.3L28.5 17"/><circle class="q" cx="32.5" cy="31.3" r="5.6"/><path class="n b" d="M32.5 26.6V36M27.8 31.3H37.2"/>',hsave:'<path class="k" d="M17 31.5A6 6 0 0 1 16.3 19.6A8.4 8.4 0 0 1 32.3 21.3A5.2 5.2 0 0 1 31.5 31.5Z"/><path class="h" d="M24 13.9A8.4 8.4 0 0 1 32.3 21.3A5.2 5.2 0 0 1 31.5 31.5H24Z"/><g class="a"><path class="q" d="M24 21L29 27.3L25 25.9V36.5H23V25.9L19 27.3Z"/><path class="f" d="M24 21L29 27.3L25 25.9V36.5H23V25.9L19 27.3Z"/></g>',hopen:'<path class="k" d="M11.5 16.5A2 2 0 0 1 13.5 14.5H20L23 17.5H34.5A2 2 0 0 1 36.5 19.5V31.5A2 2 0 0 1 34.5 33.5H13.5A2 2 0 0 1 11.5 31.5Z"/><g class="a"><path class="k" d="M11.5 22H36.5V31.5A2 2 0 0 1 34.5 33.5H13.5A2 2 0 0 1 11.5 31.5Z"/><path class="h" d="M24 22H36.5V31.5A2 2 0 0 1 34.5 33.5H24Z"/></g>',htype:'<g class="a"><path class="n" d="M17.5 12V17M17.5 29V35"/><rect class="k" x="14" y="17" width="7" height="12" rx="1"/><path class="h" d="M17.5 17H20A1 1 0 0 1 21 18V28A1 1 0 0 1 20 29H17.5Z"/></g><g class="b"><path class="n" d="M30.5 13V18M30.5 31V36"/><rect class="f" x="26.2" y="18" width="8.6" height="13" rx="1.4"/></g>',hset:'<g class="a"><path class="k" d="M24 11.5L34.8 17.7V30.3L24 36.5L13.2 30.3V17.7Z"/></g><path class="h" d="M24 11.5L34.8 17.7V30.3L24 36.5Z"/><circle class="k b" cx="24" cy="24" r="4.4"/>',hdet:'<rect class="k" x="12.5" y="12.5" width="23" height="23" rx="3.4"/><path class="h" d="M24 12.5H32.1A3.4 3.4 0 0 1 35.5 15.9V32.1A3.4 3.4 0 0 1 32.1 35.5H24Z"/><circle class="f b" cx="18.4" cy="18.8" r="2.7"/><path class="n a1" pathLength="1" d="M24 18.8H31"/><path class="n a2" pathLength="1" d="M16.7 25H31"/><path class="n a3" pathLength="1" d="M16.7 30.2H26.5"/>',hmulti:'<g class="b"><rect class="k" x="12.5" y="25.6" width="23" height="10.4" rx="2.4"/><path class="h" d="M24 25.6H33.1A2.4 2.4 0 0 1 35.5 28V33.6A2.4 2.4 0 0 1 33.1 36H24Z"/></g><g class="a"><rect class="k" x="12.5" y="12" width="23" height="10.4" rx="2.4"/><path class="h" d="M24 12H33.1A2.4 2.4 0 0 1 35.5 14.4V20A2.4 2.4 0 0 1 33.1 22.4H24Z"/></g>',hfull:'<rect class="k" x="19" y="19" width="10" height="10" rx="1.6"/><path class="h" d="M24 19H27.4A1.6 1.6 0 0 1 29 20.6V27.4A1.6 1.6 0 0 1 27.4 29H24Z"/><path class="n a" d="M12.5 19V12.5H19M29 12.5H35.5V19M35.5 29V35.5H29M19 35.5H12.5V29"/>',hcmp:'<circle class="q" cx="19.5" cy="24" r="8"/><circle class="q" cx="28.5" cy="24" r="8"/><circle class="n a" cx="19.3" cy="24" r="8.2"/><circle class="n b" cx="28.7" cy="24" r="8.2"/><path class="f c" d="M24 17.2A8.2 8.2 0 0 1 24 30.8A8.2 8.2 0 0 1 24 17.2Z"/>',hrp:'<g class="b"><path class="k" d="M36 15.8V32.2L24.6 24Z"/><path class="h" d="M36 24V32.2L24.6 24Z"/></g><g class="a"><path class="k" d="M23 15.8V32.2L11.6 24Z"/><path class="h" d="M23 24V32.2L11.6 24Z"/></g>',halert:'<g class="a"><path class="n" d="M17.4 32.6L15 35.8M30.6 32.6L33 35.8M13.2 17.6L17.8 13.4M34.8 17.6L30.2 13.4"/><circle class="k" cx="24" cy="25" r="10"/><path class="h" d="M24 15A10 10 0 0 1 24 35Z"/><path class="f" d="M23.2 18H24.8L25.3 24.8L30 28.3L28.9 29.7L22.8 25.8Z"/></g>',htech:'<path class="k" d="M12 31A12 12 0 0 1 36 31Z"/><path class="h" d="M24 19A12 12 0 0 1 36 31H24Z"/><g class="a"><path class="q" d="M22.4 30L31.4 20.6L25.8 32Z"/><path class="f" d="M22.4 30L31.4 20.6L25.8 32Z"/></g><circle class="f" cx="24" cy="31" r="2.5"/>',hed:'<path class="n a" d="M18.3 17L11.3 24L18.3 31"/><path class="n b" d="M29.7 17L36.7 24L29.7 31"/><path class="q" d="M27.6 13L25.2 26.6L20.4 35L22.8 21.4Z"/><path class="f c" d="M27.6 13L25.2 26.6L20.4 35L22.8 21.4Z"/>',hprice:'<path class="k" d="M11.5 19.5L15.5 15H33.5A3 3 0 0 1 36.5 18V26A3 3 0 0 1 33.5 29H15.5L11.5 24.5Z"/><path class="h" d="M24 15H33.5A3 3 0 0 1 36.5 18V26A3 3 0 0 1 33.5 29H24Z"/><circle class="f b" cx="17" cy="22" r="1.7"/><path class="n a" pathLength="1" d="M12 34.5H36"/>',hbg:'<rect class="k" x="11.5" y="13.5" width="25" height="21" rx="3.2"/><g class="a"><path class="h" d="M11.5 31L19 23L25 28.5L29.5 24.5L36.5 30.5V31.3A3.2 3.2 0 0 1 33.3 34.5H14.7A3.2 3.2 0 0 1 11.5 31.3Z"/><path class="n" d="M11.5 31L19 23L25 28.5L29.5 24.5L36.5 30.5"/></g><circle class="f b" cx="29.5" cy="19" r="2.1"/>',hgrid:'<rect class="k" x="12.5" y="12.5" width="23" height="23" rx="3"/><path class="h" d="M20.2 20.2H27.8V27.8H20.2Z"/><path class="n a" pathLength="1" d="M20.2 12.5V35.5M27.8 12.5V35.5"/><path class="n a" pathLength="1" d="M12.5 20.2H35.5M12.5 27.8H35.5"/>',hleg:'<rect class="k" x="12" y="13.5" width="24" height="21" rx="3.2"/><path class="h" d="M24 13.5H32.8A3.2 3.2 0 0 1 36 16.7V31.3A3.2 3.2 0 0 1 32.8 34.5H24Z"/><circle class="f b" cx="17" cy="19.5" r="1.8"/><path class="n a" pathLength="1" d="M21.5 19.5H31M16 25H31M16 29.8H26"/>',hclock:'<circle class="k" cx="24" cy="24" r="12"/><path class="h" d="M24 12A12 12 0 0 1 24 36Z"/><g class="a"><path class="n" d="M24 16.5V24L29.2 27.2"/></g><circle class="f" cx="24" cy="24" r="1.5"/>',umail:'<rect class="k" x="12" y="15" width="24" height="18" rx="2.6"/><path class="h" d="M24 15H33.4A2.6 2.6 0 0 1 36 17.6V30.4A2.6 2.6 0 0 1 33.4 33H24Z"/><path class="k a" d="M12.8 16.2L24 25.8L35.2 16.2"/>',ulock:'<path class="n a" d="M18.2 22V17.8A5.8 5.8 0 0 1 29.8 17.8V22"/><rect class="k" x="14" y="21.6" width="20" height="14" rx="2.8"/><path class="h" d="M24 21.6H31.2A2.8 2.8 0 0 1 34 24.4V32.8A2.8 2.8 0 0 1 31.2 35.6H24Z"/><path class="f b" d="M22.2 25.6H25.8L24.6 32H23.4Z"/>',uface:'<path class="n a" d="M12.5 18.5V15.5A3 3 0 0 1 15.5 12.5H18.5M29.5 12.5H32.5A3 3 0 0 1 35.5 15.5V18.5M35.5 29.5V32.5A3 3 0 0 1 32.5 35.5H29.5M18.5 35.5H15.5A3 3 0 0 1 12.5 32.5V29.5"/><g class="b"><path class="n" d="M19.2 19.4V21.6M28.8 19.4V21.6M24.2 19.4V25H22.8"/><path class="f" d="M18.4 27.6C21.4 30 26.6 30 29.6 27.6C27.6 32 20.4 32 18.4 27.6Z"/></g>',udev:'<rect class="k" x="11.5" y="13.5" width="20" height="14.5" rx="2.2"/><path class="h" d="M21.5 13.5H29.3A2.2 2.2 0 0 1 31.5 15.7V25.8A2.2 2.2 0 0 1 29.3 28H21.5Z"/><path class="n" d="M17 33H24"/><g class="a"><rect class="q" x="28.5" y="19.5" width="8.4" height="15" rx="2"/><rect class="k" x="28.5" y="19.5" width="8.4" height="15" rx="2"/><path class="h" d="M32.7 19.5H34.9A2 2 0 0 1 36.9 21.5V32.5A2 2 0 0 1 34.9 34.5H32.7Z"/></g>',uphone:'<rect class="k" x="16.2" y="10.8" width="15.6" height="26.4" rx="3.6"/><path class="h" d="M24 10.8H28.2A3.6 3.6 0 0 1 31.8 14.4V33.6A3.6 3.6 0 0 1 28.2 37.2H24Z"/><path class="n a" d="M21.8 14.2H26.2"/><circle class="f b" cx="24" cy="33.6" r="1.2"/>',utrash:'<path class="k" d="M15 18.5L16.4 33.2A2.6 2.6 0 0 0 19 35.5H29A2.6 2.6 0 0 0 31.6 33.2L33 18.5Z"/><path class="h" d="M24 18.5H33L31.6 33.2A2.6 2.6 0 0 1 29 35.5H24Z"/><path class="n a" d="M12.5 18.2H35.5M20 17.8L21 13.5H27L28 17.8"/>',umus:'<g class="a"><path class="f" d="M19 15.2L34.4 11.8V16L19 19.4Z"/><path class="n" d="M19 15.5V32M34.4 12V28.5"/><circle class="k" cx="15.8" cy="32" r="3.6"/><path class="h" d="M15.8 28.4A3.6 3.6 0 0 1 15.8 35.6Z"/><circle class="k" cx="31.2" cy="28.6" r="3.6"/><path class="h" d="M31.2 25A3.6 3.6 0 0 1 31.2 32.2Z"/></g>',uvol:'<path class="k" d="M12 20.5H17L24 14V34L17 27.5H12Z"/><path class="h" d="M17 20.5L24 14V34L17 27.5Z"/><path class="n a" d="M28 20A5.6 5.6 0 0 1 28 28"/><path class="n b" d="M31.4 16.4A10.7 10.7 0 0 1 31.4 31.6"/>',ualert:'<path class="n a" pathLength="1" d="M12 31.5L19.5 23.5L25 28L33 18.5"/><path class="f b" d="M36.5 14.2L34.8 22.4L28.7 17.2Z"/><circle class="k" cx="19.5" cy="23.5" r="2.7"/>',uglobe:'<circle class="k" cx="24" cy="24" r="12"/><path class="h" d="M24 12A12 12 0 0 1 24 36Z"/><g class="a"><path class="n" d="M24 12C17 18.5 17 29.5 24 36C31 29.5 31 18.5 24 12Z"/></g><path class="n" d="M12 24H36"/>',upaper:'<rect class="k" x="12" y="13.5" width="24" height="21" rx="3.2"/><path class="h" d="M24 13.5H32.8A3.2 3.2 0 0 1 36 16.7V31.3A3.2 3.2 0 0 1 32.8 34.5H24Z"/><path class="n a" pathLength="1" d="M16.5 28.5L21 23L25 26L31.5 19"/>',uwarn:'<path class="k" d="M24 12.5L36.5 34.5H11.5Z"/><path class="h" d="M24 12.5L36.5 34.5H24Z"/><path class="f b" d="M22.2 20H25.8L24.6 27.6H23.4Z"/><circle class="f c" cx="24" cy="30.7" r="1.5"/>',udoc:'<path class="k" d="M27.5 12H17A2.5 2.5 0 0 0 14.5 14.5V33.5A2.5 2.5 0 0 0 17 36H31A2.5 2.5 0 0 0 33.5 33.5V18Z"/><path class="h" d="M24 12H27.5L33.5 18V33.5A2.5 2.5 0 0 1 31 36H24Z"/><path class="f" d="M27.5 12L33.5 18H27.5Z"/><path class="n a1" pathLength="1" d="M18.5 23H29.5"/><path class="n a2" pathLength="1" d="M18.5 27.2H29.5"/><path class="n a3" pathLength="1" d="M18.5 31.4H25"/>',ushield:'<path class="k" d="M24 11.5L34.5 15.3V23.5C34.5 30 30 34.7 24 36.5C18 34.7 13.5 30 13.5 23.5V15.3Z"/><path class="h" d="M24 11.5L34.5 15.3V23.5C34.5 30 30 34.7 24 36.5Z"/><path class="n a" pathLength="1" d="M19 24L22.7 27.7L29.5 20.3"/>',uchat:'<g class="a"><path class="k" d="M24 12.5C16.7 12.5 11.6 16.7 11.6 22.5C11.6 26 13.4 28.9 16.3 30.7L13.8 36.8L21.7 32.3C22.4 32.4 23.2 32.5 24 32.5C31.3 32.5 36.4 28.3 36.4 22.5C36.4 16.7 31.3 12.5 24 12.5Z"/><path class="h" d="M24 12.5C31.3 12.5 36.4 16.7 36.4 22.5C36.4 28.3 31.3 32.5 24 32.5Z"/><circle class="f b" cx="18.8" cy="22.5" r="1.6"/><circle class="f b2" cx="24" cy="22.5" r="1.6"/><circle class="f c" cx="29.2" cy="22.5" r="1.6"/></g>',uidea:'<path class="k" d="M24 11.5A9 9 0 0 1 29.4 27.7C28.6 28.4 28.2 29.2 28.2 30.2H19.8C19.8 29.2 19.4 28.4 18.6 27.7A9 9 0 0 1 24 11.5Z"/><path class="h" d="M24 11.5A9 9 0 0 1 29.4 27.7C28.6 28.4 28.2 29.2 28.2 30.2H24Z"/><path class="f b" d="M24.9 15.6L20.6 22H23.5L22.7 26.4L27.4 19.6H24.4Z"/><path class="n" d="M20.4 33.4H27.6M22.2 36.4H25.8"/>',out:'<path class="n" d="M25.5 12.5H31A4 4 0 0 1 35 16.5V31.5A4 4 0 0 1 31 35.5H25.5"/><g class="a"><path class="f" d="M10.5 24L19.3 17.6L17.3 23.2H29V24.8H17.3L19.3 30.4Z"/></g>'}
 Object.keys(G).forEach((k=>G[k]='<svg viewBox="0 0 48 48" aria-hidden="true">'+G[k]+'</svg>'))
 const D={acc:[-38,'#30c48d'],gear:[205,'#9ca3af'],bell:[-28,'#f2545b'],social:[200,'#29a9eb'],star:[-25,'#f5b301'],fb:[-155,'#f97316'],info:[-20,'#9ca3af'],x:[-30],hnew:[-150],hsave:[-25],hopen:[205],htype:[-35],hset:[-20],hdet:[200],hmulti:[-25],hfull:[205],hcmp:[-30],hrp:[200],halert:[205],htech:[-150],hed:[205],d:[-32],hprice:[-30],hbg:[200],hgrid:[-28],hleg:[205],hclock:[-32],umail:[-25],ulock:[205],uface:[-30],udev:[200],utrash:[205],umus:[-150],uvol:[200],ualert:[200],uglobe:[-30],upaper:[205],uwarn:[-30],udoc:[200],ushield:[-28],ucred:[-35],uchat:[205],uidea:[-28]}
 G.ucred=G.htype
@@ -19490,7 +19431,8 @@ if(d){if(d[1])ic.style.setProperty('--ic',d[1])
 const q=kf(d[0]),e=ic.querySelector('i')
 e.style.transform=q.transform
 e.style.zIndex=q.zIndex}row.addEventListener('pointerdown',(()=>play(ic)))
-return true}window.nxPlay=ic=>play(ic)
+return true}window.nxGlyph=k=>G[k]||''
+window.nxPlay=ic=>play(ic)
 window.nxWear=function(row,ic,k){return wear(row,ic,k)}
 const off=()=>!!(window.NXICO_OFF&&NXICO_OFF())
 const cascade=(L,t,s)=>L.forEach(((ic,i)=>setTimeout((()=>play(ic)),t+i*s)))
@@ -20233,7 +20175,285 @@ if(!HUB.stack.length&&Y){const y=Y
 queueMicrotask((()=>queueMicrotask((()=>{$('hubbody').scrollTop=y}))))}return r}
 const oO=openHub
 openHub=function(){Y=0
-return oO.apply(this,arguments)}})();(function(){var KEY='tc_paper',SPREAD_OFF=false
+return oO.apply(this,arguments)}})()
+var DS_FIB={it:['Ritracciamento','Estensione'],en:['Retracement','Extension'],es:['Retroceso','Extensión'],fr:['Retracement','Extension'],de:['Retracement','Extension']}
+var DS_VP={it:'Volume Profile',en:'Volume Profile',es:'Perfil de volumen',fr:'Profil de volume',de:'Volumenprofil'}
+function dsName(k,short){if(k==='frvp')return DS_VP[lang]||t('d_'+k)
+const f=DS_FIB[lang]
+return short&&f&&k==='fibr'?f[0]:short&&f&&k==='fibe'?f[1]:t('d_'+k)}var dsScene=function(){const W='M0 47L4 44L15 33L25 39L39 23L51 31L65 14L77 22L90 8L108 16',p=(d,x)=>'<path d="'+d+'"'+(x||'')+'/>',pr=d=>p(d||W,' class="p"'),s=d=>p(d,' class="s" pathLength="1"'),a=d=>p(d,' class="a"'),da=d=>p(d,' class="d"'),h=(...q)=>{let o=''
+for(let i=0;i<q.length;i+=2)o+='<circle class="h" cx="'+q[i]+'" cy="'+q[i+1]+'" r="2.6"/>'
+return o},n=(...q)=>{let o=''
+for(let i=0;i<q.length;i+=3)o+='<text class="n" x="'+q[i]+'" y="'+q[i+1]+'">'+q[i+2]+'</text>'
+return o},r=(x,y,w,hh,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+hh+'"'+(c||' class="a"')+'/>',UP='var(--up)',DN='var(--down)'
+const box=(t0,m,b,c1,c2)=>r(32,t0,62,m-t0,' fill="'+c1+'" fill-opacity=".26"')+r(32,m,62,b-m,' fill="'+c2+'" fill-opacity=".26"')+p('M32 '+t0+'H94',' class="s" pathLength="1" style="stroke:'+c1+'"')+p('M32 '+b+'H94',' class="s" pathLength="1" style="stroke:'+c2+'"')+p('M32 '+m+'H94',' class="s w" pathLength="1"')
+const S={trend:()=>pr()+s('M25 40L77 23')+h(25,40,77,23),ray:()=>pr()+s('M25 40L108 13')+h(25,40,51,31.5),xline:()=>pr()+s('M0 48L108 13')+h(25,40,77,23),hline:()=>pr()+s('M0 23H108')+h(54,23),hray:()=>pr()+s('M39 23H108')+h(39,23),vline:()=>pr()+s('M51 0V58')+h(51,31),channel:()=>pr()+a('M10 34L94 6L104 14L20 42Z')+s('M10 34L94 6')+s('M20 42L104 14')+h(10,34,94,6,20,42),fork:()=>pr('M0 40L10 30L24 46L36 12L46 26L58 18L72 30L86 20L108 28')+a('M36 10L108 4V42L36 48Z')+s('M10 32L108 23')+s('M36 10V48')+s('M36 10L108 4')+s('M36 48L108 42')+h(10,32,36,10,36,48),fibr:()=>pr('M0 50L22 50L40 30L48 36L70 8L82 26L92 20L108 34')+r(22,8,70,10)+r(22,27,70,7)+s('M22 8H92')+s('M22 18H92')+s('M22 27H92')+s('M22 34H92')+s('M22 50H92')+da('M22 50L70 8')+h(22,50,70,8),fibe:()=>pr('M0 46L10 52L32 24L46 40L62 22L74 28L92 8L108 12')+r(46,8,58,10)+s('M46 8H104')+s('M46 18H104')+s('M46 29H104')+da('M10 52L32 24L46 40')+h(10,52,32,24,46,40),long:()=>pr('M0 30L10 36L20 28L32 34L46 28L54 32L70 16L80 20L94 9L108 12')+box(8,34,48,UP,DN),short:()=>pr('M0 26L10 20L20 28L32 24L46 30L54 26L70 40L80 36L94 48L108 44')+box(10,24,50,DN,UP),avwap:()=>pr('M0 32L10 26L20 46L32 30L42 36L56 18L68 28L82 10L94 18L108 8')+da('M20 4V56')+s('M20 46C32 37 42 36 54 31C70 25 86 22 108 17')+h(20,46),frvp:()=>pr('M0 40L12 46L24 36L36 42L50 24L62 32L74 16L86 26L98 18L108 22')+r(24,6,64,48)+[[10,14],[17,24],[24,40],[31,52],[38,34],[45,18]].map(((q,i)=>r(24,q[0]-2.4,q[1],4.8,' fill="var(--k)" fill-opacity="'+(i===3?.95:.5)+'"'))).join('')+s('M24 6V54')+s('M88 6V54'),ruler:()=>pr()+r(25,14,40,25)+s('M45 39V15')+s('M41 19L45 15L49 19')+s('M25 27H64')+s('M60 23L64 27L60 31')+r(70,6,34,14,' rx="7" fill="var(--k)"')+'<text class="n i" x="87" y="15.8">+2,4%</text>',brush:()=>pr()+s('M12 44C20 20 28 24 30 34C32 46 42 44 46 30C50 14 60 14 62 26C64 38 76 34 82 20C86 12 92 12 98 14'),arrow:()=>pr()+s('M34 50L62 21')+s('M51.5 22.5L62 21L61 31.5')+h(34,50),rect:()=>pr()+r(30,12,48,30)+s('M30 12H78V42H30Z')+h(30,12,78,42),path:()=>s('M8 48L30 26L44 38L70 14L82 24L100 8')+s('M90 7.5L100 8L99.5 18')+h(8,48,30,26,44,38,70,14,82,24),ellipse:()=>pr()+'<ellipse class="a" cx="54" cy="27" rx="33" ry="17" transform="rotate(-18 54 27)"/><ellipse class="s" pathLength="1" cx="54" cy="27" rx="33" ry="17" transform="rotate(-18 54 27)"/>'+h(22.6,37.2,85.4,16.8),tri:()=>pr()+a('M20 48L58 6L92 40Z')+s('M20 48L58 6L92 40Z')+h(20,48,58,6,92,40),hs:()=>a('M12 41L22 27L33 41L54 9L75 41L86 27L96 41Z')+da('M4 41H104')+s('M4 52L22 27L33 41L54 9L75 41L86 27L104 52'),abcd:()=>s('M16 47L42 17L62 35L92 9')+h(16,47,42,17,62,35,92,9)+n(8,50,'A',42,11,'B',62,47,'C',101,12,'D'),xabcd:()=>a('M12 48L32 12L52 36Z')+a('M52 36L70 18L96 46Z')+s('M12 48L32 12L52 36L70 18L96 46')+da('M12 48L52 36L96 46')+h(12,48,32,12,52,36,70,18,96,46),ell:()=>s('M6 52L24 32L34 42L58 18L70 30L96 10')+h(24,32,34,42,58,18,70,30,96,10)+n(20,26,'1',38,53,'2',53,13,'3',75,41,'4',101,23,'5'),ellc:()=>s('M12 8L36 38L60 20L92 46')+h(12,8,36,38,60,20,92,46)+n(33,50,'A',66,15,'B',100,44,'C'),text:()=>pr()+'<text class="t" x="54" y="38">Aa</text>'+p('M75 14V42',' class="s" pathLength="1"'),note:()=>pr()+'<g class="z"><path class="b" d="M36 9H76A4 4 0 0 1 80 13V33A4 4 0 0 1 76 37H52L45 45V37H36A4 4 0 0 1 32 33V13A4 4 0 0 1 36 9Z"/></g>'+s('M36 9H76A4 4 0 0 1 80 13V33A4 4 0 0 1 76 37H52L45 45V37H36A4 4 0 0 1 32 33V13A4 4 0 0 1 36 9Z')+s('M40 19H71')+s('M40 27H60'),plabel:()=>pr()+r(50,34,50,18,' rx="6" fill="var(--k)"')+p('M54 36L39 24L64 36Z',' fill="var(--k)"')+h(39,23)+'<text class="n i" x="75" y="46.3">1,0850</text>'}
+return k=>S[k]?'<svg class="dsc" viewBox="0 0 108 58" aria-hidden="true">'+S[k]()+'</svg>':'<i class="hic">'+DICON[k]+'</i>'}();(function(){const st=document.createElement('style'),G='#hubbody#hubbody .tgrid.dtg'
+st.textContent=`${G}{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:2px 14px 0}\n#hubbody#hubbody:has(.dtg) .sh-l{margin-top:-6px;margin-bottom:-3px}#hubbody#hubbody .dsrow.sl{min-height:46px;padding:5px 12px 5px 16px;border-radius:999px}#hubbody#hubbody .dsrow.sl small{display:none}\n${G} .tile{gap:0;min-height:0;padding:0 0 7px;border-radius:17px;border:1px solid var(--line);overflow:hidden;font-size:11px;font-weight:600;line-height:1.16;letter-spacing:-.015em;transition:transform .28s cubic-bezier(.34,1.4,.64,1),border-color .2s}\n${G} .tile:active{transform:scale(.96);border-color:var(--ic)}\n${G} .tile>span{display:flex;align-items:center;justify-content:center;min-height:26px;padding:0 3px;overflow:visible;hyphens:manual;word-break:normal;overflow-wrap:break-word;-webkit-line-clamp:none}\n${G} .tile .dfst{top:5px;right:6px;width:9px;height:9px}\n.dsc{--k:var(--ic);display:block;width:100%!important;height:auto!important;aspect-ratio:108/56;margin:3px 0 2px;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:hidden}\n#hubbody#hubbody .dsc,#hubbody#hubbody .dsc *{animation:none;stroke-dasharray:none;transform-origin:0 0;transform-box:view-box}#hubbody#hubbody .dsc .d{stroke-dasharray:2.5 3}\n.dsc .p{stroke:var(--fg);stroke-opacity:.3;stroke-width:1.6}.dsc .s{stroke:var(--k);stroke-width:2.5}.dsc .s.w{stroke:var(--fg)}.dsc .d{stroke:var(--k);stroke-width:1.2;stroke-dasharray:2.5 3;stroke-opacity:.8}.dsc .a{fill:var(--k);fill-opacity:.17}.dsc .b{fill:var(--bg)}\n.dsc .h{fill:var(--bg);stroke:var(--k);stroke-width:2}.dsc text{font-family:-apple-system,system-ui,sans-serif;text-anchor:middle}.dsc .n{fill:var(--fg);font-size:11px;font-weight:700}.dsc .n.i{fill:#fff;font-size:10px}.dsc .t{fill:var(--fg);font-size:27px;font-weight:700}\nhtml[data-theme="light"] .dsc{--k:color-mix(in srgb,var(--ic) 82%,#000)}\n#hubbody#hubbody.dsgo .dsc .s{stroke-dasharray:1.02;animation:dsD .75s calc(var(--i)*38ms + .22s) cubic-bezier(.4,0,.2,1) both}#hubbody#hubbody.dsgo .dsc :is(.h,.a,.n,.t){animation:dsF .4s calc(var(--i)*38ms + .6s) ease-out both}@keyframes dsD{from{stroke-dashoffset:1.02;stroke-opacity:0}12%{stroke-opacity:1}to{stroke-dashoffset:0}}@keyframes dsF{from{opacity:0}}\n@media (prefers-reduced-motion:reduce){#hubbody#hubbody .dsc *{animation:none!important;stroke-dasharray:none}}\n#hubbody#hubbody .dtq{height:46px;margin:0 14px 9px;padding:0 15px;border-radius:999px;background:transparent;border-color:var(--line)}#hubbody#hubbody .dtq:focus-within{border-color:var(--muted)}\n#hubbody#hubbody .dtcats{padding:0 14px}#hubbody#hubbody .dtcats button{height:34px;opacity:1}#hubbody#hubbody :is(.dtfe,.dsrow){margin-left:14px;margin-right:14px;border-radius:22px}\n#hubbody#hubbody .dtfe{padding:9px 14px;font-size:12.5px;margin-top:0;margin-bottom:0}#hubbody#hubbody .dtfe i{flex-basis:26px;width:26px;height:26px}\n@media (max-width:345px){${G}{grid-template-columns:repeat(3,minmax(0,1fr))}}`
+document.head.appendChild(st)
+let fresh=true
+const oO=openHub
+openHub=function(){fresh=true
+return oO.apply(this,arguments)}
+const oD=drawRoot
+drawRoot=function(b){const r=oD.apply(this,arguments)
+if(fresh){fresh=false
+b.classList.add('dsgo');[...b.querySelectorAll('.dtg .tile')].forEach(((x,i)=>x.style.setProperty('--i',Math.min(i,14))))
+clearTimeout(b._ds)
+b._ds=setTimeout((()=>b.classList.remove('dsgo')),2e3)}else b.classList.remove('dsgo')
+return r}})()
+var AC_T={it:{now:'Adesso',nw:'Nuova',s:'Passo {n} di 2',show:'Mostra password',hide:'Nascondi password',r1:'10 caratteri',r2:'Una lettera',r3:'Un numero',r4:'Uguali',lose:'Cosa cancelliamo',L:['Watchlist','Disegni','Indicatori','Script','Layout','Alert','Impostazioni'],on:'Attivo ora',only:'Solo questo dispositivo',find:'Cerca uno strumento',none:'Nessuno strumento trovato',ex:'Sul simbolo che vuoi',back:'Indietro',since:'Accesso',where:'Luogo',sys:'Sistema'},en:{now:'Now',nw:'New',s:'Step {n} of 2',show:'Show password',hide:'Hide password',r1:'10 characters',r2:'A letter',r3:'A number',r4:'They match',lose:'What we delete',L:['Watchlist','Drawings','Indicators','Scripts','Layouts','Alerts','Settings'],on:'Active now',only:'This device only',find:'Search an instrument',none:'No instrument found',ex:'On any symbol you like',back:'Back',since:'Signed in',where:'Place',sys:'System'},es:{now:'Ahora',nw:'Nuevo',s:'Paso {n} de 2',show:'Mostrar contraseña',hide:'Ocultar contraseña',r1:'10 caracteres',r2:'Una letra',r3:'Un número',r4:'Iguales',lose:'Qué eliminamos',L:['Watchlist','Dibujos','Indicadores','Scripts','Diseños','Alertas','Ajustes'],on:'Activo ahora',only:'Solo este dispositivo',find:'Buscar un instrumento',none:'No se encontró ningún instrumento',ex:'En el símbolo que quieras',back:'Atrás',since:'Acceso',where:'Lugar',sys:'Sistema'},fr:{now:'Actuel',nw:'Nouvel',s:'Étape {n} sur 2',show:'Afficher le mot de passe',hide:'Masquer le mot de passe',r1:'10 caractères',r2:'Une lettre',r3:'Un chiffre',r4:'Identiques',lose:'Ce que nous supprimons',L:['Watchlist','Dessins','Indicateurs','Scripts','Mises en page','Alertes','Réglages'],on:'Actif maintenant',only:'Seulement cet appareil',find:'Rechercher un instrument',none:'Aucun instrument trouvé',ex:'Sur le symbole de ton choix',back:'Retour',since:'Connexion',where:'Lieu',sys:'Système'},de:{now:'Aktuell',nw:'Neu',s:'Schritt {n} von 2',show:'Passwort anzeigen',hide:'Passwort verbergen',r1:'10 Zeichen',r2:'Ein Buchstabe',r3:'Eine Zahl',r4:'Gleich',lose:'Was wir löschen',L:['Watchlist','Zeichnungen','Indikatoren','Skripte','Layouts','Alarme','Einstellungen'],on:'Jetzt aktiv',only:'Nur dieses Gerät',find:'Instrument suchen',none:'Kein Instrument gefunden',ex:'Für jedes Symbol',back:'Zurück',since:'Anmeldung',where:'Ort',sys:'System'}}
+function acT(k,n){const v=(AC_T[lang]||AC_T.en)[k]
+return n==null?v:String(v).replace('{n}',n)}(function(){const st=document.createElement('style'),A='body #pf-screen#pf-screen '
+st.textContent=`${A}.ach{position:relative;height:148px;margin:2px 0 6px;color:var(--fg)}${A}.ach>svg{position:absolute;left:50%;top:0;width:260px;height:148px;margin-left:-130px;overflow:visible;fill:none}\n.ach .o{stroke:var(--fg);stroke-opacity:.3}.ach .o2{stroke:var(--fg);stroke-opacity:.14;stroke-dasharray:2 5}.ach .g{stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.ach .g .k{fill:var(--bg)}.ach .g .f{fill:currentColor;stroke:none}.ach .g .n{fill:none}.ach .g .h{fill:currentColor;stroke:none;opacity:.24}.ach .g .q{fill:var(--bg);stroke:none}\n.ach .sat{fill:var(--c);filter:drop-shadow(0 0 5px var(--c));offset-path:path("M22 74A108 40 0 1 1 238 74A108 40 0 1 1 22 74");animation:acO 9s linear infinite}@keyframes acO{from{offset-distance:8%}to{offset-distance:108%}}\n.ach .g{animation:acP .7s cubic-bezier(.3,1.5,.5,1) both;transform-box:fill-box;transform-origin:center}@keyframes acP{from{transform:scale(.6);opacity:0}}\n${A}.acw{padding:0 2px 26px}${A}.acw .pfnote{margin:0 auto 18px;padding:0 10px;max-width:340px;text-align:center;font-size:15px;line-height:1.45;color:var(--muted)}\n${A}.acst{display:flex;align-items:center;justify-content:center;gap:7px;margin:0 0 12px;font-size:12.5px;color:var(--muted)}.acst i{width:22px;height:4px;border-radius:2px;background:var(--line)}.acst i.on{background:var(--fg)}\n.acf{position:relative;display:flex;align-items:center;margin:0 0 12px;border:1px solid var(--line);border-radius:24px;background:var(--bg);transition:border-color .2s}.acf:focus-within{border-color:var(--fg)}.acf.ro{border-style:dashed}\n.acf label{flex:1;min-width:0;display:block;padding:11px 18px 10px}.acf label>span{display:block;font-size:12px;color:var(--muted);margin-bottom:1px}\nbody #pf-screen#pf-screen .acf input{display:block;width:100%;height:27px;margin:0;padding:0;border:0;border-radius:0;outline:0;background:transparent;color:var(--fg);font:inherit;font-size:17px;font-weight:500;-webkit-appearance:none}.acf b{display:block;font-size:17px;font-weight:500;line-height:27px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.acf input:-webkit-autofill{-webkit-text-fill-color:var(--fg);-webkit-box-shadow:0 0 0 60px var(--bg) inset}\n.acf .ey{flex:0 0 50px;width:50px;height:50px;margin:0 6px 0 0;padding:0;border:0;background:none;color:var(--muted);display:grid;place-items:center}.acf .ey svg{width:22px;height:22px}.acf .ey .sl{transition:stroke-dashoffset .25s;stroke-dasharray:26;stroke-dashoffset:0}.acf .ey.on{color:var(--fg)}.acf .ey.on .sl{stroke-dashoffset:26}\nbody #pf-screen#pf-screen .acf.cd input{height:44px;font-size:30px;font-weight:650;letter-spacing:.42em;text-align:center;text-indent:.42em;font-variant-numeric:tabular-nums}\n.acr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 16px}.acr span{display:flex;min-width:0;align-items:center;gap:6px;padding:6px 11px 6px 8px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--muted);transition:color .2s,border-color .2s}.acr i{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--line);box-sizing:border-box;display:grid;place-items:center}.acr i svg{width:9px;height:9px;opacity:0;stroke:var(--bg)}\n.acr .ok{color:var(--fg);border-color:var(--muted)}.acr .ok i{background:var(--up);border-color:var(--up)}.acr .ok i svg{opacity:1}\n${A}.acb{display:block;width:100%;height:54px;margin:4px 0 0;border:0;border-radius:999px;background:var(--fg);color:var(--bg);font:inherit;font-size:16.5px;font-weight:700;transition:opacity .2s,transform .3s cubic-bezier(.34,1.56,.64,1)}${A}.acb:active{transform:scale(.985)}${A}.acb:disabled,${A}.acb.off{opacity:.3}\n${A}.acb.red{background:#e5484d;color:#fff}${A}.acb.b2{background:transparent;border:1px solid var(--line);color:var(--fg);height:48px;margin-top:10px;font-size:15px;font-weight:600}${A}.acb.b2.red{background:transparent;color:#ef6a6e;border-color:color-mix(in srgb,#e5484d 50%,transparent)}\n${A}.accerr{margin:12px 4px 0;padding:0;color:#ef6a6e;font-size:14px;line-height:1.4;text-align:center}.accerr:empty{display:none}\n.acl{margin:0 0 18px;padding:15px 16px 16px;border:1px solid var(--line);border-radius:24px;background:var(--bg)}.acl small{display:block;margin-bottom:10px;font-size:12.5px;color:var(--muted)}.acl div{display:flex;flex-wrap:wrap;gap:7px}.acl span{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px}\n/* sessioni */\n.acd{text-align:center;padding-bottom:4px}.acd h3{margin:0;font-size:24px;font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere}.acd .on{display:inline-flex;align-items:center;gap:7px;margin:6px 0 16px;font-size:14px;font-weight:600;color:var(--up)}.acd .on i{width:8px;height:8px;border-radius:50%;background:var(--up);animation:acB 1.8s ease-in-out infinite}@keyframes acB{50%{opacity:.35}}\n.acg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;text-align:left}.acg div{min-width:0;padding:12px 15px 13px;border:1px solid var(--line);border-radius:22px;background:var(--bg)}.acg div:last-child:nth-child(odd){grid-column:1/-1}.acg small{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}.acg b{display:block;font-size:15px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}\nbody #pf-screen#pf-screen .sslbl{display:flex;align-items:center;gap:10px;margin:24px 2px 10px;font-family:var(--d3m,monospace);font-size:10.5px;font-weight:500;letter-spacing:.18em;color:var(--muted)}.sslbl::before{content:"";flex:0 0 7px;width:7px;height:7px;box-sizing:border-box;border-radius:50%;border:1.5px solid var(--fg)}\n${A}.sswrap{padding:0 2px 30px}${A}.sswrap>.ssnote{margin:20px 6px 0;font-size:13px;text-align:center}\nbody #pf-screen#pf-screen .sscard{align-items:flex-start;flex-wrap:nowrap;padding:14px 14px 14px 12px;border-radius:26px;border:1px solid var(--line);background:var(--bg)}body #pf-screen#pf-screen .sscard>i{width:46px;height:46px;border-radius:50%;background:none;border:1px solid var(--line);color:var(--fg)}.sscard>i svg{width:23px;height:23px}\nbody #pf-screen#pf-screen .sscard .ssout{display:block;width:100%!important;height:44px;margin:12px 0 0;font-size:14.5px;border-color:var(--line);color:#ef6a6e}\nbody #pf-screen#pf-screen .ssall{height:52px;border-radius:999px;color:#ef6a6e;border-color:color-mix(in srgb,#e5484d 50%,transparent)}\n.ssno{display:flex;align-items:center;gap:13px;padding:16px;border:1px dashed var(--line);border-radius:26px;font-size:14px;line-height:1.4;color:var(--muted)}.ssno svg{flex:0 0 26px;width:26px;height:26px;color:var(--up)}\n/* notifiche */\n${A}.nth3{text-align:center;padding:0 10px 4px}.nth3 h3{margin:0 0 6px;font-size:23px;font-weight:700;letter-spacing:-.02em}.nth3 p{margin:0 auto;max-width:330px;font-size:14.5px;line-height:1.45;color:var(--muted)}\n${A}.nt3w{padding:0!important;margin:0!important}\n${A}.nt3w .swrow{margin:0!important;padding:14px 16px 14px 18px!important;min-height:66px;border:1px solid var(--line)!important;border-radius:26px!important;background:var(--bg)!important;width:auto}\n.ntl{border:1px solid var(--line);border-radius:28px;background:var(--bg);overflow:hidden}.ntl .ntc.ntc{position:relative;gap:0;padding:0 16px 0 0;border:0;border-radius:0;min-height:78px;opacity:1}.ntl .ntc:active{transform:none;background:none}.ntl .ntc+.ntc::before{content:"";position:absolute;left:70px;right:0;top:0;height:1px;background:var(--line)}\nbody #pf-screen#pf-screen .ntl .go2{flex:1;min-width:0;display:flex;align-items:center;gap:12px;margin:0;padding:11px 8px 11px 10px;border:0;background:none;color:var(--fg);font:inherit;text-align:left;-webkit-tap-highlight-color:transparent}.ntl .go2:active{background:var(--glasssel)}\n.ntl .tx b{display:flex!important;align-items:center;gap:5px}.ntl .tx b svg{flex:0 0 15px;width:15px;height:15px;color:var(--muted)}.ntl .tx.tx small{white-space:normal;font-size:13px}${A}.ntl .ntc .swrow{flex:0 0 auto;display:block;width:auto;min-width:0;min-height:0;padding:0!important;border:0!important;border-radius:0!important;background:none!important}${A}.ntl .ntc{display:flex;align-items:center;width:100%}${A}.ntl .go2{width:auto!important}.ntl .dis{opacity:.45!important}\n.ntx{margin:0 0 18px;padding:14px;border:1px solid var(--line);border-radius:28px;background:var(--bg)}.ntx>small{display:block;margin:0 4px 10px;font-size:12.5px;color:var(--muted)}.ntx>div{display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:20px;background:var(--glasssel);animation:ntI .6s .25s cubic-bezier(.2,1.2,.4,1) both}@keyframes ntI{from{transform:translateY(-14px) scale(.96);opacity:0}}\n.ntx img{flex:0 0 38px;width:38px;height:38px;padding:6px;box-sizing:border-box;border-radius:10px;background:#000}.ntx span{flex:1;min-width:0;font-size:14px;line-height:1.3}.ntx span b{display:flex;justify-content:space-between;gap:8px;font-weight:650}.ntx span b em{flex:none;font-style:normal;font-weight:400;font-size:12px;color:var(--muted)}\n${A}.ntdx{margin:0 6px 16px;font-size:14.5px;text-align:center}${A}.ntsg button{border-radius:999px;height:50px}\n/* riquadri del Profilo */\n.pk2 .h{display:flex;align-items:center;gap:10px;min-height:36px;padding:0 18px 10px}.pk2 .h b{flex:1;font-size:19px;font-weight:700;letter-spacing:-.02em}.pk2 .h button{flex:0 0 auto;width:auto;margin:0;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--fg);font:inherit;font-size:13.5px;font-weight:600}.pk2 .h button.red{color:#ef6a6e}.pk2 .h button.bk{width:38px;padding:0;display:grid;place-items:center}.pk2 .h button.bk svg{width:18px;height:18px}\n.pks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 14px 4px}.pks button{position:relative;min-width:0;height:52px;margin:0;padding:7px 11px 6px;border:1px solid var(--line);border-radius:20px;background:none;color:var(--fg);font:inherit;text-align:left;display:flex;flex-direction:column;justify-content:space-between}.pks button.on{border-color:transparent;box-shadow:0 0 0 2px var(--fg)}\n.pks span{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pks b{font-size:17px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pks .no b{color:var(--muted);font-weight:400;font-size:22px;line-height:1}.pks b.sm{font-size:12.5px;letter-spacing:-.03em}\n.pkg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0 14px}#sheet .pk2 .sh-l{margin:0;padding-top:11px;padding-bottom:6px;line-height:14px;display:flex!important;align-items:center;gap:9px;padding-left:18px}#sheet .pk2 .sh-l::before{position:static!important;flex:0 0 7px;margin:0!important;transform:none!important;inset:auto!important}.pkg>button{min-width:0;height:50px;margin:0;padding:0 10px 0 11px;border:1px solid var(--line);border-radius:18px;background:none;color:var(--fg);font:inherit;text-align:left;display:flex;align-items:center;gap:10px;transition:transform .28s cubic-bezier(.34,1.4,.64,1)}.pkg>button:active{transform:scale(.97)}.pkg>button:last-child:nth-child(odd){grid-column:1/-1}.pkg>button.on{border-color:transparent;box-shadow:0 0 0 2px var(--fg)}\n.pkg .pkic{flex:0 0 21px;width:21px;height:21px;color:var(--c)}.pkg .pkic svg{display:block;width:21px;height:21px;overflow:visible}.pkg .pkic svg *{transform-box:fill-box}.pkg .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}\n.pkg small{font-size:11.5px;line-height:1.2;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pkg .l{display:flex;align-items:baseline;gap:6px;min-width:0}.pkg .v{flex:0 0 auto;font-size:16px;font-weight:700;letter-spacing:-.02em;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}.pkg .v.s{font-size:12.5px}.pkg em{flex:1 1 0;min-width:0;font-style:normal;font-size:10.5px;letter-spacing:-.02em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.pk2 .up{color:var(--up)}.pk2 .dn{color:var(--down)}.pk2 .hot{color:#f97316}\n.pk2 .bar{position:relative;height:3px;margin-top:8px;border-radius:2px;background:var(--line)}.pk2 .bar i{position:absolute;top:0;bottom:0;border-radius:2px}\n.pk2.lgx{padding:0}.pk2 .sy{padding:0 8px}.pk2 .sy .hr{flex:0 0 auto;font-size:14.5px;font-weight:650;font-variant-numeric:tabular-nums}.pk2 .sy input{margin-left:6px;margin-right:6px;width:calc(100% - 12px)}.pk2.pk2 .sy .hr.up{color:var(--up)}.pk2.pk2 .sy .hr.dn{color:var(--down)}.pk2 .sy .gh{padding:12px 14px 4px;font-size:12.5px;color:var(--muted)}\n@media (max-width:345px){.pkg{padding-left:10px;padding-right:10px}.pkg>button{gap:7px;padding:0 7px 0 8px}.pkg .v{font-size:14.5px}.pkg .v.s{font-size:11.5px}.acf label{padding-left:15px}.pks button{padding:8px 9px}}\n@media (prefers-reduced-motion:reduce){.ach *,.acd .on i{animation:none!important}.ach .sat{offset-distance:12%}}`
+document.head.appendChild(st)})()
+function acHero(p,k,c){const d=document.createElement('div')
+d.className='ach'
+d.style.setProperty('--c',c)
+d.innerHTML='<svg viewBox="0 0 260 148" aria-hidden="true"><g transform="rotate(-14 130 74)"><ellipse class="o2" cx="130" cy="74" rx="124" ry="56"/><ellipse class="o" cx="130" cy="74" rx="108" ry="40"/></g><circle cx="130" cy="74" r="46" fill="var(--bg)" opacity=".86"/><g transform="translate(77 21) scale(2.2)"><g class="g">'+(window.nxGlyph?nxGlyph(k):'').replace(/^<svg[^>]*>|<\/svg>$/g,'')+'</g></g><g transform="rotate(-14 130 74)"><circle class="sat" r="4.2"/></g></svg>'
+p.appendChild(d)
+return d}function acWrap(p){const w=document.createElement('div')
+w.className='acw'
+p.appendChild(w)
+return w}var AC_EYE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.500 12 2.500 12Z"/><circle cx="12" cy="12" r="2.800"/><path class="sl" d="M4 20L20 4"/></svg>'.replace(/(\.\d)00/g,'$1')
+function acField(g,ph,type,ac){const f=document.createElement('div')
+f.className='acf'
+f.innerHTML='<label><span></span><input></label>'
+f.querySelector('span').textContent=ph
+const i=f.querySelector('input')
+i.type=type||'text'
+i.autocomplete=ac||'off'
+i.autocapitalize='off'
+i.spellcheck=false
+i.setAttribute('autocorrect','off')
+if(type==='password'){const e=document.createElement('button')
+e.type='button'
+e.className='ey'
+e.innerHTML=AC_EYE
+e.setAttribute('aria-label',acT('show'))
+e.onclick=()=>{const on=i.type==='password'
+i.type=on?'text':'password'
+e.classList.toggle('on',on)
+e.setAttribute('aria-label',acT(on?'hide':'show'))
+i.focus()}
+f.appendChild(e)}g.appendChild(f)
+return i}function acShow(g,l,v){const f=document.createElement('div')
+f.className='acf ro'
+f.innerHTML='<label><span></span><b></b></label>'
+f.querySelector('span').textContent=l
+f.querySelector('b').textContent=v
+g.appendChild(f)
+return f}function acBtn(g,t,c){const b=document.createElement('button')
+b.type='button'
+b.className='acb'+(c?' '+c:'')
+b.textContent=t
+g.appendChild(b)
+return b}function acReady(b,L,ok){const f=()=>b.classList.toggle('off',!(ok?ok():L.every((x=>x.value.trim()))))
+L.forEach(((x,i)=>{x.addEventListener('input',f)
+x.addEventListener('keydown',(e=>{if(e.key!=='Enter')return
+e.preventDefault()
+if(L[i+1])L[i+1].focus()
+else b.click()}))}))
+f()}function acSteps(g,n){const d=document.createElement('div')
+d.className='acst'
+d.innerHTML='<i class="on"></i><i'+(n>1?' class="on"':'')+'></i><span></span>'
+d.lastChild.textContent=acT('s',n)
+g.appendChild(d)}function acRules(g,n,n2){const d=document.createElement('div')
+d.className='acr'
+const R=[['r1',()=>n.value.length>=10],['r2',()=>/[A-Za-z]/.test(n.value)],['r3',()=>/\d/.test(n.value)],['r4',()=>!!n.value&&n.value===n2.value]].map((([k,f])=>{const s=document.createElement('span')
+s.innerHTML='<i><svg viewBox="0 0 12 12" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.3L5 8.7L9.5 3.5"/></svg></i>'
+s.appendChild(document.createTextNode(acT(k)))
+d.appendChild(s)
+return[s,f]}))
+const up=()=>R.forEach((([s,f])=>s.classList.toggle('ok',f())))
+n.addEventListener('input',up)
+n2.addEventListener('input',up)
+up()
+g.appendChild(d)}function acLose(g){const d=document.createElement('div')
+d.className='acl'
+d.innerHTML='<small></small><div></div>'
+d.firstChild.textContent=acT('lose')
+acT('L').forEach((x=>{const s=document.createElement('span')
+s.textContent=x
+d.lastChild.appendChild(s)}))
+g.appendChild(d)}var NT_EX={it:['Esempio','ora',{al:['Alert di prezzo','EURUSD ha toccato 1,0850'],ses:['Sessioni di mercato','Londra ha aperto'],pp:['Paper trading','Take profit su BTCUSD']}],en:['Example','now',{al:['Price alert','EURUSD touched 1.0850'],ses:['Market sessions','London is open'],pp:['Paper trading','Take profit on BTCUSD']}],es:['Ejemplo','ahora',{al:['Alerta de precio','EURUSD ha tocado 1,0850'],ses:['Sesiones de mercado','Londres ha abierto'],pp:['Paper trading','Take profit en BTCUSD']}],fr:['Exemple','maintenant',{al:['Alerte de prix','EURUSD a touché 1,0850'],ses:['Séances de marché','Londres est ouverte'],pp:['Paper trading','Take profit sur BTCUSD']}],de:['Beispiel','jetzt',{al:['Preisalarm','EURUSD hat 1,0850 berührt'],ses:['Marktsitzungen','London hat geöffnet'],pp:['Paper Trading','Take Profit bei BTCUSD']}]}
+function ntExample(w,k){const L=NT_EX[lang]||NT_EX.en,d=document.createElement('div')
+d.className='ntx'
+d.innerHTML='<small></small><div><img alt=""><span><b><u style="text-decoration:none"></u><em></em></b><i style="font-style:normal"></i></span></div>'
+d.firstChild.textContent=L[0]
+d.querySelector('img').src=LOGO_SRC
+d.querySelector('u').textContent=L[2][k][0]
+d.querySelector('em').textContent=L[1]
+d.querySelector('i').textContent=L[2][k][1]
+w.appendChild(d)}function ntRow(box,k,title,sum,on,dis,go,set){const r=document.createElement('div')
+r.className='ntc'+(dis?' dis':'')
+r.style.setProperty('--c',{al:'#ff9800',pp:'#c9a95c'}[k]||'#5b8def')
+r.innerHTML='<button type="button" class="go2"><i class="ic"><svg></svg></i><span class="tx"><b><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></b><small></small></span></button>'
+r.querySelector('b span').textContent=title
+r.querySelector('small').textContent=sum
+try{nxWear(r,r.querySelector('.ic'),{al:'ualert',pp:'upaper'}[k]||'uglobe')}catch(e){}r.firstChild.onclick=go
+const s=cvSwitch(on,(v=>{try{haptic()}catch(e){}set(v)}))
+s.disabled=!!dis
+s.setAttribute('aria-label',title)
+const sw=document.createElement('label')
+sw.className='swrow'
+sw.appendChild(s)
+r.appendChild(sw)
+box.appendChild(r)
+return r}function acDevice(box,x,S,day,city){const w=document.createElement('div')
+w.className='acd'
+box.appendChild(w)
+const m=x.model||S('old')
+acHero(w,/iPad|Mac|Windows|Linux/.test(m)?'udev':'uphone','#30c48d')
+const h=document.createElement('h3')
+h.textContent=m
+w.appendChild(h)
+const o=document.createElement('div')
+o.className='on'
+o.innerHTML='<i></i><span></span>'
+o.lastChild.textContent=S('cur')+' · '+acT('on').toLowerCase()
+w.appendChild(o)
+const g=document.createElement('div')
+g.className='acg';[[acT('sys'),[x.mode==='app'?S('app'):x.mode==='web'?x.br||'Browser':'',x.os].filter(Boolean).join(' · ')],[acT('since'),day(x.created)],[acT('where'),city(x)]].forEach((([a,b])=>{if(!b)return
+const d=document.createElement('div')
+d.innerHTML='<small></small><b></b>'
+d.firstChild.textContent=a
+d.lastChild.textContent=b
+g.appendChild(d)}))
+w.appendChild(g)}function acNone(box,t){const d=document.createElement('div')
+d.className='ssno'
+d.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.500 2.800V11c0 4.800-3.200 8.200-7.500 10-4.300-1.800-7.500-5.200-7.500-10V5.800Z"/><path d="M8.500 11.800l2.500 2.500 4.500-5"/></svg><span></span>'.replace(/(\.\d)00/g,'$1')
+d.lastChild.textContent=t
+box.appendChild(d)}function pkSheet(o){const{i,a,tx,val,KINDS,PKI,PKC,setA,nm,chgOf,pct}=o,hap=()=>{try{haptic()}catch(e){}}
+let slot=i
+const vv=sl=>{let v={}
+try{v=val(sl)||{}}catch(e){}return v},size=s=>s.length>12?' s':s.length>7?' m':''
+function head(w,t){const h=document.createElement('div')
+h.className='h'
+const b=document.createElement('b')
+b.textContent=t
+h.appendChild(b)
+w.appendChild(h)
+return h}function main(keep){openSheet((s=>{const w=document.createElement('div')
+w.className='pk2'
+s.appendChild(w)
+const h=head(w,tx('pick'))
+if(a[slot]){const r=document.createElement('button')
+r.type='button'
+r.className='red'
+r.textContent=tx('remove')
+r.onclick=()=>{hap()
+a[slot]=null
+setA(a)
+main(true)}
+h.appendChild(r)}const g=document.createElement('div')
+g.className='pks'
+w.appendChild(g)
+for(let j=0;j<3;j++){const b=document.createElement('button')
+b.type='button'
+b.className=(j===slot?'on':'')+(a[j]?'':' no')
+b.setAttribute('aria-label',tx('slot').replace('{n}',j+1))
+b.innerHTML='<span></span><b></b>'
+const v=a[j]?vv(a[j]):{l:tx('empty'),v:'+'}
+b.firstChild.textContent=v.l
+b.lastChild.textContent=v.v
+b.lastChild.className=(v.c||'')+(String(v.v).length>7?' sm':'')
+b.onclick=()=>{if(slot===j)return
+hap()
+slot=j
+main(true)}
+g.appendChild(b)}let box=null
+const P=[]
+requestAnimationFrame((()=>P.forEach((f=>f()))));(function lp(){setTimeout((()=>{if(!w.isConnected)return
+P.forEach((f=>f()))
+lp()}),900)})()
+const ex=(WATCH.indexOf(cur)>=0?cur:WATCH[0])||cur
+let G=''
+KINDS.forEach((k=>{if(k[1]!==G){G=k[1]
+shEl(w,'sh-l',tx(G))
+box=document.createElement('div')
+box.className='pkg'
+w.appendChild(box)}const mine=a[slot]&&a[slot].k===k[0],sl=k[2]?{k:k[0],s:mine?a[slot].s:ex}:{k:k[0]},v=vv(sl),b=document.createElement('button')
+b.type='button'
+b.dataset.k=k[0]
+if(mine)b.className='on'
+b.style.setProperty('--c',PKC[k[0]])
+b.innerHTML='<i class="pkic" data-k="'+k[0]+'">'+PKI[k[0]]+'</i><span class="t"><small></small><span class="l"><b class="v"></b><em></em></span></span>'
+b.querySelector('small').textContent=tx(k[0])
+b.setAttribute('aria-label',tx(k[0])+'. '+tx(k[0]+'D'))
+const q=b.querySelector('.v'),e=b.querySelector('em'),put=v=>{const s=v.v||tx('noData')
+if(q.textContent!==s)q.textContent=s
+q.className='v'+(String(s).length>9?' s':'')+(v.c?' '+v.c:'')
+const n=k[2]?nm(sl.s):/^(top|nses)$/.test(k[0])?String(v.l||'').replace(/^Top · /,'').split(' · ')[0]:''
+if(e.textContent!==n)e.textContent=n
+e.style.visibility=e.scrollWidth>e.clientWidth?'hidden':''}
+put(v)
+P.push((()=>put(vv(sl))))
+const u=k[2]?-1:a.findIndex(((x,j)=>x&&j!==slot&&x.k===k[0]))
+if(u>=0)e.textContent=tx('inuse').replace('{n}',u+1)
+b.onclick=()=>{hap()
+if(k[2])return sym(k[0])
+a[slot]={k:k[0]}
+setA(a)
+closeSheet()}
+box.appendChild(b)}))}))
+if(keep){const s=$('sheet')
+s.scrollTop=0}}function sym(kind){openSheet((s=>{const w=document.createElement('div')
+w.className='pk2 lgx'
+w.style.minHeight='62vh'
+s.appendChild(w)
+const h=head(w,tx(kind)),bk=document.createElement('button')
+bk.type='button'
+bk.className='bk'
+bk.setAttribute('aria-label',acT('back'))
+bk.innerHTML=HIC.back
+bk.onclick=()=>main()
+h.insertBefore(bk,h.firstChild)
+const y=document.createElement('div')
+y.className='sy'
+w.appendChild(y)
+const ds=document.createElement('p')
+ds.style.cssText='margin:0 10px 12px;font-size:13px;line-height:1.4;color:var(--muted)'
+ds.textContent=tx(kind+'D')
+y.appendChild(ds)
+const inp=document.createElement('input')
+inp.type='search'
+inp.placeholder=acT('find')
+inp.setAttribute('aria-label',acT('find'))
+inp.autocomplete='off'
+y.appendChild(inp)
+const L=document.createElement('div')
+L.className='ll'
+y.appendChild(L)
+const mine=WATCH.filter((n=>BYN[n])),rest=INST.map((x=>x.name)).filter((n=>mine.indexOf(n)<0))
+const row=n=>{const it=BYN[n],b=document.createElement('button')
+b.type='button'
+if(a[slot]&&a[slot].k===kind&&a[slot].s===n)b.className='on'
+try{b.appendChild(iconEl(it,34))}catch(e){}const t=document.createElement('span')
+t.className='nm'
+t.innerHTML='<span></span><small></small>'
+t.firstChild.textContent=nm(n)
+try{t.lastChild.textContent=info(it).desc||''}catch(e){}b.appendChild(t)
+const v=document.createElement('span')
+v.className='hr'
+try{if(kind==='mkt'||kind==='chg'){const q=val({k:kind,s:n})
+v.textContent=q.v
+if(q.c)v.classList.add(q.c)}else{const c=chgOf(n)
+if(c!=null){v.textContent=pct(c)
+v.classList.add(c>=0?'up':'dn')}}}catch(e){}b.appendChild(v)
+b.onclick=()=>{hap()
+a[slot]={k:kind,s:n}
+setA(a)
+closeSheet()}
+L.appendChild(b)}
+const draw=()=>{L.innerHTML=''
+const q=inp.value.trim().toLowerCase(),f=n=>{if(!q)return true
+let d=''
+try{d=info(BYN[n]).desc||''}catch(e){}return(n+' '+nm(n)+' '+d).toLowerCase().includes(q)},A=mine.filter(f),B=rest.filter(f)
+if(A.length){shEl(L,'gh',tx('mine'))
+A.forEach(row)}if(B.length){shEl(L,'gh',tx('others'))
+B.slice(0,60).forEach(row)}if(!A.length&&!B.length)shEl(L,'no',acT('none'))}
+inp.oninput=draw
+draw()}))}main()}(function(){var KEY='tc_paper',SPREAD_OFF=false
 var PT={it:{name:'Paper trading',barT:'Barra del paper trading sul grafico',barx:'Saldo e Vendi/Compra sopra i comandi del grafico',levEd:'Modifica la leva',levOk:'Leva aggiornata a 1:{l}',levNo:'Con questa leva il margine non basta per le posizioni aperte',fAll:'Tutte',fMan:'Manuali',fSum:'{n} operazioni · {p}',fNone:'Nessuna operazione con questo filtro',pdfBtn:'Esporta il PDF del conto',pdfPv:'Anteprima del PDF',pdfDl:'Scarica il PDF',pdfMk:'Preparo il PDF…',pdfT1:'Rapporto del conto',pdfT2:'Storico operazioni',pdfMeta:'Conto «{n}» · Valuta {c} · Leva 1:{l} · Periodo {a} – {b} · Creato il {d}',pdfEqF:'EQUITY FINALE',pdfB0:'Saldo iniziale',pdfDD:'Drawdown massimo',pdfCurve:'CURVA DEL SALDO',pdfSym:'P&L PER STRUMENTO',pdfEach:'RISULTATO DI OGNI OPERAZIONE',pdfCols:'APERTURA|DURATA|SIMBOLO|LATO|LOTTI|CHIUSURA|MOTIVO|P&L',pdfPg:'Pagina {i} di {n}',pdfOp:'Operazione',pdfP1:'pagina',pdfPn:'pagine',pdfT3:'Analisi delle operazioni',pdfTz:'Giorni e ore di apertura, nell’ora del tuo telefono',pdfDay:'RISULTATO PER GIORNO DELLA SETTIMANA',pdfHour:'RISULTATO PER ORA DEL GIORNO',pdfSide:'COMPRA E VENDI',pdfDur:'DURATA MEDIA',pdfDurW:'Operazioni vincenti',pdfDurL:'Operazioni perdenti',pdfStk:'SERIE CONSECUTIVE',pdfStW:'Vincite di fila (max)',pdfStL:'Perdite di fila (max)',pdfStN:'Serie attuale',pdfDark:'Sfondo nero',pdfLight:'Sfondo bianco',pdfPer:'Periodo',pdfFrom:'Dal',pdfTo:'Al',pdfToday:'Oggi',pdfW1:'Ultima settimana',pdfM1:'Ultimo mese',pdfM3:'Ultimi 3 mesi',pdfM6:'Ultimi 6 mesi',pdfY1:'Ultimo anno',pdfCus:'Personalizzato',pdfOk:'Fatto',pdfNoT:'Nessuna operazione chiusa in questo periodo',typeSw:'Ora è un {t}',ordCanc:'Ordine annullato',sinceStart:'Dall’inizio',rename:'Rinomina il conto',start:'Inizio',tradeN:'Operazione {n}',setT:'Impostazioni di trading',one:'Trading con un tocco',onex:'Vendi e Compra della barra aprono subito a mercato, senza aprire il biglietto.',dlots:'Lotti predefiniti',asl:'Stop loss automatico',atp:'Take profit automatico',autox:'In pip, 0 = spento. Vale per i nuovi ordini.',cfm:'Conferma prima di chiudere',lns:'Linee e punto di entrata sul grafico',vib:'Vibrazione',buyat:'Compra a {p}',sellat:'Vendi a {p}',offw:'Spento',tag:'Conto simulato',open:'Apri un conto paper',openx:'Fai pratica con soldi finti e prezzi veri. Nessun rischio, nessun broker.',bal:'Saldo iniziale',custom:'Altro importo',lev:'Leva',more:'Altre',hubx:'Prezzi reali, zero rischi',cur:'Valuta del conto',accname:'Nome del conto',accdef:'Il mio conto',create:'Apri il conto',buy:'Compra',sell:'Vendi',market:'Mercato',limit:'Limite',stop:'Stop',price:'Prezzo',lots:'Lotti',sl:'Stop loss',tp:'Take profit',none:'Nessuno',risk:'Rischio',reward:'Obiettivo',margin:'Margine',free:'Margine libero',equity:'Equity',balance:'Saldo',mlevel:'Livello margine',pnl:'P&L',order:'Ordine',positions:'Posizioni',orders:'In attesa',history:'Storico',account:'Conto',place:'{s} {l} lotti',placep:'Piazza ordine {t}',noPos:'Nessuna posizione aperta',noOrd:'Nessun ordine in attesa',noHist:'Ancora nessuna operazione chiusa',close:'Chiudi',closeAll:'Chiudi tutte',edit:'Modifica',cancel:'Annulla',save:'Salva',partial:'Chiudi una parte',closed:'Posizione chiusa: {p}',opened:'{s} {l} lotti {y} a {p}',placed:'Ordine {t} piazzato a {p}',filled:'Ordine eseguito: {s} {l} {y} a {p}',hitSL:'Stop loss su {y}: {p}',hitTP:'Take profit su {y}: {p}',so:'Stop-out: margine troppo basso, chiusa {y}',nomoney:'Margine libero insufficiente',badsl:'Lo stop loss deve stare dalla parte della perdita',badtp:'Il take profit deve stare dalla parte del guadagno',badpx:'Prezzo non valido per questo tipo di ordine',closedMkt:'Mercato chiuso: adesso non si apre a mercato. Puoi mettere un ordine limite o stop, scatta quando il mercato riapre.',noprice:'Prezzo non disponibile, riprova tra un attimo',stats:'Statistiche',trades:'Operazioni',winrate:'Win rate',pf:'Profit factor',avgw:'Media vincita',avgl:'Media perdita',best:'Migliore',worst:'Peggiore',dd:'Drawdown max',ret:'Rendimento',reset:'Ricomincia il conto',resetq:'Ricominciare «{n}»?',resetx:'Posizioni, ordini e storico vengono cancellati e il saldo torna a {b}.',del:'Elimina il conto',delq:'Eliminare «{n}»?',delx:'Il conto e tutto il suo storico spariscono. Non si può annullare.',newacc:'Nuovo conto',accs:'I tuoi conti',active:'In uso',use:'Usa',pz:'In pausa',pzt:'Questo conto è in pausa',pzx:'Puoi guardare saldo e storico e chiudere le operazioni aperte, ma non aprirne di nuove.',pzgo:'Attivalo o vedi i piani',pzv:'Apri solo per guardare',pzord:'Conto in pausa: ordini in attesa annullati ({n})',limitAcc:'Con il tuo piano puoi avere {n} conti paper.',hide:'Nascondi la barra',show:'Mostra',offline:'Ricostruisco cosa è successo mentre l’app era chiusa…',rebuilt:'Aggiornato: {n} operazioni chiuse mentre eri via',note:'Conto simulato con prezzi reali e spread simulato. Nessun denaro reale. I risultati passati non garantiscono quelli futuri.',pips:'pip',pts:'pt',openq:'{s} {l} lotti {y}?',at:'a',dist:'Distanza',size:'Dimensione',dur:'Durata',from:'Apertura',to:'Chiusura',why_sl:'SL',why_tp:'TP',why_man:'Manuale',why_so:'Stop-out',riskx:'Rischi {v} ({p} del conto)',rewx:'Obiettivo {v}',rr:'R/R',calc:'Calcola i lotti dal rischio',riskp:'Rischio %',swap:'Niente commissioni né swap: il conto paper è semplificato.',lotsx:'1 lotto = {c}',levx:'Più leva = meno margine per aprire, ma il conto regge meno le perdite. Vale per tutti gli strumenti.'},en:{name:'Paper trading',barT:'Paper trading bar on the chart',barx:'Balance and Sell/Buy above the chart controls',levEd:'Change leverage',levOk:'Leverage set to 1:{l}',levNo:'With this leverage the margin isn’t enough for your open positions',fAll:'All',fMan:'Manual',fSum:'{n} trades · {p}',fNone:'No trades with this filter',pdfBtn:'Export account PDF',pdfPv:'PDF preview',pdfDl:'Download PDF',pdfMk:'Preparing the PDF…',pdfT1:'Account report',pdfT2:'Trade history',pdfMeta:'Account “{n}” · Currency {c} · Leverage 1:{l} · Period {a} – {b} · Created {d}',pdfEqF:'FINAL EQUITY',pdfB0:'Starting balance',pdfDD:'Max drawdown',pdfCurve:'BALANCE CURVE',pdfSym:'P&L BY INSTRUMENT',pdfEach:'RESULT OF EACH TRADE',pdfCols:'OPEN|DURATION|SYMBOL|SIDE|LOTS|CLOSE|REASON|P&L',pdfPg:'Page {i} of {n}',pdfOp:'Trade',pdfP1:'page',pdfPn:'pages',pdfT3:'Trade analysis',pdfTz:'Opening days and hours, in your phone’s time',pdfDay:'RESULT BY DAY OF THE WEEK',pdfHour:'RESULT BY HOUR OF THE DAY',pdfSide:'BUY AND SELL',pdfDur:'AVERAGE DURATION',pdfDurW:'Winning trades',pdfDurL:'Losing trades',pdfStk:'STREAKS',pdfStW:'Wins in a row (max)',pdfStL:'Losses in a row (max)',pdfStN:'Current streak',pdfDark:'Black background',pdfLight:'White background',pdfPer:'Period',pdfFrom:'From',pdfTo:'To',pdfToday:'Today',pdfW1:'Last week',pdfM1:'Last month',pdfM3:'Last 3 months',pdfM6:'Last 6 months',pdfY1:'Last year',pdfCus:'Custom',pdfOk:'Done',pdfNoT:'No closed trades in this period',typeSw:'Now a {t} order',ordCanc:'Order cancelled',sinceStart:'Since start',rename:'Rename the account',start:'Start',tradeN:'Trade {n}',setT:'Trading settings',one:'One-tap trading',onex:'Sell and Buy on the bar open at market right away, without the ticket.',dlots:'Default lots',asl:'Automatic stop loss',atp:'Automatic take profit',autox:'In pips, 0 = off. Applies to new orders.',cfm:'Confirm before closing',lns:'Lines and entry point on the chart',vib:'Vibration',buyat:'Buy at {p}',sellat:'Sell at {p}',offw:'Off',tag:'Simulated account',open:'Open a paper account',openx:'Practise with fake money and real prices. No risk, no broker.',bal:'Starting balance',custom:'Other amount',lev:'Leverage',more:'More',hubx:'Real prices, zero risk',cur:'Account currency',accname:'Account name',accdef:'My account',create:'Open account',buy:'Buy',sell:'Sell',market:'Market',limit:'Limit',stop:'Stop',price:'Price',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'None',risk:'Risk',reward:'Target',margin:'Margin',free:'Free margin',equity:'Equity',balance:'Balance',mlevel:'Margin level',pnl:'P&L',order:'Order',positions:'Positions',orders:'Pending',history:'History',account:'Account',place:'{s} {l} lots',placep:'Place {t} order',noPos:'No open positions',noOrd:'No pending orders',noHist:'No closed trades yet',close:'Close',closeAll:'Close all',edit:'Edit',cancel:'Cancel',save:'Save',partial:'Close part',closed:'Position closed: {p}',opened:'{s} {l} lots {y} at {p}',placed:'{t} order placed at {p}',filled:'Order filled: {s} {l} {y} at {p}',hitSL:'Stop loss on {y}: {p}',hitTP:'Take profit on {y}: {p}',so:'Stop-out: margin too low, closed {y}',nomoney:'Not enough free margin',badsl:'The stop loss must be on the losing side',badtp:'The take profit must be on the winning side',badpx:'Invalid price for this order type',closedMkt:'Market closed: market orders can’t open right now. You can place a limit or stop order, it triggers once the market reopens.',noprice:'Price not available, try again in a moment',stats:'Statistics',trades:'Trades',winrate:'Win rate',pf:'Profit factor',avgw:'Average win',avgl:'Average loss',best:'Best',worst:'Worst',dd:'Max drawdown',ret:'Return',reset:'Restart the account',resetq:'Restart “{n}”?',resetx:'Positions, orders and history are deleted and the balance goes back to {b}.',del:'Delete the account',delq:'Delete “{n}”?',delx:'The account and all its history disappear. This can’t be undone.',newacc:'New account',accs:'Your accounts',active:'In use',use:'Use',pz:'Paused',pzt:'This account is paused',pzx:'You can view its balance and history and close open trades, but not open new ones.',pzgo:'Activate it or see plans',pzv:'Open to view only',pzord:'Paused account: pending orders cancelled ({n})',limitAcc:'With your plan you can have {n} paper accounts.',hide:'Hide the bar',show:'Show',offline:'Rebuilding what happened while the app was closed…',rebuilt:'Updated: {n} trades closed while you were away',note:'Simulated account with real prices and a simulated spread. No real money. Past results don’t guarantee future ones.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y}?',at:'at',dist:'Distance',size:'Size',dur:'Duration',from:'Open',to:'Close',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'You risk {v} ({p} of the account)',rewx:'Target {v}',rr:'R/R',calc:'Size from risk',riskp:'Risk %',swap:'No commissions or swaps: the paper account is simplified.',lotsx:'1 lot = {c}',levx:'More leverage = less margin to open, but the account withstands losses less. It applies to every instrument.'},es:{name:'Paper trading',barT:'Barra del paper trading en el gráfico',barx:'Saldo y Vender/Comprar encima de los controles del gráfico',levEd:'Cambiar el apalancamiento',levOk:'Apalancamiento cambiado a 1:{l}',levNo:'Con este apalancamiento el margen no basta para las posiciones abiertas',fAll:'Todas',fMan:'Manuales',fSum:'{n} operaciones · {p}',fNone:'Ninguna operación con este filtro',pdfBtn:'Exportar el PDF de la cuenta',pdfPv:'Vista previa del PDF',pdfDl:'Descargar el PDF',pdfMk:'Preparando el PDF…',pdfT1:'Informe de la cuenta',pdfT2:'Historial de operaciones',pdfMeta:'Cuenta «{n}» · Divisa {c} · Apalancamiento 1:{l} · Periodo {a} – {b} · Creada el {d}',pdfEqF:'EQUITY FINAL',pdfB0:'Saldo inicial',pdfDD:'Drawdown máximo',pdfCurve:'CURVA DEL SALDO',pdfSym:'P&L POR INSTRUMENTO',pdfEach:'RESULTADO DE CADA OPERACIÓN',pdfCols:'APERTURA|DURACIÓN|SÍMBOLO|LADO|LOTES|CIERRE|MOTIVO|P&L',pdfPg:'Página {i} de {n}',pdfOp:'Operación',pdfP1:'página',pdfPn:'páginas',pdfT3:'Análisis de las operaciones',pdfTz:'Días y horas de apertura, en la hora de tu teléfono',pdfDay:'RESULTADO POR DÍA DE LA SEMANA',pdfHour:'RESULTADO POR HORA DEL DÍA',pdfSide:'COMPRAR Y VENDER',pdfDur:'DURACIÓN MEDIA',pdfDurW:'Operaciones ganadoras',pdfDurL:'Operaciones perdedoras',pdfStk:'RACHAS',pdfStW:'Ganancias seguidas (máx.)',pdfStL:'Pérdidas seguidas (máx.)',pdfStN:'Racha actual',pdfDark:'Fondo negro',pdfLight:'Fondo blanco',pdfPer:'Periodo',pdfFrom:'Desde',pdfTo:'Hasta',pdfToday:'Hoy',pdfW1:'Última semana',pdfM1:'Último mes',pdfM3:'Últimos 3 meses',pdfM6:'Últimos 6 meses',pdfY1:'Último año',pdfCus:'Personalizado',pdfOk:'Listo',pdfNoT:'Ninguna operación cerrada en este periodo',typeSw:'Ahora es una orden {t}',ordCanc:'Orden cancelada',sinceStart:'Desde el inicio',rename:'Cambiar el nombre',start:'Inicio',tradeN:'Operación {n}',setT:'Ajustes de trading',one:'Trading con un toque',onex:'Vender y Comprar de la barra abren al instante a mercado, sin el ticket.',dlots:'Lotes por defecto',asl:'Stop loss automático',atp:'Take profit automático',autox:'En pips, 0 = apagado. Vale para las nuevas órdenes.',cfm:'Confirmar antes de cerrar',lns:'Líneas y punto de entrada en el gráfico',vib:'Vibración',buyat:'Comprar a {p}',sellat:'Vender a {p}',offw:'Apagado',tag:'Cuenta simulada',open:'Abre una cuenta paper',openx:'Practica con dinero ficticio y precios reales. Sin riesgo, sin bróker.',bal:'Saldo inicial',custom:'Otra cantidad',lev:'Apalancamiento',more:'Otras',hubx:'Precios reales, cero riesgo',cur:'Divisa de la cuenta',accname:'Nombre de la cuenta',accdef:'Mi cuenta',create:'Abrir la cuenta',buy:'Comprar',sell:'Vender',market:'Mercado',limit:'Límite',stop:'Stop',price:'Precio',lots:'Lotes',sl:'Stop loss',tp:'Take profit',none:'Ninguno',risk:'Riesgo',reward:'Objetivo',margin:'Margen',free:'Margen libre',equity:'Equity',balance:'Saldo',mlevel:'Nivel de margen',pnl:'P&L',order:'Orden',positions:'Posiciones',orders:'Pendientes',history:'Historial',account:'Cuenta',place:'{s} {l} lotes',placep:'Colocar orden {t}',noPos:'No hay posiciones abiertas',noOrd:'No hay órdenes pendientes',noHist:'Aún no hay operaciones cerradas',close:'Cerrar',closeAll:'Cerrar todas',edit:'Editar',cancel:'Cancelar',save:'Guardar',partial:'Cerrar una parte',closed:'Posición cerrada: {p}',opened:'{s} {l} lotes {y} a {p}',placed:'Orden {t} colocada a {p}',filled:'Orden ejecutada: {s} {l} {y} a {p}',hitSL:'Stop loss en {y}: {p}',hitTP:'Take profit en {y}: {p}',so:'Stop-out: margen demasiado bajo, cerrada {y}',nomoney:'Margen libre insuficiente',badsl:'El stop loss debe estar del lado de la pérdida',badtp:'El take profit debe estar del lado de la ganancia',badpx:'Precio no válido para este tipo de orden',closedMkt:'Mercado cerrado: ahora no se puede abrir a mercado. Puedes poner una orden límite o stop, se activa cuando el mercado reabra.',noprice:'Precio no disponible, inténtalo en un momento',stats:'Estadísticas',trades:'Operaciones',winrate:'Ganadoras',pf:'Profit factor',avgw:'Ganancia media',avgl:'Pérdida media',best:'Mejor',worst:'Peor',dd:'Drawdown máx.',ret:'Rendimiento',reset:'Reiniciar la cuenta',resetq:'¿Reiniciar «{n}»?',resetx:'Se borran posiciones, órdenes e historial y el saldo vuelve a {b}.',del:'Eliminar la cuenta',delq:'¿Eliminar «{n}»?',delx:'La cuenta y todo su historial desaparecen. No se puede deshacer.',newacc:'Nueva cuenta',accs:'Tus cuentas',active:'En uso',use:'Usar',pz:'En pausa',pzt:'Esta cuenta está en pausa',pzx:'Puedes ver el saldo y el historial y cerrar las operaciones abiertas, pero no abrir nuevas.',pzgo:'Actívala o mira los planes',pzv:'Abrir solo para ver',pzord:'Cuenta en pausa: órdenes pendientes canceladas ({n})',limitAcc:'Con tu plan puedes tener {n} cuentas paper.',hide:'Ocultar la barra',show:'Mostrar',offline:'Reconstruyo lo que pasó mientras la app estaba cerrada…',rebuilt:'Actualizado: {n} operaciones cerradas mientras no estabas',note:'Cuenta simulada con precios reales y spread simulado. Sin dinero real. Los resultados pasados no garantizan los futuros.',pips:'pips',pts:'pt',openq:'¿{s} {l} lotes {y}?',at:'a',dist:'Distancia',size:'Tamaño',dur:'Duración',from:'Apertura',to:'Cierre',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'Arriesgas {v} ({p} de la cuenta)',rewx:'Objetivo {v}',rr:'R/R',calc:'Lotes según el riesgo',riskp:'Riesgo %',swap:'Sin comisiones ni swaps: la cuenta paper es simplificada.',lotsx:'1 lote = {c}',levx:'Más apalancamiento = menos margen para abrir, pero la cuenta aguanta menos las pérdidas. Vale para todos los instrumentos.'},fr:{name:'Paper trading',barT:'Barre du paper trading sur le graphique',barx:'Solde et Vendre/Acheter au-dessus des commandes du graphique',levEd:'Modifier l’effet de levier',levOk:'Effet de levier passé à 1:{l}',levNo:'Avec cet effet de levier, la marge ne suffit pas pour les positions ouvertes',fAll:'Toutes',fMan:'Manuelles',fSum:'{n} positions · {p}',fNone:'Aucune position avec ce filtre',pdfBtn:'Exporter le PDF du compte',pdfPv:'Aperçu du PDF',pdfDl:'Télécharger le PDF',pdfMk:'Préparation du PDF…',pdfT1:'Rapport du compte',pdfT2:'Historique des positions',pdfMeta:'Compte « {n} » · Devise {c} · Levier 1:{l} · Période {a} – {b} · Créé le {d}',pdfEqF:'ÉQUITÉ FINALE',pdfB0:'Solde initial',pdfDD:'Drawdown maximal',pdfCurve:'COURBE DU SOLDE',pdfSym:'P&L PAR INSTRUMENT',pdfEach:'RÉSULTAT DE CHAQUE POSITION',pdfCols:'OUVERTURE|DURÉE|SYMBOLE|SENS|LOTS|CLÔTURE|MOTIF|P&L',pdfPg:'Page {i} sur {n}',pdfOp:'Position',pdfP1:'page',pdfPn:'pages',pdfT3:'Analyse des positions',pdfTz:'Jours et heures d’ouverture, à l’heure de ton téléphone',pdfDay:'RÉSULTAT PAR JOUR DE LA SEMAINE',pdfHour:'RÉSULTAT PAR HEURE DE LA JOURNÉE',pdfSide:'ACHAT ET VENTE',pdfDur:'DURÉE MOYENNE',pdfDurW:'Positions gagnantes',pdfDurL:'Positions perdantes',pdfStk:'SÉRIES',pdfStW:'Gains d’affilée (max)',pdfStL:'Pertes d’affilée (max)',pdfStN:'Série en cours',pdfDark:'Fond noir',pdfLight:'Fond blanc',pdfPer:'Période',pdfFrom:'Du',pdfTo:'Au',pdfToday:'Aujourd’hui',pdfW1:'Semaine dernière',pdfM1:'Mois dernier',pdfM3:'3 derniers mois',pdfM6:'6 derniers mois',pdfY1:'Année dernière',pdfCus:'Personnalisée',pdfOk:'OK',pdfNoT:'Aucune position clôturée sur cette période',typeSw:'C’est maintenant un ordre {t}',ordCanc:'Ordre annulé',sinceStart:'Depuis le début',rename:'Renommer le compte',start:'Début',tradeN:'Opération {n}',setT:'Réglages de trading',one:'Trading en un geste',onex:'Vendre et Acheter de la barre ouvrent tout de suite au marché, sans le ticket.',dlots:'Lots par défaut',asl:'Stop loss automatique',atp:'Take profit automatique',autox:'En pips, 0 = désactivé. Vaut pour les nouveaux ordres.',cfm:'Confirmer avant de clôturer',lns:'Lignes et point d’entrée sur le graphique',vib:'Vibration',buyat:'Acheter à {p}',sellat:'Vendre à {p}',offw:'Désactivé',tag:'Compte simulé',open:'Ouvre un compte paper',openx:'Entraîne-toi avec de l’argent fictif et des prix réels. Aucun risque, aucun courtier.',bal:'Solde de départ',custom:'Autre montant',lev:'Levier',more:'Autres',hubx:'Prix réels, zéro risque',cur:'Devise du compte',accname:'Nom du compte',accdef:'Mon compte',create:'Ouvrir le compte',buy:'Acheter',sell:'Vendre',market:'Marché',limit:'Limite',stop:'Stop',price:'Prix',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'Aucun',risk:'Risque',reward:'Objectif',margin:'Marge',free:'Marge libre',equity:'Équité',balance:'Solde',mlevel:'Niveau de marge',pnl:'P&L',order:'Ordre',positions:'Positions',orders:'En attente',history:'Historique',account:'Compte',place:'{s} {l} lots',placep:'Placer l’ordre {t}',noPos:'Aucune position ouverte',noOrd:'Aucun ordre en attente',noHist:'Pas encore d’opération clôturée',close:'Clôturer',closeAll:'Tout clôturer',edit:'Modifier',cancel:'Annuler',save:'Enregistrer',partial:'Clôturer une partie',closed:'Position clôturée : {p}',opened:'{s} {l} lots {y} à {p}',placed:'Ordre {t} placé à {p}',filled:'Ordre exécuté : {s} {l} {y} à {p}',hitSL:'Stop loss sur {y} : {p}',hitTP:'Take profit sur {y} : {p}',so:'Stop-out : marge trop faible, {y} clôturé',nomoney:'Marge libre insuffisante',badsl:'Le stop loss doit être du côté de la perte',badtp:'Le take profit doit être du côté du gain',badpx:'Prix non valide pour ce type d’ordre',closedMkt:'Marché fermé : impossible d’ouvrir au marché maintenant. Tu peux placer un ordre limite ou stop, il se déclenche à la réouverture.',noprice:'Prix indisponible, réessaie dans un instant',stats:'Statistiques',trades:'Opérations',winrate:'Gagnantes',pf:'Profit factor',avgw:'Gain moyen',avgl:'Perte moyenne',best:'Meilleure',worst:'Pire',dd:'Drawdown max',ret:'Rendement',reset:'Recommencer le compte',resetq:'Recommencer « {n} » ?',resetx:'Positions, ordres et historique sont effacés et le solde revient à {b}.',del:'Supprimer le compte',delq:'Supprimer « {n} » ?',delx:'Le compte et tout son historique disparaissent. Impossible d’annuler.',newacc:'Nouveau compte',accs:'Tes comptes',active:'Utilisé',use:'Utiliser',pz:'En pause',pzt:'Ce compte est en pause',pzx:'Tu peux voir le solde et l’historique et clôturer les positions ouvertes, mais pas en ouvrir de nouvelles.',pzgo:'L’activer ou voir les formules',pzv:'Ouvrir pour consulter',pzord:'Compte en pause : ordres en attente annulés ({n})',limitAcc:'Avec ta formule tu peux avoir {n} comptes paper.',hide:'Masquer la barre',show:'Afficher',offline:'Je reconstruis ce qui s’est passé pendant que l’app était fermée…',rebuilt:'Mis à jour : {n} opérations clôturées pendant ton absence',note:'Compte simulé avec des prix réels et un spread simulé. Pas d’argent réel. Les résultats passés ne garantissent pas les futurs.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y} ?',at:'à',dist:'Distance',size:'Taille',dur:'Durée',from:'Ouverture',to:'Clôture',why_sl:'SL',why_tp:'TP',why_man:'Manuel',why_so:'Stop-out',riskx:'Tu risques {v} ({p} du compte)',rewx:'Objectif {v}',rr:'R/R',calc:'Lots selon le risque',riskp:'Risque %',swap:'Ni commissions ni swaps : le compte paper est simplifié.',lotsx:'1 lot = {c}',levx:'Plus de levier = moins de marge pour ouvrir, mais le compte encaisse moins les pertes. Valable pour tous les instruments.'},de:{name:'Paper Trading',barT:'Paper-Trading-Leiste im Chart',barx:'Saldo und Verkaufen/Kaufen über den Chart-Steuerelementen',levEd:'Hebel ändern',levOk:'Hebel auf 1:{l} geändert',levNo:'Mit diesem Hebel reicht die Margin für die offenen Positionen nicht',fAll:'Alle',fMan:'Manuell',fSum:'{n} Trades · {p}',fNone:'Keine Trades mit diesem Filter',pdfBtn:'Konto als PDF exportieren',pdfPv:'PDF-Vorschau',pdfDl:'PDF herunterladen',pdfMk:'PDF wird erstellt…',pdfT1:'Kontobericht',pdfT2:'Trade-Verlauf',pdfMeta:'Konto „{n}“ · Währung {c} · Hebel 1:{l} · Zeitraum {a} – {b} · Erstellt am {d}',pdfEqF:'END-EQUITY',pdfB0:'Startsaldo',pdfDD:'Max. Drawdown',pdfCurve:'SALDOKURVE',pdfSym:'P&L JE INSTRUMENT',pdfEach:'ERGEBNIS JEDES TRADES',pdfCols:'ERÖFFNUNG|DAUER|SYMBOL|SEITE|LOTS|SCHLUSS|GRUND|P&L',pdfPg:'Seite {i} von {n}',pdfOp:'Trade',pdfP1:'Seite',pdfPn:'Seiten',pdfT3:'Trade-Analyse',pdfTz:'Eröffnungstage und -zeiten, in der Uhrzeit deines Handys',pdfDay:'ERGEBNIS JE WOCHENTAG',pdfHour:'ERGEBNIS JE TAGESSTUNDE',pdfSide:'KAUFEN UND VERKAUFEN',pdfDur:'DURCHSCHNITTLICHE DAUER',pdfDurW:'Gewinn-Trades',pdfDurL:'Verlust-Trades',pdfStk:'SERIEN',pdfStW:'Gewinne in Folge (max.)',pdfStL:'Verluste in Folge (max.)',pdfStN:'Aktuelle Serie',pdfDark:'Schwarzer Hintergrund',pdfLight:'Weißer Hintergrund',pdfPer:'Zeitraum',pdfFrom:'Von',pdfTo:'Bis',pdfToday:'Heute',pdfW1:'Letzte Woche',pdfM1:'Letzter Monat',pdfM3:'Letzte 3 Monate',pdfM6:'Letzte 6 Monate',pdfY1:'Letztes Jahr',pdfCus:'Benutzerdefiniert',pdfOk:'Fertig',pdfNoT:'Keine geschlossenen Trades in diesem Zeitraum',typeSw:'Jetzt eine {t}-Order',ordCanc:'Order storniert',sinceStart:'Seit Beginn',rename:'Konto umbenennen',start:'Start',tradeN:'Trade {n}',setT:'Trading-Einstellungen',one:'Trading mit einem Tipp',onex:'Verkaufen und Kaufen in der Leiste öffnen sofort zum Marktpreis, ohne Ticket.',dlots:'Standard-Lots',asl:'Automatischer Stop Loss',atp:'Automatischer Take Profit',autox:'In Pips, 0 = aus. Gilt für neue Orders.',cfm:'Vor dem Schließen bestätigen',lns:'Linien und Einstiegspunkt im Chart',vib:'Vibration',buyat:'Kaufen zu {p}',sellat:'Verkaufen zu {p}',offw:'Aus',tag:'Simuliertes Konto',open:'Paper-Konto eröffnen',openx:'Übe mit Spielgeld und echten Preisen. Kein Risiko, kein Broker.',bal:'Startguthaben',custom:'Anderer Betrag',lev:'Hebel',more:'Weitere',hubx:'Echte Preise, null Risiko',cur:'Kontowährung',accname:'Kontoname',accdef:'Mein Konto',create:'Konto eröffnen',buy:'Kaufen',sell:'Verkaufen',market:'Markt',limit:'Limit',stop:'Stop',price:'Preis',lots:'Lots',sl:'Stop Loss',tp:'Take Profit',none:'Keiner',risk:'Risiko',reward:'Ziel',margin:'Margin',free:'Freie Margin',equity:'Equity',balance:'Guthaben',mlevel:'Margin-Level',pnl:'G&V',order:'Order',positions:'Positionen',orders:'Wartend',history:'Verlauf',account:'Konto',place:'{s} {l} Lots',placep:'{t}-Order platzieren',noPos:'Keine offenen Positionen',noOrd:'Keine wartenden Orders',noHist:'Noch keine geschlossenen Trades',close:'Schließen',closeAll:'Alle schließen',edit:'Ändern',cancel:'Abbrechen',save:'Speichern',partial:'Teil schließen',closed:'Position geschlossen: {p}',opened:'{s} {l} Lots {y} zu {p}',placed:'{t}-Order bei {p} platziert',filled:'Order ausgeführt: {s} {l} {y} zu {p}',hitSL:'Stop Loss bei {y}: {p}',hitTP:'Take Profit bei {y}: {p}',so:'Stop-out: Margin zu niedrig, {y} geschlossen',nomoney:'Nicht genug freie Margin',badsl:'Der Stop Loss muss auf der Verlustseite liegen',badtp:'Der Take Profit muss auf der Gewinnseite liegen',badpx:'Ungültiger Preis für diesen Ordertyp',closedMkt:'Markt geschlossen: Markt-Orders gehen gerade nicht. Du kannst eine Limit- oder Stop-Order setzen, sie wird bei Marktöffnung ausgelöst.',noprice:'Preis nicht verfügbar, versuch es gleich nochmal',stats:'Statistiken',trades:'Trades',winrate:'Gewinnquote',pf:'Profitfaktor',avgw:'Ø Gewinn',avgl:'Ø Verlust',best:'Bester',worst:'Schlechtester',dd:'Max. Drawdown',ret:'Rendite',reset:'Konto neu starten',resetq:'„{n}“ neu starten?',resetx:'Positionen, Orders und Verlauf werden gelöscht, das Guthaben geht zurück auf {b}.',del:'Konto löschen',delq:'„{n}“ löschen?',delx:'Das Konto und sein ganzer Verlauf verschwinden. Das kann nicht rückgängig gemacht werden.',newacc:'Neues Konto',accs:'Deine Konten',active:'Aktiv',use:'Nutzen',pz:'Pausiert',pzt:'Dieses Konto ist pausiert',pzx:'Du kannst Kontostand und Verlauf ansehen und offene Trades schließen, aber keine neuen eröffnen.',pzgo:'Aktivieren oder Pläne ansehen',pzv:'Nur zum Ansehen öffnen',pzord:'Pausiertes Konto: wartende Orders storniert ({n})',limitAcc:'Mit deinem Plan kannst du {n} Paper-Konten haben.',hide:'Leiste ausblenden',show:'Anzeigen',offline:'Ich rekonstruiere, was passiert ist, während die App geschlossen war…',rebuilt:'Aktualisiert: {n} Trades wurden geschlossen, während du weg warst',note:'Simuliertes Konto mit echten Preisen und simuliertem Spread. Kein echtes Geld. Vergangene Ergebnisse garantieren keine zukünftigen.',pips:'Pips',pts:'Pkt',openq:'{s} {l} Lots {y}?',at:'zu',dist:'Abstand',size:'Größe',dur:'Dauer',from:'Eröffnung',to:'Schließung',why_sl:'SL',why_tp:'TP',why_man:'Manuell',why_so:'Stop-out',riskx:'Du riskierst {v} ({p} des Kontos)',rewx:'Ziel {v}',rr:'R/R',calc:'Lots aus dem Risiko',riskp:'Risiko %',swap:'Keine Kommissionen oder Swaps: Das Paper-Konto ist vereinfacht.',lotsx:'1 Lot = {c}',levx:'Mehr Hebel = weniger Margin zum Eröffnen, aber das Konto verkraftet Verluste schlechter. Gilt für alle Instrumente.'}}
 function T(k,o){var L=PT[lang]||PT.en,s=L[k]!=null?L[k]:PT.en[k]
 if(o)Object.keys(o).forEach((function(q){s=String(s).split('{'+q+'}').join(o[q])}))

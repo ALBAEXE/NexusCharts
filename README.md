@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.83.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.84.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.83.0 — A new Chart hub, and your own time zone
+### 🆕 New in 1.84.0 — Drawings you can see at work, and a cleaner Profile
+
+- ✏️ Drawings: each of the 29 tools is shown at work on the price, in a compact list, so you recognise it at a glance.
+- 🎛️ Profile tiles: one window to choose your three tiles, with live values and instrument search.
+- 🔐 Account: clearer pages for email, password, active sessions and account deletion. You can show the password and see its rules light up as you type.
+- 🔔 Notifications: a switch for each type, right on the page, and an example of how it arrives.
+- 🛠️ Fixed: the drawing icons were off centre.
+
+### Previously in 1.83.0 — A new Chart hub, and your own time zone
 
 - 🪐 The Chart hub is new: your live chart in miniature on top, and tiles that tell you how each tool is set.
 - 🕯️ All 18 chart types are drawn with your own prices, so you see them before you choose. Chart appearance is now a tidy list with a live preview.
@@ -80,11 +88,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧲 Drag it where you like: it snaps to the nearest edge and never covers prices or times. Tap the dots to shrink it.
 - 🔒 Press and hold a tool on the strip to keep it active and draw several in a row. It works in Bar Replay too.
 
-### Previously in 1.81.0 — Settings and feedback, made new
+<details>
+<summary>Previously in 1.81.0 — Settings and feedback, made new</summary>
 
 - 🌗 Choose the theme by looking at it: two live previews, light and dark, and the new light spreads from where you tap.
 - 🌍 Language is now a single row: tap it and pick from the list.
 - 💬 Report or suggest is a new page: one place to write and attach photos or a video, and you see exactly what is sent. If a video doesn’t arrive, you can send it again.
+
+</details>
 
 <details>
 <summary>Previously in 1.80.0 — One look, everywhere</summary>
@@ -101,14 +112,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🪐 Profile, chart hub and settings have a new family of icons drawn for NexusCharts: sharp like the logo, each with its own orbit.
 - ✨ Every icon has its own gesture: the bell rings, candles grow, the folder opens. They move when you open a page or tap an item, then rest.
 - 🌗 They follow the light and dark theme, and stay still if you turned on Reduce Motion.
-
-</details>
-
-<details>
-<summary>Previously in 1.78.2 — Your script code, one tap away</summary>
-
-- 🧩 Tap the name of one of your scripts on the chart, then `</>`: the editor opens with its full code, ready to edit or copy.
-- 👆 When you tap an indicator, its name gets more room and the buttons always fit, even on small screens.
 
 </details>
 
@@ -285,7 +288,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.83.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.84.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

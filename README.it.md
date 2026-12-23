@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.83.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.84.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.83.0 — Un nuovo Hub del grafico e il tuo fuso orario
+### 🆕 Novità della 1.84.0 — Disegni che si vedono all’opera e un Profilo più ordinato
+
+- ✏️ Disegni: ognuno dei 29 strumenti si vede all’opera sul prezzo, in un elenco compatto: lo riconosci al volo.
+- 🎛️ Riquadri del Profilo: una sola finestra per scegliere i tuoi tre, con i valori dal vivo e la ricerca dello strumento.
+- 🔐 Account: pagine più chiare per email, password, sessioni attive ed eliminazione dell’account. Puoi vedere la password e le regole si accendono mentre scrivi.
+- 🔔 Notifiche: un interruttore per ogni tipo, direttamente nella pagina, e un esempio di come arriva.
+- 🛠️ Corretto: le icone dei disegni non erano centrate.
+
+### In precedenza, nella 1.83.0 — Un nuovo Hub del grafico e il tuo fuso orario
 
 - 🪐 L’Hub del grafico è nuovo: in alto il tuo grafico dal vivo in miniatura, sotto i riquadri che dicono com’è impostato ogni strumento.
 - 🕯️ I 18 tipi di grafico sono disegnati con i tuoi prezzi: li vedi prima di sceglierli. Aspetto del grafico ora è un elenco ordinato con l’anteprima dal vivo.
@@ -80,11 +88,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🧲 Trascinala dove vuoi: si aggancia al bordo più vicino e non copre mai prezzi e orari. Tocca i puntini per ridurla.
 - 🔒 Tieni premuto uno strumento sulla striscia per tenerlo attivo e fare più disegni di fila. Funziona anche nel Bar Replay.
 
-### In precedenza, nella 1.81.0 — Impostazioni e segnalazioni, tutte nuove
+<details>
+<summary>In precedenza, nella 1.81.0 — Impostazioni e segnalazioni, tutte nuove</summary>
 
 - 🌗 Scegli il tema guardandolo: due anteprime, chiara e scura, e la nuova luce si allarga dal punto che tocchi.
 - 🌍 La lingua ora è una riga sola: la tocchi e scegli dall'elenco.
 - 💬 Segnala o proponi è una pagina nuova: un solo posto per scrivere e allegare foto o un video, e vedi esattamente cosa viene inviato. Se un video non arriva, puoi rimandarlo.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.80.0 — Un solo stile, ovunque</summary>
@@ -101,14 +112,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🪐 Profilo, hub del grafico e impostazioni hanno una nuova famiglia di icone disegnata per NexusCharts: affilate come il logo, ognuna con la sua orbita.
 - ✨ Ogni icona ha il suo gesto: la campana suona, le candele crescono, la cartella si apre. Si muovono quando apri una pagina o tocchi una voce, poi riposano.
 - 🌗 Seguono il tema chiaro e scuro, e restano ferme se hai attivato Riduci movimento.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.78.2 — Il codice dei tuoi script a un tocco</summary>
-
-- 🧩 Tocca il nome di un tuo script sul grafico e poi `</>`: si apre l'editor con il codice completo, pronto da modificare o copiare.
-- 👆 Quando tocchi un indicatore, il nome ha più spazio e i pulsanti ci stanno sempre, anche sugli schermi piccoli.
 
 </details>
 
@@ -285,7 +288,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.83.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.84.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

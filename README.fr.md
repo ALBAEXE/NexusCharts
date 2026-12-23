@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.83.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.84.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.83.0 — Un nouveau hub du graphique et ton fuseau horaire
+### 🆕 Nouveautés de la 1.84.0 — Des dessins que tu vois à l’œuvre et un Profil plus clair
+
+- ✏️ Dessins : chacun des 29 outils se voit à l’œuvre sur le prix, dans une liste compacte : tu le reconnais d’un coup d’œil.
+- 🎛️ Cases du Profil : une seule fenêtre pour choisir tes trois cases, avec les valeurs en direct et la recherche de l’instrument.
+- 🔐 Compte : des pages plus claires pour l’email, le mot de passe, les sessions actives et la suppression du compte. Tu peux afficher le mot de passe et les règles s’allument pendant que tu écris.
+- 🔔 Notifications : un interrupteur pour chaque type, directement sur la page, et un exemple de ce qui arrive.
+- 🛠️ Corrigé : les icônes des dessins n’étaient pas centrées.
+
+### Auparavant, dans la 1.83.0 — Un nouveau hub du graphique et ton fuseau horaire
 
 - 🪐 Le hub du graphique est nouveau : en haut ton graphique en direct en miniature, en dessous des cases qui disent où en est chaque outil.
 - 🕯️ Les 18 types de graphique sont dessinés avec tes prix : tu les vois avant de choisir. L’apparence du graphique est maintenant une liste claire avec aperçu en direct.
@@ -80,11 +88,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧲 Fais-la glisser où tu veux : elle s’accroche au bord le plus proche et ne cache jamais les prix ni les heures. Touche les points pour la réduire.
 - 🔒 Appuie longuement sur un outil de la barre pour le garder actif et enchaîner les dessins. Fonctionne aussi dans Bar Replay.
 
-### Auparavant, dans la 1.81.0 — Réglages et signalements, tout neufs
+<details>
+<summary>Auparavant, dans la 1.81.0 — Réglages et signalements, tout neufs</summary>
 
 - 🌗 Choisis le thème en le voyant : deux aperçus, clair et sombre, et la nouvelle lumière s’étend depuis l’endroit touché.
 - 🌍 La langue tient maintenant sur une seule ligne : touche-la et choisis dans la liste.
 - 💬 La page pour signaler ou proposer est neuve : un seul endroit pour écrire et joindre des photos ou une vidéo, et tu vois exactement ce qui est envoyé. Si une vidéo n’arrive pas, tu peux la renvoyer.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.80.0 — Un seul style, partout</summary>
@@ -101,14 +112,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🪐 Profil, hub du graphique et réglages ont une nouvelle famille d’icônes dessinée pour NexusCharts : affûtées comme le logo, chacune avec son orbite.
 - ✨ Chaque icône a son geste : la cloche sonne, les bougies grandissent, le dossier s’ouvre. Elles bougent quand tu ouvres une page ou touches une entrée, puis se reposent.
 - 🌗 Elles suivent le thème clair ou sombre et restent immobiles si tu as activé Réduire les animations.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.78.2 — Le code de tes scripts en un toucher</summary>
-
-- 🧩 Touche le nom d’un de tes scripts sur le graphique, puis `</>` : l’éditeur s’ouvre avec le code complet, prêt à modifier ou à copier.
-- 👆 Quand tu touches un indicateur, son nom a plus de place et les boutons tiennent toujours, même sur les petits écrans.
 
 </details>
 
@@ -285,7 +288,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.83.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.84.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
