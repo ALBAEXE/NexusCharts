@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.84.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.85.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.84.0 — Dibujos que ves en acción y un Perfil más ordenado
+### 🆕 Novedades de la 1.85.0 — Diseños con miniaturas y un centro del gráfico completo
+
+- 🗂️ Diseños: una sola página para guardar, abrir y renombrar, con la miniatura de cada gráfico.
+- 🔔 Alertas: arrastra la línea en el gráfico o usa los porcentajes rápidos; siempre ves cuánto falta para el precio.
+- ⚖️ Comparar: todos los instrumentos, por categoría, con las dos líneas en porcentaje.
+- 🔎 Detalles del símbolo y Técnicos: páginas más cortas, el gráfico del período que eliges y un punto con el veredicto en las temporalidades principales.
+- 🛠️ Corregido: tocar el diseño en uso ya no descarta los últimos cambios.
+
+### Anteriormente, en la 1.84.0 — Dibujos que ves en acción y un Perfil más ordenado
 
 - ✏️ Dibujos: cada una de las 29 herramientas se ve en acción sobre el precio, en una lista compacta: la reconoces al instante.
 - 🎛️ Recuadros del Perfil: una sola ventana para elegir tus tres, con valores en vivo y búsqueda del instrumento.
@@ -82,11 +90,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🕒 Fecha y hora: zona horaria con búsqueda, 24 o 12 horas y cuatro formatos de fecha, para el gráfico, Bar Replay, alertas y paper trading.
 - 🛠️ Corregido: en invierno las velas de verano salían una hora antes.
 
-### Anteriormente, en la 1.82.0 — Tus dibujos favoritos, en el gráfico
+<details>
+<summary>Anteriormente, en la 1.82.0 — Tus dibujos favoritos, en el gráfico</summary>
 
 - ✏️ Activa Mostrar en el gráfico en Dibujos y tus favoritos quedan en una pequeña tira, a un toque.
 - 🧲 Arrástrala donde quieras: se ajusta al borde más cercano y nunca tapa precios ni horas. Toca los puntos para reducirla.
 - 🔒 Mantén pulsada una herramienta en la tira para dejarla activa y hacer varios dibujos seguidos. También funciona en Bar Replay.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.81.0 — Ajustes y avisos, renovados</summary>
@@ -103,15 +114,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧭 La barra inferior, los botones del gráfico y la Watchlist tienen los iconos nuevos: el lápiz escribe, las velas crecen y las líneas de los indicadores se dibujan al tocar.
 - 🪐 Los grupos vacíos de la Watchlist tienen cada uno su símbolo: Forex, Materias primas, Cripto, Índices y Acciones.
 - ✏️ Dibujos más claros: líneas blancas, y los puntos que colocas en el gráfico con el color de la herramienta.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.79.0 — Iconos nuevos, cada uno con vida propia</summary>
-
-- 🪐 Perfil, hub del gráfico y ajustes tienen una nueva familia de iconos dibujada para NexusCharts: afilados como el logo, cada uno con su órbita.
-- ✨ Cada icono tiene su gesto: la campana suena, las velas crecen, la carpeta se abre. Se mueven al abrir una página o tocar una opción, y luego descansan.
-- 🌗 Siguen el tema claro y oscuro, y se quedan quietos si activaste Reducir movimiento.
 
 </details>
 
@@ -288,7 +290,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.84.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.85.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

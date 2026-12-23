@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.84.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.85.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.84.0 — Des dessins que tu vois à l’œuvre et un Profil plus clair
+### 🆕 Nouveautés de la 1.85.0 — Des mises en page avec miniatures et un hub du graphique complet
+
+- 🗂️ Mises en page : une seule page pour enregistrer, ouvrir et renommer, avec la miniature de chaque graphique.
+- 🔔 Alertes : fais glisser la ligne sur le graphique ou utilise les pourcentages rapides ; tu vois toujours la distance au prix.
+- ⚖️ Comparer : tous les instruments, par catégorie, avec les deux lignes en pourcentage.
+- 🔎 Détails du symbole et Techniques : des pages plus courtes, le graphique de la période choisie et un point avec le verdict sur les principales unités de temps.
+- 🛠️ Corrigé : toucher la mise en page utilisée ne fait plus perdre les derniers changements.
+
+### Auparavant, dans la 1.84.0 — Des dessins que tu vois à l’œuvre et un Profil plus clair
 
 - ✏️ Dessins : chacun des 29 outils se voit à l’œuvre sur le prix, dans une liste compacte : tu le reconnais d’un coup d’œil.
 - 🎛️ Cases du Profil : une seule fenêtre pour choisir tes trois cases, avec les valeurs en direct et la recherche de l’instrument.
@@ -82,11 +90,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🕒 Date et heure : fuseau horaire avec recherche, 24 ou 12 heures et quatre formats de date, pour le graphique, Bar Replay, les alertes et le paper trading.
 - 🛠️ Corrigé : en hiver, les bougies d’été s’affichaient une heure trop tôt.
 
-### Auparavant, dans la 1.82.0 — Tes dessins favoris, sur le graphique
+<details>
+<summary>Auparavant, dans la 1.82.0 — Tes dessins favoris, sur le graphique</summary>
 
 - ✏️ Active Afficher sur le graphique dans Dessins et tes favoris restent dans une petite barre, à portée de doigt.
 - 🧲 Fais-la glisser où tu veux : elle s’accroche au bord le plus proche et ne cache jamais les prix ni les heures. Touche les points pour la réduire.
 - 🔒 Appuie longuement sur un outil de la barre pour le garder actif et enchaîner les dessins. Fonctionne aussi dans Bar Replay.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.81.0 — Réglages et signalements, tout neufs</summary>
@@ -103,15 +114,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧭 La barre du bas, les boutons du graphique et la Watchlist ont les nouvelles icônes : le crayon écrit, les bougies grandissent, les lignes des indicateurs se dessinent quand tu touches.
 - 🪐 Chaque groupe vide de la Watchlist a son symbole : Forex, Matières premières, Crypto, Indices et Actions.
 - ✏️ Des outils de dessin plus clairs : lignes blanches, et les points à placer sur le graphique dans la couleur de l’outil.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.79.0 — De nouvelles icônes, chacune avec sa vie</summary>
-
-- 🪐 Profil, hub du graphique et réglages ont une nouvelle famille d’icônes dessinée pour NexusCharts : affûtées comme le logo, chacune avec son orbite.
-- ✨ Chaque icône a son geste : la cloche sonne, les bougies grandissent, le dossier s’ouvre. Elles bougent quand tu ouvres une page ou touches une entrée, puis se reposent.
-- 🌗 Elles suivent le thème clair ou sombre et restent immobiles si tu as activé Réduire les animations.
 
 </details>
 
@@ -288,7 +290,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.84.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.85.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
