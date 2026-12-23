@@ -1,15 +1,20 @@
-# v1.85.0 — Layouts with thumbnails, and a finished Chart hub
+# v1.86.0 — A wheel that never ends, and indicators in orbit
 
 ### New
-- Layouts: one page to save, open and rename, with a thumbnail of each chart.
-- Alerts: drag the line on the chart, quick percentages, distance from the price.
-- Compare: every instrument by category, with both lines in percent.
-- Symbol details: chart of the chosen period, Bid, Spread and Ask.
-- Technicals: collapsible sections and a verdict dot on the main timeframes.
-- Multi-chart: choose from live thumbnails.
+- Symbol and timeframe wheel: endless, follows the finger, spins the bar with it and changes the chart when you pause.
+- Indicators: active indicators orbit the instrument in their own color; with two charts, manage either one from the same page.
+- Indicators by family, with examples drawn on live prices.
+- Indicator settings: live preview, grouped options, quick steppers.
+
+### Improved
+- One consistent style across sheets, dialogs, lists, Bar Replay and paper trading.
+- Watchlist and search categories with a new active state.
 
 ### Fixed
-- Tapping the layout in use no longer discards the latest changes.
+- The symbol wheel and list menu no longer stay open when changing tab.
+- Indicator alerts no longer report “no conditions” while still calculating.
+- German and euro index hours on the day before year-end holidays.
+- Several small alignment issues on compact screens.
 
 ### Documentation
 - README updated in 5 languages.

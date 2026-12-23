@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.85.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.86.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.85.0 — Diseños con miniaturas y un centro del gráfico completo
+### 🆕 Novedades de la 1.86.0 — Una rueda sin fin y los indicadores en órbita
+
+- 🎡 Rueda de símbolos y temporalidades: gira sin fin bajo el dedo, la barra gira con ella y el gráfico cambia en cuanto te detienes.
+- 🪐 Indicadores: cada uno de los activos orbita alrededor de tu instrumento con su color. Con dos gráficos, cada uno tiene su sistema.
+- 🗂️ Indicadores por familia, con ejemplos reales dibujados sobre precios en directo y vista previa dentro de los ajustes.
+- ✨ Un único estilo en toda la app, hasta en las ventanas más pequeñas.
+- 🛠️ Corregido: menús que quedaban abiertos al cambiar de pestaña, el cierre anticipado de los índices alemán y europeo antes de los festivos de fin de año y varios pequeños ajustes de alineación.
+
+### Anteriormente, en la 1.85.0 — Diseños con miniaturas y un centro del gráfico completo
 
 - 🗂️ Diseños: una sola página para guardar, abrir y renombrar, con la miniatura de cada gráfico.
 - 🔔 Alertas: arrastra la línea en el gráfico o usa los porcentajes rápidos; siempre ves cuánto falta para el precio.
@@ -83,12 +91,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔔 Notificaciones: un interruptor para cada tipo, en la misma página, y un ejemplo de cómo llega.
 - 🛠️ Corregido: los iconos de los dibujos no estaban centrados.
 
-### Anteriormente, en la 1.83.0 — Un nuevo centro del gráfico y tu zona horaria
+<details>
+<summary>Anteriormente, en la 1.83.0 — Un nuevo centro del gráfico y tu zona horaria</summary>
 
 - 🪐 El centro del gráfico es nuevo: arriba tu gráfico en vivo en miniatura y debajo recuadros que dicen cómo está cada herramienta.
 - 🕯️ Los 18 tipos de gráfico se dibujan con tus precios: los ves antes de elegir. Aspecto del gráfico es ahora una lista ordenada con vista previa en vivo.
 - 🕒 Fecha y hora: zona horaria con búsqueda, 24 o 12 horas y cuatro formatos de fecha, para el gráfico, Bar Replay, alertas y paper trading.
 - 🛠️ Corregido: en invierno las velas de verano salían una hora antes.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.82.0 — Tus dibujos favoritos, en el gráfico</summary>
@@ -105,15 +116,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🌗 Elige el tema viéndolo: dos vistas previas, clara y oscura, y la nueva luz se extiende desde donde tocas.
 - 🌍 El idioma ahora es una sola fila: tócala y elige en la lista.
 - 💬 La página para avisar o proponer es nueva: un solo lugar para escribir y adjuntar fotos o un vídeo, y ves exactamente qué se envía. Si un vídeo no llega, puedes reenviarlo.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.80.0 — Un solo estilo, en todas partes</summary>
-
-- 🧭 La barra inferior, los botones del gráfico y la Watchlist tienen los iconos nuevos: el lápiz escribe, las velas crecen y las líneas de los indicadores se dibujan al tocar.
-- 🪐 Los grupos vacíos de la Watchlist tienen cada uno su símbolo: Forex, Materias primas, Cripto, Índices y Acciones.
-- ✏️ Dibujos más claros: líneas blancas, y los puntos que colocas en el gráfico con el color de la herramienta.
 
 </details>
 
@@ -290,7 +292,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.85.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.86.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

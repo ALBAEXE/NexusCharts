@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.85.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.86.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.85.0 — Layout con le miniature e un Hub del grafico completo
+### 🆕 Novità della 1.86.0 — Una ruota senza fine e gli indicatori in orbita
+
+- 🎡 Ruota di simboli e timeframe: gira senza fine sotto il dito, la barra gira insieme e il grafico cambia appena ti fermi.
+- 🪐 Indicatori: ognuno di quelli accesi gira attorno al tuo strumento col suo colore. Con due grafici, ognuno ha il suo sistema.
+- 🗂️ Indicatori divisi per famiglia, con esempi veri disegnati sui prezzi dal vivo e l’anteprima dentro le impostazioni.
+- ✨ Uno stile solo in tutta l’app, fino alle finestre più piccole.
+- 🛠️ Corretti: menu che restavano aperti cambiando scheda, la chiusura anticipata degli indici tedesco ed europeo prima delle feste di fine anno e vari piccoli allineamenti.
+
+### In precedenza, nella 1.85.0 — Layout con le miniature e un Hub del grafico completo
 
 - 🗂️ Layout: una pagina sola per salvare, aprire e rinominare, con la miniatura di ogni grafico.
 - 🔔 Alert: trascini la linea sul grafico o usi le scelte rapide in percentuale; vedi sempre quanto manca al prezzo.
@@ -83,12 +91,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔔 Notifiche: un interruttore per ogni tipo, direttamente nella pagina, e un esempio di come arriva.
 - 🛠️ Corretto: le icone dei disegni non erano centrate.
 
-### In precedenza, nella 1.83.0 — Un nuovo Hub del grafico e il tuo fuso orario
+<details>
+<summary>In precedenza, nella 1.83.0 — Un nuovo Hub del grafico e il tuo fuso orario</summary>
 
 - 🪐 L’Hub del grafico è nuovo: in alto il tuo grafico dal vivo in miniatura, sotto i riquadri che dicono com’è impostato ogni strumento.
 - 🕯️ I 18 tipi di grafico sono disegnati con i tuoi prezzi: li vedi prima di sceglierli. Aspetto del grafico ora è un elenco ordinato con l’anteprima dal vivo.
 - 🕒 Data e ora: fuso orario con ricerca, 24 o 12 ore e quattro formati di data, per grafico, Bar Replay, avvisi e paper trading.
 - 🛠️ Corretto: d’inverno le candele estive risultavano un’ora indietro.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.82.0 — I tuoi disegni preferiti, sul grafico</summary>
@@ -105,15 +116,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌗 Scegli il tema guardandolo: due anteprime, chiara e scura, e la nuova luce si allarga dal punto che tocchi.
 - 🌍 La lingua ora è una riga sola: la tocchi e scegli dall'elenco.
 - 💬 Segnala o proponi è una pagina nuova: un solo posto per scrivere e allegare foto o un video, e vedi esattamente cosa viene inviato. Se un video non arriva, puoi rimandarlo.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.80.0 — Un solo stile, ovunque</summary>
-
-- 🧭 Barra in basso, pulsanti del grafico e Watchlist hanno le icone nuove: la matita scrive, le candele crescono, le linee degli indicatori si disegnano quando tocchi.
-- 🪐 I gruppi vuoti della Watchlist hanno ognuno il suo simbolo: Forex, Commodity, Cripto, Indici e Azioni.
-- ✏️ Disegni più chiari: linee bianche, e i punti da mettere sul grafico nel colore dello strumento.
 
 </details>
 
@@ -290,7 +292,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.85.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.86.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
