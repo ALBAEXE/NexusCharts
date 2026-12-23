@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.82.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.83.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.82.0 — Tus dibujos favoritos, en el gráfico
+### 🆕 Novedades de la 1.83.0 — Un nuevo centro del gráfico y tu zona horaria
+
+- 🪐 El centro del gráfico es nuevo: arriba tu gráfico en vivo en miniatura y debajo recuadros que dicen cómo está cada herramienta.
+- 🕯️ Los 18 tipos de gráfico se dibujan con tus precios: los ves antes de elegir. Aspecto del gráfico es ahora una lista ordenada con vista previa en vivo.
+- 🕒 Fecha y hora: zona horaria con búsqueda, 24 o 12 horas y cuatro formatos de fecha, para el gráfico, Bar Replay, alertas y paper trading.
+- 🛠️ Corregido: en invierno las velas de verano salían una hora antes.
+
+### Anteriormente, en la 1.82.0 — Tus dibujos favoritos, en el gráfico
 
 - ✏️ Activa Mostrar en el gráfico en Dibujos y tus favoritos quedan en una pequeña tira, a un toque.
 - 🧲 Arrástrala donde quieras: se ajusta al borde más cercano y nunca tapa precios ni horas. Toca los puntos para reducirla.
@@ -79,11 +86,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🌍 El idioma ahora es una sola fila: tócala y elige en la lista.
 - 💬 La página para avisar o proponer es nueva: un solo lugar para escribir y adjuntar fotos o un vídeo, y ves exactamente qué se envía. Si un vídeo no llega, puedes reenviarlo.
 
-### Anteriormente, en la 1.80.0 — Un solo estilo, en todas partes
+<details>
+<summary>Anteriormente, en la 1.80.0 — Un solo estilo, en todas partes</summary>
 
 - 🧭 La barra inferior, los botones del gráfico y la Watchlist tienen los iconos nuevos: el lápiz escribe, las velas crecen y las líneas de los indicadores se dibujan al tocar.
 - 🪐 Los grupos vacíos de la Watchlist tienen cada uno su símbolo: Forex, Materias primas, Cripto, Índices y Acciones.
 - ✏️ Dibujos más claros: líneas blancas, y los puntos que colocas en el gráfico con el color de la herramienta.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.79.0 — Iconos nuevos, cada uno con vida propia</summary>
@@ -99,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🧩 Toca el nombre de un script tuyo en el gráfico y luego `</>`: se abre el editor con el código completo, listo para editar o copiar.
 - 👆 Al tocar un indicador, su nombre tiene más espacio y los botones caben siempre, también en pantallas pequeñas.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.78.1 — Busca un símbolo desde el gráfico</summary>
-
-- 🔎 Toca el símbolo debajo del gráfico y encontrarás Buscar: abre cualquiera de los 79 instrumentos sin salir del gráfico. Tu watchlist queda como está.
-- 🎯 El símbolo que estás mirando siempre está arriba en la rueda, aunque no esté en tu watchlist.
-- 📱 En Android la rueda de símbolos se queda abierta con un solo toque.
 
 </details>
 
@@ -284,7 +285,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.82.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.83.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

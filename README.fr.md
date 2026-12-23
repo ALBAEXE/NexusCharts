@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.82.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.83.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.82.0 — Tes dessins favoris, sur le graphique
+### 🆕 Nouveautés de la 1.83.0 — Un nouveau hub du graphique et ton fuseau horaire
+
+- 🪐 Le hub du graphique est nouveau : en haut ton graphique en direct en miniature, en dessous des cases qui disent où en est chaque outil.
+- 🕯️ Les 18 types de graphique sont dessinés avec tes prix : tu les vois avant de choisir. L’apparence du graphique est maintenant une liste claire avec aperçu en direct.
+- 🕒 Date et heure : fuseau horaire avec recherche, 24 ou 12 heures et quatre formats de date, pour le graphique, Bar Replay, les alertes et le paper trading.
+- 🛠️ Corrigé : en hiver, les bougies d’été s’affichaient une heure trop tôt.
+
+### Auparavant, dans la 1.82.0 — Tes dessins favoris, sur le graphique
 
 - ✏️ Active Afficher sur le graphique dans Dessins et tes favoris restent dans une petite barre, à portée de doigt.
 - 🧲 Fais-la glisser où tu veux : elle s’accroche au bord le plus proche et ne cache jamais les prix ni les heures. Touche les points pour la réduire.
@@ -79,11 +86,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🌍 La langue tient maintenant sur une seule ligne : touche-la et choisis dans la liste.
 - 💬 La page pour signaler ou proposer est neuve : un seul endroit pour écrire et joindre des photos ou une vidéo, et tu vois exactement ce qui est envoyé. Si une vidéo n’arrive pas, tu peux la renvoyer.
 
-### Auparavant, dans la 1.80.0 — Un seul style, partout
+<details>
+<summary>Auparavant, dans la 1.80.0 — Un seul style, partout</summary>
 
 - 🧭 La barre du bas, les boutons du graphique et la Watchlist ont les nouvelles icônes : le crayon écrit, les bougies grandissent, les lignes des indicateurs se dessinent quand tu touches.
 - 🪐 Chaque groupe vide de la Watchlist a son symbole : Forex, Matières premières, Crypto, Indices et Actions.
 - ✏️ Des outils de dessin plus clairs : lignes blanches, et les points à placer sur le graphique dans la couleur de l’outil.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.79.0 — De nouvelles icônes, chacune avec sa vie</summary>
@@ -99,15 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🧩 Touche le nom d’un de tes scripts sur le graphique, puis `</>` : l’éditeur s’ouvre avec le code complet, prêt à modifier ou à copier.
 - 👆 Quand tu touches un indicateur, son nom a plus de place et les boutons tiennent toujours, même sur les petits écrans.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.78.1 — Recherche d’un symbole depuis le graphique</summary>
-
-- 🔎 Touche le symbole sous le graphique pour trouver Rechercher : ouvre l’un des 79 instruments sans quitter le graphique. Ta watchlist ne change pas.
-- 🎯 Le symbole affiché est toujours en haut de la roue, même s’il n’est pas dans ta watchlist.
-- 📱 Sur Android, la roue des symboles reste ouverte d’un simple toucher.
 
 </details>
 
@@ -284,7 +285,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.82.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.83.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.82.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.83.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.82.0 — Deine Lieblingszeichnungen im Chart
+### 🆕 Neu in 1.83.0 — Ein neuer Chart-Hub und deine Zeitzone
+
+- 🪐 Der Chart-Hub ist neu: oben dein Live-Chart in klein, darunter Kacheln, die zeigen, wie jedes Werkzeug eingestellt ist.
+- 🕯️ Alle 18 Chart-Typen werden mit deinen Kursen gezeichnet: Du siehst sie vor der Auswahl. Die Chart-Darstellung ist jetzt eine übersichtliche Liste mit Live-Vorschau.
+- 🕒 Datum und Uhrzeit: Zeitzone mit Suche, 24 oder 12 Stunden und vier Datumsformate, für Chart, Bar Replay, Alarme und Paper Trading.
+- 🛠️ Behoben: Im Winter wurden Sommerkerzen eine Stunde zu früh angezeigt.
+
+### Vorher in 1.82.0 — Deine Lieblingszeichnungen im Chart
 
 - ✏️ Schalte in Zeichnungen Im Chart anzeigen ein, und deine Favoriten liegen in einer kleinen Leiste, einen Tipp entfernt.
 - 🧲 Zieh sie, wohin du willst: Sie rastet am nächsten Rand ein und verdeckt nie Preise oder Zeiten. Tippe auf die Punkte, um sie einzuklappen.
@@ -79,11 +86,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🌍 Die Sprache ist jetzt eine einzige Zeile: antippen und aus der Liste wählen.
 - 💬 Die Seite Melden oder vorschlagen ist neu: ein Ort zum Schreiben und Anhängen von Fotos oder einem Video, und du siehst genau, was gesendet wird. Kommt ein Video nicht an, kannst du es noch einmal senden.
 
-### Vorher in 1.80.0 — Ein Stil, überall
+<details>
+<summary>Vorher in 1.80.0 — Ein Stil, überall</summary>
 
 - 🧭 Die untere Leiste, die Chart-Tasten und die Watchlist haben die neuen Symbole: Der Stift schreibt, Kerzen wachsen, die Indikatorlinien zeichnen sich, wenn du tippst.
 - 🪐 Leere Watchlist-Gruppen haben ihr eigenes Symbol: Forex, Rohstoffe, Krypto, Indizes und Aktien.
 - ✏️ Klarere Zeichenwerkzeuge: weiße Linien, und die Punkte, die du im Chart setzt, in der Farbe des Werkzeugs.
+
+</details>
 
 <details>
 <summary>Vorher in 1.79.0 — Neue Symbole mit eigenem Leben</summary>
@@ -99,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🧩 Tippe im Chart auf den Namen eines deiner Skripte und dann auf `</>`: Der Editor öffnet sich mit dem vollständigen Code, bereit zum Bearbeiten oder Kopieren.
 - 👆 Tippst du auf einen Indikator, hat sein Name mehr Platz und die Tasten passen immer, auch auf kleinen Bildschirmen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.78.1 — Symbolsuche direkt im Chart</summary>
-
-- 🔎 Tippe auf das Symbol unter dem Chart und du findest Suchen: Öffne jedes der 79 Instrumente, ohne den Chart zu verlassen. Deine Watchlist bleibt, wie sie ist.
-- 🎯 Das angezeigte Symbol steht immer oben im Rad, auch wenn es nicht in deiner Watchlist ist.
-- 📱 Auf Android bleibt das Symbolrad mit einem Tipp geöffnet.
 
 </details>
 
@@ -285,7 +286,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.82.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.83.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

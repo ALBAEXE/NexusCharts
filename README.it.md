@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.82.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.83.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.82.0 — I tuoi disegni preferiti, sul grafico
+### 🆕 Novità della 1.83.0 — Un nuovo Hub del grafico e il tuo fuso orario
+
+- 🪐 L’Hub del grafico è nuovo: in alto il tuo grafico dal vivo in miniatura, sotto i riquadri che dicono com’è impostato ogni strumento.
+- 🕯️ I 18 tipi di grafico sono disegnati con i tuoi prezzi: li vedi prima di sceglierli. Aspetto del grafico ora è un elenco ordinato con l’anteprima dal vivo.
+- 🕒 Data e ora: fuso orario con ricerca, 24 o 12 ore e quattro formati di data, per grafico, Bar Replay, avvisi e paper trading.
+- 🛠️ Corretto: d’inverno le candele estive risultavano un’ora indietro.
+
+### In precedenza, nella 1.82.0 — I tuoi disegni preferiti, sul grafico
 
 - ✏️ Accendi Mostra sul grafico nei Disegni e i tuoi preferiti restano in una piccola striscia, a un tocco.
 - 🧲 Trascinala dove vuoi: si aggancia al bordo più vicino e non copre mai prezzi e orari. Tocca i puntini per ridurla.
@@ -79,11 +86,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌍 La lingua ora è una riga sola: la tocchi e scegli dall'elenco.
 - 💬 Segnala o proponi è una pagina nuova: un solo posto per scrivere e allegare foto o un video, e vedi esattamente cosa viene inviato. Se un video non arriva, puoi rimandarlo.
 
-### In precedenza, nella 1.80.0 — Un solo stile, ovunque
+<details>
+<summary>In precedenza, nella 1.80.0 — Un solo stile, ovunque</summary>
 
 - 🧭 Barra in basso, pulsanti del grafico e Watchlist hanno le icone nuove: la matita scrive, le candele crescono, le linee degli indicatori si disegnano quando tocchi.
 - 🪐 I gruppi vuoti della Watchlist hanno ognuno il suo simbolo: Forex, Commodity, Cripto, Indici e Azioni.
 - ✏️ Disegni più chiari: linee bianche, e i punti da mettere sul grafico nel colore dello strumento.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.79.0 — Icone nuove, ognuna con la sua vita</summary>
@@ -99,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🧩 Tocca il nome di un tuo script sul grafico e poi `</>`: si apre l'editor con il codice completo, pronto da modificare o copiare.
 - 👆 Quando tocchi un indicatore, il nome ha più spazio e i pulsanti ci stanno sempre, anche sugli schermi piccoli.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.78.1 — Cerca un simbolo dal grafico</summary>
-
-- 🔎 Tocca il simbolo sotto il grafico e trovi Cerca: apri uno qualsiasi dei 79 strumenti senza uscire dal grafico. La tua watchlist resta com'è.
-- 🎯 Il simbolo che stai guardando è sempre in cima alla ruota, anche se non è nella watchlist.
-- 📱 Su Android la ruota dei simboli resta aperta con un solo tocco.
 
 </details>
 
@@ -284,7 +285,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.82.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.83.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
