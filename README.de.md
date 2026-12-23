@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.80.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.81.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.80.0 — Ein Stil, überall
+### 🆕 Neu in 1.81.0 — Einstellungen und Meldungen, ganz neu
+
+- 🌗 Wähle das Design, indem du es siehst: zwei Vorschauen, hell und dunkel, und das neue Licht breitet sich von deinem Tipp aus.
+- 🌍 Die Sprache ist jetzt eine einzige Zeile: antippen und aus der Liste wählen.
+- 💬 Die Seite Melden oder vorschlagen ist neu: ein Ort zum Schreiben und Anhängen von Fotos oder einem Video, und du siehst genau, was gesendet wird. Kommt ein Video nicht an, kannst du es noch einmal senden.
+
+### Vorher in 1.80.0 — Ein Stil, überall
 
 - 🧭 Die untere Leiste, die Chart-Tasten und die Watchlist haben die neuen Symbole: Der Stift schreibt, Kerzen wachsen, die Indikatorlinien zeichnen sich, wenn du tippst.
 - 🪐 Leere Watchlist-Gruppen haben ihr eigenes Symbol: Forex, Rohstoffe, Krypto, Indizes und Aktien.
@@ -79,10 +85,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✨ Jedes Symbol hat seine eigene Geste: Die Glocke läutet, Kerzen wachsen, der Ordner öffnet sich. Sie bewegen sich, wenn du eine Seite öffnest oder einen Punkt antippst, dann ruhen sie.
 - 🌗 Sie folgen dem hellen und dunklen Design und bleiben still, wenn du Bewegung reduzieren aktiviert hast.
 
-### Vorher in 1.78.2 — Der Code deiner Skripte mit einem Tipp
+<details>
+<summary>Vorher in 1.78.2 — Der Code deiner Skripte mit einem Tipp</summary>
 
 - 🧩 Tippe im Chart auf den Namen eines deiner Skripte und dann auf `</>`: Der Editor öffnet sich mit dem vollständigen Code, bereit zum Bearbeiten oder Kopieren.
 - 👆 Tippst du auf einen Indikator, hat sein Name mehr Platz und die Tasten passen immer, auch auf kleinen Bildschirmen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.78.1 — Symbolsuche direkt im Chart</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📐 Strahl, verlängerte Linie, horizontaler Strahl, vertikale Linie, Andrews-Pitchfork, Dreieck und Preisschild.
 - 📊 Verankerter VWAP und Volumenprofil im gewählten Bereich, auch im Bar Replay.
 - 🔎 Muster: Kopf-Schulter, ABCD, XABCD und Elliott-Wellen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.77.2 — Vollständigere Bedingungen und Datenschutz</summary>
-
-- 📜 Bedingungen: wem die Inhalte gehören, deine Skripte bleiben deine, wann ein Konto gesperrt werden kann, Dienste anderer Anbieter.
-- 🔒 Datenschutz: was auf deinem Gerät bleibt, wie wir die Daten schützen, keine automatischen Entscheidungen über dich.
-- 🌍 Alles in 5 Sprachen, mit einem kurzen Hinweis in der App.
 
 </details>
 
@@ -286,7 +286,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.80.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.81.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

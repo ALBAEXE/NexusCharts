@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.80.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.81.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.80.0 — Un solo estilo, en todas partes
+### 🆕 Novedades de la 1.81.0 — Ajustes y avisos, renovados
+
+- 🌗 Elige el tema viéndolo: dos vistas previas, clara y oscura, y la nueva luz se extiende desde donde tocas.
+- 🌍 El idioma ahora es una sola fila: tócala y elige en la lista.
+- 💬 La página para avisar o proponer es nueva: un solo lugar para escribir y adjuntar fotos o un vídeo, y ves exactamente qué se envía. Si un vídeo no llega, puedes reenviarlo.
+
+### Anteriormente, en la 1.80.0 — Un solo estilo, en todas partes
 
 - 🧭 La barra inferior, los botones del gráfico y la Watchlist tienen los iconos nuevos: el lápiz escribe, las velas crecen y las líneas de los indicadores se dibujan al tocar.
 - 🪐 Los grupos vacíos de la Watchlist tienen cada uno su símbolo: Forex, Materias primas, Cripto, Índices y Acciones.
@@ -79,10 +85,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✨ Cada icono tiene su gesto: la campana suena, las velas crecen, la carpeta se abre. Se mueven al abrir una página o tocar una opción, y luego descansan.
 - 🌗 Siguen el tema claro y oscuro, y se quedan quietos si activaste Reducir movimiento.
 
-### Anteriormente, en la 1.78.2 — El código de tus scripts a un toque
+<details>
+<summary>Anteriormente, en la 1.78.2 — El código de tus scripts a un toque</summary>
 
 - 🧩 Toca el nombre de un script tuyo en el gráfico y luego `</>`: se abre el editor con el código completo, listo para editar o copiar.
 - 👆 Al tocar un indicador, su nombre tiene más espacio y los botones caben siempre, también en pantallas pequeñas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.78.1 — Busca un símbolo desde el gráfico</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📐 Rayo, línea extendida, rayo horizontal, línea vertical, tridente de Andrews, triángulo y etiqueta de precio.
 - 📊 VWAP anclado y perfil de volumen en el rango que elijas, también en el Bar Replay.
 - 🔎 Patrones: hombro cabeza hombro, ABCD, XABCD y ondas de Elliott.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.77.2 — Términos y Privacidad más completos</summary>
-
-- 📜 Términos: de quién son los contenidos, tus scripts siguen siendo tuyos, cuándo se puede suspender una cuenta, servicios de terceros.
-- 🔒 Privacidad: qué queda en tu dispositivo, cómo protegemos los datos, ninguna decisión automática sobre ti.
-- 🌍 Todo en 5 idiomas, con un breve aviso en la app.
 
 </details>
 
@@ -285,7 +285,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.80.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.81.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

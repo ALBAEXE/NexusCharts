@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.80.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.81.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.80.0 — Un solo stile, ovunque
+### 🆕 Novità della 1.81.0 — Impostazioni e segnalazioni, tutte nuove
+
+- 🌗 Scegli il tema guardandolo: due anteprime, chiara e scura, e la nuova luce si allarga dal punto che tocchi.
+- 🌍 La lingua ora è una riga sola: la tocchi e scegli dall'elenco.
+- 💬 Segnala o proponi è una pagina nuova: un solo posto per scrivere e allegare foto o un video, e vedi esattamente cosa viene inviato. Se un video non arriva, puoi rimandarlo.
+
+### In precedenza, nella 1.80.0 — Un solo stile, ovunque
 
 - 🧭 Barra in basso, pulsanti del grafico e Watchlist hanno le icone nuove: la matita scrive, le candele crescono, le linee degli indicatori si disegnano quando tocchi.
 - 🪐 I gruppi vuoti della Watchlist hanno ognuno il suo simbolo: Forex, Commodity, Cripto, Indici e Azioni.
@@ -79,10 +85,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✨ Ogni icona ha il suo gesto: la campana suona, le candele crescono, la cartella si apre. Si muovono quando apri una pagina o tocchi una voce, poi riposano.
 - 🌗 Seguono il tema chiaro e scuro, e restano ferme se hai attivato Riduci movimento.
 
-### In precedenza, nella 1.78.2 — Il codice dei tuoi script a un tocco
+<details>
+<summary>In precedenza, nella 1.78.2 — Il codice dei tuoi script a un tocco</summary>
 
 - 🧩 Tocca il nome di un tuo script sul grafico e poi `</>`: si apre l'editor con il codice completo, pronto da modificare o copiare.
 - 👆 Quando tocchi un indicatore, il nome ha più spazio e i pulsanti ci stanno sempre, anche sugli schermi piccoli.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.78.1 — Cerca un simbolo dal grafico</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📐 Raggio, linea estesa, raggio orizzontale, linea verticale, forchetta di Andrews, triangolo ed etichetta prezzo.
 - 📊 VWAP ancorato e Volume Profile sul tratto che scegli tu, anche nel Bar Replay.
 - 🔎 Pattern: testa e spalle, ABCD, XABCD e onde di Elliott.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.77.2 — Termini e Privacy più completi</summary>
-
-- 📜 Termini: di chi sono i contenuti, i tuoi script restano tuoi, quando un account può essere sospeso, servizi di altri.
-- 🔒 Privacy: cosa resta sul tuo dispositivo, come proteggiamo i dati, nessuna decisione automatica su di te.
-- 🌍 Tutto in 5 lingue, con un breve avviso nell'app.
 
 </details>
 
@@ -285,7 +285,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.80.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.81.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
