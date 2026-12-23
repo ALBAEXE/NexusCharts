@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.81.0'
+const VERSION='1.82.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -16650,7 +16650,8 @@ try{localStorage.setItem(CKEY,k)}catch(e){}try{haptic()}catch(e){}paint()
 c.scrollIntoView({inline:'nearest',block:'nearest',behavior:'smooth'})}
 cats.appendChild(c)}))
 function sec(title){shEl(list,'sh-l',title)}function paint(){list.innerHTML=''
-const fv=favs();[...cats.children].forEach((c=>{const on=!q&&c.dataset.c===cat
+const fv=favs()
+if(window.nxStrip)nxStrip();[...cats.children].forEach((c=>{const on=!q&&c.dataset.c===cat
 c.classList.toggle('on',on)
 c.setAttribute('aria-selected',on)}))
 if(q){const n=norm(q)
@@ -16663,8 +16664,10 @@ e.textContent=dtt('none')
 list.appendChild(e)}return}if(cat==='all'){sec(rult('fav'))
 if(fv.length)list.appendChild(gridOf(fv))
 else list.appendChild(favEmpty())
+if(window.nxStripRow)list.appendChild(nxStripRow())
 DTOOLS.forEach((g=>{sec(dtt(g.sec))
-list.appendChild(gridOf(g.items))}))}else if(cat==='fav'){list.appendChild(fv.length?gridOf(fv):favEmpty())}else{const g=DTOOLS.find((x=>x.sec===cat))||DTOOLS[0]
+list.appendChild(gridOf(g.items))}))}else if(cat==='fav'){list.appendChild(fv.length?gridOf(fv):favEmpty())
+if(window.nxStripRow)list.appendChild(nxStripRow())}else{const g=DTOOLS.find((x=>x.sec===cat))||DTOOLS[0]
 list.appendChild(gridOf(g.items))}if(drawings.some((d=>d&&d.type!=='ruler'))){shEl(list,'sh-sep','')
 shItem(list,t('delall')+' ('+cur+')',{danger:true,on:()=>nxDelAll(closeHub)})}}inp.addEventListener('input',(()=>{q=inp.value.trim()
 xb.hidden=!q
@@ -19556,7 +19559,183 @@ showTab=function(x){const r=oT.apply(this,arguments)
 if(x==='pf'){open=true
 setTimeout((()=>{try{dress()}catch(e){}}),0)}return r}
 window.nxIcoPlay=()=>{open=true
-renderProfile()}})();(function(){var KEY='tc_paper',SPREAD_OFF=false
+renderProfile()}})();(function(){const T3={it:{row:'Mostra sul grafico',sub:'Una striscia con i tuoi preferiti, da spostare dove vuoi',grip:'Sposta la striscia. Tocca per ridurla',open:'Apri la striscia dei disegni',add:'Altri disegni',lock:'Bloccato: continua a disegnare. Toccalo per finire'},en:{row:'Show on chart',sub:'A strip with your favourites, move it where you like',grip:'Move the strip. Tap to collapse',open:'Open the drawing strip',add:'More drawings',lock:'Locked: keep drawing. Tap it to stop'},es:{row:'Mostrar en el gráfico',sub:'Una tira con tus favoritos, muévela donde quieras',grip:'Mueve la tira. Toca para reducirla',open:'Abrir la tira de dibujos',add:'Más dibujos',lock:'Bloqueado: sigue dibujando. Tócalo para terminar'},fr:{row:'Afficher sur le graphique',sub:'Une barre avec tes favoris, à placer où tu veux',grip:'Déplace la barre. Touche pour la réduire',open:'Ouvrir la barre de dessins',add:'Plus de dessins',lock:'Verrouillé : continue à dessiner. Touche-le pour finir'},de:{row:'Im Chart anzeigen',sub:'Eine Leiste mit deinen Favoriten, frei verschiebbar',grip:'Leiste verschieben. Tippen zum Einklappen',open:'Zeichenleiste öffnen',add:'Weitere Zeichnungen',lock:'Gesperrt: Zeichne weiter. Tippe darauf, um aufzuhören'}}
+const tx=k=>(T3[lang]||T3.en)[k]
+const ONE={text:1,note:1,plabel:1,ruler:1}
+let S=Object.assign({on:false,side:'l',f:.5,min:false},lsGet('tc_dstrip',{})||{}),LOCK=null,fin=false,el=null,sig=''
+const save=()=>lsSet('tc_dstrip',S)
+const favs=()=>{let a=null
+try{a=JSON.parse(localStorage.getItem('tc_dfav')||'null')}catch(e){}return Array.isArray(a)?a.filter((k=>DICON[k])):[]}
+const st=document.createElement('style')
+st.textContent=`#dstrip{position:absolute;z-index:7;left:0;top:0;display:flex;align-items:center;box-sizing:border-box;border:1px solid var(--glassline,var(--line));border-radius:24px;background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:left .32s cubic-bezier(.2,.9,.25,1.1),top .32s cubic-bezier(.2,.9,.25,1.1),opacity .2s}\n#dstrip[hidden]{display:none}#dstrip.v{flex-direction:column}#dstrip.drag{transition:opacity .2s;border-color:var(--muted)}#dstrip.dim{opacity:.22;pointer-events:none}\n#dstrip button{position:relative;flex:0 0 auto;width:42px;height:42px;margin:0;padding:0;border:0;background:none;color:var(--fg);display:grid;place-items:center;-webkit-tap-highlight-color:transparent}\n#dstrip button::before{content:"";position:absolute;inset:3px;border-radius:50%;transition:background .15s}\n#dstrip button svg{position:relative;width:23px;height:23px;display:block}\n#dstrip .sc{display:flex;min-width:0;min-height:0;overflow:auto;scrollbar-width:none;overscroll-behavior:contain;touch-action:pan-x}#dstrip.v .sc{flex-direction:column;touch-action:pan-y}#dstrip .sc::-webkit-scrollbar{display:none}\n#dstrip .sc svg circle{fill:var(--ic);stroke:none}\n#dstrip .sc button:active::before{background:var(--glasssel)}\n#dstrip .sc button.on{color:var(--bg)}#dstrip .sc button.on::before{background:var(--fg)}\n#dstrip .sc button.lk::after{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--fg)}\n#dstrip .gr{width:26px;cursor:grab}#dstrip.v .gr{width:42px;height:26px}#dstrip .gr svg{width:16px;height:16px;color:var(--muted)}#dstrip.v .gr svg{transform:rotate(90deg)}#dstrip .gr::before{display:none}\n#dstrip .gr::after{content:"";position:absolute;inset:-6px -2px}\n#dstrip .ad svg{width:18px;height:18px;color:var(--muted)}\n#dstrip.busy{border-radius:50%}#dstrip.busy .gr,#dstrip.busy .ad,#dstrip.busy .sc button:not(.on){display:none}\n#dstrip.min{border-radius:50%}#dstrip.min .sc,#dstrip.min .ad{display:none}#dstrip.min .gr{width:44px;height:44px}#dstrip.min .gr svg{width:22px;height:22px;color:var(--fg);transform:none}\n#hubbody .dsrow{display:flex;align-items:center;gap:12px;box-sizing:border-box;width:auto;min-height:60px;margin:10px 18px 4px;padding:10px 14px 10px 18px;border:1px solid var(--line);border-radius:22px;color:var(--fg);text-align:left}\n#hubbody .dsrow>span:first-child{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:15px;font-weight:600}#hubbody .dsrow small{font-size:12.5px;font-weight:400;line-height:1.35;color:var(--muted)}\n#hubbody .dsrow .swrow{padding:0;border:0;min-height:0;flex:0 0 auto;width:auto;background:none}\n@media (prefers-reduced-motion:reduce){#dstrip{transition:none}}`
+document.head.appendChild(st)
+const GRIP3='<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="3.5" r="1.3"/><circle cx="5.5" cy="8" r="1.3"/><circle cx="5.5" cy="12.5" r="1.3"/><circle cx="10.5" cy="3.5" r="1.3"/><circle cx="10.5" cy="8" r="1.3"/><circle cx="10.5" cy="12.5" r="1.3"/></svg>'.replace(/(\.\d)00/g,'$1')
+const PLUS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>'
+const penSvg=()=>{const p=document.querySelector('#pencil svg')
+return p?p.outerHTML.replace(/ class="[^"]*"/,' class="nxg"'):PLUS}
+function area(){const b=$('chartbox').getBoundingClientRect(),c=$('chart').getBoundingClientRect(),W=c.width,H=Math.min(c.height,b.height)
+let ax=60
+try{ax=chart.priceScale('right').width()||0}catch(e){}let tx=28
+try{tx=chart.timeScale().height()||28}catch(e){}let lg=0
+try{const r=$('legend').getBoundingClientRect()
+lg=r.height?r.bottom-b.top:0}catch(e){}try{const g=$('d3guide')
+if(g&&!g.hidden&&dMode==='place'){const q=g.querySelector('.gp')||g,r=q.getBoundingClientRect()
+if(r.height&&r.top-b.top<H*.4)lg=Math.max(lg,r.bottom-b.top)}}catch(e){}return{l:8,t:Math.min(lg+8,H*.42),r:W-ax-8,b:H-tx-8,low:H-tx-50}}function place(){if(!el||el.hidden)return
+const a=area(),v=S.side==='l'||S.side==='r',sc=el.querySelector('.sc')
+el.classList.toggle('v',v)
+el.classList.toggle('min',!!S.min)
+const n=sc.children.length,fix=26+42+2,room=(v?a.low-a.t:a.r-a.l-(S.side==='b'?48:0))-fix,vis=Math.max(1,Math.min(n,5.5>n?n:5.5,Math.floor(room/42)+(Math.floor(room/42)<n&&room%42<21?-.5:0)))
+sc.style.maxHeight=v?vis*42+'px':''
+sc.style.maxWidth=v?'':vis*42+'px'
+const w=el.offsetWidth,h=el.offsetHeight
+let x,y
+if(v){x=S.side==='l'?a.l:a.r-w
+y=a.t+S.f*Math.max(0,a.low-a.t-h)}else{const x0=S.side==='b'?a.l+48:a.l
+y=S.side==='t'?a.t:a.b-h
+x=x0+S.f*Math.max(0,a.r-x0-w)}el.style.left=Math.round(Math.max(4,x))+'px'
+el.style.top=Math.round(Math.max(4,y))+'px'}function mark(){if(!el)return
+let pl=null
+try{pl=dMode==='place'?dTool:null}catch(e){}el.querySelectorAll('.sc button').forEach((b=>{const on=b.dataset.k===pl
+b.classList.toggle('on',on)
+b.classList.toggle('lk',on&&LOCK===b.dataset.k)
+b.setAttribute('aria-pressed',String(on))}))
+let pick=false
+try{pick=RP.on&&(!RP.started||dMode==='pick')}catch(e){}const here=!!pl&&!S.min&&favs().indexOf(pl)>=0
+el.classList.toggle('busy',here)
+el.hidden=!S.on||pick||!!pl&&!here
+if(!el.hidden&&!el.classList.contains('drag'))requestAnimationFrame((()=>{try{place()}catch(e){}}))}function use(k,lock){let cur0=null
+try{cur0=dMode==='place'?dTool:null}catch(e){}if(cur0===k&&!lock){LOCK=null
+cancelPlace()
+mark()
+return}LOCK=lock&&!ONE[k]?k:null
+fin=true
+try{startTool(k)}finally{fin=false}if(LOCK)try{nxToast(tx('lock'),true)}catch(e){}mark()}function build(){const box=$('chartbox')
+if(!box)return
+if(!S.on){if(el)el.hidden=true
+return}if(!el){el=document.createElement('div')
+el.id='dstrip'
+el.setAttribute('role','toolbar')
+el.innerHTML='<button type="button" class="gr"></button><div class="sc"></div><button type="button" class="ad">'+PLUS+'</button>'
+box.appendChild(el);['pointerdown','mousedown','touchstart','click','wheel'].forEach((n=>el.addEventListener(n,(e=>e.stopPropagation()),{passive:true})))
+el.querySelector('.ad').onclick=()=>{try{haptic()}catch(e){}openHub('draw')}
+drag(el.querySelector('.gr'))}const f=favs(),g=el.querySelector('.gr'),s2=f.join()+'|'+S.min+'|'+lang
+if(s2!==sig){sig=s2
+g.innerHTML=S.min?penSvg():GRIP3
+g.setAttribute('aria-label',tx(S.min?'open':'grip'))
+el.querySelector('.ad').setAttribute('aria-label',tx('add'))
+const sc=el.querySelector('.sc'),keep=[sc.scrollLeft,sc.scrollTop]
+sc.innerHTML=''
+f.forEach((k=>{const b=document.createElement('button')
+b.type='button'
+b.dataset.k=k
+b.innerHTML=DICON[k]
+b.style.setProperty('--ic',DCOL2[k]||'var(--fg)')
+b.setAttribute('aria-label',t('d_'+k))
+press(b,k)
+sc.appendChild(b)}))
+sc.scrollLeft=keep[0]
+sc.scrollTop=keep[1]}mark()
+place()}function press(b,k){let tm=0,long=false,x=0,y=0
+const clr=()=>{clearTimeout(tm)
+tm=0}
+b.addEventListener('pointerdown',(e=>{long=false
+x=e.clientX
+y=e.clientY
+clr()
+if(!ONE[k])tm=setTimeout((()=>{tm=0
+long=true
+try{haptic()}catch(e){}use(k,true)}),450)}))
+b.addEventListener('pointermove',(e=>{if(tm&&Math.hypot(e.clientX-x,e.clientY-y)>9)clr()}));['pointerup','pointercancel','pointerleave'].forEach((n=>b.addEventListener(n,clr)))
+b.addEventListener('contextmenu',(e=>e.preventDefault()))
+b.onclick=()=>{if(long){long=false
+return}try{haptic()}catch(e){}use(k,false)}}function drag(g){let on=false,mv=false,x0=0,y0=0,l0=0,t0=0
+g.addEventListener('pointerdown',(e=>{on=true
+mv=false
+x0=e.clientX
+y0=e.clientY
+l0=el.offsetLeft
+t0=el.offsetTop
+try{g.setPointerCapture(e.pointerId)}catch(_){}}))
+g.addEventListener('pointermove',(e=>{if(!on)return
+const dx=e.clientX-x0,dy=e.clientY-y0
+if(!mv&&Math.hypot(dx,dy)<7)return
+if(!mv){mv=true
+el.classList.add('drag')}const c=$('chart').getBoundingClientRect(),a=area()
+el.style.left=Math.max(4,Math.min(a.r-el.offsetWidth,l0+dx))+'px'
+el.style.top=Math.max(4,Math.min(c.height-el.offsetHeight-30,t0+dy))+'px'}))
+const end=e=>{if(!on)return
+on=false
+el.classList.remove('drag')
+if(!mv){if(e.type==='pointerup'){S.min=!S.min
+save()
+try{haptic()}catch(_){}build()}return}const b=$('chartbox').getBoundingClientRect(),a=area(),px=e.clientX-b.left,py=e.clientY-b.top,D={l:px-a.l,r:a.r-px,t:Math.abs(py-a.t),b:a.b-py}
+S.side=Object.keys(D).sort(((p,q)=>D[p]-D[q]))[0]
+const L=el.offsetLeft,Tt=el.offsetTop
+el.classList.toggle('v',S.side==='l'||S.side==='r')
+place()
+const w=el.offsetWidth,h=el.offsetHeight,cl=v=>Math.max(0,Math.min(1,v))
+if(S.side==='l'||S.side==='r')S.f=cl((py-13-a.t)/Math.max(1,a.low-a.t-h))
+else{const x1=S.side==='b'?a.l+48:a.l
+S.f=cl((px-13-x1)/Math.max(1,a.r-x1-w))}el.style.transition='none'
+el.style.left=L+'px'
+el.style.top=Tt+'px'
+void el.offsetWidth
+el.style.transition=''
+save()
+try{haptic()}catch(_){}place()}
+g.addEventListener('pointerup',end)
+g.addEventListener('pointercancel',end)}window.nxStripRow=function(){const r=document.createElement('label')
+r.className='dsrow'
+r.innerHTML='<span><span></span><small></small></span><span class="swrow"></span>'
+r.querySelector('span>span').textContent=tx('row')
+r.querySelector('small').textContent=tx('sub')
+const i=document.createElement('input')
+i.type='checkbox'
+i.setAttribute('switch','')
+i.checked=S.on
+i.setAttribute('aria-label',tx('row'))
+i.onchange=()=>{S.on=i.checked
+S.min=false
+save()
+try{haptic()}catch(e){}build()}
+r.lastChild.appendChild(i)
+return r}
+window.nxStrip=()=>{try{build()}catch(e){}}
+const oS=setMode
+setMode=function(m){const r=oS.apply(this,arguments)
+if(LOCK&&!fin&&m!=='place')LOCK=null
+try{mark()}catch(e){}return r}
+const oT=startTool
+startTool=function(k){if(!fin)LOCK=null
+const r=oT.apply(this,arguments)
+try{mark()}catch(e){}return r}
+const oF=finishTemp
+finishTemp=function(){const k=LOCK
+fin=true
+let r
+try{r=oF.apply(this,arguments)}finally{fin=false}if(k){LOCK=k
+setTimeout((()=>{let ok=false
+try{ok=tab==='ch'&&dMode!=='place'}catch(e){}if(LOCK===k&&ok){fin=true
+try{startTool(k)}finally{fin=false}mark()}}),30)}return r}
+const oC=cancelPlace
+cancelPlace=function(){LOCK=null
+const r=oC.apply(this,arguments)
+try{mark()}catch(e){}return r}
+const oB=showTab
+showTab=function(x){if(x!=='ch')LOCK=null
+const r=oB.apply(this,arguments)
+if(x==='ch')setTimeout(window.nxStrip,60)
+return r}
+try{const oA=applyLang
+applyLang=function(){const r=oA.apply(this,arguments)
+window.nxStrip()
+return r}}catch(e){}const box=$('chartbox')
+if(box){box.addEventListener('pointerdown',(e=>{if(el&&!el.contains(e.target))el.classList.add('dim')}),true);['pointerup','pointercancel'].forEach((n=>document.addEventListener(n,(()=>{if(el)el.classList.remove('dim')}),true)))
+try{const ro=new ResizeObserver((()=>{try{place()}catch(e){}}))
+ro.observe($('chart'))
+ro.observe($('legend'))}catch(e){}}setInterval((()=>{if(S.on&&!document.hidden&&el&&!el.classList.contains('drag')){try{if(tab==='ch'){mark()
+place()}}catch(e){}}}),1200)
+setTimeout(window.nxStrip,1200)})();(function(){var KEY='tc_paper',SPREAD_OFF=false
 var PT={it:{name:'Paper trading',barT:'Barra del paper trading sul grafico',barx:'Saldo e Vendi/Compra sopra i comandi del grafico',levEd:'Modifica la leva',levOk:'Leva aggiornata a 1:{l}',levNo:'Con questa leva il margine non basta per le posizioni aperte',fAll:'Tutte',fMan:'Manuali',fSum:'{n} operazioni · {p}',fNone:'Nessuna operazione con questo filtro',pdfBtn:'Esporta il PDF del conto',pdfPv:'Anteprima del PDF',pdfDl:'Scarica il PDF',pdfMk:'Preparo il PDF…',pdfT1:'Rapporto del conto',pdfT2:'Storico operazioni',pdfMeta:'Conto «{n}» · Valuta {c} · Leva 1:{l} · Periodo {a} – {b} · Creato il {d}',pdfEqF:'EQUITY FINALE',pdfB0:'Saldo iniziale',pdfDD:'Drawdown massimo',pdfCurve:'CURVA DEL SALDO',pdfSym:'P&L PER STRUMENTO',pdfEach:'RISULTATO DI OGNI OPERAZIONE',pdfCols:'APERTURA|DURATA|SIMBOLO|LATO|LOTTI|CHIUSURA|MOTIVO|P&L',pdfPg:'Pagina {i} di {n}',pdfOp:'Operazione',pdfP1:'pagina',pdfPn:'pagine',pdfT3:'Analisi delle operazioni',pdfTz:'Giorni e ore di apertura, nell’ora del tuo telefono',pdfDay:'RISULTATO PER GIORNO DELLA SETTIMANA',pdfHour:'RISULTATO PER ORA DEL GIORNO',pdfSide:'COMPRA E VENDI',pdfDur:'DURATA MEDIA',pdfDurW:'Operazioni vincenti',pdfDurL:'Operazioni perdenti',pdfStk:'SERIE CONSECUTIVE',pdfStW:'Vincite di fila (max)',pdfStL:'Perdite di fila (max)',pdfStN:'Serie attuale',pdfDark:'Sfondo nero',pdfLight:'Sfondo bianco',pdfPer:'Periodo',pdfFrom:'Dal',pdfTo:'Al',pdfToday:'Oggi',pdfW1:'Ultima settimana',pdfM1:'Ultimo mese',pdfM3:'Ultimi 3 mesi',pdfM6:'Ultimi 6 mesi',pdfY1:'Ultimo anno',pdfCus:'Personalizzato',pdfOk:'Fatto',pdfNoT:'Nessuna operazione chiusa in questo periodo',typeSw:'Ora è un {t}',ordCanc:'Ordine annullato',sinceStart:'Dall’inizio',rename:'Rinomina il conto',start:'Inizio',tradeN:'Operazione {n}',setT:'Impostazioni di trading',one:'Trading con un tocco',onex:'Vendi e Compra della barra aprono subito a mercato, senza aprire il biglietto.',dlots:'Lotti predefiniti',asl:'Stop loss automatico',atp:'Take profit automatico',autox:'In pip, 0 = spento. Vale per i nuovi ordini.',cfm:'Conferma prima di chiudere',lns:'Linee e punto di entrata sul grafico',vib:'Vibrazione',buyat:'Compra a {p}',sellat:'Vendi a {p}',offw:'Spento',tag:'Conto simulato',open:'Apri un conto paper',openx:'Fai pratica con soldi finti e prezzi veri. Nessun rischio, nessun broker.',bal:'Saldo iniziale',custom:'Altro importo',lev:'Leva',more:'Altre',hubx:'Prezzi reali, zero rischi',cur:'Valuta del conto',accname:'Nome del conto',accdef:'Il mio conto',create:'Apri il conto',buy:'Compra',sell:'Vendi',market:'Mercato',limit:'Limite',stop:'Stop',price:'Prezzo',lots:'Lotti',sl:'Stop loss',tp:'Take profit',none:'Nessuno',risk:'Rischio',reward:'Obiettivo',margin:'Margine',free:'Margine libero',equity:'Equity',balance:'Saldo',mlevel:'Livello margine',pnl:'P&L',order:'Ordine',positions:'Posizioni',orders:'In attesa',history:'Storico',account:'Conto',place:'{s} {l} lotti',placep:'Piazza ordine {t}',noPos:'Nessuna posizione aperta',noOrd:'Nessun ordine in attesa',noHist:'Ancora nessuna operazione chiusa',close:'Chiudi',closeAll:'Chiudi tutte',edit:'Modifica',cancel:'Annulla',save:'Salva',partial:'Chiudi una parte',closed:'Posizione chiusa: {p}',opened:'{s} {l} lotti {y} a {p}',placed:'Ordine {t} piazzato a {p}',filled:'Ordine eseguito: {s} {l} {y} a {p}',hitSL:'Stop loss su {y}: {p}',hitTP:'Take profit su {y}: {p}',so:'Stop-out: margine troppo basso, chiusa {y}',nomoney:'Margine libero insufficiente',badsl:'Lo stop loss deve stare dalla parte della perdita',badtp:'Il take profit deve stare dalla parte del guadagno',badpx:'Prezzo non valido per questo tipo di ordine',closedMkt:'Mercato chiuso: adesso non si apre a mercato. Puoi mettere un ordine limite o stop, scatta quando il mercato riapre.',noprice:'Prezzo non disponibile, riprova tra un attimo',stats:'Statistiche',trades:'Operazioni',winrate:'Win rate',pf:'Profit factor',avgw:'Media vincita',avgl:'Media perdita',best:'Migliore',worst:'Peggiore',dd:'Drawdown max',ret:'Rendimento',reset:'Ricomincia il conto',resetq:'Ricominciare «{n}»?',resetx:'Posizioni, ordini e storico vengono cancellati e il saldo torna a {b}.',del:'Elimina il conto',delq:'Eliminare «{n}»?',delx:'Il conto e tutto il suo storico spariscono. Non si può annullare.',newacc:'Nuovo conto',accs:'I tuoi conti',active:'In uso',use:'Usa',pz:'In pausa',pzt:'Questo conto è in pausa',pzx:'Puoi guardare saldo e storico e chiudere le operazioni aperte, ma non aprirne di nuove.',pzgo:'Attivalo o vedi i piani',pzv:'Apri solo per guardare',pzord:'Conto in pausa: ordini in attesa annullati ({n})',limitAcc:'Con il tuo piano puoi avere {n} conti paper.',hide:'Nascondi la barra',show:'Mostra',offline:'Ricostruisco cosa è successo mentre l’app era chiusa…',rebuilt:'Aggiornato: {n} operazioni chiuse mentre eri via',note:'Conto simulato con prezzi reali e spread simulato. Nessun denaro reale. I risultati passati non garantiscono quelli futuri.',pips:'pip',pts:'pt',openq:'{s} {l} lotti {y}?',at:'a',dist:'Distanza',size:'Dimensione',dur:'Durata',from:'Apertura',to:'Chiusura',why_sl:'SL',why_tp:'TP',why_man:'Manuale',why_so:'Stop-out',riskx:'Rischi {v} ({p} del conto)',rewx:'Obiettivo {v}',rr:'R/R',calc:'Calcola i lotti dal rischio',riskp:'Rischio %',swap:'Niente commissioni né swap: il conto paper è semplificato.',lotsx:'1 lotto = {c}',levx:'Più leva = meno margine per aprire, ma il conto regge meno le perdite. Vale per tutti gli strumenti.'},en:{name:'Paper trading',barT:'Paper trading bar on the chart',barx:'Balance and Sell/Buy above the chart controls',levEd:'Change leverage',levOk:'Leverage set to 1:{l}',levNo:'With this leverage the margin isn’t enough for your open positions',fAll:'All',fMan:'Manual',fSum:'{n} trades · {p}',fNone:'No trades with this filter',pdfBtn:'Export account PDF',pdfPv:'PDF preview',pdfDl:'Download PDF',pdfMk:'Preparing the PDF…',pdfT1:'Account report',pdfT2:'Trade history',pdfMeta:'Account “{n}” · Currency {c} · Leverage 1:{l} · Period {a} – {b} · Created {d}',pdfEqF:'FINAL EQUITY',pdfB0:'Starting balance',pdfDD:'Max drawdown',pdfCurve:'BALANCE CURVE',pdfSym:'P&L BY INSTRUMENT',pdfEach:'RESULT OF EACH TRADE',pdfCols:'OPEN|DURATION|SYMBOL|SIDE|LOTS|CLOSE|REASON|P&L',pdfPg:'Page {i} of {n}',pdfOp:'Trade',pdfP1:'page',pdfPn:'pages',pdfT3:'Trade analysis',pdfTz:'Opening days and hours, in your phone’s time',pdfDay:'RESULT BY DAY OF THE WEEK',pdfHour:'RESULT BY HOUR OF THE DAY',pdfSide:'BUY AND SELL',pdfDur:'AVERAGE DURATION',pdfDurW:'Winning trades',pdfDurL:'Losing trades',pdfStk:'STREAKS',pdfStW:'Wins in a row (max)',pdfStL:'Losses in a row (max)',pdfStN:'Current streak',pdfDark:'Black background',pdfLight:'White background',pdfPer:'Period',pdfFrom:'From',pdfTo:'To',pdfToday:'Today',pdfW1:'Last week',pdfM1:'Last month',pdfM3:'Last 3 months',pdfM6:'Last 6 months',pdfY1:'Last year',pdfCus:'Custom',pdfOk:'Done',pdfNoT:'No closed trades in this period',typeSw:'Now a {t} order',ordCanc:'Order cancelled',sinceStart:'Since start',rename:'Rename the account',start:'Start',tradeN:'Trade {n}',setT:'Trading settings',one:'One-tap trading',onex:'Sell and Buy on the bar open at market right away, without the ticket.',dlots:'Default lots',asl:'Automatic stop loss',atp:'Automatic take profit',autox:'In pips, 0 = off. Applies to new orders.',cfm:'Confirm before closing',lns:'Lines and entry point on the chart',vib:'Vibration',buyat:'Buy at {p}',sellat:'Sell at {p}',offw:'Off',tag:'Simulated account',open:'Open a paper account',openx:'Practise with fake money and real prices. No risk, no broker.',bal:'Starting balance',custom:'Other amount',lev:'Leverage',more:'More',hubx:'Real prices, zero risk',cur:'Account currency',accname:'Account name',accdef:'My account',create:'Open account',buy:'Buy',sell:'Sell',market:'Market',limit:'Limit',stop:'Stop',price:'Price',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'None',risk:'Risk',reward:'Target',margin:'Margin',free:'Free margin',equity:'Equity',balance:'Balance',mlevel:'Margin level',pnl:'P&L',order:'Order',positions:'Positions',orders:'Pending',history:'History',account:'Account',place:'{s} {l} lots',placep:'Place {t} order',noPos:'No open positions',noOrd:'No pending orders',noHist:'No closed trades yet',close:'Close',closeAll:'Close all',edit:'Edit',cancel:'Cancel',save:'Save',partial:'Close part',closed:'Position closed: {p}',opened:'{s} {l} lots {y} at {p}',placed:'{t} order placed at {p}',filled:'Order filled: {s} {l} {y} at {p}',hitSL:'Stop loss on {y}: {p}',hitTP:'Take profit on {y}: {p}',so:'Stop-out: margin too low, closed {y}',nomoney:'Not enough free margin',badsl:'The stop loss must be on the losing side',badtp:'The take profit must be on the winning side',badpx:'Invalid price for this order type',closedMkt:'Market closed: market orders can’t open right now. You can place a limit or stop order, it triggers once the market reopens.',noprice:'Price not available, try again in a moment',stats:'Statistics',trades:'Trades',winrate:'Win rate',pf:'Profit factor',avgw:'Average win',avgl:'Average loss',best:'Best',worst:'Worst',dd:'Max drawdown',ret:'Return',reset:'Restart the account',resetq:'Restart “{n}”?',resetx:'Positions, orders and history are deleted and the balance goes back to {b}.',del:'Delete the account',delq:'Delete “{n}”?',delx:'The account and all its history disappear. This can’t be undone.',newacc:'New account',accs:'Your accounts',active:'In use',use:'Use',pz:'Paused',pzt:'This account is paused',pzx:'You can view its balance and history and close open trades, but not open new ones.',pzgo:'Activate it or see plans',pzv:'Open to view only',pzord:'Paused account: pending orders cancelled ({n})',limitAcc:'With your plan you can have {n} paper accounts.',hide:'Hide the bar',show:'Show',offline:'Rebuilding what happened while the app was closed…',rebuilt:'Updated: {n} trades closed while you were away',note:'Simulated account with real prices and a simulated spread. No real money. Past results don’t guarantee future ones.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y}?',at:'at',dist:'Distance',size:'Size',dur:'Duration',from:'Open',to:'Close',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'You risk {v} ({p} of the account)',rewx:'Target {v}',rr:'R/R',calc:'Size from risk',riskp:'Risk %',swap:'No commissions or swaps: the paper account is simplified.',lotsx:'1 lot = {c}',levx:'More leverage = less margin to open, but the account withstands losses less. It applies to every instrument.'},es:{name:'Paper trading',barT:'Barra del paper trading en el gráfico',barx:'Saldo y Vender/Comprar encima de los controles del gráfico',levEd:'Cambiar el apalancamiento',levOk:'Apalancamiento cambiado a 1:{l}',levNo:'Con este apalancamiento el margen no basta para las posiciones abiertas',fAll:'Todas',fMan:'Manuales',fSum:'{n} operaciones · {p}',fNone:'Ninguna operación con este filtro',pdfBtn:'Exportar el PDF de la cuenta',pdfPv:'Vista previa del PDF',pdfDl:'Descargar el PDF',pdfMk:'Preparando el PDF…',pdfT1:'Informe de la cuenta',pdfT2:'Historial de operaciones',pdfMeta:'Cuenta «{n}» · Divisa {c} · Apalancamiento 1:{l} · Periodo {a} – {b} · Creada el {d}',pdfEqF:'EQUITY FINAL',pdfB0:'Saldo inicial',pdfDD:'Drawdown máximo',pdfCurve:'CURVA DEL SALDO',pdfSym:'P&L POR INSTRUMENTO',pdfEach:'RESULTADO DE CADA OPERACIÓN',pdfCols:'APERTURA|DURACIÓN|SÍMBOLO|LADO|LOTES|CIERRE|MOTIVO|P&L',pdfPg:'Página {i} de {n}',pdfOp:'Operación',pdfP1:'página',pdfPn:'páginas',pdfT3:'Análisis de las operaciones',pdfTz:'Días y horas de apertura, en la hora de tu teléfono',pdfDay:'RESULTADO POR DÍA DE LA SEMANA',pdfHour:'RESULTADO POR HORA DEL DÍA',pdfSide:'COMPRAR Y VENDER',pdfDur:'DURACIÓN MEDIA',pdfDurW:'Operaciones ganadoras',pdfDurL:'Operaciones perdedoras',pdfStk:'RACHAS',pdfStW:'Ganancias seguidas (máx.)',pdfStL:'Pérdidas seguidas (máx.)',pdfStN:'Racha actual',pdfDark:'Fondo negro',pdfLight:'Fondo blanco',pdfPer:'Periodo',pdfFrom:'Desde',pdfTo:'Hasta',pdfToday:'Hoy',pdfW1:'Última semana',pdfM1:'Último mes',pdfM3:'Últimos 3 meses',pdfM6:'Últimos 6 meses',pdfY1:'Último año',pdfCus:'Personalizado',pdfOk:'Listo',pdfNoT:'Ninguna operación cerrada en este periodo',typeSw:'Ahora es una orden {t}',ordCanc:'Orden cancelada',sinceStart:'Desde el inicio',rename:'Cambiar el nombre',start:'Inicio',tradeN:'Operación {n}',setT:'Ajustes de trading',one:'Trading con un toque',onex:'Vender y Comprar de la barra abren al instante a mercado, sin el ticket.',dlots:'Lotes por defecto',asl:'Stop loss automático',atp:'Take profit automático',autox:'En pips, 0 = apagado. Vale para las nuevas órdenes.',cfm:'Confirmar antes de cerrar',lns:'Líneas y punto de entrada en el gráfico',vib:'Vibración',buyat:'Comprar a {p}',sellat:'Vender a {p}',offw:'Apagado',tag:'Cuenta simulada',open:'Abre una cuenta paper',openx:'Practica con dinero ficticio y precios reales. Sin riesgo, sin bróker.',bal:'Saldo inicial',custom:'Otra cantidad',lev:'Apalancamiento',more:'Otras',hubx:'Precios reales, cero riesgo',cur:'Divisa de la cuenta',accname:'Nombre de la cuenta',accdef:'Mi cuenta',create:'Abrir la cuenta',buy:'Comprar',sell:'Vender',market:'Mercado',limit:'Límite',stop:'Stop',price:'Precio',lots:'Lotes',sl:'Stop loss',tp:'Take profit',none:'Ninguno',risk:'Riesgo',reward:'Objetivo',margin:'Margen',free:'Margen libre',equity:'Equity',balance:'Saldo',mlevel:'Nivel de margen',pnl:'P&L',order:'Orden',positions:'Posiciones',orders:'Pendientes',history:'Historial',account:'Cuenta',place:'{s} {l} lotes',placep:'Colocar orden {t}',noPos:'No hay posiciones abiertas',noOrd:'No hay órdenes pendientes',noHist:'Aún no hay operaciones cerradas',close:'Cerrar',closeAll:'Cerrar todas',edit:'Editar',cancel:'Cancelar',save:'Guardar',partial:'Cerrar una parte',closed:'Posición cerrada: {p}',opened:'{s} {l} lotes {y} a {p}',placed:'Orden {t} colocada a {p}',filled:'Orden ejecutada: {s} {l} {y} a {p}',hitSL:'Stop loss en {y}: {p}',hitTP:'Take profit en {y}: {p}',so:'Stop-out: margen demasiado bajo, cerrada {y}',nomoney:'Margen libre insuficiente',badsl:'El stop loss debe estar del lado de la pérdida',badtp:'El take profit debe estar del lado de la ganancia',badpx:'Precio no válido para este tipo de orden',closedMkt:'Mercado cerrado: ahora no se puede abrir a mercado. Puedes poner una orden límite o stop, se activa cuando el mercado reabra.',noprice:'Precio no disponible, inténtalo en un momento',stats:'Estadísticas',trades:'Operaciones',winrate:'Ganadoras',pf:'Profit factor',avgw:'Ganancia media',avgl:'Pérdida media',best:'Mejor',worst:'Peor',dd:'Drawdown máx.',ret:'Rendimiento',reset:'Reiniciar la cuenta',resetq:'¿Reiniciar «{n}»?',resetx:'Se borran posiciones, órdenes e historial y el saldo vuelve a {b}.',del:'Eliminar la cuenta',delq:'¿Eliminar «{n}»?',delx:'La cuenta y todo su historial desaparecen. No se puede deshacer.',newacc:'Nueva cuenta',accs:'Tus cuentas',active:'En uso',use:'Usar',pz:'En pausa',pzt:'Esta cuenta está en pausa',pzx:'Puedes ver el saldo y el historial y cerrar las operaciones abiertas, pero no abrir nuevas.',pzgo:'Actívala o mira los planes',pzv:'Abrir solo para ver',pzord:'Cuenta en pausa: órdenes pendientes canceladas ({n})',limitAcc:'Con tu plan puedes tener {n} cuentas paper.',hide:'Ocultar la barra',show:'Mostrar',offline:'Reconstruyo lo que pasó mientras la app estaba cerrada…',rebuilt:'Actualizado: {n} operaciones cerradas mientras no estabas',note:'Cuenta simulada con precios reales y spread simulado. Sin dinero real. Los resultados pasados no garantizan los futuros.',pips:'pips',pts:'pt',openq:'¿{s} {l} lotes {y}?',at:'a',dist:'Distancia',size:'Tamaño',dur:'Duración',from:'Apertura',to:'Cierre',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'Arriesgas {v} ({p} de la cuenta)',rewx:'Objetivo {v}',rr:'R/R',calc:'Lotes según el riesgo',riskp:'Riesgo %',swap:'Sin comisiones ni swaps: la cuenta paper es simplificada.',lotsx:'1 lote = {c}',levx:'Más apalancamiento = menos margen para abrir, pero la cuenta aguanta menos las pérdidas. Vale para todos los instrumentos.'},fr:{name:'Paper trading',barT:'Barre du paper trading sur le graphique',barx:'Solde et Vendre/Acheter au-dessus des commandes du graphique',levEd:'Modifier l’effet de levier',levOk:'Effet de levier passé à 1:{l}',levNo:'Avec cet effet de levier, la marge ne suffit pas pour les positions ouvertes',fAll:'Toutes',fMan:'Manuelles',fSum:'{n} positions · {p}',fNone:'Aucune position avec ce filtre',pdfBtn:'Exporter le PDF du compte',pdfPv:'Aperçu du PDF',pdfDl:'Télécharger le PDF',pdfMk:'Préparation du PDF…',pdfT1:'Rapport du compte',pdfT2:'Historique des positions',pdfMeta:'Compte « {n} » · Devise {c} · Levier 1:{l} · Période {a} – {b} · Créé le {d}',pdfEqF:'ÉQUITÉ FINALE',pdfB0:'Solde initial',pdfDD:'Drawdown maximal',pdfCurve:'COURBE DU SOLDE',pdfSym:'P&L PAR INSTRUMENT',pdfEach:'RÉSULTAT DE CHAQUE POSITION',pdfCols:'OUVERTURE|DURÉE|SYMBOLE|SENS|LOTS|CLÔTURE|MOTIF|P&L',pdfPg:'Page {i} sur {n}',pdfOp:'Position',pdfP1:'page',pdfPn:'pages',pdfT3:'Analyse des positions',pdfTz:'Jours et heures d’ouverture, à l’heure de ton téléphone',pdfDay:'RÉSULTAT PAR JOUR DE LA SEMAINE',pdfHour:'RÉSULTAT PAR HEURE DE LA JOURNÉE',pdfSide:'ACHAT ET VENTE',pdfDur:'DURÉE MOYENNE',pdfDurW:'Positions gagnantes',pdfDurL:'Positions perdantes',pdfStk:'SÉRIES',pdfStW:'Gains d’affilée (max)',pdfStL:'Pertes d’affilée (max)',pdfStN:'Série en cours',pdfDark:'Fond noir',pdfLight:'Fond blanc',pdfPer:'Période',pdfFrom:'Du',pdfTo:'Au',pdfToday:'Aujourd’hui',pdfW1:'Semaine dernière',pdfM1:'Mois dernier',pdfM3:'3 derniers mois',pdfM6:'6 derniers mois',pdfY1:'Année dernière',pdfCus:'Personnalisée',pdfOk:'OK',pdfNoT:'Aucune position clôturée sur cette période',typeSw:'C’est maintenant un ordre {t}',ordCanc:'Ordre annulé',sinceStart:'Depuis le début',rename:'Renommer le compte',start:'Début',tradeN:'Opération {n}',setT:'Réglages de trading',one:'Trading en un geste',onex:'Vendre et Acheter de la barre ouvrent tout de suite au marché, sans le ticket.',dlots:'Lots par défaut',asl:'Stop loss automatique',atp:'Take profit automatique',autox:'En pips, 0 = désactivé. Vaut pour les nouveaux ordres.',cfm:'Confirmer avant de clôturer',lns:'Lignes et point d’entrée sur le graphique',vib:'Vibration',buyat:'Acheter à {p}',sellat:'Vendre à {p}',offw:'Désactivé',tag:'Compte simulé',open:'Ouvre un compte paper',openx:'Entraîne-toi avec de l’argent fictif et des prix réels. Aucun risque, aucun courtier.',bal:'Solde de départ',custom:'Autre montant',lev:'Levier',more:'Autres',hubx:'Prix réels, zéro risque',cur:'Devise du compte',accname:'Nom du compte',accdef:'Mon compte',create:'Ouvrir le compte',buy:'Acheter',sell:'Vendre',market:'Marché',limit:'Limite',stop:'Stop',price:'Prix',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'Aucun',risk:'Risque',reward:'Objectif',margin:'Marge',free:'Marge libre',equity:'Équité',balance:'Solde',mlevel:'Niveau de marge',pnl:'P&L',order:'Ordre',positions:'Positions',orders:'En attente',history:'Historique',account:'Compte',place:'{s} {l} lots',placep:'Placer l’ordre {t}',noPos:'Aucune position ouverte',noOrd:'Aucun ordre en attente',noHist:'Pas encore d’opération clôturée',close:'Clôturer',closeAll:'Tout clôturer',edit:'Modifier',cancel:'Annuler',save:'Enregistrer',partial:'Clôturer une partie',closed:'Position clôturée : {p}',opened:'{s} {l} lots {y} à {p}',placed:'Ordre {t} placé à {p}',filled:'Ordre exécuté : {s} {l} {y} à {p}',hitSL:'Stop loss sur {y} : {p}',hitTP:'Take profit sur {y} : {p}',so:'Stop-out : marge trop faible, {y} clôturé',nomoney:'Marge libre insuffisante',badsl:'Le stop loss doit être du côté de la perte',badtp:'Le take profit doit être du côté du gain',badpx:'Prix non valide pour ce type d’ordre',closedMkt:'Marché fermé : impossible d’ouvrir au marché maintenant. Tu peux placer un ordre limite ou stop, il se déclenche à la réouverture.',noprice:'Prix indisponible, réessaie dans un instant',stats:'Statistiques',trades:'Opérations',winrate:'Gagnantes',pf:'Profit factor',avgw:'Gain moyen',avgl:'Perte moyenne',best:'Meilleure',worst:'Pire',dd:'Drawdown max',ret:'Rendement',reset:'Recommencer le compte',resetq:'Recommencer « {n} » ?',resetx:'Positions, ordres et historique sont effacés et le solde revient à {b}.',del:'Supprimer le compte',delq:'Supprimer « {n} » ?',delx:'Le compte et tout son historique disparaissent. Impossible d’annuler.',newacc:'Nouveau compte',accs:'Tes comptes',active:'Utilisé',use:'Utiliser',pz:'En pause',pzt:'Ce compte est en pause',pzx:'Tu peux voir le solde et l’historique et clôturer les positions ouvertes, mais pas en ouvrir de nouvelles.',pzgo:'L’activer ou voir les formules',pzv:'Ouvrir pour consulter',pzord:'Compte en pause : ordres en attente annulés ({n})',limitAcc:'Avec ta formule tu peux avoir {n} comptes paper.',hide:'Masquer la barre',show:'Afficher',offline:'Je reconstruis ce qui s’est passé pendant que l’app était fermée…',rebuilt:'Mis à jour : {n} opérations clôturées pendant ton absence',note:'Compte simulé avec des prix réels et un spread simulé. Pas d’argent réel. Les résultats passés ne garantissent pas les futurs.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y} ?',at:'à',dist:'Distance',size:'Taille',dur:'Durée',from:'Ouverture',to:'Clôture',why_sl:'SL',why_tp:'TP',why_man:'Manuel',why_so:'Stop-out',riskx:'Tu risques {v} ({p} du compte)',rewx:'Objectif {v}',rr:'R/R',calc:'Lots selon le risque',riskp:'Risque %',swap:'Ni commissions ni swaps : le compte paper est simplifié.',lotsx:'1 lot = {c}',levx:'Plus de levier = moins de marge pour ouvrir, mais le compte encaisse moins les pertes. Valable pour tous les instruments.'},de:{name:'Paper Trading',barT:'Paper-Trading-Leiste im Chart',barx:'Saldo und Verkaufen/Kaufen über den Chart-Steuerelementen',levEd:'Hebel ändern',levOk:'Hebel auf 1:{l} geändert',levNo:'Mit diesem Hebel reicht die Margin für die offenen Positionen nicht',fAll:'Alle',fMan:'Manuell',fSum:'{n} Trades · {p}',fNone:'Keine Trades mit diesem Filter',pdfBtn:'Konto als PDF exportieren',pdfPv:'PDF-Vorschau',pdfDl:'PDF herunterladen',pdfMk:'PDF wird erstellt…',pdfT1:'Kontobericht',pdfT2:'Trade-Verlauf',pdfMeta:'Konto „{n}“ · Währung {c} · Hebel 1:{l} · Zeitraum {a} – {b} · Erstellt am {d}',pdfEqF:'END-EQUITY',pdfB0:'Startsaldo',pdfDD:'Max. Drawdown',pdfCurve:'SALDOKURVE',pdfSym:'P&L JE INSTRUMENT',pdfEach:'ERGEBNIS JEDES TRADES',pdfCols:'ERÖFFNUNG|DAUER|SYMBOL|SEITE|LOTS|SCHLUSS|GRUND|P&L',pdfPg:'Seite {i} von {n}',pdfOp:'Trade',pdfP1:'Seite',pdfPn:'Seiten',pdfT3:'Trade-Analyse',pdfTz:'Eröffnungstage und -zeiten, in der Uhrzeit deines Handys',pdfDay:'ERGEBNIS JE WOCHENTAG',pdfHour:'ERGEBNIS JE TAGESSTUNDE',pdfSide:'KAUFEN UND VERKAUFEN',pdfDur:'DURCHSCHNITTLICHE DAUER',pdfDurW:'Gewinn-Trades',pdfDurL:'Verlust-Trades',pdfStk:'SERIEN',pdfStW:'Gewinne in Folge (max.)',pdfStL:'Verluste in Folge (max.)',pdfStN:'Aktuelle Serie',pdfDark:'Schwarzer Hintergrund',pdfLight:'Weißer Hintergrund',pdfPer:'Zeitraum',pdfFrom:'Von',pdfTo:'Bis',pdfToday:'Heute',pdfW1:'Letzte Woche',pdfM1:'Letzter Monat',pdfM3:'Letzte 3 Monate',pdfM6:'Letzte 6 Monate',pdfY1:'Letztes Jahr',pdfCus:'Benutzerdefiniert',pdfOk:'Fertig',pdfNoT:'Keine geschlossenen Trades in diesem Zeitraum',typeSw:'Jetzt eine {t}-Order',ordCanc:'Order storniert',sinceStart:'Seit Beginn',rename:'Konto umbenennen',start:'Start',tradeN:'Trade {n}',setT:'Trading-Einstellungen',one:'Trading mit einem Tipp',onex:'Verkaufen und Kaufen in der Leiste öffnen sofort zum Marktpreis, ohne Ticket.',dlots:'Standard-Lots',asl:'Automatischer Stop Loss',atp:'Automatischer Take Profit',autox:'In Pips, 0 = aus. Gilt für neue Orders.',cfm:'Vor dem Schließen bestätigen',lns:'Linien und Einstiegspunkt im Chart',vib:'Vibration',buyat:'Kaufen zu {p}',sellat:'Verkaufen zu {p}',offw:'Aus',tag:'Simuliertes Konto',open:'Paper-Konto eröffnen',openx:'Übe mit Spielgeld und echten Preisen. Kein Risiko, kein Broker.',bal:'Startguthaben',custom:'Anderer Betrag',lev:'Hebel',more:'Weitere',hubx:'Echte Preise, null Risiko',cur:'Kontowährung',accname:'Kontoname',accdef:'Mein Konto',create:'Konto eröffnen',buy:'Kaufen',sell:'Verkaufen',market:'Markt',limit:'Limit',stop:'Stop',price:'Preis',lots:'Lots',sl:'Stop Loss',tp:'Take Profit',none:'Keiner',risk:'Risiko',reward:'Ziel',margin:'Margin',free:'Freie Margin',equity:'Equity',balance:'Guthaben',mlevel:'Margin-Level',pnl:'G&V',order:'Order',positions:'Positionen',orders:'Wartend',history:'Verlauf',account:'Konto',place:'{s} {l} Lots',placep:'{t}-Order platzieren',noPos:'Keine offenen Positionen',noOrd:'Keine wartenden Orders',noHist:'Noch keine geschlossenen Trades',close:'Schließen',closeAll:'Alle schließen',edit:'Ändern',cancel:'Abbrechen',save:'Speichern',partial:'Teil schließen',closed:'Position geschlossen: {p}',opened:'{s} {l} Lots {y} zu {p}',placed:'{t}-Order bei {p} platziert',filled:'Order ausgeführt: {s} {l} {y} zu {p}',hitSL:'Stop Loss bei {y}: {p}',hitTP:'Take Profit bei {y}: {p}',so:'Stop-out: Margin zu niedrig, {y} geschlossen',nomoney:'Nicht genug freie Margin',badsl:'Der Stop Loss muss auf der Verlustseite liegen',badtp:'Der Take Profit muss auf der Gewinnseite liegen',badpx:'Ungültiger Preis für diesen Ordertyp',closedMkt:'Markt geschlossen: Markt-Orders gehen gerade nicht. Du kannst eine Limit- oder Stop-Order setzen, sie wird bei Marktöffnung ausgelöst.',noprice:'Preis nicht verfügbar, versuch es gleich nochmal',stats:'Statistiken',trades:'Trades',winrate:'Gewinnquote',pf:'Profitfaktor',avgw:'Ø Gewinn',avgl:'Ø Verlust',best:'Bester',worst:'Schlechtester',dd:'Max. Drawdown',ret:'Rendite',reset:'Konto neu starten',resetq:'„{n}“ neu starten?',resetx:'Positionen, Orders und Verlauf werden gelöscht, das Guthaben geht zurück auf {b}.',del:'Konto löschen',delq:'„{n}“ löschen?',delx:'Das Konto und sein ganzer Verlauf verschwinden. Das kann nicht rückgängig gemacht werden.',newacc:'Neues Konto',accs:'Deine Konten',active:'Aktiv',use:'Nutzen',pz:'Pausiert',pzt:'Dieses Konto ist pausiert',pzx:'Du kannst Kontostand und Verlauf ansehen und offene Trades schließen, aber keine neuen eröffnen.',pzgo:'Aktivieren oder Pläne ansehen',pzv:'Nur zum Ansehen öffnen',pzord:'Pausiertes Konto: wartende Orders storniert ({n})',limitAcc:'Mit deinem Plan kannst du {n} Paper-Konten haben.',hide:'Leiste ausblenden',show:'Anzeigen',offline:'Ich rekonstruiere, was passiert ist, während die App geschlossen war…',rebuilt:'Aktualisiert: {n} Trades wurden geschlossen, während du weg warst',note:'Simuliertes Konto mit echten Preisen und simuliertem Spread. Kein echtes Geld. Vergangene Ergebnisse garantieren keine zukünftigen.',pips:'Pips',pts:'Pkt',openq:'{s} {l} Lots {y}?',at:'zu',dist:'Abstand',size:'Größe',dur:'Dauer',from:'Eröffnung',to:'Schließung',why_sl:'SL',why_tp:'TP',why_man:'Manuell',why_so:'Stop-out',riskx:'Du riskierst {v} ({p} des Kontos)',rewx:'Ziel {v}',rr:'R/R',calc:'Lots aus dem Risiko',riskp:'Risiko %',swap:'Keine Kommissionen oder Swaps: Das Paper-Konto ist vereinfacht.',lotsx:'1 Lot = {c}',levx:'Mehr Hebel = weniger Margin zum Eröffnen, aber das Konto verkraftet Verluste schlechter. Gilt für alle Instrumente.'}}
 function T(k,o){var L=PT[lang]||PT.en,s=L[k]!=null?L[k]:PT.en[k]
 if(o)Object.keys(o).forEach((function(q){s=String(s).split('{'+q+'}').join(o[q])}))

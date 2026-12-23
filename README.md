@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.81.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.82.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.81.0 — Settings and feedback, made new
+### 🆕 New in 1.82.0 — Your favourite drawings, on the chart
+
+- ✏️ Turn on Show on chart in Drawings and your favourites sit in a small strip, one tap away.
+- 🧲 Drag it where you like: it snaps to the nearest edge and never covers prices or times. Tap the dots to shrink it.
+- 🔒 Press and hold a tool on the strip to keep it active and draw several in a row. It works in Bar Replay too.
+
+### Previously in 1.81.0 — Settings and feedback, made new
 
 - 🌗 Choose the theme by looking at it: two live previews, light and dark, and the new light spreads from where you tap.
 - 🌍 Language is now a single row: tap it and pick from the list.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🪐 Empty Watchlist groups have their own symbol: Forex, Commodities, Crypto, Indices and Stocks.
 - ✏️ Clearer drawing tools: white lines, and the points you place on the chart in the tool’s colour.
 
-### Previously in 1.79.0 — New icons, with a life of their own
+<details>
+<summary>Previously in 1.79.0 — New icons, with a life of their own</summary>
 
 - 🪐 Profile, chart hub and settings have a new family of icons drawn for NexusCharts: sharp like the logo, each with its own orbit.
 - ✨ Every icon has its own gesture: the bell rings, candles grow, the folder opens. They move when you open a page or tap an item, then rest.
 - 🌗 They follow the light and dark theme, and stay still if you turned on Reduce Motion.
+
+</details>
 
 <details>
 <summary>Previously in 1.78.2 — Your script code, one tap away</summary>
@@ -99,16 +108,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔎 Tap the symbol under the chart and you find Search: open any of the 79 instruments without leaving the chart. Your watchlist stays as it is.
 - 🎯 The symbol you're watching is always at the top of the wheel, even when it isn't in your watchlist.
 - 📱 On Android the symbol wheel stays open with a single tap.
-
-</details>
-
-<details>
-<summary>Previously in 1.78.0 — 16 new drawing tools</summary>
-
-- 🌀 Fibonacci retracement and extension, with levels and colours you can edit and prices written next to them.
-- 📐 Ray, extended line, horizontal ray, vertical line, Andrews' pitchfork, triangle and price label.
-- 📊 Anchored VWAP and Volume Profile on the range you choose, also in Bar Replay.
-- 🔎 Patterns: head and shoulders, ABCD, XABCD and Elliott waves.
 
 </details>
 
@@ -285,7 +284,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.81.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.82.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

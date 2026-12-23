@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.81.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.82.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.81.0 — Réglages et signalements, tout neufs
+### 🆕 Nouveautés de la 1.82.0 — Tes dessins favoris, sur le graphique
+
+- ✏️ Active Afficher sur le graphique dans Dessins et tes favoris restent dans une petite barre, à portée de doigt.
+- 🧲 Fais-la glisser où tu veux : elle s’accroche au bord le plus proche et ne cache jamais les prix ni les heures. Touche les points pour la réduire.
+- 🔒 Appuie longuement sur un outil de la barre pour le garder actif et enchaîner les dessins. Fonctionne aussi dans Bar Replay.
+
+### Auparavant, dans la 1.81.0 — Réglages et signalements, tout neufs
 
 - 🌗 Choisis le thème en le voyant : deux aperçus, clair et sombre, et la nouvelle lumière s’étend depuis l’endroit touché.
 - 🌍 La langue tient maintenant sur une seule ligne : touche-la et choisis dans la liste.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🪐 Chaque groupe vide de la Watchlist a son symbole : Forex, Matières premières, Crypto, Indices et Actions.
 - ✏️ Des outils de dessin plus clairs : lignes blanches, et les points à placer sur le graphique dans la couleur de l’outil.
 
-### Auparavant, dans la 1.79.0 — De nouvelles icônes, chacune avec sa vie
+<details>
+<summary>Auparavant, dans la 1.79.0 — De nouvelles icônes, chacune avec sa vie</summary>
 
 - 🪐 Profil, hub du graphique et réglages ont une nouvelle famille d’icônes dessinée pour NexusCharts : affûtées comme le logo, chacune avec son orbite.
 - ✨ Chaque icône a son geste : la cloche sonne, les bougies grandissent, le dossier s’ouvre. Elles bougent quand tu ouvres une page ou touches une entrée, puis se reposent.
 - 🌗 Elles suivent le thème clair ou sombre et restent immobiles si tu as activé Réduire les animations.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.78.2 — Le code de tes scripts en un toucher</summary>
@@ -99,16 +108,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔎 Touche le symbole sous le graphique pour trouver Rechercher : ouvre l’un des 79 instruments sans quitter le graphique. Ta watchlist ne change pas.
 - 🎯 Le symbole affiché est toujours en haut de la roue, même s’il n’est pas dans ta watchlist.
 - 📱 Sur Android, la roue des symboles reste ouverte d’un simple toucher.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.78.0 — 16 nouveaux dessins</summary>
-
-- 🌀 Retracement et extension de Fibonacci, avec niveaux et couleurs modifiables et les prix affichés à côté.
-- 📐 Demi-droite, ligne prolongée, demi-droite horizontale, ligne verticale, fourchette d’Andrews, triangle et étiquette de prix.
-- 📊 VWAP ancré et profil de volume sur l’intervalle de ton choix, aussi dans le Bar Replay.
-- 🔎 Figures : tête et épaules, ABCD, XABCD et vagues d’Elliott.
 
 </details>
 
@@ -285,7 +284,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.81.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.82.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

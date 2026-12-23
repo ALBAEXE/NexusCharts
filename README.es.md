@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.81.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.82.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.81.0 — Ajustes y avisos, renovados
+### 🆕 Novedades de la 1.82.0 — Tus dibujos favoritos, en el gráfico
+
+- ✏️ Activa Mostrar en el gráfico en Dibujos y tus favoritos quedan en una pequeña tira, a un toque.
+- 🧲 Arrástrala donde quieras: se ajusta al borde más cercano y nunca tapa precios ni horas. Toca los puntos para reducirla.
+- 🔒 Mantén pulsada una herramienta en la tira para dejarla activa y hacer varios dibujos seguidos. También funciona en Bar Replay.
+
+### Anteriormente, en la 1.81.0 — Ajustes y avisos, renovados
 
 - 🌗 Elige el tema viéndolo: dos vistas previas, clara y oscura, y la nueva luz se extiende desde donde tocas.
 - 🌍 El idioma ahora es una sola fila: tócala y elige en la lista.
@@ -79,11 +85,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🪐 Los grupos vacíos de la Watchlist tienen cada uno su símbolo: Forex, Materias primas, Cripto, Índices y Acciones.
 - ✏️ Dibujos más claros: líneas blancas, y los puntos que colocas en el gráfico con el color de la herramienta.
 
-### Anteriormente, en la 1.79.0 — Iconos nuevos, cada uno con vida propia
+<details>
+<summary>Anteriormente, en la 1.79.0 — Iconos nuevos, cada uno con vida propia</summary>
 
 - 🪐 Perfil, hub del gráfico y ajustes tienen una nueva familia de iconos dibujada para NexusCharts: afilados como el logo, cada uno con su órbita.
 - ✨ Cada icono tiene su gesto: la campana suena, las velas crecen, la carpeta se abre. Se mueven al abrir una página o tocar una opción, y luego descansan.
 - 🌗 Siguen el tema claro y oscuro, y se quedan quietos si activaste Reducir movimiento.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.78.2 — El código de tus scripts a un toque</summary>
@@ -99,16 +108,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔎 Toca el símbolo debajo del gráfico y encontrarás Buscar: abre cualquiera de los 79 instrumentos sin salir del gráfico. Tu watchlist queda como está.
 - 🎯 El símbolo que estás mirando siempre está arriba en la rueda, aunque no esté en tu watchlist.
 - 📱 En Android la rueda de símbolos se queda abierta con un solo toque.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.78.0 — 16 dibujos nuevos</summary>
-
-- 🌀 Retroceso y extensión de Fibonacci, con niveles y colores editables y los precios escritos al lado.
-- 📐 Rayo, línea extendida, rayo horizontal, línea vertical, tridente de Andrews, triángulo y etiqueta de precio.
-- 📊 VWAP anclado y perfil de volumen en el rango que elijas, también en el Bar Replay.
-- 🔎 Patrones: hombro cabeza hombro, ABCD, XABCD y ondas de Elliott.
 
 </details>
 
@@ -285,7 +284,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.81.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.82.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

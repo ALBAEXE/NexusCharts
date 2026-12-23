@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.81.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.82.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.81.0 — Einstellungen und Meldungen, ganz neu
+### 🆕 Neu in 1.82.0 — Deine Lieblingszeichnungen im Chart
+
+- ✏️ Schalte in Zeichnungen Im Chart anzeigen ein, und deine Favoriten liegen in einer kleinen Leiste, einen Tipp entfernt.
+- 🧲 Zieh sie, wohin du willst: Sie rastet am nächsten Rand ein und verdeckt nie Preise oder Zeiten. Tippe auf die Punkte, um sie einzuklappen.
+- 🔒 Halte ein Werkzeug auf der Leiste gedrückt, damit es aktiv bleibt und du mehrere hintereinander zeichnen kannst. Funktioniert auch im Bar Replay.
+
+### Vorher in 1.81.0 — Einstellungen und Meldungen, ganz neu
 
 - 🌗 Wähle das Design, indem du es siehst: zwei Vorschauen, hell und dunkel, und das neue Licht breitet sich von deinem Tipp aus.
 - 🌍 Die Sprache ist jetzt eine einzige Zeile: antippen und aus der Liste wählen.
@@ -79,11 +85,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🪐 Leere Watchlist-Gruppen haben ihr eigenes Symbol: Forex, Rohstoffe, Krypto, Indizes und Aktien.
 - ✏️ Klarere Zeichenwerkzeuge: weiße Linien, und die Punkte, die du im Chart setzt, in der Farbe des Werkzeugs.
 
-### Vorher in 1.79.0 — Neue Symbole mit eigenem Leben
+<details>
+<summary>Vorher in 1.79.0 — Neue Symbole mit eigenem Leben</summary>
 
 - 🪐 Profil, Chart-Hub und Einstellungen haben eine neue Symbolfamilie, gezeichnet für NexusCharts: scharf wie das Logo, jedes mit eigener Umlaufbahn.
 - ✨ Jedes Symbol hat seine eigene Geste: Die Glocke läutet, Kerzen wachsen, der Ordner öffnet sich. Sie bewegen sich, wenn du eine Seite öffnest oder einen Punkt antippst, dann ruhen sie.
 - 🌗 Sie folgen dem hellen und dunklen Design und bleiben still, wenn du Bewegung reduzieren aktiviert hast.
+
+</details>
 
 <details>
 <summary>Vorher in 1.78.2 — Der Code deiner Skripte mit einem Tipp</summary>
@@ -99,16 +108,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔎 Tippe auf das Symbol unter dem Chart und du findest Suchen: Öffne jedes der 79 Instrumente, ohne den Chart zu verlassen. Deine Watchlist bleibt, wie sie ist.
 - 🎯 Das angezeigte Symbol steht immer oben im Rad, auch wenn es nicht in deiner Watchlist ist.
 - 📱 Auf Android bleibt das Symbolrad mit einem Tipp geöffnet.
-
-</details>
-
-<details>
-<summary>Vorher in 1.78.0 — 16 neue Zeichnungen</summary>
-
-- 🌀 Fibonacci-Retracement und -Extension mit anpassbaren Leveln und Farben und den Preisen daneben.
-- 📐 Strahl, verlängerte Linie, horizontaler Strahl, vertikale Linie, Andrews-Pitchfork, Dreieck und Preisschild.
-- 📊 Verankerter VWAP und Volumenprofil im gewählten Bereich, auch im Bar Replay.
-- 🔎 Muster: Kopf-Schulter, ABCD, XABCD und Elliott-Wellen.
 
 </details>
 
@@ -286,7 +285,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.81.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.82.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
