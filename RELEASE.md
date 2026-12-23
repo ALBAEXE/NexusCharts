@@ -1,11 +1,11 @@
-# v1.79.0 — New icons, with a life of their own
+# v1.80.0 — One look, everywhere
 
 ### New
-- A new icon family for Profile, chart hub and settings, drawn to match the logo: sharp lines, an orbit and a single point of light.
-- Each icon has its own short gesture when a page opens or an item is tapped. Idle icons stay still; Reduce Motion is respected.
+- New icons in the bottom bar, chart buttons and Watchlist, each with a short gesture on tap.
+- Empty Watchlist groups show the symbol of their category.
 
 ### Improved
-- Same arrows and section markers across Profile and hub, in light and dark theme.
+- Drawing tools: white lines, anchor points in the tool's colour, no more continuous animations.
 
 ### Documentation
 - README updated in 5 languages.

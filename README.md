@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.79.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.80.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.79.0 — New icons, with a life of their own
+### 🆕 New in 1.80.0 — One look, everywhere
+
+- 🧭 The bottom bar, the chart buttons and the Watchlist now share the new icons: the pencil writes, candles grow, the indicator lines draw themselves when you tap.
+- 🪐 Empty Watchlist groups have their own symbol: Forex, Commodities, Crypto, Indices and Stocks.
+- ✏️ Clearer drawing tools: white lines, and the points you place on the chart in the tool’s colour.
+
+### Previously in 1.79.0 — New icons, with a life of their own
 
 - 🪐 Profile, chart hub and settings have a new family of icons drawn for NexusCharts: sharp like the logo, each with its own orbit.
 - ✨ Every icon has its own gesture: the bell rings, candles grow, the folder opens. They move when you open a page or tap an item, then rest.
@@ -78,11 +84,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧩 Tap the name of one of your scripts on the chart, then `</>`: the editor opens with its full code, ready to edit or copy.
 - 👆 When you tap an indicator, its name gets more room and the buttons always fit, even on small screens.
 
-### Previously in 1.78.1 — Symbol search from the chart
+<details>
+<summary>Previously in 1.78.1 — Symbol search from the chart</summary>
 
 - 🔎 Tap the symbol under the chart and you find Search: open any of the 79 instruments without leaving the chart. Your watchlist stays as it is.
 - 🎯 The symbol you're watching is always at the top of the wheel, even when it isn't in your watchlist.
 - 📱 On Android the symbol wheel stays open with a single tap.
+
+</details>
 
 <details>
 <summary>Previously in 1.78.0 — 16 new drawing tools</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📜 Terms: who owns the content, your scripts stay yours, when an account can be suspended, services run by others.
 - 🔒 Privacy: what stays on your device, how we protect your data, no automated decisions about you.
 - 🌍 Everything in 5 languages, with a short notice in the app.
-
-</details>
-
-<details>
-<summary>Previously in 1.77.1 — Tidier Terms, Privacy and footer</summary>
-
-- 📜 Terms and Privacy share the look of the home page: dark and light theme, language menu, index and quick switch between the two.
-- 🧭 New footer with links to every section, install steps, questions, reviews and legal pages.
-- ✍️ More consistent wording in Italian and French.
 
 </details>
 
@@ -285,7 +285,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.79.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.80.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

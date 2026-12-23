@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.79.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.80.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.79.0 — Iconos nuevos, cada uno con vida propia
+### 🆕 Novedades de la 1.80.0 — Un solo estilo, en todas partes
+
+- 🧭 La barra inferior, los botones del gráfico y la Watchlist tienen los iconos nuevos: el lápiz escribe, las velas crecen y las líneas de los indicadores se dibujan al tocar.
+- 🪐 Los grupos vacíos de la Watchlist tienen cada uno su símbolo: Forex, Materias primas, Cripto, Índices y Acciones.
+- ✏️ Dibujos más claros: líneas blancas, y los puntos que colocas en el gráfico con el color de la herramienta.
+
+### Anteriormente, en la 1.79.0 — Iconos nuevos, cada uno con vida propia
 
 - 🪐 Perfil, hub del gráfico y ajustes tienen una nueva familia de iconos dibujada para NexusCharts: afilados como el logo, cada uno con su órbita.
 - ✨ Cada icono tiene su gesto: la campana suena, las velas crecen, la carpeta se abre. Se mueven al abrir una página o tocar una opción, y luego descansan.
@@ -78,11 +84,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧩 Toca el nombre de un script tuyo en el gráfico y luego `</>`: se abre el editor con el código completo, listo para editar o copiar.
 - 👆 Al tocar un indicador, su nombre tiene más espacio y los botones caben siempre, también en pantallas pequeñas.
 
-### Anteriormente, en la 1.78.1 — Busca un símbolo desde el gráfico
+<details>
+<summary>Anteriormente, en la 1.78.1 — Busca un símbolo desde el gráfico</summary>
 
 - 🔎 Toca el símbolo debajo del gráfico y encontrarás Buscar: abre cualquiera de los 79 instrumentos sin salir del gráfico. Tu watchlist queda como está.
 - 🎯 El símbolo que estás mirando siempre está arriba en la rueda, aunque no esté en tu watchlist.
 - 📱 En Android la rueda de símbolos se queda abierta con un solo toque.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.78.0 — 16 dibujos nuevos</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📜 Términos: de quién son los contenidos, tus scripts siguen siendo tuyos, cuándo se puede suspender una cuenta, servicios de terceros.
 - 🔒 Privacidad: qué queda en tu dispositivo, cómo protegemos los datos, ninguna decisión automática sobre ti.
 - 🌍 Todo en 5 idiomas, con un breve aviso en la app.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.77.1 — Términos, Privacidad y pie de página más ordenados</summary>
-
-- 📜 Términos y Privacidad tienen el mismo estilo que la página de inicio: tema oscuro y claro, menú de idioma, índice y cambio rápido entre ambos.
-- 🧭 Nuevo pie de página con enlaces a secciones, instalación, preguntas, opiniones y páginas legales.
-- ✍️ Textos más coherentes en italiano y francés.
 
 </details>
 
@@ -285,7 +285,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.79.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.80.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
