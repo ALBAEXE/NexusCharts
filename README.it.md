@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.78.2-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.79.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.78.2 — Il codice dei tuoi script a un tocco
+### 🆕 Novità della 1.79.0 — Icone nuove, ognuna con la sua vita
+
+- 🪐 Profilo, hub del grafico e impostazioni hanno una nuova famiglia di icone disegnata per NexusCharts: affilate come il logo, ognuna con la sua orbita.
+- ✨ Ogni icona ha il suo gesto: la campana suona, le candele crescono, la cartella si apre. Si muovono quando apri una pagina o tocchi una voce, poi riposano.
+- 🌗 Seguono il tema chiaro e scuro, e restano ferme se hai attivato Riduci movimento.
+
+### In precedenza, nella 1.78.2 — Il codice dei tuoi script a un tocco
 
 - 🧩 Tocca il nome di un tuo script sul grafico e poi `</>`: si apre l'editor con il codice completo, pronto da modificare o copiare.
 - 👆 Quando tocchi un indicatore, il nome ha più spazio e i pulsanti ci stanno sempre, anche sugli schermi piccoli.
@@ -78,12 +84,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🎯 Il simbolo che stai guardando è sempre in cima alla ruota, anche se non è nella watchlist.
 - 📱 Su Android la ruota dei simboli resta aperta con un solo tocco.
 
-### In precedenza, nella 1.78.0 — 16 nuovi disegni
+<details>
+<summary>In precedenza, nella 1.78.0 — 16 nuovi disegni</summary>
 
 - 🌀 Fibonacci ritracciamento ed estensione, con livelli e colori modificabili e i prezzi scritti accanto.
 - 📐 Raggio, linea estesa, raggio orizzontale, linea verticale, forchetta di Andrews, triangolo ed etichetta prezzo.
 - 📊 VWAP ancorato e Volume Profile sul tratto che scegli tu, anche nel Bar Replay.
 - 🔎 Pattern: testa e spalle, ABCD, XABCD e onde di Elliott.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.77.2 — Termini e Privacy più completi</summary>
@@ -100,15 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📜 Termini e Privacy hanno lo stesso stile della pagina iniziale: tema scuro e chiaro, menu lingua, indice e passaggio rapido tra i due.
 - 🧭 Nuovo fondo pagina con i collegamenti a sezioni, installazione, domande, recensioni e pagine legali.
 - ✍️ Testi più coerenti in italiano e francese.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.77.0 — La nuova pagina iniziale</summary>
-
-- 🪐 Chi arriva per la prima volta trova una pagina di presentazione: logo 3D, una giornata di candele da scorrere, tutte le funzioni in movimento, piani e risposte.
-- 🌗 È in 5 lingue, con tema scuro e chiaro, e spiega come installare l'app su iPhone, Android e computer.
-- 📜 Termini e Privacy aggiornati, con punti numerati e indice.
 
 </details>
 
@@ -285,7 +285,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.78.2):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.79.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

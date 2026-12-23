@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.78.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.79.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.78.2 — Your script code, one tap away
+### 🆕 New in 1.79.0 — New icons, with a life of their own
+
+- 🪐 Profile, chart hub and settings have a new family of icons drawn for NexusCharts: sharp like the logo, each with its own orbit.
+- ✨ Every icon has its own gesture: the bell rings, candles grow, the folder opens. They move when you open a page or tap an item, then rest.
+- 🌗 They follow the light and dark theme, and stay still if you turned on Reduce Motion.
+
+### Previously in 1.78.2 — Your script code, one tap away
 
 - 🧩 Tap the name of one of your scripts on the chart, then `</>`: the editor opens with its full code, ready to edit or copy.
 - 👆 When you tap an indicator, its name gets more room and the buttons always fit, even on small screens.
@@ -78,12 +84,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎯 The symbol you're watching is always at the top of the wheel, even when it isn't in your watchlist.
 - 📱 On Android the symbol wheel stays open with a single tap.
 
-### Previously in 1.78.0 — 16 new drawing tools
+<details>
+<summary>Previously in 1.78.0 — 16 new drawing tools</summary>
 
 - 🌀 Fibonacci retracement and extension, with levels and colours you can edit and prices written next to them.
 - 📐 Ray, extended line, horizontal ray, vertical line, Andrews' pitchfork, triangle and price label.
 - 📊 Anchored VWAP and Volume Profile on the range you choose, also in Bar Replay.
 - 🔎 Patterns: head and shoulders, ABCD, XABCD and Elliott waves.
+
+</details>
 
 <details>
 <summary>Previously in 1.77.2 — More complete Terms and Privacy</summary>
@@ -100,15 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📜 Terms and Privacy share the look of the home page: dark and light theme, language menu, index and quick switch between the two.
 - 🧭 New footer with links to every section, install steps, questions, reviews and legal pages.
 - ✍️ More consistent wording in Italian and French.
-
-</details>
-
-<details>
-<summary>Previously in 1.77.0 — The new home page</summary>
-
-- 🪐 New visitors now find a presentation page: live 3D logo, a day of candles you can scroll through, every feature in motion, plans and answers.
-- 🌗 It comes in 5 languages, with dark and light theme, and shows how to install the app on iPhone, Android and computer.
-- 📜 Terms and Privacy updated, with numbered points and an index.
 
 </details>
 
@@ -285,7 +285,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.78.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.79.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

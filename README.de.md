@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.78.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.79.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.78.2 — Der Code deiner Skripte mit einem Tipp
+### 🆕 Neu in 1.79.0 — Neue Symbole mit eigenem Leben
+
+- 🪐 Profil, Chart-Hub und Einstellungen haben eine neue Symbolfamilie, gezeichnet für NexusCharts: scharf wie das Logo, jedes mit eigener Umlaufbahn.
+- ✨ Jedes Symbol hat seine eigene Geste: Die Glocke läutet, Kerzen wachsen, der Ordner öffnet sich. Sie bewegen sich, wenn du eine Seite öffnest oder einen Punkt antippst, dann ruhen sie.
+- 🌗 Sie folgen dem hellen und dunklen Design und bleiben still, wenn du Bewegung reduzieren aktiviert hast.
+
+### Vorher in 1.78.2 — Der Code deiner Skripte mit einem Tipp
 
 - 🧩 Tippe im Chart auf den Namen eines deiner Skripte und dann auf `</>`: Der Editor öffnet sich mit dem vollständigen Code, bereit zum Bearbeiten oder Kopieren.
 - 👆 Tippst du auf einen Indikator, hat sein Name mehr Platz und die Tasten passen immer, auch auf kleinen Bildschirmen.
@@ -78,12 +84,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🎯 Das angezeigte Symbol steht immer oben im Rad, auch wenn es nicht in deiner Watchlist ist.
 - 📱 Auf Android bleibt das Symbolrad mit einem Tipp geöffnet.
 
-### Vorher in 1.78.0 — 16 neue Zeichnungen
+<details>
+<summary>Vorher in 1.78.0 — 16 neue Zeichnungen</summary>
 
 - 🌀 Fibonacci-Retracement und -Extension mit anpassbaren Leveln und Farben und den Preisen daneben.
 - 📐 Strahl, verlängerte Linie, horizontaler Strahl, vertikale Linie, Andrews-Pitchfork, Dreieck und Preisschild.
 - 📊 Verankerter VWAP und Volumenprofil im gewählten Bereich, auch im Bar Replay.
 - 🔎 Muster: Kopf-Schulter, ABCD, XABCD und Elliott-Wellen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.77.2 — Vollständigere Bedingungen und Datenschutz</summary>
@@ -100,15 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📜 Nutzungsbedingungen und Datenschutz haben jetzt den Stil der Startseite: dunkles und helles Design, Sprachmenü, Inhaltsverzeichnis und schneller Wechsel zwischen beiden.
 - 🧭 Neue Fußzeile mit Links zu Bereichen, Installation, Fragen, Bewertungen und rechtlichen Seiten.
 - ✍️ Einheitlichere Texte auf Italienisch und Französisch.
-
-</details>
-
-<details>
-<summary>Vorher in 1.77.0 — Die neue Startseite</summary>
-
-- 🪐 Wer zum ersten Mal kommt, findet eine Präsentationsseite: 3D-Logo, ein Tag voller Kerzen zum Durchscrollen, alle Funktionen in Bewegung, Pläne und Antworten.
-- 🌗 Sie ist in 5 Sprachen verfügbar, mit dunklem und hellem Design, und erklärt die Installation auf iPhone, Android und Computer.
-- 📜 Nutzungsbedingungen und Datenschutz aktualisiert, mit nummerierten Punkten und Inhaltsverzeichnis.
 
 </details>
 
@@ -286,7 +286,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.78.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.79.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

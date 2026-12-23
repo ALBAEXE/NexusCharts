@@ -1,11 +1,11 @@
-# v1.78.2 — Your script code, one tap away
+# v1.79.0 — New icons, with a life of their own
 
 ### New
-- Code button in the indicator row for your own scripts: opens the editor with the full code.
+- A new icon family for Profile, chart hub and settings, drawn to match the logo: sharp lines, an orbit and a single point of light.
+- Each icon has its own short gesture when a page opens or an item is tapped. Idle icons stay still; Reduce Motion is respected.
 
 ### Improved
-- When an indicator is selected, its name has more room and every button fits on small screens.
-- Simpler Create menu in the script editor: Indicator, Strategy, Library.
+- Same arrows and section markers across Profile and hub, in light and dark theme.
 
 ### Documentation
 - README updated in 5 languages.

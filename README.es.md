@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.78.2-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.79.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.78.2 — El código de tus scripts a un toque
+### 🆕 Novedades de la 1.79.0 — Iconos nuevos, cada uno con vida propia
+
+- 🪐 Perfil, hub del gráfico y ajustes tienen una nueva familia de iconos dibujada para NexusCharts: afilados como el logo, cada uno con su órbita.
+- ✨ Cada icono tiene su gesto: la campana suena, las velas crecen, la carpeta se abre. Se mueven al abrir una página o tocar una opción, y luego descansan.
+- 🌗 Siguen el tema claro y oscuro, y se quedan quietos si activaste Reducir movimiento.
+
+### Anteriormente, en la 1.78.2 — El código de tus scripts a un toque
 
 - 🧩 Toca el nombre de un script tuyo en el gráfico y luego `</>`: se abre el editor con el código completo, listo para editar o copiar.
 - 👆 Al tocar un indicador, su nombre tiene más espacio y los botones caben siempre, también en pantallas pequeñas.
@@ -78,12 +84,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎯 El símbolo que estás mirando siempre está arriba en la rueda, aunque no esté en tu watchlist.
 - 📱 En Android la rueda de símbolos se queda abierta con un solo toque.
 
-### Anteriormente, en la 1.78.0 — 16 dibujos nuevos
+<details>
+<summary>Anteriormente, en la 1.78.0 — 16 dibujos nuevos</summary>
 
 - 🌀 Retroceso y extensión de Fibonacci, con niveles y colores editables y los precios escritos al lado.
 - 📐 Rayo, línea extendida, rayo horizontal, línea vertical, tridente de Andrews, triángulo y etiqueta de precio.
 - 📊 VWAP anclado y perfil de volumen en el rango que elijas, también en el Bar Replay.
 - 🔎 Patrones: hombro cabeza hombro, ABCD, XABCD y ondas de Elliott.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.77.2 — Términos y Privacidad más completos</summary>
@@ -100,15 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📜 Términos y Privacidad tienen el mismo estilo que la página de inicio: tema oscuro y claro, menú de idioma, índice y cambio rápido entre ambos.
 - 🧭 Nuevo pie de página con enlaces a secciones, instalación, preguntas, opiniones y páginas legales.
 - ✍️ Textos más coherentes en italiano y francés.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.77.0 — La nueva página de inicio</summary>
-
-- 🪐 Quien llega por primera vez encuentra una página de presentación: logo en 3D, un día de velas para recorrer, todas las funciones en movimiento, planes y respuestas.
-- 🌗 Está en 5 idiomas, con tema oscuro y claro, y explica cómo instalar la app en iPhone, Android y ordenador.
-- 📜 Términos y Privacidad actualizados, con puntos numerados e índice.
 
 </details>
 
@@ -285,7 +285,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.78.2):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.79.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
