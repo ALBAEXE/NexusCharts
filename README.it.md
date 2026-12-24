@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.89.2-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.89.3-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.89.2 — Indietro più fluido, e prima il tuo piano
+### 🆕 Novità della 1.89.3 — Un aspetto più pulito, con due scelte
+
+- 🫧 Trasparenza ora ha due scelte chiare, opaco e vetro, in riquadri grandi come quelli di chiaro e scuro.
+- ✏️ Nei Disegni la categoria scelta ha la piccola cometa, come in Indicatori e Watchlist.
+- 🌗 Il passaggio tra chiaro e scuro è più pulito su iPhone.
+- 🛠️ Corretto: un’ombra leggera in fondo alle pagine, e il grigio che compariva aprendo un conto di paper trading con vetro e tema chiaro.
+
+### In precedenza, nella 1.89.2 — Indietro più fluido, e prima il tuo piano
 
 - 👉 Tornare indietro col dito nell’Hub del grafico ora è stabile: la pagina resta ferma quando alzi il dito, e basta un colpetto veloce.
 - 💳 La pagina Piano si apre sul piano che hai. Se arrivi da una funzione bloccata, si apre sul piano che la sblocca.
@@ -81,13 +88,16 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📌 In Disegni, Indicatori e Watchlist le categorie restano attaccate al titolo e l’elenco non si intravede più.
 - 🛠️ Corretti: nel Bar Replay la parte coperta segue il colore del grafico, e col tema chiaro le ombre sono più leggere.
 
-### In precedenza, nella 1.89.0 — Barre di vetro e indietro con un dito
+<details>
+<summary>In precedenza, nella 1.89.0 — Barre di vetro e indietro con un dito</summary>
 
-- 🫧 Trasparenza: scegli barre e pannelli solidi, opachi o di vetro vero, nelle Impostazioni. Col vetro la pagina si piega e si sfoca mentre passa sotto la barra.
+- 🫧 Trasparenza: scegli barre e pannelli opachi o di vetro vero, nelle Impostazioni. Col vetro la pagina si piega e si sfoca mentre passa sotto la barra.
 - 👉 Trascina verso destra per tornare indietro, nel profilo e nell’Hub del grafico: la pagina di prima compare sotto il dito, e puoi ripensarci a metà.
 - 📌 Tornando indietro ritrovi il punto esatto in cui eri.
 - ⭕ Mini grafico: il cerchio che gira ora si vede tutto.
 - 🛠️ Corretti: quando il piano scende, gli alert in pausa non risultano più scattati e non vengono eliminati con quelli non attivi; watchlist, indicatori e script in pausa sono segnati in modo chiaro.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.88.0 — Un Editor più sveglio e un solo grafico in un gesto</summary>
@@ -108,17 +118,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔎 Gli errori di battitura nell’email vengono segnalati prima di inviare il codice, e le password uguali hanno un segno verde.
 - 📄 Termini di servizio e Informativa Privacy sono a portata di tocco da dove entri.
 - 🛠️ Corretti: errori che restavano dopo la correzione, scritte tagliate sui telefoni piccoli e la pagina con il telefono girato.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.86.0 — Una ruota senza fine e gli indicatori in orbita</summary>
-
-- 🎡 Ruota di simboli e timeframe: gira senza fine sotto il dito, la barra gira insieme e il grafico cambia appena ti fermi.
-- 🪐 Indicatori: ognuno di quelli accesi gira attorno al tuo strumento col suo colore. Con due grafici, ognuno ha il suo sistema.
-- 🗂️ Indicatori divisi per famiglia, con esempi veri disegnati sui prezzi dal vivo e l’anteprima dentro le impostazioni.
-- ✨ Uno stile solo in tutta l’app, fino alle finestre più piccole.
-- 🛠️ Corretti: menu che restavano aperti cambiando scheda, la chiusura anticipata degli indici tedesco ed europeo prima delle feste di fine anno e vari piccoli allineamenti.
 
 </details>
 
@@ -295,7 +294,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.2):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.3):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

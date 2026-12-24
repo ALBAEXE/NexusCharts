@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.89.2 — Smoother going back, and your plan first
+### 🆕 New in 1.89.3 — A cleaner look, down to two
+
+- 🫧 Transparency now has two clear choices, frosted and glass, shown as large tiles just like light and dark.
+- ✏️ In Drawings, the chosen category is marked by the little comet, as in Indicators and Watchlist.
+- 🌗 Switching between light and dark is cleaner on iPhone.
+- 🛠️ Fixed: a faint shadow at the bottom of the pages, and the grey tint when opening a paper trading account with glass and the light theme.
+
+### Previously in 1.89.2 — Smoother going back, and your plan first
 
 - 👉 Swiping back in the chart hub is now steady: the page stays still when you lift your finger, and a quick flick is enough.
 - 💳 The Plan page opens on the plan you have. If you come from a locked feature, it opens on the plan that unlocks it.
@@ -81,13 +88,16 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📌 In Drawings, Indicators and the Watchlist, the categories stay attached to the title and the list no longer shows through.
 - 🛠️ Fixed: in Bar Replay the covered part now follows the chart colour, and shadows are softer in the light theme.
 
-### Previously in 1.89.0 — Glass bars, and a swipe to go back
+<details>
+<summary>Previously in 1.89.0 — Glass bars, and a swipe to go back</summary>
 
-- 🫧 Transparency: choose solid, frosted or real glass for bars and panels, in Settings. With glass, the page bends and blurs as it slides under the bar.
+- 🫧 Transparency: choose frosted or real glass for bars and panels, in Settings. With glass, the page bends and blurs as it slides under the bar.
 - 👉 Swipe right to go back, in your profile and in the chart hub: the previous page appears under your finger, and you can change your mind halfway.
 - 📌 Going back takes you to the exact point you left.
 - ⭕ Mini chart: the spinning ring is now fully visible.
 - 🛠️ Fixed: when a plan goes down, paused alerts are no longer shown as triggered or deleted with the inactive ones, and paused watchlists, indicators and scripts are clearly marked.
+
+</details>
 
 <details>
 <summary>Previously in 1.88.0 — A sharper script editor, and one chart in a single move</summary>
@@ -108,17 +118,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔎 Typos in the email domain are spotted before the code is sent, and matching passwords get a green check.
 - 📄 The Terms of Service and the Privacy Policy are linked wherever you enter.
 - 🛠️ Fixed: errors that stayed on screen after being corrected, labels cut on small phones, and the layout with the phone turned sideways.
-
-</details>
-
-<details>
-<summary>Previously in 1.86.0 — A wheel that never ends, and indicators in orbit</summary>
-
-- 🎡 Symbol and timeframe wheel: it spins endlessly under your finger, the bar turns with it, and the chart changes as soon as you pause.
-- 🪐 Indicators: every active indicator orbits your instrument in its own color. With two charts, each one has its own system.
-- 🗂️ Browse indicators by family, with real examples drawn on live prices, and a live preview inside the settings.
-- ✨ One consistent style across the whole app, down to the smallest sheets.
-- 🛠️ Fixed: menus left open when changing tab, the early close of German and euro indices before year-end holidays, and several small alignment issues.
 
 </details>
 
@@ -295,7 +294,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.

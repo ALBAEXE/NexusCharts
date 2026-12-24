@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.89.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.89.2 — Flüssiger zurück, und dein Plan zuerst
+### 🆕 Neu in 1.89.3 — Klarerer Look mit zwei Optionen
+
+- 🫧 Transparenz hat jetzt zwei klare Optionen, Matt und Glas, als große Kacheln wie bei Hell und Dunkel.
+- ✏️ In den Zeichnungen trägt die gewählte Kategorie den kleinen Kometen, wie bei Indikatoren und Watchlist.
+- 🌗 Der Wechsel zwischen Hell und Dunkel ist auf dem iPhone sauberer.
+- 🛠️ Behoben: ein leichter Schatten am unteren Seitenrand und der graue Ton beim Eröffnen eines Paper-Trading-Kontos mit Glas und hellem Design.
+
+### Vorher in 1.89.2 — Flüssiger zurück, und dein Plan zuerst
 
 - 👉 Zurückwischen im Chart-Hub ist jetzt ruhig: Die Seite bleibt stehen, wenn du den Finger hebst, und ein schneller Wisch genügt.
 - 💳 Die Seite Plan öffnet sich bei dem Plan, den du hast. Kommst du von einer gesperrten Funktion, öffnet sie sich beim passenden Plan.
@@ -81,13 +88,16 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📌 In Zeichnungen, Indikatoren und Watchlist bleiben die Kategorien direkt am Titel, und die Liste scheint nicht mehr durch.
 - 🛠️ Behoben: Im Bar Replay folgt der verdeckte Teil der Chartfarbe, und im hellen Design sind die Schatten weicher.
 
-### Vorher in 1.89.0 — Leisten aus Glas und Zurück mit einem Wisch
+<details>
+<summary>Vorher in 1.89.0 — Leisten aus Glas und Zurück mit einem Wisch</summary>
 
-- 🫧 Transparenz: Wähle deckende, matte oder echte Glasleisten und -flächen in den Einstellungen. Bei Glas krümmt und verwischt sich die Seite, wenn sie unter der Leiste durchgleitet.
+- 🫧 Transparenz: Wähle matte oder echte Glasleisten und -flächen in den Einstellungen. Bei Glas krümmt und verwischt sich die Seite, wenn sie unter der Leiste durchgleitet.
 - 👉 Wische nach rechts, um zurückzugehen, im Profil und im Chart-Hub: Die vorige Seite erscheint unter deinem Finger, und du kannst es dir auf halbem Weg anders überlegen.
 - 📌 Beim Zurückgehen landest du genau dort, wo du warst.
 - ⭕ Mini-Chart: Der drehende Ring ist jetzt ganz zu sehen.
 - 🛠️ Behoben: Bei einem kleineren Plan gelten pausierte Alarme nicht mehr als ausgelöst und werden nicht mit den inaktiven gelöscht; pausierte Watchlists, Indikatoren und Skripte sind klar markiert.
+
+</details>
 
 <details>
 <summary>Vorher in 1.88.0 — Ein wacherer Editor und ein einzelner Chart mit einer Geste</summary>
@@ -108,17 +118,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔎 Tippfehler in der E-Mail-Adresse werden vor dem Senden des Codes erkannt, und gleiche Passwörter bekommen einen grünen Haken.
 - 📄 Nutzungsbedingungen und Datenschutzerklärung sind überall erreichbar, wo du eintrittst.
 - 🛠️ Behoben: Fehlermeldungen, die nach der Korrektur stehen blieben, abgeschnittene Texte auf kleinen Handys und die Seite im Querformat.
-
-</details>
-
-<details>
-<summary>Vorher in 1.86.0 — Ein endloses Rad und Indikatoren im Orbit</summary>
-
-- 🎡 Rad für Symbole und Zeiteinheiten: Es dreht sich endlos unter dem Finger, die Leiste dreht mit und der Chart wechselt, sobald du kurz anhältst.
-- 🪐 Indikatoren: Jeder aktive Indikator umkreist dein Instrument in seiner Farbe. Bei zwei Charts hat jeder sein eigenes System.
-- 🗂️ Indikatoren nach Familien, mit echten Beispielen auf Live-Kursen und einer Vorschau in den Einstellungen.
-- ✨ Ein einheitlicher Stil in der ganzen App, bis in die kleinsten Fenster.
-- 🛠️ Behoben: Menüs, die beim Wechsel des Tabs offen blieben, der vorzeitige Handelsschluss des deutschen und europäischen Index vor den Feiertagen zum Jahresende und mehrere kleine Ausrichtungsfehler.
 
 </details>
 
@@ -296,7 +295,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

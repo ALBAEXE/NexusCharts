@@ -10,11 +10,17 @@
   try{
     var S=localStorage,q=new URLSearchParams(location.search),known=false,i,go=q.get('app');
     for(i=0;i<S.length;i++)if(!/^(lang|theme|nx_errsent|nx_terms_lang|nx_privacy_lang)$/.test(S.key(i)))known=true;
+    /* 1.89.3: i browser interni dei social (Instagram, Facebook, TikTok, X...) ricordano le visite per conto loro: li' la presentazione
+       si vede sempre, tranne a chi ha fatto l'accesso e a chi in questa stessa visita e' gia' entrato nell'app */
+    if(known&&/Instagram|Barcelona|FBAN|FBAV|FB_IAB|musical_ly|TikTok|Bytedance|BytedanceWebview|Twitter|Snapchat|Pinterest|LinkedInApp/i.test(navigator.userAgent||'')){
+      var ent=false;try{ent=sessionStorage.getItem('nx_in')==='1'}catch(e){}
+      if(!S.getItem('nx_tok')&&!S.getItem('tc_fcode')&&!ent)known=false;
+    }
     var home=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: minimal-ui)').matches;
     W.NXFRESH=!known;
     W.NXLAND=!home&&(q.has('intro')||!(known||q.has('app')||q.has('piano')||q.has('desk')||/piano=/.test(location.hash)));
     if(!W.NXLAND){
-      S.setItem('nx_app','1');
+      S.setItem('nx_app','1');try{sessionStorage.setItem('nx_in','1')}catch(e){}
       if(q.has('app')){
         W.NXGO=go;
         if(go&&!S.getItem('nexuscharts.design3.onboarding'))S.setItem('nexuscharts.design3.onboarding',JSON.stringify({stato:'presentazione',quando:new Date().toISOString()}));
@@ -22,7 +28,7 @@
       }
     }else{
       if(S.getItem('theme')==='light')document.documentElement.dataset.theme='light';
-      W.NXLP=fetch('land/page.html?v=1.89.2').then(function(r){if(!r.ok)throw new Error('page '+r.status);return r.text()});
+      W.NXLP=fetch('land/page.html?v=1.89.3').then(function(r){if(!r.ok)throw new Error('page '+r.status);return r.text()});
       W.NXLP.catch(function(){});
     }
   }catch(e){W.NXLAND=false}
@@ -178,7 +184,7 @@ html,body{margin:0;background:#000}
     e=[].slice.call(d.querySelectorAll('style'));for(i=0;i<e.length;i++)document.head.appendChild(e[i]);
     var r=document.getElementById('root');if(r)r.remove();
     e=[].slice.call(d.body.childNodes);for(i=0;i<e.length;i++)document.body.appendChild(e[i]);
-    return new Promise(function(ok,no){var s=document.createElement('script');s.src='land/land.js?v=1.89.2';s.onload=ok;s.onerror=function(){no(new Error('land.js'))};document.body.appendChild(s)});
+    return new Promise(function(ok,no){var s=document.createElement('script');s.src='land/land.js?v=1.89.3';s.onload=ok;s.onerror=function(){no(new Error('land.js'))};document.body.appendChild(s)});
   }
   if(window.NXLAND){
     if(document.documentElement.dataset.theme==='light')document.getElementById('splash').style.background='#f4f5f9';

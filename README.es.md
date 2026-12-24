@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.2-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.3-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.89.2 — Volver más fluido, y primero tu plan
+### 🆕 Novedades de la 1.89.3 — Un aspecto más limpio, con dos opciones
+
+- 🫧 Transparencia tiene ahora dos opciones claras, mate y cristal, en recuadros grandes como los de claro y oscuro.
+- ✏️ En Dibujos, la categoría elegida lleva el pequeño cometa, como en Indicadores y Watchlist.
+- 🌗 El cambio entre claro y oscuro es más limpio en iPhone.
+- 🛠️ Corregido: una sombra leve al final de las páginas, y el gris que aparecía al abrir una cuenta de paper trading con cristal y tema claro.
+
+### Anteriormente, en la 1.89.2 — Volver más fluido, y primero tu plan
 
 - 👉 Volver con el dedo en el Hub del gráfico ahora es estable: la página se queda quieta al levantar el dedo, y basta un toque rápido.
 - 💳 La página Plan se abre en el plan que tienes. Si vienes de una función bloqueada, se abre en el plan que la desbloquea.
@@ -81,13 +88,16 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📌 En Dibujos, Indicadores y Watchlist las categorías quedan pegadas al título y la lista ya no se ve por detrás.
 - 🛠️ Corregido: en el Bar Replay la parte cubierta sigue el color del gráfico, y con el tema claro las sombras son más suaves.
 
-### Anteriormente, en la 1.89.0 — Barras de cristal y volver con un dedo
+<details>
+<summary>Anteriormente, en la 1.89.0 — Barras de cristal y volver con un dedo</summary>
 
-- 🫧 Transparencia: elige barras y paneles sólidos, mate o de cristal de verdad, en Ajustes. Con el cristal, la página se curva y se difumina al pasar bajo la barra.
+- 🫧 Transparencia: elige barras y paneles mate o de cristal de verdad, en Ajustes. Con el cristal, la página se curva y se difumina al pasar bajo la barra.
 - 👉 Desliza a la derecha para volver, en tu perfil y en el Hub del gráfico: la página anterior aparece bajo el dedo, y puedes cambiar de idea a mitad.
 - 📌 Al volver encuentras el punto exacto donde estabas.
 - ⭕ Mini gráfico: el círculo que gira ahora se ve entero.
 - 🛠️ Corregido: cuando baja el plan, las alertas en pausa ya no aparecen como saltadas ni se borran con las inactivas; las watchlists, los indicadores y los scripts en pausa se marcan con claridad.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.88.0 — Un editor más despierto y un solo gráfico en un gesto</summary>
@@ -108,17 +118,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔎 Los errores al escribir el correo se avisan antes de enviar el código, y las contraseñas iguales tienen una marca verde.
 - 📄 Los Términos del servicio y la Política de Privacidad están a un toque desde donde entres.
 - 🛠️ Corregido: errores que seguían en pantalla tras corregirlos, textos cortados en móviles pequeños y la página con el móvil girado.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.86.0 — Una rueda sin fin y los indicadores en órbita</summary>
-
-- 🎡 Rueda de símbolos y temporalidades: gira sin fin bajo el dedo, la barra gira con ella y el gráfico cambia en cuanto te detienes.
-- 🪐 Indicadores: cada uno de los activos orbita alrededor de tu instrumento con su color. Con dos gráficos, cada uno tiene su sistema.
-- 🗂️ Indicadores por familia, con ejemplos reales dibujados sobre precios en directo y vista previa dentro de los ajustes.
-- ✨ Un único estilo en toda la app, hasta en las ventanas más pequeñas.
-- 🛠️ Corregido: menús que quedaban abiertos al cambiar de pestaña, el cierre anticipado de los índices alemán y europeo antes de los festivos de fin de año y varios pequeños ajustes de alineación.
 
 </details>
 
@@ -295,7 +294,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.2):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.3):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
