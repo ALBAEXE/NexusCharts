@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.89.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.2-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.89.1 — Das Glas folgt deinem Chart
+### 🆕 Neu in 1.89.2 — Flüssiger zurück, und dein Plan zuerst
+
+- 👉 Zurückwischen im Chart-Hub ist jetzt ruhig: Die Seite bleibt stehen, wenn du den Finger hebst, und ein schneller Wisch genügt.
+- 💳 Die Seite Plan öffnet sich bei dem Plan, den du hast. Kommst du von einer gesperrten Funktion, öffnet sie sich beim passenden Plan.
+- 🛠️ Behoben: Der Titel des Hubs springt nicht mehr, wenn du zu wischen beginnst.
+
+### Vorher in 1.89.1 — Das Glas folgt deinem Chart
 
 - 🫧 Mit Glas folgen die Leisten auf dem Chart der Farbe des Charts und nicht dem Design der App: auf einem schwarzen Chart sind sie dunkel, auf einem weißen hell.
 - 🎨 Die Chart-Seite hat die Farbe deines Charts bis zum oberen Rand, mit jedem Hintergrund.
@@ -83,13 +89,16 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⭕ Mini-Chart: Der drehende Ring ist jetzt ganz zu sehen.
 - 🛠️ Behoben: Bei einem kleineren Plan gelten pausierte Alarme nicht mehr als ausgelöst und werden nicht mit den inaktiven gelöscht; pausierte Watchlists, Indikatoren und Skripte sind klar markiert.
 
-### Vorher in 1.88.0 — Ein wacherer Editor und ein einzelner Chart mit einer Geste
+<details>
+<summary>Vorher in 1.88.0 — Ein wacherer Editor und ein einzelner Chart mit einer Geste</summary>
 
 - ⌨️ Skript-Editor: Der Code wird beim Schreiben geprüft. Die fehlerhafte Zeile leuchtet auf, der Grund steht daneben, und das Terminal-Symbol zeigt, wie viele Fehler noch offen sind.
 - ▶️ „Zum Chart“ ist unten immer griffbereit und wird zu „Aktualisieren“, wenn das Skript schon im Chart ist.
 - ↕️ Zwei Charts: Zieh den Griff in der Mitte, um nur einen zu behalten, oder tippe ihn an und wähle, welcher bleibt.
 - 🌍 Skriptfehler werden in deiner Sprache erklärt.
 - 🛠️ Behoben: Charts, die beim Ändern der Größe verschwanden, alte study()-Skripte, die als falsch galten, eigene Methoden auf eingebauten Werten und doppelt angezeigte Fehler.
+
+</details>
 
 <details>
 <summary>Vorher in 1.87.0 — Ein klarerer Einstieg</summary>
@@ -110,17 +119,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🗂️ Indikatoren nach Familien, mit echten Beispielen auf Live-Kursen und einer Vorschau in den Einstellungen.
 - ✨ Ein einheitlicher Stil in der ganzen App, bis in die kleinsten Fenster.
 - 🛠️ Behoben: Menüs, die beim Wechsel des Tabs offen blieben, der vorzeitige Handelsschluss des deutschen und europäischen Index vor den Feiertagen zum Jahresende und mehrere kleine Ausrichtungsfehler.
-
-</details>
-
-<details>
-<summary>Vorher in 1.85.0 — Layouts mit Miniaturen und ein fertiger Chart-Hub</summary>
-
-- 🗂️ Layouts: eine einzige Seite zum Speichern, Öffnen und Umbenennen, mit einer Miniatur jedes Charts.
-- 🔔 Alarme: Zieh die Linie im Chart oder nutze die schnellen Prozentwerte; du siehst immer den Abstand zum Preis.
-- ⚖️ Vergleichen: alle Instrumente nach Kategorie, mit beiden Linien in Prozent.
-- 🔎 Symboldetails und technische Analyse: kürzere Seiten, der Chart des gewählten Zeitraums und ein Punkt mit dem Urteil bei den wichtigsten Zeiteinheiten.
-- 🛠️ Behoben: Ein Tipp auf das aktive Layout verwirft nicht mehr die letzten Änderungen.
 
 </details>
 
@@ -298,7 +296,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.2):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

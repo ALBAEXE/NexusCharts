@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.89.1 — El cristal sigue tu gráfico
+### 🆕 Novedades de la 1.89.2 — Volver más fluido, y primero tu plan
+
+- 👉 Volver con el dedo en el Hub del gráfico ahora es estable: la página se queda quieta al levantar el dedo, y basta un toque rápido.
+- 💳 La página Plan se abre en el plan que tienes. Si vienes de una función bloqueada, se abre en el plan que la desbloquea.
+- 🛠️ Corregido: el título del Hub ya no salta al empezar a deslizar.
+
+### Anteriormente, en la 1.89.1 — El cristal sigue tu gráfico
 
 - 🫧 Con el cristal, las barras del gráfico siguen el color del gráfico y no el tema de la app: sobre un gráfico negro son oscuras, sobre uno blanco son claras.
 - 🎨 La página del gráfico tiene el color de tu gráfico hasta el borde superior, con cualquier fondo.
@@ -83,13 +89,16 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⭕ Mini gráfico: el círculo que gira ahora se ve entero.
 - 🛠️ Corregido: cuando baja el plan, las alertas en pausa ya no aparecen como saltadas ni se borran con las inactivas; las watchlists, los indicadores y los scripts en pausa se marcan con claridad.
 
-### Anteriormente, en la 1.88.0 — Un editor más despierto y un solo gráfico en un gesto
+<details>
+<summary>Anteriormente, en la 1.88.0 — Un editor más despierto y un solo gráfico en un gesto</summary>
 
 - ⌨️ Editor de scripts: el código se revisa mientras escribes. La línea con el error se ilumina con el motivo al lado, y el icono del terminal dice cuántos errores quedan.
 - ▶️ «Al gráfico» está siempre a mano abajo, y pasa a «Actualizar» cuando el script ya está puesto.
 - ↕️ Dos gráficos: arrastra el tirador del centro para dejar uno solo, o tócalo y elige cuál se queda.
 - 🌍 Los errores de los scripts se explican en tu idioma.
 - 🛠️ Corregido: gráficos que desaparecían al cambiar de tamaño, scripts antiguos con study() dados por erróneos, métodos propios sobre valores integrados y el mismo error escrito dos veces.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.87.0 — Una entrada más clara</summary>
@@ -110,17 +119,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🗂️ Indicadores por familia, con ejemplos reales dibujados sobre precios en directo y vista previa dentro de los ajustes.
 - ✨ Un único estilo en toda la app, hasta en las ventanas más pequeñas.
 - 🛠️ Corregido: menús que quedaban abiertos al cambiar de pestaña, el cierre anticipado de los índices alemán y europeo antes de los festivos de fin de año y varios pequeños ajustes de alineación.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.85.0 — Diseños con miniaturas y un centro del gráfico completo</summary>
-
-- 🗂️ Diseños: una sola página para guardar, abrir y renombrar, con la miniatura de cada gráfico.
-- 🔔 Alertas: arrastra la línea en el gráfico o usa los porcentajes rápidos; siempre ves cuánto falta para el precio.
-- ⚖️ Comparar: todos los instrumentos, por categoría, con las dos líneas en porcentaje.
-- 🔎 Detalles del símbolo y Técnicos: páginas más cortas, el gráfico del período que eliges y un punto con el veredicto en las temporalidades principales.
-- 🛠️ Corregido: tocar el diseño en uso ya no descarta los últimos cambios.
 
 </details>
 
@@ -297,7 +295,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

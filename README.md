@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.89.1 — Glass that follows your chart
+### 🆕 New in 1.89.2 — Smoother going back, and your plan first
+
+- 👉 Swiping back in the chart hub is now steady: the page stays still when you lift your finger, and a quick flick is enough.
+- 💳 The Plan page opens on the plan you have. If you come from a locked feature, it opens on the plan that unlocks it.
+- 🛠️ Fixed: the hub title no longer jumps when you start the swipe.
+
+### Previously in 1.89.1 — Glass that follows your chart
 
 - 🫧 With glass, the bars on the chart now follow the colour of your chart, not the app theme: on a black chart they are dark, on a white one they are light.
 - 🎨 The chart page takes the colour of your chart all the way to the top edge, with any background.
@@ -83,13 +89,16 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⭕ Mini chart: the spinning ring is now fully visible.
 - 🛠️ Fixed: when a plan goes down, paused alerts are no longer shown as triggered or deleted with the inactive ones, and paused watchlists, indicators and scripts are clearly marked.
 
-### Previously in 1.88.0 — A sharper script editor, and one chart in a single move
+<details>
+<summary>Previously in 1.88.0 — A sharper script editor, and one chart in a single move</summary>
 
 - ⌨️ Script editor: your code is checked while you type. The wrong line lights up with the reason next to it, and the terminal icon shows how many errors are left.
 - ▶️ “Add to chart” is always one tap away at the bottom of the editor, and it becomes “Update” when the script is already on the chart.
 - ↕️ Two charts: drag the handle between them to keep just one, or tap it and choose which one stays.
 - 🌍 Script errors are now explained in your language.
 - 🛠️ Fixed: charts going blank while changing size, older study() scripts reported as wrong, custom methods on built-in values, and the same error listed twice.
+
+</details>
 
 <details>
 <summary>Previously in 1.87.0 — A clearer way in</summary>
@@ -110,17 +119,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🗂️ Browse indicators by family, with real examples drawn on live prices, and a live preview inside the settings.
 - ✨ One consistent style across the whole app, down to the smallest sheets.
 - 🛠️ Fixed: menus left open when changing tab, the early close of German and euro indices before year-end holidays, and several small alignment issues.
-
-</details>
-
-<details>
-<summary>Previously in 1.85.0 — Layouts with thumbnails, and a finished Chart hub</summary>
-
-- 🗂️ Layouts: one page to save, open and rename, with a thumbnail of each chart.
-- 🔔 Alerts: drag the line on the chart or use quick percentages; you always see the distance from the price.
-- ⚖️ Compare: every instrument, by category, with the two lines in percent.
-- 🔎 Symbol details and Technicals: shorter pages, the chart of the period you choose, and a verdict dot on the main timeframes.
-- 🛠️ Fixed: tapping the layout in use no longer discards your latest changes.
 
 </details>
 
@@ -297,7 +295,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.

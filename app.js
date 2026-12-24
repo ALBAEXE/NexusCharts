@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.89.1'
+const VERSION='1.89.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -18361,7 +18361,9 @@ txt()}if(x<1)b._raf=requestAnimationFrame(f)
 else{b.textContent=eur(to)
 b._raf=0}})(t0)
 var fx=[{filter:'blur(0)',opacity:1,transform:'none'},{filter:'blur(7px)',opacity:.35,transform:'translateY(-3px) scale(.97)',offset:.45},{filter:'blur(0)',opacity:1,transform:'none'}];[b,sp].forEach((function(el){el.animate(fx,{duration:D,easing:'ease-in-out'})}))
-em.animate([{filter:'blur(0)',opacity:1},{filter:'blur(6px)',opacity:0,offset:.5},{filter:'blur(0)',opacity:1}],{duration:D,easing:'ease-in-out'})}))}function page(p){try{loadPrices(3e4)}catch(e){}pfSub(p,P('row'))
+em.animate([{filter:'blur(0)',opacity:1},{filter:'blur(6px)',opacity:0,offset:.5},{filter:'blur(0)',opacity:1}],{duration:D,easing:'ease-in-out'})}))}document.addEventListener('click',(function(e){var g=e.target&&e.target.closest&&e.target.closest('#nxlks .go'),b=g&&g.closest('.bx')
+if(b)window.NXPLGO={k:b.classList.contains('pre')?'pre':'adv',t:Date.now()}}),true)
+function page(p){try{loadPrices(3e4)}catch(e){}pfSub(p,P('row'))
 try{var bk=p.querySelector('.pfback')
 if(bk){bk.lastChild.textContent={it:'Account',en:'Account',es:'Cuenta',fr:'Compte',de:'Konto'}[lang]||'Account'
 bk.onclick=function(){PF.page='account'
@@ -18478,7 +18480,8 @@ function mark(){var c=car.scrollLeft+car.clientWidth/2,best=0,bd=1e9;[].forEach.
 if(dd<bd){bd=dd
 best=i}}));[].forEach.call(dots.children,(function(d,i){d.classList.toggle('on',i===best)}))}car.addEventListener('scroll',(function(){if(car._t)cancelAnimationFrame(car._t)
 car._t=requestAnimationFrame(mark)}),{passive:true})
-var startK='pre'
+var wk=window.NXPLGO
+var startK=wk&&Date.now()-wk.t<4e3?wk.k:ks.indexOf(cur)>=0?cur:'free'
 car._cx=CARX
 requestAnimationFrame((function(){try{car._r=1
 if(car._cx!=null){car.scrollLeft=car._cx
@@ -22250,7 +22253,7 @@ applyLang=function(){const r=o.apply(this,arguments)
 try{dress()}catch(e){}return r}}catch(e){}if(B.classList.contains('mc2'))dress()})();(function(){const pf=document.getElementById('pf-screen'),hub=document.getElementById('hub'),hb=document.getElementById('hubbody'),ht=document.getElementById('hubtitle'),hl=document.getElementById('hubleft')
 if(!pf||!hub||!hb)return
 const st=document.createElement('style')
-st.textContent='body .nxbk-u.nxbk-u{z-index:0!important;pointer-events:none!important;will-change:transform;transition:none!important;animation:none!important}'+'body .nxbk-l.nxbk-l{z-index:1!important;background-color:var(--bg)!important;box-shadow:-14px 0 34px rgba(0,0,0,.32);will-change:transform;transition:none!important;animation:none!important;overflow-x:hidden!important;pointer-events:none}'+'.nxbk-d{position:fixed;z-index:0;background:#000;opacity:0;pointer-events:none}'+'body #hubbody.nxbk-l.nxbk-l{background:transparent!important;box-shadow:none;position:absolute!important;margin:0!important;box-sizing:border-box}#hub.nxbk-h{overflow:hidden!important}.nxbk-t{pointer-events:none}'
+st.textContent='body .nxbk-u.nxbk-u{z-index:0!important;pointer-events:none!important;will-change:transform;transition:none!important;animation:none!important}'+'body .nxbk-l.nxbk-l{z-index:1!important;background-color:var(--bg)!important;box-shadow:-14px 0 34px rgba(0,0,0,.32);will-change:transform;transition:none!important;animation:none!important;overflow-x:hidden!important;pointer-events:none}'+'.nxbk-d{position:fixed;z-index:0;background:#000;opacity:0;pointer-events:none}'+'body #hubbody.nxbk-l.nxbk-l{background:transparent!important;box-shadow:none;position:absolute!important;margin:0!important;box-sizing:border-box}#hub.nxbk-h{overflow:hidden!important}body #hub.nxbk-n.nxbk-n>*{animation:none!important}.nxbk-t{pointer-events:none}'
 document.head.appendChild(st)
 const A=[{n:'pf',el:pf,box:pf,on:()=>tab==='pf'&&!pf.hidden,key:()=>[PF.page||'',PF.lgSec||'',PF.accStep||''].join('|'),root:()=>!PF.page,btn:()=>{const b=pf.querySelector('.pfback')
 return b&&b.offsetWidth?b:null},S:[],save:()=>({...PF}),load:o=>{for(const k in PF)if(!(k in o))delete PF[k]
@@ -22263,6 +22266,7 @@ hl.style.visibility=o.v
 hl.setAttribute('aria-label',o.a||'');[...hub.children].forEach((x=>{if(!o.c.includes(x))x.remove()}))
 o.c.forEach(((x,i)=>{if(!x.isConnected)hub.insertBefore(x,o.c.slice(i+1).find((y=>y.isConnected))||null)}))}}]
 let busy=false,g=null,touched=0
+new MutationObserver((()=>{if(hub.hidden)hub.classList.remove('nxbk-n')})).observe(hub,{attributes:true,attributeFilter:['hidden']})
 function watch(a){if(!a.on()||busy||g&&g.go)return
 const k=a.key(),y=a.el.scrollTop
 let done=false
@@ -22319,7 +22323,8 @@ g.y=el.scrollTop
 g.o=a.save()
 g.c=el.className
 g.W=r.width
-if(h){const c=n=>{const t=n.cloneNode(true)
+if(h){hub.classList.add('nxbk-n')
+const c=n=>{const t=n.cloneNode(true)
 t.removeAttribute('id')
 t.classList.add('nxbk-t')
 const s=getComputedStyle(n);['color','font','letterSpacing','textAlign','background','borderRadius','border','display','alignItems','justifyContent','padding','whiteSpace','overflow','textOverflow','boxSizing'].forEach((p=>{t.style[p]=s[p]}))
@@ -22329,7 +22334,13 @@ v.style.height=z.height}))
 t.style.cssText+=';position:absolute;margin:0;left:'+n.offsetLeft+'px;top:'+n.offsetTop+'px;width:'+n.offsetWidth+'px;height:'+n.offsetHeight+'px'
 n.after(t)
 return t}
-g.t=[[c(ht),ht],[c(hl),hl]]}const top=g.top=el.cloneNode(false)
+let y=0
+try{const q=document.createRange()
+q.selectNodeContents(ht)
+y=q.getBoundingClientRect().top-ht.getBoundingClientRect().top}catch(_){}const tt=c(ht)
+tt.style.padding='0'
+tt.style.paddingTop=y.toFixed(2)+'px'
+g.t=[[tt,ht],[c(hl),hl]]}const top=g.top=el.cloneNode(false)
 top.classList.remove('pfin','pfout')
 top.classList.add('nxbk-l')
 top.setAttribute('aria-hidden','true')
@@ -22361,7 +22372,9 @@ if(g.d)g.d.style.opacity=(.38*(1-p)).toFixed(3)
 if(g.t){a.el.style.clipPath='inset(0 '+Math.max(0,W-x+s).toFixed(1)+'px 0 0)'
 a.el.style.opacity=(.35+.65*p).toFixed(2)
 g.t.forEach((([o,n])=>{o.style.opacity=Math.max(0,1-p*2.4).toFixed(2)
-n.style.opacity=Math.max(0,p*2.4-1.4).toFixed(2)}))}say(x)}const keep=e=>{e.style.willChange='transform'
+const q=Math.max(0,p*2.4-1.4)
+if(n===ht)n.style.color='color-mix(in srgb,var(--fg) '+(q*100).toFixed(0)+'%,transparent)'
+else n.style.opacity=q.toFixed(2)}))}say(x)}const keep=e=>{e.style.willChange='transform'
 clearTimeout(e._bk)
 e._bk=setTimeout((()=>{if(!e.classList.contains('nxbk-u'))e.style.willChange=''}),1600)}
 function tidy(q){const e=q.a.el
@@ -22370,7 +22383,7 @@ e.classList.remove('nxbk-u')
 e.style.transform=e.style.clipPath=e.style.opacity=''
 if(q.d)q.d.remove()
 if(q.t)q.t.forEach((([o,n])=>{o.remove()
-n.style.opacity=''}))
+n.style.opacity=n.style.color=''}))
 hub.classList.remove('nxbk-h')
 q.top.remove()
 busy=false
@@ -22454,7 +22467,7 @@ if([...e.touches].some((t=>t.identifier===g.id)))return
 e.stopPropagation()
 busy=true
 if(g.nx!=null)g.x=g.nx
-const v=e.timeStamp-g.lt>90?0:g.sp,ok=e.type==='touchend'&&(v>.35&&g.x>18||v>-.25&&g.x>g.W*.38)
+const v=e.timeStamp-g.lt>110?0:g.sp,ok=e.type==='touchend'&&(v>.25&&g.x>14||v>-.25&&g.x>g.W*.38)
 if(ok){try{haptic()}catch(_){}anim(g.W+16,Math.max(120,Math.min(280,(g.W-g.x)/Math.max(1.4,v))),done)}else{cover(g)
 anim(0,Math.max(120,Math.min(240,g.x*1.1)),undo)}}
 document.addEventListener('touchstart',(e=>{touched++

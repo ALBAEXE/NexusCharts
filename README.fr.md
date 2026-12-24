@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.2-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.89.1 — Le verre suit ton graphique
+### 🆕 Nouveautés de la 1.89.2 — Un retour plus fluide, et ta formule d’abord
+
+- 👉 Revenir en arrière du doigt dans le Hub du graphique est maintenant stable : la page reste immobile quand tu lèves le doigt, et un petit geste rapide suffit.
+- 💳 La page Formule s’ouvre sur la formule que tu as. Si tu viens d’une fonction verrouillée, elle s’ouvre sur la formule qui la débloque.
+- 🛠️ Corrigé : le titre du Hub ne saute plus quand tu commences à glisser.
+
+### Auparavant, dans la 1.89.1 — Le verre suit ton graphique
 
 - 🫧 Avec le verre, les barres du graphique suivent la couleur du graphique et non le thème de l’app : sombres sur un graphique noir, claires sur un graphique blanc.
 - 🎨 La page du graphique prend la couleur de ton graphique jusqu’au bord supérieur, avec n’importe quel fond.
@@ -83,13 +89,16 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ⭕ Mini graphique : le cercle qui tourne est maintenant entièrement visible.
 - 🛠️ Corrigé : quand le forfait baisse, les alertes en pause ne sont plus affichées comme déclenchées ni supprimées avec les inactives ; watchlists, indicateurs et scripts en pause sont clairement signalés.
 
-### Auparavant, dans la 1.88.0 — Un éditeur plus vif et un seul graphique en un geste
+<details>
+<summary>Auparavant, dans la 1.88.0 — Un éditeur plus vif et un seul graphique en un geste</summary>
 
 - ⌨️ Éditeur de scripts : le code est vérifié pendant que tu écris. La ligne fautive s’allume avec la raison à côté, et l’icône du terminal indique combien d’erreurs il reste.
 - ▶️ « Au graphique » est toujours à portée de doigt en bas, et devient « Actualiser » quand le script y est déjà.
 - ↕️ Deux graphiques : fais glisser la poignée du milieu pour n’en garder qu’un, ou touche-la et choisis lequel reste.
 - 🌍 Les erreurs des scripts sont expliquées dans ta langue.
 - 🛠️ Corrigé : des graphiques qui disparaissaient en changeant de taille, d’anciens scripts study() signalés à tort, les méthodes personnelles sur les valeurs intégrées et la même erreur affichée deux fois.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.87.0 — Une entrée plus claire</summary>
@@ -110,17 +119,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🗂️ Indicateurs par famille, avec de vrais exemples dessinés sur les prix en direct et un aperçu dans les réglages.
 - ✨ Un seul style dans toute l’app, jusqu’aux plus petites fenêtres.
 - 🛠️ Corrigé : des menus qui restaient ouverts en changeant d’onglet, la clôture anticipée des indices allemand et européen avant les fêtes de fin d’année et plusieurs petits alignements.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.85.0 — Des mises en page avec miniatures et un hub du graphique complet</summary>
-
-- 🗂️ Mises en page : une seule page pour enregistrer, ouvrir et renommer, avec la miniature de chaque graphique.
-- 🔔 Alertes : fais glisser la ligne sur le graphique ou utilise les pourcentages rapides ; tu vois toujours la distance au prix.
-- ⚖️ Comparer : tous les instruments, par catégorie, avec les deux lignes en pourcentage.
-- 🔎 Détails du symbole et Techniques : des pages plus courtes, le graphique de la période choisie et un point avec le verdict sur les principales unités de temps.
-- 🛠️ Corrigé : toucher la mise en page utilisée ne fait plus perdre les derniers changements.
 
 </details>
 
@@ -297,7 +295,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.89.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.89.2) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

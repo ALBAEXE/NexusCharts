@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.89.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.89.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.89.1 — Il vetro segue il tuo grafico
+### 🆕 Novità della 1.89.2 — Indietro più fluido, e prima il tuo piano
+
+- 👉 Tornare indietro col dito nell’Hub del grafico ora è stabile: la pagina resta ferma quando alzi il dito, e basta un colpetto veloce.
+- 💳 La pagina Piano si apre sul piano che hai. Se arrivi da una funzione bloccata, si apre sul piano che la sblocca.
+- 🛠️ Corretto: il titolo dell’Hub non salta più quando inizi a trascinare.
+
+### In precedenza, nella 1.89.1 — Il vetro segue il tuo grafico
 
 - 🫧 Col vetro, le barre sul grafico seguono il colore del grafico e non il tema dell’app: su un grafico nero sono scure, su uno bianco sono chiare.
 - 🎨 La pagina del grafico ha il colore del tuo grafico fino al bordo in alto, con qualsiasi sfondo.
@@ -83,13 +89,16 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⭕ Mini grafico: il cerchio che gira ora si vede tutto.
 - 🛠️ Corretti: quando il piano scende, gli alert in pausa non risultano più scattati e non vengono eliminati con quelli non attivi; watchlist, indicatori e script in pausa sono segnati in modo chiaro.
 
-### In precedenza, nella 1.88.0 — Un Editor più sveglio e un solo grafico in un gesto
+<details>
+<summary>In precedenza, nella 1.88.0 — Un Editor più sveglio e un solo grafico in un gesto</summary>
 
 - ⌨️ Editor script: il codice viene controllato mentre scrivi. La riga sbagliata si accende con il motivo accanto, e l’icona del terminale dice quanti errori restano.
 - ▶️ «Sul grafico» è sempre a portata di dito in basso, e diventa «Aggiorna» quando lo script c’è già.
 - ↕️ Due grafici: trascina la maniglia al centro per tenerne uno solo, oppure toccala e scegli quale resta.
 - 🌍 Gli errori degli script sono spiegati nella tua lingua.
 - 🛠️ Corretti: grafici che sparivano mentre cambiavano misura, vecchi script con study() dati per sbagliati, metodi personali sui valori integrati e lo stesso errore scritto due volte.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.87.0 — Un ingresso più chiaro</summary>
@@ -110,17 +119,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🗂️ Indicatori divisi per famiglia, con esempi veri disegnati sui prezzi dal vivo e l’anteprima dentro le impostazioni.
 - ✨ Uno stile solo in tutta l’app, fino alle finestre più piccole.
 - 🛠️ Corretti: menu che restavano aperti cambiando scheda, la chiusura anticipata degli indici tedesco ed europeo prima delle feste di fine anno e vari piccoli allineamenti.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.85.0 — Layout con le miniature e un Hub del grafico completo</summary>
-
-- 🗂️ Layout: una pagina sola per salvare, aprire e rinominare, con la miniatura di ogni grafico.
-- 🔔 Alert: trascini la linea sul grafico o usi le scelte rapide in percentuale; vedi sempre quanto manca al prezzo.
-- ⚖️ Confronta: tutti gli strumenti, divisi per categoria, con le due linee in percentuale.
-- 🔎 Dettagli simbolo e Tecnici: pagine più corte, il grafico del periodo che scegli e un pallino col giudizio sui timeframe principali.
-- 🛠️ Corretto: toccare il layout in uso non fa più perdere le ultime modifiche.
 
 </details>
 
@@ -297,7 +295,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
