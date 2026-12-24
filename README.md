@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.4-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.89.3 — A cleaner look, down to two
+### 🆕 New in 1.89.4 — Exact hours for the last days of the year
+
+- 🕐 The early closes of 24 and 31 December are now exact for French and UK indices, oil, gas and US stocks, every year.
+- 🪐 The market page shows closing times to the minute, instead of rounding them to the quarter hour.
+
+### Previously in 1.89.3 — A cleaner look, down to two
 
 - 🫧 Transparency now has two clear choices, frosted and glass, shown as large tiles just like light and dark.
 - ✏️ In Drawings, the chosen category is marked by the little comet, as in Indicators and Watchlist.
@@ -80,13 +85,16 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 💳 The Plan page opens on the plan you have. If you come from a locked feature, it opens on the plan that unlocks it.
 - 🛠️ Fixed: the hub title no longer jumps when you start the swipe.
 
-### Previously in 1.89.1 — Glass that follows your chart
+<details>
+<summary>Previously in 1.89.1 — Glass that follows your chart</summary>
 
 - 🫧 With glass, the bars on the chart now follow the colour of your chart, not the app theme: on a black chart they are dark, on a white one they are light.
 - 🎨 The chart page takes the colour of your chart all the way to the top edge, with any background.
 - 📈 Paper trading, plans and the other panels now follow the Transparency setting too.
 - 📌 In Drawings, Indicators and the Watchlist, the categories stay attached to the title and the list no longer shows through.
 - 🛠️ Fixed: in Bar Replay the covered part now follows the chart colour, and shadows are softer in the light theme.
+
+</details>
 
 <details>
 <summary>Previously in 1.89.0 — Glass bars, and a swipe to go back</summary>
@@ -107,17 +115,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ↕️ Two charts: drag the handle between them to keep just one, or tap it and choose which one stays.
 - 🌍 Script errors are now explained in your language.
 - 🛠️ Fixed: charts going blank while changing size, older study() scripts reported as wrong, custom methods on built-in values, and the same error listed twice.
-
-</details>
-
-<details>
-<summary>Previously in 1.87.0 — A clearer way in</summary>
-
-- 🚪 New sign-in, sign-up and friend code screens: each path has its own color, so you know where to tap at first glance.
-- ✉️ The email code now accepts pasted text and spaces, and it waits for you if you leave the app to check your inbox.
-- 🔎 Typos in the email domain are spotted before the code is sent, and matching passwords get a green check.
-- 📄 The Terms of Service and the Privacy Policy are linked wherever you enter.
-- 🛠️ Fixed: errors that stayed on screen after being corrected, labels cut on small phones, and the layout with the phone turned sideways.
 
 </details>
 
@@ -294,7 +291,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.3):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.4):
 
 - **First number**: big changes.
 - **Middle number**: new features.

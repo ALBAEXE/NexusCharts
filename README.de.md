@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.89.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.4-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.89.3 — Klarerer Look mit zwei Optionen
+### 🆕 Neu in 1.89.4 — Genaue Zeiten für die letzten Tage des Jahres
+
+- 🕐 Der frühere Handelsschluss am 24. und 31. Dezember ist jetzt genau: für den französischen und britischen Index, Öl, Gas und US-Aktien, jedes Jahr.
+- 🪐 Die Marktseite zeigt die genaue Schlusszeit, statt sie auf die Viertelstunde zu runden.
+
+### Vorher in 1.89.3 — Klarerer Look mit zwei Optionen
 
 - 🫧 Transparenz hat jetzt zwei klare Optionen, Matt und Glas, als große Kacheln wie bei Hell und Dunkel.
 - ✏️ In den Zeichnungen trägt die gewählte Kategorie den kleinen Kometen, wie bei Indikatoren und Watchlist.
@@ -80,13 +85,16 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 💳 Die Seite Plan öffnet sich bei dem Plan, den du hast. Kommst du von einer gesperrten Funktion, öffnet sie sich beim passenden Plan.
 - 🛠️ Behoben: Der Titel des Hubs springt nicht mehr, wenn du zu wischen beginnst.
 
-### Vorher in 1.89.1 — Das Glas folgt deinem Chart
+<details>
+<summary>Vorher in 1.89.1 — Das Glas folgt deinem Chart</summary>
 
 - 🫧 Mit Glas folgen die Leisten auf dem Chart der Farbe des Charts und nicht dem Design der App: auf einem schwarzen Chart sind sie dunkel, auf einem weißen hell.
 - 🎨 Die Chart-Seite hat die Farbe deines Charts bis zum oberen Rand, mit jedem Hintergrund.
 - 📈 Auch Paper Trading, Pläne und die anderen Flächen folgen der Transparenz.
 - 📌 In Zeichnungen, Indikatoren und Watchlist bleiben die Kategorien direkt am Titel, und die Liste scheint nicht mehr durch.
 - 🛠️ Behoben: Im Bar Replay folgt der verdeckte Teil der Chartfarbe, und im hellen Design sind die Schatten weicher.
+
+</details>
 
 <details>
 <summary>Vorher in 1.89.0 — Leisten aus Glas und Zurück mit einem Wisch</summary>
@@ -107,17 +115,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ↕️ Zwei Charts: Zieh den Griff in der Mitte, um nur einen zu behalten, oder tippe ihn an und wähle, welcher bleibt.
 - 🌍 Skriptfehler werden in deiner Sprache erklärt.
 - 🛠️ Behoben: Charts, die beim Ändern der Größe verschwanden, alte study()-Skripte, die als falsch galten, eigene Methoden auf eingebauten Werten und doppelt angezeigte Fehler.
-
-</details>
-
-<details>
-<summary>Vorher in 1.87.0 — Ein klarerer Einstieg</summary>
-
-- 🚪 Neue Seiten für Anmeldung, Registrierung und Freundescode: Jeder Weg hat seine Farbe, du siehst sofort, wo du tippen musst.
-- ✉️ Der E-Mail-Code lässt sich auch mit Text und Leerzeichen einfügen und wartet auf dich, wenn du die App zum Lesen verlässt.
-- 🔎 Tippfehler in der E-Mail-Adresse werden vor dem Senden des Codes erkannt, und gleiche Passwörter bekommen einen grünen Haken.
-- 📄 Nutzungsbedingungen und Datenschutzerklärung sind überall erreichbar, wo du eintrittst.
-- 🛠️ Behoben: Fehlermeldungen, die nach der Korrektur stehen blieben, abgeschnittene Texte auf kleinen Handys und die Seite im Querformat.
 
 </details>
 
@@ -295,7 +292,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.3):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.4):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

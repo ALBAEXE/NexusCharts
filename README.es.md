@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.3-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.4-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.89.3 — Un aspecto más limpio, con dos opciones
+### 🆕 Novedades de la 1.89.4 — Horarios exactos para los últimos días del año
+
+- 🕐 Los cierres anticipados del 24 y el 31 de diciembre ya son exactos para los índices francés e inglés, el petróleo, el gas y las acciones de EE. UU., cada año.
+- 🪐 La ficha del mercado muestra la hora exacta de cierre, sin redondearla al cuarto de hora.
+
+### Anteriormente, en la 1.89.3 — Un aspecto más limpio, con dos opciones
 
 - 🫧 Transparencia tiene ahora dos opciones claras, mate y cristal, en recuadros grandes como los de claro y oscuro.
 - ✏️ En Dibujos, la categoría elegida lleva el pequeño cometa, como en Indicadores y Watchlist.
@@ -80,13 +85,16 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 💳 La página Plan se abre en el plan que tienes. Si vienes de una función bloqueada, se abre en el plan que la desbloquea.
 - 🛠️ Corregido: el título del Hub ya no salta al empezar a deslizar.
 
-### Anteriormente, en la 1.89.1 — El cristal sigue tu gráfico
+<details>
+<summary>Anteriormente, en la 1.89.1 — El cristal sigue tu gráfico</summary>
 
 - 🫧 Con el cristal, las barras del gráfico siguen el color del gráfico y no el tema de la app: sobre un gráfico negro son oscuras, sobre uno blanco son claras.
 - 🎨 La página del gráfico tiene el color de tu gráfico hasta el borde superior, con cualquier fondo.
 - 📈 También el paper trading, los planes y los demás paneles siguen la Transparencia.
 - 📌 En Dibujos, Indicadores y Watchlist las categorías quedan pegadas al título y la lista ya no se ve por detrás.
 - 🛠️ Corregido: en el Bar Replay la parte cubierta sigue el color del gráfico, y con el tema claro las sombras son más suaves.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.89.0 — Barras de cristal y volver con un dedo</summary>
@@ -107,17 +115,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ↕️ Dos gráficos: arrastra el tirador del centro para dejar uno solo, o tócalo y elige cuál se queda.
 - 🌍 Los errores de los scripts se explican en tu idioma.
 - 🛠️ Corregido: gráficos que desaparecían al cambiar de tamaño, scripts antiguos con study() dados por erróneos, métodos propios sobre valores integrados y el mismo error escrito dos veces.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.87.0 — Una entrada más clara</summary>
-
-- 🚪 Nuevas pantallas de acceso, registro y código amigo: cada camino tiene su color, y sabes al instante dónde tocar.
-- ✉️ El código del correo se puede pegar también con texto y espacios, y te espera si sales de la app para leerlo.
-- 🔎 Los errores al escribir el correo se avisan antes de enviar el código, y las contraseñas iguales tienen una marca verde.
-- 📄 Los Términos del servicio y la Política de Privacidad están a un toque desde donde entres.
-- 🛠️ Corregido: errores que seguían en pantalla tras corregirlos, textos cortados en móviles pequeños y la página con el móvil girado.
 
 </details>
 
@@ -294,7 +291,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.3):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.4):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

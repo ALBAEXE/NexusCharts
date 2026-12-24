@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.89.3-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.89.4-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.89.3 — Un aspetto più pulito, con due scelte
+### 🆕 Novità della 1.89.4 — Orari precisi per gli ultimi giorni dell’anno
+
+- 🕐 Le chiusure anticipate del 24 e del 31 dicembre ora sono precise per indice francese e inglese, petrolio, gas e azioni USA, ogni anno.
+- 🪐 La scheda del mercato mostra l’ora di chiusura esatta, senza arrotondarla al quarto d’ora.
+
+### In precedenza, nella 1.89.3 — Un aspetto più pulito, con due scelte
 
 - 🫧 Trasparenza ora ha due scelte chiare, opaco e vetro, in riquadri grandi come quelli di chiaro e scuro.
 - ✏️ Nei Disegni la categoria scelta ha la piccola cometa, come in Indicatori e Watchlist.
@@ -80,13 +85,16 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 💳 La pagina Piano si apre sul piano che hai. Se arrivi da una funzione bloccata, si apre sul piano che la sblocca.
 - 🛠️ Corretto: il titolo dell’Hub non salta più quando inizi a trascinare.
 
-### In precedenza, nella 1.89.1 — Il vetro segue il tuo grafico
+<details>
+<summary>In precedenza, nella 1.89.1 — Il vetro segue il tuo grafico</summary>
 
 - 🫧 Col vetro, le barre sul grafico seguono il colore del grafico e non il tema dell’app: su un grafico nero sono scure, su uno bianco sono chiare.
 - 🎨 La pagina del grafico ha il colore del tuo grafico fino al bordo in alto, con qualsiasi sfondo.
 - 📈 Anche il paper trading, i piani e gli altri pannelli seguono la Trasparenza.
 - 📌 In Disegni, Indicatori e Watchlist le categorie restano attaccate al titolo e l’elenco non si intravede più.
 - 🛠️ Corretti: nel Bar Replay la parte coperta segue il colore del grafico, e col tema chiaro le ombre sono più leggere.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.89.0 — Barre di vetro e indietro con un dito</summary>
@@ -107,17 +115,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ↕️ Due grafici: trascina la maniglia al centro per tenerne uno solo, oppure toccala e scegli quale resta.
 - 🌍 Gli errori degli script sono spiegati nella tua lingua.
 - 🛠️ Corretti: grafici che sparivano mentre cambiavano misura, vecchi script con study() dati per sbagliati, metodi personali sui valori integrati e lo stesso errore scritto due volte.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.87.0 — Un ingresso più chiaro</summary>
-
-- 🚪 Nuove schermate di accesso, registrazione e codice amico: ogni strada ha il suo colore, così capisci subito dove toccare.
-- ✉️ Il codice via email si può incollare anche con testo e spazi, e ti aspetta se esci dall’app per leggere la posta.
-- 🔎 Gli errori di battitura nell’email vengono segnalati prima di inviare il codice, e le password uguali hanno un segno verde.
-- 📄 Termini di servizio e Informativa Privacy sono a portata di tocco da dove entri.
-- 🛠️ Corretti: errori che restavano dopo la correzione, scritte tagliate sui telefoni piccoli e la pagina con il telefono girato.
 
 </details>
 
@@ -294,7 +291,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.3):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.4):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

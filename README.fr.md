@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.4-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.89.3 — Un aspect plus net, avec deux choix
+### 🆕 Nouveautés de la 1.89.4 — Des horaires exacts pour les derniers jours de l’année
+
+- 🕐 Les fermetures anticipées des 24 et 31 décembre sont désormais exactes pour les indices français et anglais, le pétrole, le gaz et les actions américaines, chaque année.
+- 🪐 La fiche du marché affiche l’heure exacte de fermeture, sans l’arrondir au quart d’heure.
+
+### Auparavant, dans la 1.89.3 — Un aspect plus net, avec deux choix
 
 - 🫧 Transparence propose maintenant deux choix clairs, mat et verre, en grandes tuiles comme celles de clair et sombre.
 - ✏️ Dans Dessins, la catégorie choisie porte la petite comète, comme dans Indicateurs et Watchlist.
@@ -80,13 +85,16 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 💳 La page Formule s’ouvre sur la formule que tu as. Si tu viens d’une fonction verrouillée, elle s’ouvre sur la formule qui la débloque.
 - 🛠️ Corrigé : le titre du Hub ne saute plus quand tu commences à glisser.
 
-### Auparavant, dans la 1.89.1 — Le verre suit ton graphique
+<details>
+<summary>Auparavant, dans la 1.89.1 — Le verre suit ton graphique</summary>
 
 - 🫧 Avec le verre, les barres du graphique suivent la couleur du graphique et non le thème de l’app : sombres sur un graphique noir, claires sur un graphique blanc.
 - 🎨 La page du graphique prend la couleur de ton graphique jusqu’au bord supérieur, avec n’importe quel fond.
 - 📈 Le paper trading, les forfaits et les autres panneaux suivent aussi la Transparence.
 - 📌 Dans Dessins, Indicateurs et Watchlist, les catégories restent collées au titre et la liste ne se voit plus derrière.
 - 🛠️ Corrigé : dans le Bar Replay, la partie couverte suit la couleur du graphique, et les ombres sont plus douces avec le thème clair.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.89.0 — Des barres en verre et le retour d’un doigt</summary>
@@ -107,17 +115,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ↕️ Deux graphiques : fais glisser la poignée du milieu pour n’en garder qu’un, ou touche-la et choisis lequel reste.
 - 🌍 Les erreurs des scripts sont expliquées dans ta langue.
 - 🛠️ Corrigé : des graphiques qui disparaissaient en changeant de taille, d’anciens scripts study() signalés à tort, les méthodes personnelles sur les valeurs intégrées et la même erreur affichée deux fois.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.87.0 — Une entrée plus claire</summary>
-
-- 🚪 Nouveaux écrans de connexion, d’inscription et de code ami : chaque chemin a sa couleur, tu sais tout de suite où toucher.
-- ✉️ Le code reçu par e-mail peut être collé avec du texte et des espaces, et il t’attend si tu quittes l’app pour le lire.
-- 🔎 Les fautes de frappe dans l’e-mail sont signalées avant l’envoi du code, et les mots de passe identiques ont une coche verte.
-- 📄 Les Conditions d’utilisation et la Politique de Confidentialité sont accessibles partout où tu entres.
-- 🛠️ Corrigé : des erreurs qui restaient affichées après correction, des textes coupés sur les petits téléphones et la page avec le téléphone tourné.
 
 </details>
 
@@ -294,7 +291,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.89.3) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.89.4) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

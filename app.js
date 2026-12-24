@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.89.3'
+const VERSION='1.89.4'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2628,12 +2628,13 @@ const x=U(12,25),xe=U(12,24),xw=wd(x)
 add(x,'xmas','fx daily oil br us stk de fr uk au cu',0)
 if(xw===6)add(xe,'xmas','daily oil br us stk',0)
 if(xw===0)add(x+D,'xmas','daily oil br us stk',0)
-add(xe,'xeve','stk',H1)
+add(xe,'xeve','stk',12*60)
 add(xe,'xeve','us',H1+15)
-add(xe,'xeve','daily oil br',H1+45)
+add(xe,'xeve','daily',H1+45)
+add(xe,'xeve','oil br',13*60+30)
 add(xe,'xeve','de',0)
-add(xe,'xeve','fr',8*60)
-add(xe,'xeve','uk',7*60+45)
+add(xe,'xeve','fr',7*60)
+add(xe,'xeve','uk',7*60+50)
 const lb=t=>{while(wd(t)===0||wd(t)===6)t-=D
 return t}
 add(lb(xe),'xeve','au',-90)
@@ -2642,8 +2643,8 @@ add(xw===6?bx+0:xw===0?x+2*D:bx,'box','uk au cu',0)
 if(xw===6||xw===0)add(xw===6?x+3*D:x+D,'box','uk au cu',0)
 const ne=U(12,31)
 add(ne,'nye','de',0)
-add(ne,'nye','fr',8*60)
-add(ne,'nye','uk',7*60+45)
+add(ne,'nye','fr',7*60)
+add(ne,'nye','uk',7*60+50)
 add(lb(ne),'nye','au',-90);[xe,ne].forEach((t=>{const v=t-D,w=wd(v)
 if(w>0&&w<5)add(v,'preh','de',16*60)}))
 return CALY[y]=M}function mktCal(kind,y,mo,d){const k=y+'-'+String(mo).padStart(2,'0')+'-'+String(d).padStart(2,'0'),o=calYear(y)[k]
@@ -2712,12 +2713,14 @@ const h=mktCal(kind,t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate())
 if(h)o.push(h)}return o}function mko(k){return(MKO[lang]||MKO.en)[k]}function mktTurns(k,now,n){const Q=k==='au'?6e5:9e5,out=[]
 let st=mktOpenAt(k,nyParts(now))
 for(let t=Math.floor(now/Q)*Q+Q,i=0;i<864e5/Q*9&&out.length<n;i++,t+=Q){const v=mktOpenAt(k,nyParts(t))
-if(v!==st){out.push(t)
-st=v}}return out}function mktDaySegs(k,d0,d1,step){const o=[]
+if(v!==st){out.push(mktFine(k,t,Q,v))
+st=v}}return out}function mktFine(k,t,Q,v){while(Q>3e5&&mktOpenAt(k,nyParts(t-3e5))===v){t-=3e5
+Q-=3e5}return t}function mktDaySegs(k,d0,d1,step){const o=[]
 let a=null
 for(let t=d0;t<=d1;t+=step){const v=t<d1&&mktOpenAt(k,nyParts(t))
-if(v&&a===null)a=t
-if(!v&&a!==null){o.push([(a-d0)/(d1-d0),(t-d0)/(d1-d0)])
+if(v&&a===null)a=t>d0?mktFine(k,t,step,true):t
+if(!v&&a!==null){const z=t<d1?mktFine(k,t,step,false):t
+o.push([(a-d0)/(d1-d0),(z-d0)/(d1-d0)])
 a=null}}return o}function mktArc(c,r,a,b){const P=f=>{const g=f*2*Math.PI-Math.PI/2
 return(c+r*Math.cos(g)).toFixed(2)+' '+(c+r*Math.sin(g)).toFixed(2)}
 if(b-a>.9995)return'M'+P(a)+'A'+r+' '+r+' 0 1 1 '+P(a+.5)+'A'+r+' '+r+' 0 1 1 '+P(a+1)
