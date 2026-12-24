@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.86.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.87.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.86.0 — Una ruota senza fine e gli indicatori in orbita
+### 🆕 Novità della 1.87.0 — Un ingresso più chiaro
+
+- 🚪 Nuove schermate di accesso, registrazione e codice amico: ogni strada ha il suo colore, così capisci subito dove toccare.
+- ✉️ Il codice via email si può incollare anche con testo e spazi, e ti aspetta se esci dall’app per leggere la posta.
+- 🔎 Gli errori di battitura nell’email vengono segnalati prima di inviare il codice, e le password uguali hanno un segno verde.
+- 📄 Termini di servizio e Informativa Privacy sono a portata di tocco da dove entri.
+- 🛠️ Corretti: errori che restavano dopo la correzione, scritte tagliate sui telefoni piccoli e la pagina con il telefono girato.
+
+### In precedenza, nella 1.86.0 — Una ruota senza fine e gli indicatori in orbita
 
 - 🎡 Ruota di simboli e timeframe: gira senza fine sotto il dito, la barra gira insieme e il grafico cambia appena ti fermi.
 - 🪐 Indicatori: ognuno di quelli accesi gira attorno al tuo strumento col suo colore. Con due grafici, ognuno ha il suo sistema.
@@ -83,13 +91,16 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🔎 Dettagli simbolo e Tecnici: pagine più corte, il grafico del periodo che scegli e un pallino col giudizio sui timeframe principali.
 - 🛠️ Corretto: toccare il layout in uso non fa più perdere le ultime modifiche.
 
-### In precedenza, nella 1.84.0 — Disegni che si vedono all’opera e un Profilo più ordinato
+<details>
+<summary>In precedenza, nella 1.84.0 — Disegni che si vedono all’opera e un Profilo più ordinato</summary>
 
 - ✏️ Disegni: ognuno dei 29 strumenti si vede all’opera sul prezzo, in un elenco compatto: lo riconosci al volo.
 - 🎛️ Riquadri del Profilo: una sola finestra per scegliere i tuoi tre, con i valori dal vivo e la ricerca dello strumento.
 - 🔐 Account: pagine più chiare per email, password, sessioni attive ed eliminazione dell’account. Puoi vedere la password e le regole si accendono mentre scrivi.
 - 🔔 Notifiche: un interruttore per ogni tipo, direttamente nella pagina, e un esempio di come arriva.
 - 🛠️ Corretto: le icone dei disegni non erano centrate.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.83.0 — Un nuovo Hub del grafico e il tuo fuso orario</summary>
@@ -107,15 +118,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ✏️ Accendi Mostra sul grafico nei Disegni e i tuoi preferiti restano in una piccola striscia, a un tocco.
 - 🧲 Trascinala dove vuoi: si aggancia al bordo più vicino e non copre mai prezzi e orari. Tocca i puntini per ridurla.
 - 🔒 Tieni premuto uno strumento sulla striscia per tenerlo attivo e fare più disegni di fila. Funziona anche nel Bar Replay.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.81.0 — Impostazioni e segnalazioni, tutte nuove</summary>
-
-- 🌗 Scegli il tema guardandolo: due anteprime, chiara e scura, e la nuova luce si allarga dal punto che tocchi.
-- 🌍 La lingua ora è una riga sola: la tocchi e scegli dall'elenco.
-- 💬 Segnala o proponi è una pagina nuova: un solo posto per scrivere e allegare foto o un video, e vedi esattamente cosa viene inviato. Se un video non arriva, puoi rimandarlo.
 
 </details>
 
@@ -292,7 +294,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.86.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.87.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

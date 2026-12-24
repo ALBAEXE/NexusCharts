@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.86.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.87.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.86.0 — Una rueda sin fin y los indicadores en órbita
+### 🆕 Novedades de la 1.87.0 — Una entrada más clara
+
+- 🚪 Nuevas pantallas de acceso, registro y código amigo: cada camino tiene su color, y sabes al instante dónde tocar.
+- ✉️ El código del correo se puede pegar también con texto y espacios, y te espera si sales de la app para leerlo.
+- 🔎 Los errores al escribir el correo se avisan antes de enviar el código, y las contraseñas iguales tienen una marca verde.
+- 📄 Los Términos del servicio y la Política de Privacidad están a un toque desde donde entres.
+- 🛠️ Corregido: errores que seguían en pantalla tras corregirlos, textos cortados en móviles pequeños y la página con el móvil girado.
+
+### Anteriormente, en la 1.86.0 — Una rueda sin fin y los indicadores en órbita
 
 - 🎡 Rueda de símbolos y temporalidades: gira sin fin bajo el dedo, la barra gira con ella y el gráfico cambia en cuanto te detienes.
 - 🪐 Indicadores: cada uno de los activos orbita alrededor de tu instrumento con su color. Con dos gráficos, cada uno tiene su sistema.
@@ -83,13 +91,16 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🔎 Detalles del símbolo y Técnicos: páginas más cortas, el gráfico del período que eliges y un punto con el veredicto en las temporalidades principales.
 - 🛠️ Corregido: tocar el diseño en uso ya no descarta los últimos cambios.
 
-### Anteriormente, en la 1.84.0 — Dibujos que ves en acción y un Perfil más ordenado
+<details>
+<summary>Anteriormente, en la 1.84.0 — Dibujos que ves en acción y un Perfil más ordenado</summary>
 
 - ✏️ Dibujos: cada una de las 29 herramientas se ve en acción sobre el precio, en una lista compacta: la reconoces al instante.
 - 🎛️ Recuadros del Perfil: una sola ventana para elegir tus tres, con valores en vivo y búsqueda del instrumento.
 - 🔐 Cuenta: páginas más claras para el email, la contraseña, las sesiones activas y la eliminación de la cuenta. Puedes ver la contraseña y las reglas se encienden mientras escribes.
 - 🔔 Notificaciones: un interruptor para cada tipo, en la misma página, y un ejemplo de cómo llega.
 - 🛠️ Corregido: los iconos de los dibujos no estaban centrados.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.83.0 — Un nuevo centro del gráfico y tu zona horaria</summary>
@@ -107,15 +118,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✏️ Activa Mostrar en el gráfico en Dibujos y tus favoritos quedan en una pequeña tira, a un toque.
 - 🧲 Arrástrala donde quieras: se ajusta al borde más cercano y nunca tapa precios ni horas. Toca los puntos para reducirla.
 - 🔒 Mantén pulsada una herramienta en la tira para dejarla activa y hacer varios dibujos seguidos. También funciona en Bar Replay.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.81.0 — Ajustes y avisos, renovados</summary>
-
-- 🌗 Elige el tema viéndolo: dos vistas previas, clara y oscura, y la nueva luz se extiende desde donde tocas.
-- 🌍 El idioma ahora es una sola fila: tócala y elige en la lista.
-- 💬 La página para avisar o proponer es nueva: un solo lugar para escribir y adjuntar fotos o un vídeo, y ves exactamente qué se envía. Si un vídeo no llega, puedes reenviarlo.
 
 </details>
 
@@ -292,7 +294,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.86.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.87.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

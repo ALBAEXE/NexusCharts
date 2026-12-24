@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.86.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.87.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.86.0 — Ein endloses Rad und Indikatoren im Orbit
+### 🆕 Neu in 1.87.0 — Ein klarerer Einstieg
+
+- 🚪 Neue Seiten für Anmeldung, Registrierung und Freundescode: Jeder Weg hat seine Farbe, du siehst sofort, wo du tippen musst.
+- ✉️ Der E-Mail-Code lässt sich auch mit Text und Leerzeichen einfügen und wartet auf dich, wenn du die App zum Lesen verlässt.
+- 🔎 Tippfehler in der E-Mail-Adresse werden vor dem Senden des Codes erkannt, und gleiche Passwörter bekommen einen grünen Haken.
+- 📄 Nutzungsbedingungen und Datenschutzerklärung sind überall erreichbar, wo du eintrittst.
+- 🛠️ Behoben: Fehlermeldungen, die nach der Korrektur stehen blieben, abgeschnittene Texte auf kleinen Handys und die Seite im Querformat.
+
+### Vorher in 1.86.0 — Ein endloses Rad und Indikatoren im Orbit
 
 - 🎡 Rad für Symbole und Zeiteinheiten: Es dreht sich endlos unter dem Finger, die Leiste dreht mit und der Chart wechselt, sobald du kurz anhältst.
 - 🪐 Indikatoren: Jeder aktive Indikator umkreist dein Instrument in seiner Farbe. Bei zwei Charts hat jeder sein eigenes System.
@@ -83,13 +91,16 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔎 Symboldetails und technische Analyse: kürzere Seiten, der Chart des gewählten Zeitraums und ein Punkt mit dem Urteil bei den wichtigsten Zeiteinheiten.
 - 🛠️ Behoben: Ein Tipp auf das aktive Layout verwirft nicht mehr die letzten Änderungen.
 
-### Vorher in 1.84.0 — Zeichnungen, die du im Einsatz siehst, und ein klareres Profil
+<details>
+<summary>Vorher in 1.84.0 — Zeichnungen, die du im Einsatz siehst, und ein klareres Profil</summary>
 
 - ✏️ Zeichnungen: Jedes der 29 Werkzeuge siehst du im Einsatz am Preis, in einer kompakten Liste: Du erkennst es sofort.
 - 🎛️ Kacheln im Profil: ein einziges Fenster, um deine drei auszuwählen, mit Live-Werten und Instrumentensuche.
 - 🔐 Konto: klarere Seiten für E-Mail, Passwort, aktive Sitzungen und das Löschen des Kontos. Du kannst das Passwort anzeigen, und die Regeln leuchten beim Tippen auf.
 - 🔔 Benachrichtigungen: ein Schalter für jede Art, direkt auf der Seite, und ein Beispiel, wie sie ankommt.
 - 🛠️ Behoben: Die Symbole der Zeichnungen waren nicht zentriert.
+
+</details>
 
 <details>
 <summary>Vorher in 1.83.0 — Ein neuer Chart-Hub und deine Zeitzone</summary>
@@ -107,15 +118,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✏️ Schalte in Zeichnungen Im Chart anzeigen ein, und deine Favoriten liegen in einer kleinen Leiste, einen Tipp entfernt.
 - 🧲 Zieh sie, wohin du willst: Sie rastet am nächsten Rand ein und verdeckt nie Preise oder Zeiten. Tippe auf die Punkte, um sie einzuklappen.
 - 🔒 Halte ein Werkzeug auf der Leiste gedrückt, damit es aktiv bleibt und du mehrere hintereinander zeichnen kannst. Funktioniert auch im Bar Replay.
-
-</details>
-
-<details>
-<summary>Vorher in 1.81.0 — Einstellungen und Meldungen, ganz neu</summary>
-
-- 🌗 Wähle das Design, indem du es siehst: zwei Vorschauen, hell und dunkel, und das neue Licht breitet sich von deinem Tipp aus.
-- 🌍 Die Sprache ist jetzt eine einzige Zeile: antippen und aus der Liste wählen.
-- 💬 Die Seite Melden oder vorschlagen ist neu: ein Ort zum Schreiben und Anhängen von Fotos oder einem Video, und du siehst genau, was gesendet wird. Kommt ein Video nicht an, kannst du es noch einmal senden.
 
 </details>
 
@@ -293,7 +295,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.86.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.87.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -1,20 +1,20 @@
-# v1.86.0 — A wheel that never ends, and indicators in orbit
+# v1.87.0 — A clearer way in
 
 ### New
-- Symbol and timeframe wheel: endless, follows the finger, spins the bar with it and changes the chart when you pause.
-- Indicators: active indicators orbit the instrument in their own color; with two charts, manage either one from the same page.
-- Indicators by family, with examples drawn on live prices.
-- Indicator settings: live preview, grouped options, quick steppers.
+- Redesigned sign-in, sign-up and friend code screens, with one color for each path.
+- A pending email code is restored when you come back to the app.
+- Email domain typos are detected before the code is sent.
+- Terms of Service linked and accepted at sign-up; both documents linked on the friend code screen.
 
 ### Improved
-- One consistent style across sheets, dialogs, lists, Bar Replay and paper trading.
-- Watchlist and search categories with a new active state.
+- Side-by-side layout with the phone in landscape.
+- The cursor moves to the field that needs attention, and matching passwords show a check.
 
 ### Fixed
-- The symbol wheel and list menu no longer stay open when changing tab.
-- Indicator alerts no longer report “no conditions” while still calculating.
-- German and euro index hours on the day before year-end holidays.
-- Several small alignment issues on compact screens.
+- Pasting an email code with text or spaces no longer cuts it.
+- Error messages clear as soon as the field is corrected.
+- Entering an incomplete friend code now explains what is missing.
+- Labels cut on small screens in French and German.
 
 ### Documentation
 - README updated in 5 languages.
