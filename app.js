@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.88.0'
+const VERSION='1.89.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -9715,7 +9715,7 @@ setInterval(fill,1e3)})();(function(){var B='body.inapp ',L='html[data-theme="li
 function svgu(s){return'url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" '+s+'</svg>')+'")'}var ARR=svgu('viewBox="0 0 16 16"><path d="M4 12L12 4M5.5 4H12V10.5" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>')
 var M=function(u){return'-webkit-mask:'+u+' center/contain no-repeat;mask:'+u+' center/contain no-repeat;'}
 var EASE='cubic-bezier(.34,1.56,.64,1)'
-var css=`\n/* ===== barra in basso: capsula console, un satellite che viaggia ===== */\n${B}.tab::before,${B}.tab::after{display:none!important}\n${B}#tabbar{border-radius:999px;overflow:visible}\n${B}#tabpill{opacity:0!important}\n${B}#d3tsat{position:absolute;left:0;top:50%;width:62px;height:30px;margin:-21px 0 0 -31px;pointer-events:none;z-index:0;will-change:transform}\n${B}#d3tsat i{position:absolute;inset:0;border-radius:50%;border:1px solid var(--d3o);transform:rotate(-16deg)}\n${B}#d3tsat b{position:absolute;left:0;top:0;width:100%;height:100%;transform:rotate(-16deg)}\n${B}#d3tsat b::after{content:"";position:absolute;left:50%;top:-3px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--d3sat);box-shadow:0 0 8px var(--d3sat)}\n${B}#d3tsat b{animation:d3iorbit 7s linear infinite}\n@keyframes d3iorbit{from{transform:rotate(-16deg)}to{transform:rotate(344deg)}}\n${B}.tab{position:relative;z-index:1}\n/* ===== watchlist ===== */\n${B}#wlhd{padding:16px 18px 2px}\n${B}#wlhdt{font-weight:760;font-size:32px;letter-spacing:-.03em;margin-top:10px}\n${B}#d3sum{position:relative;margin:6px 12px 2px;height:132px;border-radius:30px;border:1px solid var(--line);overflow:hidden;background:radial-gradient(120% 90% at 50% 0,var(--glasssel),transparent 70%)}\n${B}#d3sum svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}\n${B}#d3sum .o1{fill:none;stroke:var(--d3o);stroke-width:1}\n${B}#d3sum .o2{fill:none;stroke:var(--d3o);stroke-width:1;stroke-dasharray:2 5;opacity:.7}\n${B}#d3sum .dg{stroke:var(--d3o);stroke-width:.8;opacity:.8}\n${B}#d3sum .eq{stroke:var(--line);stroke-width:1;stroke-dasharray:3 4}\n${B}#d3sum .st{transition:transform .9s ${EASE}}\n${B}#d3sum .st circle{stroke:var(--bg);stroke-width:2}\n${B}#d3sum .st.up circle{fill:#22ab94}\n${B}#d3sum .st.down circle{fill:#f23645}\n${B}#d3sum .st.flat circle{fill:var(--bg);stroke:var(--muted);stroke-width:1.2}\n${B}#d3sum .st circle.h{fill:none!important;stroke:none}\n${B}#d3sum .st circle.h{stroke:currentColor;stroke-width:1;opacity:.6;animation:d3halo 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}\n${B}#d3sum .st.flat{color:var(--muted)}\n${B}#d3sum .st.up{color:#22ab94}${B}#d3sum .st.down{color:#f23645}\n@keyframes d3halo{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.9);opacity:0}}\n${B}#d3sumc{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);display:flex;align-items:flex-start;gap:22px;font-family:var(--d3m);font-variant-numeric:tabular-nums;white-space:nowrap;pointer-events:none}\n${B}#d3sumc span{display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 8px;border-radius:14px;background:var(--bg)}\n${B}#d3sumc small{font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}\n${B}#d3sumc b{font-size:24px;line-height:1;font-weight:600;letter-spacing:-.03em}\n${B}#d3sumc b.u{color:#22ab94}${B}#d3sumc b.d{color:#f23645}\n${B}#d3sumc b::before{content:"";display:inline-block;width:12px;height:12px;margin-right:5px;background:currentColor;vertical-align:1px;${M(ARR)}}\n${B}#d3sumc b.d::before{transform:rotate(90deg)}\n${B}#d3sumk{position:absolute;left:16px;right:16px;bottom:9px;display:flex;justify-content:space-between;gap:10px;font-family:var(--d3m);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);pointer-events:none}\n${B}#d3sumk span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n${B}#d3sumk i{font-style:normal}\n${B}#d3sumk em{font-style:normal;color:var(--fg);letter-spacing:.04em}\n${B}#d3sumt{position:absolute;left:16px;top:10px;font-family:var(--d3m);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);pointer-events:none;white-space:nowrap}\n${L}#d3sumc b.u,${L}#d3sum .st.up{color:#0e8571}${L}#d3sumc b.d,${L}#d3sum .st.down{color:#cc1f2d}\n${B}#d3cats{position:sticky;top:0;z-index:4;display:flex;gap:6px;margin:0;padding:10px 12px 10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:linear-gradient(var(--bg) 72%,transparent)}\n${B}#d3cats::-webkit-scrollbar{display:none}\n${B}#d3cats button{position:relative;flex:0 0 auto;width:auto;margin:0;display:flex;align-items:center;gap:8px;height:36px;padding:0 15px 0 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);font-family:var(--d3m);font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;transition:color .25s,border-color .25s,padding .3s}\n${B}#d3cats button:not(.on) i{display:none}\n${B}#d3cats button:not(.on){padding:0 13px}\n${B}#d3cats{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 22px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 22px),transparent)}\n${B}#d3cats.d3end{-webkit-mask:none;mask:none}\n@media (max-width:460px){${B}#d3cats button s{display:none}${B}#d3cats button{font-size:10px;letter-spacing:.05em;height:34px}${B}#d3cats button:not(.on){padding:0 11px}${B}#d3cats button.on{padding:0 12px 0 9px;gap:6px}${B}#d3cats{gap:5px;padding-left:10px;padding-right:10px}}\n@media (max-width:370px){${B}#d3sumk i{display:none}${B}#d3sumk{left:12px;right:12px}}\n${B}#d3cats button s{text-decoration:none;opacity:.8;letter-spacing:.06em}\n${B}#d3cats button i{position:relative;width:14px;height:14px;flex:0 0 14px;border-radius:50%;border:1px solid var(--d3o)}\n${B}#d3cats button i::after{content:"";position:absolute;left:50%;top:-2.5px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--muted);transition:background .25s}\n${B}#d3cats button.on{color:var(--fg);border-color:var(--d3o)}\n${B}#d3cats button.on i{animation:d3turn 3.5s linear infinite}\n${B}#d3cats button.on i::after{background:var(--d3sat);box-shadow:0 0 6px var(--d3sat)}\n${B}#wl{position:relative}\n${B}#wl::before{content:"";position:absolute;left:38px;top:0;bottom:0;width:1px;background:linear-gradient(var(--line),var(--line) 92%,transparent);pointer-events:none}\n${B}.sec{position:relative;padding:22px 16px 8px 56px}\n${B}.sec::before{position:absolute;left:34px;top:26px;width:9px;height:9px;flex:none;background:var(--bg);border:1px solid var(--fg);box-shadow:none}\n${B}.sec::after{content:none}\n${B}.row{padding:10px 16px 10px 16px;gap:14px;border-radius:0;transition:transform .35s ${EASE},background .2s}\n${B}.row::after{left:70px;right:16px;background:var(--sep)}\n${B}.row:active{transform:translateX(4px);background:transparent}\n${B}.row .ic{box-shadow:0 0 0 4px var(--bg)}\n${B}.row.d3cur .ic{box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--d3o)}\n${B}.row.d3cur .rsym::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-radius:50%;background:var(--d3sat);vertical-align:3px;box-shadow:0 0 6px var(--d3sat)}\n${B}.rch{padding:2px 8px 2px 6px}\n${B}.rch.up::before,${B}.rch.down::before{content:"";display:inline-block;width:9px;height:9px;margin-right:4px;background:currentColor;vertical-align:0;${M(ARR)}}\n${B}.rch.down::before{transform:rotate(90deg)}\n/* mini: capsula con la manopola (come Collegati) */\n${B}#mini{border-radius:999px;padding-right:62px;overflow:hidden}\n${B}#mini .d3knob{position:absolute;right:5px;top:50%;width:40px;height:40px;margin-top:-20px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;pointer-events:none;transition:transform .42s ${EASE}}\n${B}#mini .d3knob::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px dashed var(--d3o);animation:d3turn 9s linear infinite}\n${B}#mini .d3knob i{width:15px;height:15px;background:currentColor;transform:rotate(0);transition:transform .42s ${EASE};${M(ARR)}}\n${B}#mini:active .d3knob{transform:translateX(-3px) scale(.92)}\n${B}#mini:active .d3knob i{transform:rotate(45deg)}\n${B}#mnsp{width:52px}\n/* ===== grafico: solo le barre e i comandi intorno (candele intatte) ===== */\n${B}#sympill,${B}#tools{border-radius:999px}\n${B}#sympill .ic{box-shadow:0 0 0 1px var(--d3o),0 0 0 4px transparent}\n${B}#tools button{position:relative;transition:transform .35s ${EASE}}\n${B}#tools button::before{content:"";position:absolute;left:-5px;right:-5px;top:13px;bottom:13px;border-radius:50%;border:1px solid var(--d3o);transform:rotate(-18deg) scale(.5);opacity:0;transition:opacity .25s,transform .4s ${EASE};pointer-events:none}\n${B}#tools button:active::before,${B}#tools button.on::before{opacity:1;transform:rotate(-18deg) scale(1)}\n${B}#tools button:active{transform:translateY(-2px)}\n${B}#rpbar{border-radius:999px}\n${B}#rpbar #rpplay{position:relative;border-radius:50%;background:var(--gold)!important;color:var(--ongold)!important}\n${B}#rpbar #rpplay::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px dashed var(--d3gl);animation:d3turn 9s linear infinite;pointer-events:none}\n${B}#rpline{background:linear-gradient(var(--goldfg),transparent)}\n${B}#dban,${B}#dedit{border-radius:999px}\n/* ===== menu dal basso: entrata ad arco, schede a capsula ===== */\nbody #hub:not([hidden])>*{animation:d3arcin .46s cubic-bezier(.2,.9,.25,1) both}\nbody #hub:not([hidden])>*:nth-child(2){animation-delay:.05s}\nbody #hub:not([hidden])>*:nth-child(3){animation-delay:.1s}\n@keyframes d3arcin{from{opacity:0;transform:translate(-14px,22px) rotate(2.5deg)}to{opacity:1;transform:none}}\nbody #hubhead::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--line) 20%,var(--line) 80%,transparent)}\nbody .htiles:not(.three){grid-template-columns:minmax(0,1fr)!important;gap:8px;padding:8px 14px 4px}\nbody .htiles:not(.three) .htile{position:relative;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;min-height:62px;padding:0 48px 0 8px;border-radius:999px;background:transparent;border:1px solid var(--line);font-size:15.5px;transition:border-color .2s,transform .35s ${EASE}}\nbody .htiles:not(.three) .htile .hic{flex:0 0 46px;width:46px;height:46px}\nbody .htiles:not(.three) .htile::after{content:"";position:absolute;right:18px;top:50%;width:16px;height:16px;margin-top:-8px;background:var(--muted);transition:transform .28s ${EASE},background .2s;${M(ARR)}}\nbody .htiles:not(.three) .htile:active{transform:scale(.985)}\nbody .htiles:not(.three) .htile:active::after{transform:translate(3px,-3px);background:var(--fg)}\nbody .htiles .htile:last-child:nth-child(odd){grid-column:auto}\nbody .htiles.three{gap:8px}\nbody .htiles.three .htile{border-radius:26px}\nbody .htile .hic,body .tile .hic{background:transparent!important}\nbody .htile .hic::after,body .tile .hic::after{content:"";position:absolute;right:-3px;top:4px;width:5px;height:5px;border-radius:50%;background:var(--ic,var(--goldfg));opacity:.9}\nbody .irow{position:relative;border-radius:999px;margin:2px 0}\nbody .irow:active{background:var(--glasssel)}\nbody .sh-l{font-family:var(--d3m,monospace);font-size:10.5px!important;letter-spacing:.18em!important;text-transform:uppercase}\n/* ruota dei tempi: banda tra due archi d’orbita */\nbody #whband{border:0!important;border-radius:999px!important;background:transparent!important;box-shadow:inset 0 0 0 1px var(--d3o)}\nbody #whband::before,body #whband::after{content:"";position:absolute;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--d3sat)}\nbody #whband::before{left:8px}body #whband::after{right:8px;opacity:.4}\nbody #whband{position:absolute}\n/* ===== profilo ===== */\n${B}.pfhead::before,${B}.pfhead::after{display:none}\n${B}.pfhead{padding:18px 0 14px}\n${B}.pfhead .d3sys{position:relative;width:220px;height:150px;margin:0 auto 4px}\n${B}.pfhead .d3sys svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}\n${B}.pfhead .d3sys .o{fill:none;stroke:var(--d3o);stroke-width:1}\n${B}.pfhead .d3sys .od{fill:none;stroke:var(--d3o);stroke-width:1;stroke-dasharray:2 5}\n${B}.pfhead .d3sys .dg{stroke:var(--d3o);stroke-width:.8}\n${B}.pfhead .d3sys .r1{transform-origin:110px 75px;animation:d3turn 16s linear infinite}\n${B}.pfhead .d3sys .r2{transform-origin:110px 75px;animation:d3turn 24s linear infinite reverse}\n${B}.pfhead .d3sys .sat{fill:var(--d3sat)}\n${B}.pfhead .d3sys .satg{fill:var(--goldfg)}\n${B}.pfhead .d3sys img{position:absolute;left:50%;top:50%;width:64px!important;height:64px!important;margin:-32px 0 0 -32px!important;animation:d3fade .7s ease both}\n${B}.pfname{font-weight:760;font-size:28px;letter-spacing:-.03em}\n${B}.pfl{padding:22px 4px 8px}\n${B}.pfg{border:0!important;background:transparent;display:flex;flex-direction:column;gap:8px}\n${B}.pfrow{position:relative;min-height:62px;padding:8px 46px 8px 8px!important;border:1px solid var(--line)!important;border-radius:999px;transition:border-color .2s,transform .35s ${EASE}}\n${B}.pfrow:active{transform:scale(.985);background:transparent}\n${B}.pfrow .pfic{width:44px;height:44px;flex:0 0 44px;border-color:var(--glassline)}\n${B}.pfrow .pfic svg{width:20px;height:20px}\n${B}.pfrow .pfic::after{content:"";position:absolute;right:-1px;top:3px;width:5px;height:5px;border-radius:50%;background:currentColor}\n${B}.pfrow.chev::after{position:absolute;right:18px;top:50%;margin:-7px 0 0!important}\n${B}.pfrow.chev:active::after{transform:translate(3px,-3px)}\n${B}.pfrow:not(.chev)::after{display:none}\n${B}.pfrow.danger{justify-content:center;padding:8px 18px!important;border-color:rgba(242,54,69,.4)!important}\n${B}.pfrow.danger .pfic::after{display:none}\n${B}.pfrow.pflang{padding-right:18px!important}\n@media (max-width:340px){${B}#d3sum{height:118px}${B}#d3sumc b{font-size:21px}${B}.pfhead .d3sys{width:190px;height:130px}${B}#d3cats button{padding:0 12px 0 10px;letter-spacing:.1em}}\n@media (min-width:700px){${B}#d3sum{height:150px;margin:8px 18px 4px}}\n@media (prefers-reduced-motion:reduce){${B}#d3tsat b,${B}#d3cats button.on i,${B}#mini .d3knob::before,${B}#rpbar #rpplay::after,${B}.pfhead .d3sys .r1,${B}.pfhead .d3sys .r2,${B}#d3sum .st circle.h,body #hub:not([hidden])>*{animation:none!important}${B}#d3sum .st{transition:none}}\n`
+var css=`\n/* ===== barra in basso: capsula console, un satellite che viaggia ===== */\n${B}.tab::before,${B}.tab::after{display:none!important}\n${B}#tabbar{border-radius:999px;overflow:visible}\n${B}#tabpill{opacity:0!important}\n${B}#d3tsat{position:absolute;left:0;top:50%;width:62px;height:30px;margin:-21px 0 0 -31px;pointer-events:none;z-index:0;will-change:transform}\n${B}#d3tsat i{position:absolute;inset:0;border-radius:50%;border:1px solid var(--d3o);transform:rotate(-16deg)}\n${B}#d3tsat b{position:absolute;left:0;top:0;width:100%;height:100%;transform:rotate(-16deg)}\n${B}#d3tsat b::after{content:"";position:absolute;left:50%;top:-3px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--d3sat);box-shadow:0 0 8px var(--d3sat)}\n${B}#d3tsat b{animation:d3iorbit 7s linear infinite}\n@keyframes d3iorbit{from{transform:rotate(-16deg)}to{transform:rotate(344deg)}}\n${B}.tab{position:relative;z-index:1}\n/* ===== watchlist ===== */\n${B}#wlhd{padding:16px 18px 2px}\n${B}#wlhdt{font-weight:760;font-size:32px;letter-spacing:-.03em;margin-top:10px}\n${B}#d3sum{position:relative;margin:6px 12px 2px;height:132px;border-radius:30px;border:1px solid var(--line);overflow:hidden;background:radial-gradient(120% 90% at 50% 0,var(--glasssel),transparent 70%)}\n${B}#d3sum svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}\n${B}#d3sum .o1{fill:none;stroke:var(--d3o);stroke-width:1}\n${B}#d3sum .o2{fill:none;stroke:var(--d3o);stroke-width:1;stroke-dasharray:2 5;opacity:.7}\n${B}#d3sum .dg{stroke:var(--d3o);stroke-width:.8;opacity:.8}\n${B}#d3sum .eq{stroke:var(--line);stroke-width:1;stroke-dasharray:3 4}\n${B}#d3sum .st{transition:transform .9s ${EASE}}\n${B}#d3sum .st circle{stroke:var(--bg);stroke-width:2}\n${B}#d3sum .st.up circle{fill:#22ab94}\n${B}#d3sum .st.down circle{fill:#f23645}\n${B}#d3sum .st.flat circle{fill:var(--bg);stroke:var(--muted);stroke-width:1.2}\n${B}#d3sum .st circle.h{fill:none!important;stroke:none}\n${B}#d3sum .st circle.h{stroke:currentColor;stroke-width:1;opacity:.6;animation:d3halo 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}\n${B}#d3sum .st.flat{color:var(--muted)}\n${B}#d3sum .st.up{color:#22ab94}${B}#d3sum .st.down{color:#f23645}\n@keyframes d3halo{0%{transform:scale(.6);opacity:.8}100%{transform:scale(1.9);opacity:0}}\n${B}#d3sumc{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);display:flex;align-items:flex-start;gap:22px;font-family:var(--d3m);font-variant-numeric:tabular-nums;white-space:nowrap;pointer-events:none}\n${B}#d3sumc span{display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 8px;border-radius:14px;background:var(--bg)}\n${B}#d3sumc small{font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}\n${B}#d3sumc b{font-size:24px;line-height:1;font-weight:600;letter-spacing:-.03em}\n${B}#d3sumc b.u{color:#22ab94}${B}#d3sumc b.d{color:#f23645}\n${B}#d3sumc b::before{content:"";display:inline-block;width:12px;height:12px;margin-right:5px;background:currentColor;vertical-align:1px;${M(ARR)}}\n${B}#d3sumc b.d::before{transform:rotate(90deg)}\n${B}#d3sumk{position:absolute;left:16px;right:16px;bottom:9px;display:flex;justify-content:space-between;gap:10px;font-family:var(--d3m);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);pointer-events:none}\n${B}#d3sumk span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n${B}#d3sumk i{font-style:normal}\n${B}#d3sumk em{font-style:normal;color:var(--fg);letter-spacing:.04em}\n${B}#d3sumt{position:absolute;left:16px;top:10px;font-family:var(--d3m);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);pointer-events:none;white-space:nowrap}\n${L}#d3sumc b.u,${L}#d3sum .st.up{color:#0e8571}${L}#d3sumc b.d,${L}#d3sum .st.down{color:#cc1f2d}\n${B}#d3cats{position:sticky;top:0;z-index:4;display:flex;gap:6px;margin:0;padding:10px 12px 10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:linear-gradient(var(--bg) 72%,transparent)}\n${B}#d3cats::-webkit-scrollbar{display:none}\n${B}#d3cats button{position:relative;flex:0 0 auto;width:auto;margin:0;display:flex;align-items:center;gap:8px;height:36px;padding:0 15px 0 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);font-family:var(--d3m);font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;transition:color .25s,border-color .25s,padding .3s}\n${B}#d3cats button:not(.on) i{display:none}\n${B}#d3cats button:not(.on){padding:0 13px}\n${B}#d3cats{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 22px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 22px),transparent)}\n${B}#d3cats.d3end{-webkit-mask:none;mask:none}\n@media (max-width:460px){${B}#d3cats button s{display:none}${B}#d3cats button{font-size:10px;letter-spacing:.05em;height:34px}${B}#d3cats button:not(.on){padding:0 11px}${B}#d3cats button.on{padding:0 12px 0 9px;gap:6px}${B}#d3cats{gap:5px;padding-left:10px;padding-right:10px}}\n@media (max-width:370px){${B}#d3sumk i{display:none}${B}#d3sumk{left:12px;right:12px}}\n${B}#d3cats button s{text-decoration:none;opacity:.8;letter-spacing:.06em}\n${B}#d3cats button i{position:relative;width:14px;height:14px;flex:0 0 14px;border-radius:50%;border:1px solid var(--d3o)}\n${B}#d3cats button i::after{content:"";position:absolute;left:50%;top:-2.5px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--muted);transition:background .25s}\n${B}#d3cats button.on{color:var(--fg);border-color:var(--d3o)}\n${B}#d3cats button.on i{animation:d3turn 3.5s linear infinite}\n${B}#d3cats button.on i::after{background:var(--d3sat);box-shadow:0 0 6px var(--d3sat)}\n${B}#wl{position:relative}\n${B}#wl::before{content:"";position:absolute;left:38px;top:0;bottom:0;width:1px;background:linear-gradient(var(--line),var(--line) 92%,transparent);pointer-events:none}\n${B}.sec{position:relative;padding:22px 16px 8px 56px}\n${B}.sec::before{position:absolute;left:34px;top:26px;width:9px;height:9px;flex:none;background:var(--bg);border:1px solid var(--fg);box-shadow:none}\n${B}.sec::after{content:none}\n${B}.row{padding:10px 16px 10px 16px;gap:14px;border-radius:0;transition:transform .35s ${EASE},background .2s}\n${B}.row::after{left:70px;right:16px;background:var(--sep)}\n${B}.row:active{transform:translateX(4px);background:transparent}\n${B}.row .ic{box-shadow:0 0 0 4px var(--bg)}\n${B}.row.d3cur .ic{box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--d3o)}\n${B}.row.d3cur .rsym::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;border-radius:50%;background:var(--d3sat);vertical-align:3px;box-shadow:0 0 6px var(--d3sat)}\n${B}.rch{padding:2px 8px 2px 6px}\n${B}.rch.up::before,${B}.rch.down::before{content:"";display:inline-block;width:9px;height:9px;margin-right:4px;background:currentColor;vertical-align:0;${M(ARR)}}\n${B}.rch.down::before{transform:rotate(90deg)}\n/* mini: capsula con la manopola (come Collegati) */\n${B}#mini{border-radius:999px;padding-right:62px;overflow:hidden}\n${B}#mini .d3knob{position:absolute;right:11px;top:50%;width:29px;height:29px;margin-top:-14.5px;border-radius:50%;background:var(--fg);color:var(--bg);display:grid;place-items:center;pointer-events:none;transition:transform .42s ${EASE}}\n${B}#mini .d3knob::before{content:"";position:absolute;inset:-5.5px;border-radius:50%;border:1.2px dashed color-mix(in srgb,var(--fg) 50%,transparent);animation:d3turn 9s linear infinite}\n${B}#mini .d3knob::after{content:"";position:absolute;inset:-7px;border-radius:50%;background:radial-gradient(circle at 50% 2.1px,var(--fg) 1.9px,transparent 2.4px);animation:d3turn 4.5s linear infinite}\n${B}#mini .d3knob i{width:13px;height:13px;background:currentColor;transform:rotate(0);transition:transform .42s ${EASE};${M(ARR)}}\n${B}#mini:active .d3knob{transform:translateX(-3px) scale(.92)}\n${B}#mini:active .d3knob i{transform:rotate(45deg)}\n${B}#mnsp{width:52px}\n/* ===== grafico: solo le barre e i comandi intorno (candele intatte) ===== */\n${B}#sympill,${B}#tools{border-radius:999px}\n${B}#sympill .ic{box-shadow:0 0 0 1px var(--d3o),0 0 0 4px transparent}\n${B}#tools button{position:relative;transition:transform .35s ${EASE}}\n${B}#tools button::before{content:"";position:absolute;left:-5px;right:-5px;top:13px;bottom:13px;border-radius:50%;border:1px solid var(--d3o);transform:rotate(-18deg) scale(.5);opacity:0;transition:opacity .25s,transform .4s ${EASE};pointer-events:none}\n${B}#tools button:active::before,${B}#tools button.on::before{opacity:1;transform:rotate(-18deg) scale(1)}\n${B}#tools button:active{transform:translateY(-2px)}\n${B}#rpbar{border-radius:999px}\n${B}#rpbar #rpplay{position:relative;border-radius:50%;background:var(--gold)!important;color:var(--ongold)!important}\n${B}#rpbar #rpplay::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px dashed var(--d3gl);animation:d3turn 9s linear infinite;pointer-events:none}\n${B}#rpline{background:linear-gradient(var(--goldfg),transparent)}\n${B}#dban,${B}#dedit{border-radius:999px}\n/* ===== menu dal basso: entrata ad arco, schede a capsula ===== */\nbody #hub:not([hidden])>*{animation:d3arcin .46s cubic-bezier(.2,.9,.25,1) both}\nbody #hub:not([hidden])>*:nth-child(2){animation-delay:.05s}\nbody #hub:not([hidden])>*:nth-child(3){animation-delay:.1s}\n@keyframes d3arcin{from{opacity:0;transform:translate(-14px,22px) rotate(2.5deg)}to{opacity:1;transform:none}}\nbody #hubhead::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--line) 20%,var(--line) 80%,transparent)}\nbody .htiles:not(.three){grid-template-columns:minmax(0,1fr)!important;gap:8px;padding:8px 14px 4px}\nbody .htiles:not(.three) .htile{position:relative;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;min-height:62px;padding:0 48px 0 8px;border-radius:999px;background:transparent;border:1px solid var(--line);font-size:15.5px;transition:border-color .2s,transform .35s ${EASE}}\nbody .htiles:not(.three) .htile .hic{flex:0 0 46px;width:46px;height:46px}\nbody .htiles:not(.three) .htile::after{content:"";position:absolute;right:18px;top:50%;width:16px;height:16px;margin-top:-8px;background:var(--muted);transition:transform .28s ${EASE},background .2s;${M(ARR)}}\nbody .htiles:not(.three) .htile:active{transform:scale(.985)}\nbody .htiles:not(.three) .htile:active::after{transform:translate(3px,-3px);background:var(--fg)}\nbody .htiles .htile:last-child:nth-child(odd){grid-column:auto}\nbody .htiles.three{gap:8px}\nbody .htiles.three .htile{border-radius:26px}\nbody .htile .hic,body .tile .hic{background:transparent!important}\nbody .htile .hic::after,body .tile .hic::after{content:"";position:absolute;right:-3px;top:4px;width:5px;height:5px;border-radius:50%;background:var(--ic,var(--goldfg));opacity:.9}\nbody .irow{position:relative;border-radius:999px;margin:2px 0}\nbody .irow:active{background:var(--glasssel)}\nbody .sh-l{font-family:var(--d3m,monospace);font-size:10.5px!important;letter-spacing:.18em!important;text-transform:uppercase}\n/* ruota dei tempi: banda tra due archi d’orbita */\nbody #whband{border:0!important;border-radius:999px!important;background:transparent!important;box-shadow:inset 0 0 0 1px var(--d3o)}\nbody #whband::before,body #whband::after{content:"";position:absolute;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--d3sat)}\nbody #whband::before{left:8px}body #whband::after{right:8px;opacity:.4}\nbody #whband{position:absolute}\n/* ===== profilo ===== */\n${B}.pfhead::before,${B}.pfhead::after{display:none}\n${B}.pfhead{padding:18px 0 14px}\n${B}.pfhead .d3sys{position:relative;width:220px;height:150px;margin:0 auto 4px}\n${B}.pfhead .d3sys svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}\n${B}.pfhead .d3sys .o{fill:none;stroke:var(--d3o);stroke-width:1}\n${B}.pfhead .d3sys .od{fill:none;stroke:var(--d3o);stroke-width:1;stroke-dasharray:2 5}\n${B}.pfhead .d3sys .dg{stroke:var(--d3o);stroke-width:.8}\n${B}.pfhead .d3sys .r1{transform-origin:110px 75px;animation:d3turn 16s linear infinite}\n${B}.pfhead .d3sys .r2{transform-origin:110px 75px;animation:d3turn 24s linear infinite reverse}\n${B}.pfhead .d3sys .sat{fill:var(--d3sat)}\n${B}.pfhead .d3sys .satg{fill:var(--goldfg)}\n${B}.pfhead .d3sys img{position:absolute;left:50%;top:50%;width:64px!important;height:64px!important;margin:-32px 0 0 -32px!important;animation:d3fade .7s ease both}\n${B}.pfname{font-weight:760;font-size:28px;letter-spacing:-.03em}\n${B}.pfl{padding:22px 4px 8px}\n${B}.pfg{border:0!important;background:transparent;display:flex;flex-direction:column;gap:8px}\n${B}.pfrow{position:relative;min-height:62px;padding:8px 46px 8px 8px!important;border:1px solid var(--line)!important;border-radius:999px;transition:border-color .2s,transform .35s ${EASE}}\n${B}.pfrow:active{transform:scale(.985);background:transparent}\n${B}.pfrow .pfic{width:44px;height:44px;flex:0 0 44px;border-color:var(--glassline)}\n${B}.pfrow .pfic svg{width:20px;height:20px}\n${B}.pfrow .pfic::after{content:"";position:absolute;right:-1px;top:3px;width:5px;height:5px;border-radius:50%;background:currentColor}\n${B}.pfrow.chev::after{position:absolute;right:18px;top:50%;margin:-7px 0 0!important}\n${B}.pfrow.chev:active::after{transform:translate(3px,-3px)}\n${B}.pfrow:not(.chev)::after{display:none}\n${B}.pfrow.danger{justify-content:center;padding:8px 18px!important;border-color:rgba(242,54,69,.4)!important}\n${B}.pfrow.danger .pfic::after{display:none}\n${B}.pfrow.pflang{padding-right:18px!important}\n@media (max-width:340px){${B}#d3sum{height:118px}${B}#d3sumc b{font-size:21px}${B}.pfhead .d3sys{width:190px;height:130px}${B}#d3cats button{padding:0 12px 0 10px;letter-spacing:.1em}}\n@media (min-width:700px){${B}#d3sum{height:150px;margin:8px 18px 4px}}\n@media (prefers-reduced-motion:reduce){${B}#d3tsat b,${B}#d3cats button.on i,${B}#mini .d3knob::before,${B}#mini .d3knob::after,${B}#rpbar #rpplay::after,${B}.pfhead .d3sys .r1,${B}.pfhead .d3sys .r2,${B}#d3sum .st circle.h,body #hub:not([hidden])>*{animation:none!important}${B}#d3sum .st{transition:none}}\n`
 var st=document.createElement('style')
 st.id='d3inner2css'
 st.textContent=css
@@ -11273,8 +11273,8 @@ if(window.nxWlLk&&nxWlLk(id)){switchTo(id)
 return}switchTo(id)
 closeAll()}))
 try{if(window.nxWlLk&&nxWlLk(id)){r.classList.add('nxpz')
-var nb=r.querySelector('b,span')
-if(nb)nb.appendChild(nxWlChip())}}catch(e){}}function rowMenu(r,id){closeMenu()
+var nb=r.querySelector('.rt s')
+if(nb){nb.appendChild(nxWlChip())}}}catch(e){}}function rowMenu(r,id){closeMenu()
 if(!allOn())return
 var l=lx()
 if(id==='main')return
@@ -18479,7 +18479,9 @@ if(dd<bd){bd=dd
 best=i}}));[].forEach.call(dots.children,(function(d,i){d.classList.toggle('on',i===best)}))}car.addEventListener('scroll',(function(){if(car._t)cancelAnimationFrame(car._t)
 car._t=requestAnimationFrame(mark)}),{passive:true})
 var startK='pre'
-requestAnimationFrame((function(){try{if(CARX!=null){car.scrollLeft=CARX
+car._cx=CARX
+requestAnimationFrame((function(){try{car._r=1
+if(car._cx!=null){car.scrollLeft=car._cx
 CARX=null}else{var b=car.children[ks.indexOf(startK)]
 car.scrollLeft=b.offsetLeft-(car.clientWidth-b.offsetWidth)/2}mark()}catch(e){}}))
 var nt=document.createElement('div')
@@ -18524,7 +18526,9 @@ try{haptic()}catch(e){}fill()}
 cs.appendChild(b)}))
 fill()
 w.appendChild(cm)}var oRP=renderProfile
-renderProfile=function(){if(PF.page==='plan'&&window.NXACCT&&NXACCT()){var p=$('pf-screen'),st=PF.keep?p.scrollTop:0
+renderProfile=function(){if(PF.page==='plan'&&window.NXACCT&&NXACCT()){var p=$('pf-screen'),oc=PF.keep&&p.querySelector('.plcar')
+if(oc&&oc.clientWidth)CARX=oc._r?oc.scrollLeft:oc._cx==null?null:oc._cx
+var st=PF.keep?p.scrollTop:0
 PF.keep=false
 p.innerHTML=''
 page(p)
@@ -18944,7 +18948,8 @@ function wlFix(){try{var a=NXLists.active()
 if(a&&nxWlLk(a))NXLists.switchTo('main')}catch(e){}}function scrLk(id){var n=N('scr')
 if(n===Infinity||!id)return false
 var i=ED.list.map((function(s){return s.id})).indexOf(id)
-return i>=0&&i>=n}function scrName(id){var s=ED.list.filter((function(x){return x.id===id}))[0]
+return i>=0&&i>=n}window.nxScrLk=scrLk
+function scrName(id){var s=ED.list.filter((function(x){return x.id===id}))[0]
 return s?s.name:'Script'}try{var oIA=indAdd
 indAdd=function(code,name,sid){if(sid&&scrLk(sid)&&!IND.some((function(x){return x.sid===sid}))){sheet('scr',scrName(sid))
 return{locked:true}}return oIA.apply(this,arguments)}}catch(e){}try{var oEL=edLoad
@@ -18953,7 +18958,9 @@ return}return oEL.apply(this,arguments)}}catch(e){}try{var oIR=iRow
 iRow=function(b,it){var r=oIR.apply(this,arguments)
 try{if(it&&it.sid&&scrLk(it.sid)&&r){r.classList.add('nxpz')
 var t=r.querySelector('.it b')||r.querySelector('.it')
-if(t&&!t.querySelector('.nxpzc'))t.appendChild(chip())}}catch(e){}return r}}catch(e){}function actAl(){return ALERTS.filter((function(a){return a&&a.active&&a.price!=null}))}function alFix(){var n=N('alp'),ch=false,act=actAl().sort((function(x,y){return(x.ts||0)-(y.ts||0)}))
+if(t&&!t.querySelector('.nxpzc'))t.appendChild(chip())}}catch(e){}return r}}catch(e){}function actAl(){return ALERTS.filter((function(a){return a&&a.active&&a.price!=null}))}window.nxAlGate=function(a){if(on()&&actAl().length>=N('alp')){a.lk?sheet('alp',a.sym):sheet('alt','')
+return true}return false}
+function alFix(){var n=N('alp'),ch=false,act=actAl().sort((function(x,y){return(x.ts||0)-(y.ts||0)}))
 if(act.length>n){act.slice(n).forEach((function(a){a.active=false
 a.st='paused'
 a.lk=1
@@ -20750,8 +20757,10 @@ const tx=$$(rw,'t')
 tx.innerHTML='<b></b><small></small>'
 tx.children[0].textContent=a.sym+'  '+fmt(a.price,alDec(a.sym))
 const cd=alt(a.cond==='cross'?'cross':a.dir),n=alNow(a.sym)
-tx.children[1].textContent=cd+' · '+(on?n?nlT('left',pcS((a.price-n)/n*100)):alt('created')+' '+alWhen(a.ts):(a.st==='stopped'?alt('stopped'):alt('fired'))+' '+alWhen(a.ft||a.ts))
-const bt=(k,l,fn)=>{const x=$$(rw,'x '+k,'button')
+tx.children[1].textContent=cd+' · '+(on?n?nlT('left',pcS((a.price-n)/n*100)):alt('created')+' '+alWhen(a.ts):a.lk?'':(a.st==='stopped'?alt('stopped'):alt('fired'))+' '+alWhen(a.ft||a.ts))
+if(a.lk&&!on){rw.classList.add('nxpz')
+tx.children[1].textContent=cd
+try{tx.children[1].appendChild(nxPzChip())}catch(e){}}const bt=(k,l,fn)=>{const x=$$(rw,'x '+k,'button')
 x.type='button'
 x.innerHTML=X[k]
 x.setAttribute('aria-label',l+' '+a.sym)
@@ -20761,7 +20770,9 @@ if(on)bt('stop',alt('stop'),(()=>{a.active=false
 a.st='stopped'
 a.ft=Date.now()
 sv()}))
-else bt('re',alt('re'),(()=>{a.active=true
+else bt('re',alt('re'),(()=>{if(window.nxAlGate&&nxAlGate(a))return
+delete a.lk
+a.active=true
 a.st=null
 a.ft=null
 a.ts=Date.now()
@@ -20776,9 +20787,10 @@ else shEl(b,'nln',alt('none'))
 if(N.length){shEl(b,'sh-l',alt('inact')+' ('+N.length+')')
 list(N,0)
 const d=btn(b,alt('delin'),'red',(()=>ncConfirm({title:alt('delin')+'?',text:alt('delinq'),ok:t('del'),cancel:t('cancel')}).then((y=>{if(!y)return
-ALERTS=ALERTS.filter((a=>a.active))
+ALERTS=ALERTS.filter((a=>a.active||a.lk))
 saveAlerts()
 hubRender()}))))
+d.hidden=!N.some((a=>!a.lk))
 d.style.cssText='width:auto;margin:0 auto 14px;min-height:42px;padding:4px 20px'}shEl(b,'nln',alt('tip'))}
 function two(cv,A,B,ca,cb){const w=cv.clientWidth,h=cv.clientHeight,d=Math.min(3,devicePixelRatio||1)
 if(!w||A.length<2||B.length<2)return null
@@ -22235,7 +22247,441 @@ if(B.classList.contains('mc2'))dress()
 else if(!busy&&B.classList.contains('mcdrag'))clean()})).observe(B,{attributes:true,attributeFilter:['class']})
 try{const o=applyLang
 applyLang=function(){const r=o.apply(this,arguments)
-try{dress()}catch(e){}return r}}catch(e){}if(B.classList.contains('mc2'))dress()})();(function(){var KEY='tc_paper',SPREAD_OFF=false
+try{dress()}catch(e){}return r}}catch(e){}if(B.classList.contains('mc2'))dress()})();(function(){const pf=document.getElementById('pf-screen'),hub=document.getElementById('hub'),hb=document.getElementById('hubbody'),ht=document.getElementById('hubtitle'),hl=document.getElementById('hubleft')
+if(!pf||!hub||!hb)return
+const st=document.createElement('style')
+st.textContent='body .nxbk-u.nxbk-u{z-index:0!important;pointer-events:none!important;will-change:transform;transition:none!important;animation:none!important}'+'body .nxbk-l.nxbk-l{z-index:1!important;background-color:var(--bg)!important;box-shadow:-14px 0 34px rgba(0,0,0,.32);will-change:transform;transition:none!important;animation:none!important;overflow-x:hidden!important;pointer-events:none}'+'.nxbk-d{position:fixed;z-index:0;background:#000;opacity:0;pointer-events:none}'+'body #hubbody.nxbk-l.nxbk-l{background:transparent!important;box-shadow:none;position:absolute!important;margin:0!important;box-sizing:border-box}#hub.nxbk-h{overflow:hidden!important}.nxbk-t{pointer-events:none}'
+document.head.appendChild(st)
+const A=[{n:'pf',el:pf,box:pf,on:()=>tab==='pf'&&!pf.hidden,key:()=>[PF.page||'',PF.lgSec||'',PF.accStep||''].join('|'),root:()=>!PF.page,btn:()=>{const b=pf.querySelector('.pfback')
+return b&&b.offsetWidth?b:null},S:[],save:()=>({...PF}),load:o=>{for(const k in PF)if(!(k in o))delete PF[k]
+Object.assign(PF,o)}},{n:'hub',el:hb,box:hub,on:()=>HUB.open&&!hub.hidden,key:()=>HUB.mode+HUB.stack.length+'|'+HUB.stack.map((x=>x.title)).join('>'),root:()=>!HUB.stack.length,btn:()=>HUB.stack.length&&hl.style.visibility!=='hidden'?hl:null,S:[],save:()=>({s:[...HUB.stack],m:HUB.mode,t:ht.textContent,l:hl.innerHTML,v:hl.style.visibility,a:hl.getAttribute('aria-label'),c:[...hub.children]}),load:o=>{HUB.stack.length=0
+HUB.stack.push(...o.s)
+HUB.mode=o.m
+ht.textContent=o.t
+hl.innerHTML=o.l
+hl.style.visibility=o.v
+hl.setAttribute('aria-label',o.a||'');[...hub.children].forEach((x=>{if(!o.c.includes(x))x.remove()}))
+o.c.forEach(((x,i)=>{if(!x.isConnected)hub.insertBefore(x,o.c.slice(i+1).find((y=>y.isConnected))||null)}))}}]
+let busy=false,g=null,touched=0
+function watch(a){if(!a.on()||busy||g&&g.go)return
+const k=a.key(),y=a.el.scrollTop
+let done=false
+const chk=()=>{if(done||!a.on()||g&&g.go)return
+const n=a.key()
+if(n===k)return
+done=true
+if(a.root()){const s=a.S.find((x=>x.k===n))
+a.S.length=0
+if(s)back(a,s.y)
+return}const i=a.S.map((x=>x.k)).lastIndexOf(n)
+if(i>=0){const s=a.S[i]
+a.S.length=i
+back(a,s.y)
+return}a.S.push({k,y})
+if(a.S.length>8)a.S.shift()}
+setTimeout(chk,0)
+setTimeout(chk,90)
+setTimeout(chk,450)}function back(a,y){if(!(y>0)||a.el.scrollTop)return
+a.el.scrollTop=y
+const c=touched,k=a.key();[0,60,180,400,700].forEach((t=>setTimeout((()=>{if(touched===c&&!(g&&g.go)&&a.key()===k&&a.el.scrollTop<y-2)a.el.scrollTop=y}),t)))}A.forEach((a=>a.box.addEventListener('click',(()=>watch(a)),true)))
+const anims=e=>{try{return e.getAnimations({subtree:true})}catch(_){return[]}},id=x=>x.animationName||x.transitionProperty||x.id||''
+function carry(from,to){const sc=[],an=new Map
+from.querySelectorAll('*').forEach((e=>{if(e.scrollLeft||e.scrollTop||e.scrollWidth>e.clientWidth+4&&e.clientWidth&&/auto|scroll/.test(getComputedStyle(e).overflowX))sc.push([e,e.scrollLeft,e.scrollTop])}))
+anims(from).forEach((x=>{const f=x.effect
+if(!f||!f.target||f.target===from)return
+let m=an.get(f.target)
+if(!m)an.set(f.target,m={})
+m[id(x)+(f.pseudoElement||'')]=x.currentTime}))
+to.append(...from.childNodes)
+const put=()=>sc.forEach((([e,l,t])=>{const b=e.style.scrollBehavior,s=e.style.scrollSnapType
+e.style.scrollBehavior='auto'
+e.scrollLeft=l
+e.scrollTop=t
+e.style.scrollBehavior=b
+e.style.scrollSnapType=s}))
+put()
+if(sc.length)requestAnimationFrame((()=>{put()
+requestAnimationFrame(put)}))
+anims(to).forEach((x=>{const f=x.effect,m=f&&an.get(f.target),v=m&&m[id(x)+(f.pseudoElement||'')]
+if(v!=null)try{x.currentTime=v}catch(_){}else if(f&&f.target!==to)ended(x)}))}const ended=x=>{try{if(x.effect.getComputedTiming().iterations!==Infinity)x.finish()}catch(_){}}
+const barred=(t,a)=>{for(let e=t;e&&e!==a.box.parentNode;e=e.parentElement){if(/^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName)&&(e.type==='range'||document.activeElement===e))return true
+if(e===a.el||e===a.box)continue
+const c=getComputedStyle(e)
+if(/none|pan-y/.test(c.touchAction))return true
+if(e.scrollWidth>e.clientWidth+4&&/auto|scroll/.test(c.overflowX))return true}return false}
+const say=(x,end)=>document.dispatchEvent(new CustomEvent('nxbk',{detail:{x,end:!!end}}))
+function begin(){const a=g.a,el=a.el,b=a.btn(),k=a.key(),h=a.n==='hub',r=el.getBoundingClientRect()
+if(!b)return false
+const f=document.activeElement
+if(f&&f!==document.body&&el.contains(f))f.blur()
+g.k=k
+g.y=el.scrollTop
+g.o=a.save()
+g.c=el.className
+g.W=r.width
+if(h){const c=n=>{const t=n.cloneNode(true)
+t.removeAttribute('id')
+t.classList.add('nxbk-t')
+const s=getComputedStyle(n);['color','font','letterSpacing','textAlign','background','borderRadius','border','display','alignItems','justifyContent','padding','whiteSpace','overflow','textOverflow','boxSizing'].forEach((p=>{t.style[p]=s[p]}))
+t.querySelectorAll('svg').forEach(((v,i)=>{const z=getComputedStyle(n.querySelectorAll('svg')[i])
+v.style.width=z.width
+v.style.height=z.height}))
+t.style.cssText+=';position:absolute;margin:0;left:'+n.offsetLeft+'px;top:'+n.offsetTop+'px;width:'+n.offsetWidth+'px;height:'+n.offsetHeight+'px'
+n.after(t)
+return t}
+g.t=[[c(ht),ht],[c(hl),hl]]}const top=g.top=el.cloneNode(false)
+top.classList.remove('pfin','pfout')
+top.classList.add('nxbk-l')
+top.setAttribute('aria-hidden','true')
+if(h)top.style.cssText+=';left:'+el.offsetLeft+'px;top:'+el.offsetTop+'px;width:'+el.offsetWidth+'px;height:'+el.offsetHeight+'px'
+el.after(top)
+carry(el,top)
+top.scrollTop=g.y
+busy=true
+try{b.click()}catch(e){console.error(e)}busy=false
+if(a.key()===k||!el.childNodes.length){if(a.key()===k&&el.childNodes.length){top.remove();(g.t||[]).forEach((t=>t[0].remove()))
+return false}undo(g)
+return false}el.classList.remove('pfin','pfout')
+const s=a.S.slice().reverse().find((x=>x.k===a.key()))
+g.uy=s?s.y:0
+el.scrollTop=g.uy
+anims(el).forEach(ended)
+if(h)hub.classList.add('nxbk-h')
+else{const d=g.d=document.createElement('div')
+d.className='nxbk-d'
+d.style.cssText='left:'+r.left+'px;top:'+r.top+'px;width:'+r.width+'px;height:'+r.height+'px'
+top.before(d)}el.classList.add('nxbk-u')
+say(0)
+return true}function put(x){const a=g.a,W=g.W,p=Math.max(0,Math.min(1,x/W)),s=-W*.28*(1-p)
+g.x=x
+if(g.v)g.v.style.transform='translate3d('+x.toFixed(1)+'px,0,0)'
+g.top.style.transform='translate3d('+x.toFixed(1)+'px,0,0)'
+a.el.style.transform='translate3d('+s.toFixed(1)+'px,0,0)'
+if(g.d)g.d.style.opacity=(.38*(1-p)).toFixed(3)
+if(g.t){a.el.style.clipPath='inset(0 '+Math.max(0,W-x+s).toFixed(1)+'px 0 0)'
+a.el.style.opacity=(.35+.65*p).toFixed(2)
+g.t.forEach((([o,n])=>{o.style.opacity=Math.max(0,1-p*2.4).toFixed(2)
+n.style.opacity=Math.max(0,p*2.4-1.4).toFixed(2)}))}say(x)}const keep=e=>{e.style.willChange='transform'
+clearTimeout(e._bk)
+e._bk=setTimeout((()=>{if(!e.classList.contains('nxbk-u'))e.style.willChange=''}),1600)}
+function tidy(q){const e=q.a.el
+keep(e)
+e.classList.remove('nxbk-u')
+e.style.transform=e.style.clipPath=e.style.opacity=''
+if(q.d)q.d.remove()
+if(q.t)q.t.forEach((([o,n])=>{o.remove()
+n.style.opacity=''}))
+hub.classList.remove('nxbk-h')
+q.top.remove()
+busy=false
+if(g===q)g=null
+say(0,true)}let cov=null
+const uncov=()=>{if(!cov)return
+const c=cov
+cov=null
+clearTimeout(c.t)
+c.n.remove()
+if(c.h)c.h.style.opacity=''}
+function cover(q){uncov()
+try{const t=q.top,c=t.cloneNode(true)
+q.v=c
+t.before(c)
+const a=t.querySelectorAll('*'),b=c.querySelectorAll('*'),m=new Map
+a.forEach(((x,i)=>{if(x.tagName==='CANVAS'&&x.width&&x.height)try{b[i].getContext('2d').drawImage(x,0,0)}catch(_){}if(/^(INPUT|TEXTAREA|SELECT)$/.test(x.tagName)&&x.type!=='file'){try{b[i].value=x.value
+b[i].checked=x.checked}catch(_){}}if(x.scrollLeft||x.scrollTop){b[i].style.scrollSnapType='none'
+b[i].style.scrollBehavior='auto'
+b[i].scrollLeft=x.scrollLeft
+b[i].scrollTop=x.scrollTop}}))
+c.scrollTop=t.scrollTop
+const ix=new Map
+a.forEach(((x,i)=>ix.set(x,i)))
+const an={}
+anims(t).forEach((x=>{const f=x.effect
+if(f&&ix.has(f.target))an[ix.get(f.target)+id(x)+(f.pseudoElement||'')]=x.currentTime}))
+b.forEach(((x,i)=>m.set(x,i)))
+anims(c).forEach((x=>{const f=x.effect,v=f&&an[m.get(f.target)+id(x)+(f.pseudoElement||'')]
+if(v!=null)try{x.currentTime=v}catch(_){}else if(f&&f.target!==c)ended(x)}))}catch(_){if(q.v)q.v.remove()
+q.v=null}}function undo(q){const a=q.a,e=a.el
+e.textContent=''
+e.className=q.c
+e.classList.remove('pfin','pfout')
+a.load(q.o)
+carry(q.top,e)
+const v=q.v
+tidy(q)
+e.scrollTop=q.y
+if(v){v.style.transform='translate3d(0,0,0)'
+const h=a.n==='hub'?e:null
+if(h)h.style.opacity='.01'
+cov={n:v,h,t:setTimeout(uncov,520)}}}function done(q){const a=q.a,k=a.key(),i=a.S.map((x=>x.k)).lastIndexOf(k)
+if(a.root())a.S.length=0
+else if(i>=0)a.S.length=i
+tidy(q)
+if(q.uy&&a.el.scrollTop<q.uy-2)back(a,q.uy)}function anim(to,ms,fn){const q=g,a=q.x,t0=performance.now(),f=n=>{const k=ms<=0?1:Math.max(0,Math.min(1,(n-t0)/ms)),e=1-Math.pow(1-k,3)
+put(a+(to-a)*e)
+if(k<1)requestAnimationFrame(f)
+else fn(q)}
+requestAnimationFrame(f)}const move=e=>{if(!g||busy)return
+const p=[...e.touches].find((t=>t.identifier===g.id))
+if(!p)return
+const dx=p.clientX-g.x0,dy=p.clientY-g.y0
+if(e.touches.length>1&&!g.go){g=null
+return}if(!g.go){if(Math.abs(dy)>9&&Math.abs(dy)>dx*.75||dx<-6){g=null
+return}if(dx<9||dx<Math.abs(dy)*1.35)return
+if(!e.cancelable){g=null
+return}e.preventDefault()
+e.stopPropagation()
+g.go=true
+if(!begin()){g=null
+return}g.x0=p.clientX
+g.lx=p.clientX
+g.lt=e.timeStamp
+put(0)
+return}e.preventDefault()
+e.stopPropagation()
+const n=e.timeStamp,dt=Math.max(1,n-g.lt)
+g.sp=g.sp*.55+(p.clientX-g.lx)/dt*.45
+g.lx=p.clientX
+g.lt=n
+g.nx=Math.max(0,p.clientX-g.x0)
+if(!g.rf){const q=g
+q.rf=requestAnimationFrame((()=>{q.rf=0
+if(g===q&&!busy)put(q.nx)}))}}
+const up=e=>{if(!g)return
+if(!g.go){g=null
+return}if(busy)return
+if([...e.touches].some((t=>t.identifier===g.id)))return
+e.stopPropagation()
+busy=true
+if(g.nx!=null)g.x=g.nx
+const v=e.timeStamp-g.lt>90?0:g.sp,ok=e.type==='touchend'&&(v>.35&&g.x>18||v>-.25&&g.x>g.W*.38)
+if(ok){try{haptic()}catch(_){}anim(g.W+16,Math.max(120,Math.min(280,(g.W-g.x)/Math.max(1.4,v))),done)}else{cover(g)
+anim(0,Math.max(120,Math.min(240,g.x*1.1)),undo)}}
+document.addEventListener('touchstart',(e=>{touched++
+uncov()
+if(busy||g||e.touches.length!==1){if(busy&&e.cancelable)e.preventDefault()
+if(g&&!g.go)g=null
+return}const t=e.target,a=A.slice().reverse().find((a=>a.on()&&a.box.contains(t)))
+if(!a||!a.btn())return
+const p=e.touches[0]
+if(p.clientX>28&&barred(t,a))return
+g={a,id:p.identifier,x0:p.clientX,y0:p.clientY,go:false,W:innerWidth,x:0,sp:0,lx:p.clientX,lt:e.timeStamp}}),{passive:false,capture:true})
+document.addEventListener('touchmove',move,{passive:false,capture:true})
+document.addEventListener('touchend',up,true)
+document.addEventListener('touchcancel',up,true)
+document.addEventListener('visibilitychange',(()=>{if(document.hidden&&g&&g.go&&!busy)undo(g)}))
+window.NXBCK={S:n=>A.find((a=>a.n===n)).S.map((x=>x.k)),busy:()=>busy||!!(g&&g.go),covered:()=>!!cov}})();(function(){const R=document.documentElement,K='tc_mat',ok=v=>v==='solid'||v==='glass'?v:'frost',get=()=>{try{return ok(lsGet(K,'frost'))}catch(e){return'frost'}}
+const TX={it:['Trasparenza','Solido','Opaco','Vetro'],en:['Transparency','Solid','Frosted','Glass'],es:['Transparencia','Sólido','Mate','Cristal'],fr:['Transparence','Plein','Mat','Verre'],de:['Transparenz','Deckend','Matt','Glas']},x=i=>(TX[lang]||TX.en)[i]
+const S='html[data-mat=solid] body.inapp.inapp ',G='html[data-mat=glass] body.inapp.inapp ',I='!important'
+const all=(p,l,b)=>l.split(',').map((e=>p+e)).join(',')+'{'+b+'}'
+const BAR='#tabbar#tabbar,#mini#mini,#sympill#sympill,#tools#tools,#rpbar#rpbar',SM='#dban#dban,#dedit#dedit,#wheel#wheel,#d3rpk#d3rpk,#dstrip#dstrip,#xhplus#xhplus,#rtbtn#rtbtn,#nxconn#nxconn,#msg#msg,.sedfab.sedfab button,#mc2#mc2 .mcpill,#mc2#mc2 .mcsw,#mcask#mcask button,#nxfsx#nxfsx,.lm2bar.lm2bar,#ppbar#ppbar',BIG='#hub#hub,#sheet#sheet,#sedm#sedm,#ncbox#ncbox,#d3share#d3share .sh'
+const st=document.createElement('style')
+st.id='nxmat'
+st.textContent='html[data-mat=solid]{--so:#1d1d21;--so2:#131316;--sl:#303036}html[data-mat=solid][data-theme=light]{--so:#e9e7e0;--so2:#f4f2ec;--sl:#d3d0c6}'+all(S,BAR+','+SM,'background:var(--so)'+I+';border-color:var(--sl)'+I+';box-shadow:none'+I+';-webkit-backdrop-filter:none'+I+';backdrop-filter:none'+I)+all(S,BIG,'background:var(--so2)'+I+';border-color:var(--sl)'+I+';-webkit-backdrop-filter:none'+I+';backdrop-filter:none'+I)+'html[data-mat=glass]{--gt:rgba(12,12,16,.30);--gt2:rgba(12,12,15,.44);--gl:255,255,255;--gk:1}html[data-mat=glass][data-theme=light]{--gt:rgba(255,255,255,.30);--gt2:rgba(252,252,250,.54);--gk:1.6}html[data-mat=glass][data-theme=light] body[data-tab=ch]{--gt:rgba(255,255,255,.7)}'+all(G,SM,'background:linear-gradient(180deg,rgba(var(--gl),calc(.13*var(--gk))),rgba(var(--gl),.03) 46%,rgba(var(--gl),calc(.08*var(--gk)))),var(--gt)'+I+';-webkit-backdrop-filter:blur(6px) saturate(185%) brightness(1.08)'+I+';backdrop-filter:blur(6px) saturate(185%) brightness(1.08)'+I+';border-color:rgba(var(--gl),.2)'+I+';box-shadow:inset 0 1px .5px rgba(var(--gl),.42),inset 0 -1px .5px rgba(var(--gl),.16),0 8px 26px rgba(0,0,0,.26)'+I)+all(G,BIG,'background:linear-gradient(180deg,rgba(var(--gl),calc(.09*var(--gk))),rgba(var(--gl),.015) 22%),var(--gt2)'+I+';-webkit-backdrop-filter:blur(20px) saturate(190%)'+I+';backdrop-filter:blur(20px) saturate(190%)'+I+';border-color:rgba(var(--gl),.18)'+I+';box-shadow:inset 0 1px .5px rgba(var(--gl),.4),0 -10px 50px rgba(0,0,0,.35)'+I)+all(G,'#hubbg#hubbg,#sheetbg#sheetbg:not(.pop),#sedmbg#sedmbg','background:rgba(0,0,0,.26)'+I+';-webkit-backdrop-filter:none'+I+';backdrop-filter:none'+I)+'html[data-mat=glass][data-theme=light] body.inapp.inapp :is(#hubbg#hubbg,#sheetbg#sheetbg:not(.pop),#sedmbg#sedmbg){background:rgba(0,0,0,.12)'+I+'}'+all(G,BAR,'background:transparent'+I+';-webkit-backdrop-filter:none'+I+';backdrop-filter:none'+I+';border-color:transparent'+I+';isolation:isolate;box-shadow:0 10px 30px rgba(0,0,0,.28)'+I)+G+'#tools#tools{position:relative}'+all(G,'#sedm#sedm','background:linear-gradient(180deg,rgba(var(--gl),.1),rgba(var(--gl),.03) 30%),color-mix(in srgb,var(--bg) 93%,transparent)'+I)+'.lgq{display:none}html[data-mat=glass] .lgq{display:block;position:absolute;inset:-1px;border-radius:inherit;overflow:hidden;z-index:-1;pointer-events:none}#mini>.lgq,#sympill>.lgq{inset:0}.lgq>*{position:absolute;inset:0;border-radius:inherit;pointer-events:none}'+'.lgq .ba{-webkit-backdrop-filter:blur(7px) saturate(180%);backdrop-filter:blur(7px) saturate(180%)}.lgq.le .ba{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}'+'.lgq .ln{display:none;overflow:hidden}.lgq.le .ln{display:block}.lgq.le>*{will-change:transform}.lgq .lf{position:absolute;inset:0;overflow:hidden}.nxlgm{position:absolute!important;transform:none!important;margin:0!important;padding:0!important;overflow:visible!important;pointer-events:none!important;font-style:normal;font-weight:400;will-change:auto!important;animation:none!important;height:0!important;background:none!important}.nxlgm>*{position:absolute!important;margin:0!important;box-sizing:border-box!important}.nxlgm::before,.nxlgm::after{content:none!important}.nxlgm *{will-change:auto!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;backface-visibility:visible!important;animation-duration:0s!important;animation-delay:0s!important;transition:none!important}'+'.lgq .ti{background:linear-gradient(180deg,rgba(var(--gl),calc(.12*var(--gk))),rgba(var(--gl),.015) 40%,rgba(var(--gl),calc(.06*var(--gk)))),var(--gt)}.lgq .ti::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 14px rgba(var(--gl),calc(.10*var(--gk))),inset 0 7px 9px -7px rgba(var(--gl),.5),inset 0 -7px 9px -7px rgba(var(--gl),.28)}'+'html[data-mat=glass] #tabbar .tab span{text-shadow:0 0 5px var(--bg),0 0 2px var(--bg)}'+'.lgq .sp{padding:1.3px;background:conic-gradient(from calc(var(--ga,0)*1deg) at 50% 50%,rgba(var(--gl),.14) 0,rgba(var(--gl),.85) 32deg,rgba(var(--gl),.18) 78deg,rgba(var(--gl),.1) 170deg,rgba(var(--gl),.6) 214deg,rgba(var(--gl),.14) 262deg,rgba(var(--gl),.14) 360deg);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}'+'html[data-theme=light] .lgq .sp{box-shadow:inset 0 0 0 1px rgba(0,0,0,.09)}html[data-theme=light] .lgq::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08),inset 0 0 12px rgba(255,255,255,.7)}'+'.lgq .gw{background:radial-gradient(90px circle at var(--gx,50%) var(--gy,50%),rgba(var(--gl),.3),transparent 70%);opacity:0;transition:opacity .5s}.lgq.on .gw{opacity:1;transition-duration:.08s}'+'.mtx{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;background:none!important;border:0!important;padding:0!important;overflow:visible!important}.mtx button{position:relative;display:block;width:100%;margin:0;padding:0;border-radius:24px;border:1.5px solid var(--line);background:var(--surf);color:var(--fg);overflow:hidden;text-align:left}.mtx button.on{border-color:var(--fg)}.mtx .pv{position:relative;height:74px;overflow:hidden;background:#07070a}html[data-theme=light] .mtx .pv{background:#eceae4}.mtx .pv>svg{position:absolute;inset:0;width:100%;height:100%}'+'.mtx .br{position:absolute;left:9px;right:9px;top:23px;height:29px;border-radius:99px;border:1px solid var(--d3o);display:flex;align-items:center;justify-content:space-evenly}.mtx .br u{width:5px;height:5px;border-radius:50%;background:var(--fg);opacity:.45}.mtx .br u:nth-child(2){width:14px;border-radius:9px;opacity:1}.mtx .s .br{background:#26262b;border-color:#3a3a41}html[data-theme=light] .mtx .s .br{background:#dedbd2;border-color:#c9c5ba}.mtx .f .br{background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px)}.mtx .g .br{border-color:rgba(255,255,255,.35);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.03) 45%,rgba(255,255,255,.12));-webkit-backdrop-filter:blur(3px) saturate(180%) brightness(1.15);backdrop-filter:blur(3px) saturate(180%) brightness(1.15);box-shadow:inset 0 1px 1px rgba(255,255,255,.65),inset 0 -1px 1px rgba(255,255,255,.3),0 4px 12px rgba(0,0,0,.25)}'+'.mtx .tl{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:10px 10px 11px 13px;font-size:14px;font-weight:650}.mtx .tl span{min-width:0;white-space:nowrap}.mtx .tl i{flex:0 0 19px;width:19px;height:19px;border-radius:50%;border:1.5px solid var(--d3o);box-sizing:border-box;display:grid;place-items:center}.mtx .on .tl i{background:var(--fg);border-color:var(--fg)}.mtx .tl i svg{width:10px;height:10px;stroke:var(--bg);opacity:0}.mtx .on .tl i svg{opacity:1}@media(max-width:374px){.mtx{gap:7px}.mtx .tl{padding:9px 7px 10px 10px;font-size:12.5px}.mtx .tl i{flex-basis:16px;width:16px;height:16px}}'+'.mswp{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}.mswp>i{position:absolute;top:-30%;bottom:-30%;left:0;width:46%;background:linear-gradient(100deg,transparent,color-mix(in srgb,var(--fg) 34%,transparent),transparent);transform:translateX(-120%) skewX(-16deg);animation:mswp .82s cubic-bezier(.4,0,.2,1) both}@keyframes mswp{to{transform:translateX(330%) skewX(-16deg)}}.mtx .pv>svg{animation:mtxd 7s ease-in-out infinite alternate}.mtx button:not(.on) .pv>svg{animation-play-state:paused}@keyframes mtxd{from{transform:translateX(-7px) scale(1.16)}to{transform:translateX(7px) scale(1.16)}}.mtx .tl i svg{transform:scale(.3);transition:transform .32s cubic-bezier(.34,1.56,.64,1),opacity .16s}.mtx .on .tl i svg{transform:none}.mtx button{transition:border-color .25s}@media (prefers-reduced-motion:reduce){.mtx .pv>svg{animation:none}}'+'@media (prefers-reduced-transparency:reduce){html[data-mat=glass]{--gt:rgba(16,16,20,.8);--gt2:rgba(12,12,15,.92)}}'
+document.head.appendChild(st)
+const ids=['tabbar','mini','sympill','tools','rpbar']
+function layers(){ids.forEach((i=>{const e=document.getElementById(i)
+if(!e||e.querySelector(':scope>.lgq'))return
+const l=document.createElement('i')
+l.className='lgq'
+l.setAttribute('aria-hidden','true')
+l.innerHTML='<i class="ba"></i><i class="ln"></i><i class="ti"></i><i class="gw"></i><i class="sp"></i>'
+e.appendChild(l)
+if(e.dataset.lgq)return
+e.dataset.lgq=1
+const mv=v=>{if(R.dataset.mat!=='glass')return
+const q=e.querySelector(':scope>.lgq'),r=e.getBoundingClientRect()
+if(!q)return
+q.style.setProperty('--gx',v.clientX-r.left+'px')
+q.style.setProperty('--gy',v.clientY-r.top+'px')
+q.classList.add('on')},off=()=>{const q=e.querySelector(':scope>.lgq')
+if(q)q.classList.remove('on')}
+e.addEventListener('pointerdown',mv,{passive:true})
+e.addEventListener('pointermove',(v=>{if(v.buttons)mv(v)}),{passive:true});['pointerup','pointercancel','pointerleave'].forEach((k=>e.addEventListener(k,off,{passive:true})))}))}function set(v,save){v=ok(v)
+R.dataset.mat=v
+if(save)try{lsSet(K,v)}catch(e){}if(v==='glass')layers()
+try{lens()}catch(e){}}const LENS=['tabbar','mini'],SCR={pf:'pf-screen',wl:'wl-screen'},LM=new Map
+let slow=false,sv=null
+const mirrors=()=>LM.size>0
+{const q=Document.prototype.querySelectorAll
+document.querySelectorAll=function(x){const z=q.call(document,x)
+if(!mirrors())return z
+for(let i=0;i<z.length;i++)if(z[i].closest('.nxlgm'))return[...z].filter((e=>!e.closest('.nxlgm')))
+return z}}function mapUrl(w,h){const k=2,W=Math.round(w*k),H=Math.round(h*k),c=document.createElement('canvas')
+c.width=W
+c.height=H
+const g=c.getContext('2d'),I=g.createImageData(W,H),D=I.data,r=H/2,b=Math.min(r,17*k)
+for(let y=0,o=0;y<H;y++)for(let x=0;x<W;x++,o+=4){const cx=Math.max(r,Math.min(W-r,x+.5)),dx=x+.5-cx,dy=y+.5-r,L=Math.hypot(dx,dy)||1,d=r-L,t=Math.max(0,Math.min(1,1-d/b)),f=d<0?0:1-Math.sqrt(1-t*t)
+D[o]=128-dx/L*f*126
+D[o+1]=128-dy/L*f*126
+D[o+2]=128
+D[o+3]=255}g.putImageData(I,0,0)
+return c.toDataURL()}function filt(id,w,h){if(!sv){sv=document.createElementNS('http://www.w3.org/2000/svg','svg')
+sv.setAttribute('width','0')
+sv.setAttribute('height','0')
+sv.style.cssText='position:absolute;width:0;height:0;pointer-events:none'
+sv.setAttribute('aria-hidden','true')
+document.body.appendChild(sv)}const k='lgf-'+id+'-'+Math.round(w)+'x'+Math.round(h)
+if(!sv.querySelector('#'+k)){const o=sv.querySelector('[data-b='+id+']')
+if(o)o.remove()
+const t=document.createElement('div')
+t.innerHTML='<svg><filter id="'+k+'" data-b="'+id+'" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feImage href="'+mapUrl(w,h)+'" result="m" preserveAspectRatio="none"/><feGaussianBlur in="SourceGraphic" stdDeviation="'+(id==='mini'?3:2.1)+'" result="b"/><feDisplacementMap in="b" in2="m" scale="36" xChannelSelector="R" yChannelSelector="G"/><feColorMatrix type="saturate" values="1.35"/></filter></svg>'
+sv.appendChild(t.firstChild.firstChild)}return k}function drop(i){const o=LM.get(i)
+if(!o)return
+LM.delete(i)
+o.mo.disconnect()
+clearTimeout(o.tm)
+o.m.remove()
+o.q.classList.remove('le')
+o.ln.remove()}const B0=280
+function fill(o){const S=o.S,m=o.m,sr=S.getBoundingClientRect(),br=o.e.getBoundingClientRect(),y0=br.top-B0,y1=br.bottom+B0,F=document.createDocumentFragment()
+const sc=[]
+o.st=S.scrollTop
+o.x=sr.left-br.left
+o.y=sr.top-br.top
+const add=(e,par)=>{for(const c of e.children){const q=c.getBoundingClientRect()
+if(!q.width||!q.height||q.bottom<y0||q.top>y1)continue
+if(q.height>620&&c.children.length>1&&par<3){add(c,par+1)
+continue}let n=c.cloneNode(true)
+const a=c.querySelectorAll('canvas')
+if(c.tagName==='CANVAS'){try{n.getContext('2d').drawImage(c,0,0)}catch(_){}}else if(a.length){const b=n.querySelectorAll('canvas')
+a.forEach(((x,i)=>{try{if(x.width&&x.height)b[i].getContext('2d').drawImage(x,0,0)}catch(_){}}))}{const z=c.querySelectorAll('*'),y=n.querySelectorAll('*')
+if(z.length===y.length){if(c.scrollLeft||c.scrollWidth>c.clientWidth+4)sc.push([c,n])
+z.forEach(((e,i)=>{if(e.scrollLeft||e.clientWidth>120&&e.scrollWidth>e.clientWidth+4)sc.push([e,y[i]])}))}}let w=n
+for(let u=e;u!==S;u=u.parentElement){const z=u.cloneNode(false)
+z.style.cssText+=';display:contents!important'
+z.appendChild(w)
+w=z}const h=document.createElement('div')
+h.style.cssText='left:'+(q.left-sr.left).toFixed(2)+'px;top:'+(q.top-sr.top+S.scrollTop).toFixed(2)+'px;width:'+q.width.toFixed(2)+'px;height:'+q.height.toFixed(2)+'px;display:block'
+n.style.margin='0'
+n.style.width='100%'
+n.style.boxSizing='border-box'
+n.style.left=n.style.top='0'
+h.appendChild(w)
+F.appendChild(h)}}
+add(S,0)
+m.textContent=''
+m.appendChild(F)
+m.style.width=sr.width+'px'
+sc.forEach((([a,b])=>{b.style.scrollSnapType='none'
+b.style.scrollBehavior='auto'
+b.scrollLeft=a.scrollLeft}))
+o.sc=sc
+o.at=performance.now()
+move(o)}const bk=()=>window.NXBCK&&NXBCK.busy()
+const move=o=>{if(bk())return
+o.m.style.left=o.x.toFixed(1)+'px'
+o.m.style.top=(o.y-o.S.scrollTop).toFixed(1)+'px'}
+const soon=(o,ms)=>{if(o.tm)return
+o.tm=setTimeout((()=>{o.tm=0
+if(bk())return
+if(LM.get(o.i)===o&&!document.hidden)try{fill(o)}catch(e){drop(o.i)}}),ms)}
+function lens(){const on=R.dataset.mat==='glass'&&!slow&&typeof tab!=='undefined'&&SCR[tab]&&document.body.classList.contains('inapp')&&!document.hidden
+LENS.forEach((i=>{const e=document.getElementById(i),q=e&&e.querySelector(':scope>.lgq'),S=on&&document.getElementById(SCR[tab]),o=LM.get(i)
+if(!on||!q||!S||S.hidden||!e.offsetWidth){if(o)drop(i)
+return}const w=q.offsetWidth,h=q.offsetHeight
+if(o&&o.S===S&&o.w===w&&o.h===h&&o.m.isConnected)return
+if(o)drop(i)
+const ln=q.querySelector('.ln'),m=S.cloneNode(false)
+m.classList.add('nxlgm')
+m.classList.remove('pfin','pfout','nxbk-l')
+m.removeAttribute('hidden')
+m.setAttribute('inert','')
+m.removeAttribute('style')
+ln.textContent=''
+const lf=document.createElement('i')
+lf.className='lf'
+ln.appendChild(lf)
+lf.appendChild(m)
+const n={i,e,q,ln:lf,S,m,w,h,tm:0,at:0}
+try{lf.style.filter='url(#'+filt(i,w,h)+')'
+fill(n)}catch(_){ln.textContent=''
+return}n.mo=new MutationObserver((()=>soon(n,performance.now()-n.at>900?60:500)))
+n.mo.observe(S,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','hidden']})
+q.classList.add('le')
+LM.set(i,n)}))}document.addEventListener('nxbk',(e=>{const d=e.detail
+LM.forEach((o=>{if(o.i!=='tabbar'&&o.S.id!=='pf-screen')return
+if(d.end){clearTimeout(o.tm)
+o.tm=0
+try{fill(o)}catch(_){drop(o.i)}}else o.m.style.left=(o.x+d.x).toFixed(1)+'px'}))}))
+setInterval(lens,250)
+document.addEventListener('visibilitychange',lens)
+addEventListener('resize',(()=>{LENS.forEach(drop)
+setTimeout(lens,60)}))
+let fr=[],ft=0,fl=0
+const meter=n=>{if(ft&&n-ft<200)fr.push(n-ft)
+ft=n
+if(fr.length>=50){const a=fr.slice().sort(((x,y)=>x-y))
+if(a[25]>30){slow=true
+lens()}fr=[]}if(n<fl)requestAnimationFrame(meter)
+else ft=0}
+let ang=0,la=0,raf=0
+const last=new WeakMap
+document.addEventListener('scroll',(e=>{if(R.dataset.mat!=='glass')return
+const t=e.target===document?document.documentElement:e.target,y=t.scrollTop||0,d=y-(last.has(t)?last.get(t):y)
+last.set(t,y)
+LM.forEach((o=>{if(o.S!==t){const z=o.sc&&o.sc.find((x=>x[0]===t))
+if(z)z[1].scrollLeft=t.scrollLeft
+return}move(o)
+if(Math.abs(y-o.st)>B0*.6)soon(o,30)}))
+if(!d)return
+if(LM.size){const n=performance.now()
+if(!ft)requestAnimationFrame(meter)
+fl=n+160}ang=(ang+d*.35)%360
+if(!raf)raf=requestAnimationFrame((()=>{raf=0
+if(Math.abs(ang-la)<5)return
+la=ang
+ids.forEach((i=>{const e=document.getElementById(i),q=e&&e.offsetWidth&&e.querySelector(':scope>.lgq>.sp')
+if(q)q.style.setProperty('--ga',ang.toFixed(1))}))}))}),{capture:true,passive:true})
+function show(b){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return
+const go=(e,d)=>{if(!e||!e.offsetWidth)return
+try{e.animate([{transform:'scale(1)'},{transform:'scale(1.035,.9)',offset:.28},{transform:'scale(.985,1.05)',offset:.58},{transform:'scale(1.006,.985)',offset:.8},{transform:'scale(1)'}],{duration:640,delay:d,easing:'ease-out'})}catch(_){}const w=document.createElement('i')
+w.className='mswp'
+w.innerHTML='<i></i>'
+w.firstChild.style.animationDelay=d+'ms'
+e.appendChild(w)
+setTimeout((()=>w.remove()),1e3+d)}
+if(b)go(b.querySelector('.br'),0)
+ids.forEach(((i,n)=>go(document.getElementById(i),i==='tabbar'?130:60)))}window.NXMAT={lens:()=>[...LM.keys()].join(),slow:v=>{slow=!!v
+lens()},get:()=>R.dataset.mat,set:v=>set(v,true)}
+set(get())
+const art='<svg viewBox="0 0 110 74" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke-width="1.6"><path stroke="#22ab94" d="M12 60V34M34 50V20M56 44V12M89 38V6"/><path stroke="#f23645" d="M23 62V36M45 56V26M67 52V22M78 48V18M100 40V10"/></g><g fill="#22ab94"><rect x="9" y="40" width="6" height="15"/><rect x="31" y="26" width="6" height="19"/><rect x="53" y="18" width="6" height="21"/><rect x="86" y="12" width="6" height="21"/></g><g fill="#f23645"><rect x="20" y="42" width="6" height="15"/><rect x="42" y="31" width="6" height="19"/><rect x="64" y="28" width="6" height="18"/><rect x="75" y="24" width="6" height="19"/><rect x="97" y="15" width="6" height="19"/></g></svg>',ck='<i><svg viewBox="0 0 12 12" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.3L5 8.7L9.5 3.5"/></svg></i>'
+const pf=document.getElementById('pf-screen')
+function put(){if(!pf||PF.page!=='settings')return
+const th=pf.querySelector('.thx')
+if(!th||pf.querySelector('.mtx'))return
+const lb=th.previousElementSibling,l=lb&&lb.classList.contains('pfl')?lb.cloneNode(false):document.createElement('div')
+if(!l.className)l.className='pfl'
+l.textContent=x(0)
+const g=document.createElement('div')
+g.className='pfg mtx'
+g.setAttribute('role','radiogroup')
+g.setAttribute('aria-label',x(0));[['solid','s'],['frost','f'],['glass','g']].forEach((([k,c],i)=>{const b=document.createElement('button')
+b.type='button'
+b.className=c
+b.dataset.m=k
+b.setAttribute('role','radio')
+b.innerHTML='<div class="pv">'+art+'<div class="br"><u></u><u></u><u></u></div></div><div class="tl"><span></span>'+ck+'</div>'
+b.querySelector('span').textContent=x(i+1)
+b.onclick=()=>{try{haptic()}catch(e){}if(R.dataset.mat===k)return
+set(k,true)
+mark()
+show(b)}
+g.appendChild(b)}))
+const mark=()=>g.querySelectorAll('button').forEach((b=>{const o=b.dataset.m===R.dataset.mat
+b.classList.toggle('on',o)
+b.setAttribute('aria-checked',o)}))
+mark()
+th.after(l,g)}if(pf){new MutationObserver(put).observe(pf,{childList:true})
+put()}})();(function(){try{const o=edOpenMenu
+edOpenMenu=function(){o.apply(this,arguments)
+try{document.querySelectorAll('#sedm .smi').forEach(((b,i)=>{const s=ED.list[i]
+if(s&&window.nxScrLk&&nxScrLk(s.id)){b.classList.add('nxpz')
+const n=b.querySelector('small'),u=n&&n.querySelector('u')
+if(u){if(u.previousSibling)u.previousSibling.remove()
+u.remove()}if(n&&!n.querySelector('.nxpzc'))n.appendChild(nxPzChip())}}))}catch(e){}}}catch(e){}const st=document.createElement('style')
+st.textContent='html[data-theme=light] .nxpzc.nxpzc{color:#7d5a10!important;background:rgba(170,125,30,.16)}.d3a-r .rt s .nxpzc,#sedm .smi small .nxpzc{margin:0 0 0 8px;vertical-align:1px;line-height:1.3}.d3a-r.nxpz,#sedm .smi.nxpz{opacity:1}.d3a-r.nxpz :is(.ri,.rt b:first-child,.ra),#sedm .smi.nxpz>i{opacity:.5}#hubbody .irow .nxpzc,#hubbody .nlr .nxpzc{margin:0 0 0 8px;font-size:9.5px!important;line-height:1.3;letter-spacing:.08em;opacity:1!important;vertical-align:1px}html body.inapp.inapp #hub#hub #hubbody#hubbody .irow .it .nxpzc b,#hubbody .nlr .nxpzc b{font:700 9.5px/1.3 var(--d3m,ui-monospace,monospace)!important;letter-spacing:.08em!important}#hubbody .irow .nxpzc svg,#hubbody .nlr .nxpzc svg{width:11px!important;height:11px!important}#hubbody .nil .irow.off:has(.nxpzc){opacity:1!important}#hubbody .nil .irow.off:has(.nxpzc) :is(.it,.it b:first-child){opacity:1!important;color:var(--muted)}#hubbody .nil .irow.off:has(.nxpzc) .ii{opacity:.5}#hubbody .nlr.nxpz,#hubbody .nlr.nxpz .t,#hubbody .nlr.nxpz small{opacity:1!important}#hubbody .nlr.nxpz .ic,#hubbody .nlr.nxpz .t b:first-child{opacity:.6}.irow .nxpzc b,.nlr .nxpzc b,.d3a-r .nxpzc b,.smi .nxpzc b{color:inherit!important;opacity:1!important;font:inherit!important;letter-spacing:inherit}'
+document.head.appendChild(st)})();(function(){var KEY='tc_paper',SPREAD_OFF=false
 var PT={it:{name:'Paper trading',barT:'Barra del paper trading sul grafico',barx:'Saldo e Vendi/Compra sopra i comandi del grafico',levEd:'Modifica la leva',levOk:'Leva aggiornata a 1:{l}',levNo:'Con questa leva il margine non basta per le posizioni aperte',fAll:'Tutte',fMan:'Manuali',fSum:'{n} operazioni · {p}',fNone:'Nessuna operazione con questo filtro',pdfBtn:'Esporta il PDF del conto',pdfPv:'Anteprima del PDF',pdfDl:'Scarica il PDF',pdfMk:'Preparo il PDF…',pdfT1:'Rapporto del conto',pdfT2:'Storico operazioni',pdfMeta:'Conto «{n}» · Valuta {c} · Leva 1:{l} · Periodo {a} – {b} · Creato il {d}',pdfEqF:'EQUITY FINALE',pdfB0:'Saldo iniziale',pdfDD:'Drawdown massimo',pdfCurve:'CURVA DEL SALDO',pdfSym:'P&L PER STRUMENTO',pdfEach:'RISULTATO DI OGNI OPERAZIONE',pdfCols:'APERTURA|DURATA|SIMBOLO|LATO|LOTTI|CHIUSURA|MOTIVO|P&L',pdfPg:'Pagina {i} di {n}',pdfOp:'Operazione',pdfP1:'pagina',pdfPn:'pagine',pdfT3:'Analisi delle operazioni',pdfTz:'Giorni e ore di apertura, nell’ora del tuo telefono',pdfDay:'RISULTATO PER GIORNO DELLA SETTIMANA',pdfHour:'RISULTATO PER ORA DEL GIORNO',pdfSide:'COMPRA E VENDI',pdfDur:'DURATA MEDIA',pdfDurW:'Operazioni vincenti',pdfDurL:'Operazioni perdenti',pdfStk:'SERIE CONSECUTIVE',pdfStW:'Vincite di fila (max)',pdfStL:'Perdite di fila (max)',pdfStN:'Serie attuale',pdfDark:'Sfondo nero',pdfLight:'Sfondo bianco',pdfPer:'Periodo',pdfFrom:'Dal',pdfTo:'Al',pdfToday:'Oggi',pdfW1:'Ultima settimana',pdfM1:'Ultimo mese',pdfM3:'Ultimi 3 mesi',pdfM6:'Ultimi 6 mesi',pdfY1:'Ultimo anno',pdfCus:'Personalizzato',pdfOk:'Fatto',pdfNoT:'Nessuna operazione chiusa in questo periodo',typeSw:'Ora è un {t}',ordCanc:'Ordine annullato',sinceStart:'Dall’inizio',rename:'Rinomina il conto',start:'Inizio',tradeN:'Operazione {n}',setT:'Impostazioni di trading',one:'Trading con un tocco',onex:'Vendi e Compra della barra aprono subito a mercato, senza aprire il biglietto.',dlots:'Lotti predefiniti',asl:'Stop loss automatico',atp:'Take profit automatico',autox:'In pip, 0 = spento. Vale per i nuovi ordini.',cfm:'Conferma prima di chiudere',lns:'Linee e punto di entrata sul grafico',vib:'Vibrazione',buyat:'Compra a {p}',sellat:'Vendi a {p}',offw:'Spento',tag:'Conto simulato',open:'Apri un conto paper',openx:'Fai pratica con soldi finti e prezzi veri. Nessun rischio, nessun broker.',bal:'Saldo iniziale',custom:'Altro importo',lev:'Leva',more:'Altre',hubx:'Prezzi reali, zero rischi',cur:'Valuta del conto',accname:'Nome del conto',accdef:'Il mio conto',create:'Apri il conto',buy:'Compra',sell:'Vendi',market:'Mercato',limit:'Limite',stop:'Stop',price:'Prezzo',lots:'Lotti',sl:'Stop loss',tp:'Take profit',none:'Nessuno',risk:'Rischio',reward:'Obiettivo',margin:'Margine',free:'Margine libero',equity:'Equity',balance:'Saldo',mlevel:'Livello margine',pnl:'P&L',order:'Ordine',positions:'Posizioni',orders:'In attesa',history:'Storico',account:'Conto',place:'{s} {l} lotti',placep:'Piazza ordine {t}',noPos:'Nessuna posizione aperta',noOrd:'Nessun ordine in attesa',noHist:'Ancora nessuna operazione chiusa',close:'Chiudi',closeAll:'Chiudi tutte',edit:'Modifica',cancel:'Annulla',save:'Salva',partial:'Chiudi una parte',closed:'Posizione chiusa: {p}',opened:'{s} {l} lotti {y} a {p}',placed:'Ordine {t} piazzato a {p}',filled:'Ordine eseguito: {s} {l} {y} a {p}',hitSL:'Stop loss su {y}: {p}',hitTP:'Take profit su {y}: {p}',so:'Stop-out: margine troppo basso, chiusa {y}',nomoney:'Margine libero insufficiente',badsl:'Lo stop loss deve stare dalla parte della perdita',badtp:'Il take profit deve stare dalla parte del guadagno',badpx:'Prezzo non valido per questo tipo di ordine',closedMkt:'Mercato chiuso: adesso non si apre a mercato. Puoi mettere un ordine limite o stop, scatta quando il mercato riapre.',noprice:'Prezzo non disponibile, riprova tra un attimo',stats:'Statistiche',trades:'Operazioni',winrate:'Win rate',pf:'Profit factor',avgw:'Media vincita',avgl:'Media perdita',best:'Migliore',worst:'Peggiore',dd:'Drawdown max',ret:'Rendimento',reset:'Ricomincia il conto',resetq:'Ricominciare «{n}»?',resetx:'Posizioni, ordini e storico vengono cancellati e il saldo torna a {b}.',del:'Elimina il conto',delq:'Eliminare «{n}»?',delx:'Il conto e tutto il suo storico spariscono. Non si può annullare.',newacc:'Nuovo conto',accs:'I tuoi conti',active:'In uso',use:'Usa',pz:'In pausa',pzt:'Questo conto è in pausa',pzx:'Puoi guardare saldo e storico e chiudere le operazioni aperte, ma non aprirne di nuove.',pzgo:'Attivalo o vedi i piani',pzv:'Apri solo per guardare',pzord:'Conto in pausa: ordini in attesa annullati ({n})',limitAcc:'Con il tuo piano puoi avere {n} conti paper.',hide:'Nascondi la barra',show:'Mostra',offline:'Ricostruisco cosa è successo mentre l’app era chiusa…',rebuilt:'Aggiornato: {n} operazioni chiuse mentre eri via',note:'Conto simulato con prezzi reali e spread simulato. Nessun denaro reale. I risultati passati non garantiscono quelli futuri.',pips:'pip',pts:'pt',openq:'{s} {l} lotti {y}?',at:'a',dist:'Distanza',size:'Dimensione',dur:'Durata',from:'Apertura',to:'Chiusura',why_sl:'SL',why_tp:'TP',why_man:'Manuale',why_so:'Stop-out',riskx:'Rischi {v} ({p} del conto)',rewx:'Obiettivo {v}',rr:'R/R',calc:'Calcola i lotti dal rischio',riskp:'Rischio %',swap:'Niente commissioni né swap: il conto paper è semplificato.',lotsx:'1 lotto = {c}',levx:'Più leva = meno margine per aprire, ma il conto regge meno le perdite. Vale per tutti gli strumenti.'},en:{name:'Paper trading',barT:'Paper trading bar on the chart',barx:'Balance and Sell/Buy above the chart controls',levEd:'Change leverage',levOk:'Leverage set to 1:{l}',levNo:'With this leverage the margin isn’t enough for your open positions',fAll:'All',fMan:'Manual',fSum:'{n} trades · {p}',fNone:'No trades with this filter',pdfBtn:'Export account PDF',pdfPv:'PDF preview',pdfDl:'Download PDF',pdfMk:'Preparing the PDF…',pdfT1:'Account report',pdfT2:'Trade history',pdfMeta:'Account “{n}” · Currency {c} · Leverage 1:{l} · Period {a} – {b} · Created {d}',pdfEqF:'FINAL EQUITY',pdfB0:'Starting balance',pdfDD:'Max drawdown',pdfCurve:'BALANCE CURVE',pdfSym:'P&L BY INSTRUMENT',pdfEach:'RESULT OF EACH TRADE',pdfCols:'OPEN|DURATION|SYMBOL|SIDE|LOTS|CLOSE|REASON|P&L',pdfPg:'Page {i} of {n}',pdfOp:'Trade',pdfP1:'page',pdfPn:'pages',pdfT3:'Trade analysis',pdfTz:'Opening days and hours, in your phone’s time',pdfDay:'RESULT BY DAY OF THE WEEK',pdfHour:'RESULT BY HOUR OF THE DAY',pdfSide:'BUY AND SELL',pdfDur:'AVERAGE DURATION',pdfDurW:'Winning trades',pdfDurL:'Losing trades',pdfStk:'STREAKS',pdfStW:'Wins in a row (max)',pdfStL:'Losses in a row (max)',pdfStN:'Current streak',pdfDark:'Black background',pdfLight:'White background',pdfPer:'Period',pdfFrom:'From',pdfTo:'To',pdfToday:'Today',pdfW1:'Last week',pdfM1:'Last month',pdfM3:'Last 3 months',pdfM6:'Last 6 months',pdfY1:'Last year',pdfCus:'Custom',pdfOk:'Done',pdfNoT:'No closed trades in this period',typeSw:'Now a {t} order',ordCanc:'Order cancelled',sinceStart:'Since start',rename:'Rename the account',start:'Start',tradeN:'Trade {n}',setT:'Trading settings',one:'One-tap trading',onex:'Sell and Buy on the bar open at market right away, without the ticket.',dlots:'Default lots',asl:'Automatic stop loss',atp:'Automatic take profit',autox:'In pips, 0 = off. Applies to new orders.',cfm:'Confirm before closing',lns:'Lines and entry point on the chart',vib:'Vibration',buyat:'Buy at {p}',sellat:'Sell at {p}',offw:'Off',tag:'Simulated account',open:'Open a paper account',openx:'Practise with fake money and real prices. No risk, no broker.',bal:'Starting balance',custom:'Other amount',lev:'Leverage',more:'More',hubx:'Real prices, zero risk',cur:'Account currency',accname:'Account name',accdef:'My account',create:'Open account',buy:'Buy',sell:'Sell',market:'Market',limit:'Limit',stop:'Stop',price:'Price',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'None',risk:'Risk',reward:'Target',margin:'Margin',free:'Free margin',equity:'Equity',balance:'Balance',mlevel:'Margin level',pnl:'P&L',order:'Order',positions:'Positions',orders:'Pending',history:'History',account:'Account',place:'{s} {l} lots',placep:'Place {t} order',noPos:'No open positions',noOrd:'No pending orders',noHist:'No closed trades yet',close:'Close',closeAll:'Close all',edit:'Edit',cancel:'Cancel',save:'Save',partial:'Close part',closed:'Position closed: {p}',opened:'{s} {l} lots {y} at {p}',placed:'{t} order placed at {p}',filled:'Order filled: {s} {l} {y} at {p}',hitSL:'Stop loss on {y}: {p}',hitTP:'Take profit on {y}: {p}',so:'Stop-out: margin too low, closed {y}',nomoney:'Not enough free margin',badsl:'The stop loss must be on the losing side',badtp:'The take profit must be on the winning side',badpx:'Invalid price for this order type',closedMkt:'Market closed: market orders can’t open right now. You can place a limit or stop order, it triggers once the market reopens.',noprice:'Price not available, try again in a moment',stats:'Statistics',trades:'Trades',winrate:'Win rate',pf:'Profit factor',avgw:'Average win',avgl:'Average loss',best:'Best',worst:'Worst',dd:'Max drawdown',ret:'Return',reset:'Restart the account',resetq:'Restart “{n}”?',resetx:'Positions, orders and history are deleted and the balance goes back to {b}.',del:'Delete the account',delq:'Delete “{n}”?',delx:'The account and all its history disappear. This can’t be undone.',newacc:'New account',accs:'Your accounts',active:'In use',use:'Use',pz:'Paused',pzt:'This account is paused',pzx:'You can view its balance and history and close open trades, but not open new ones.',pzgo:'Activate it or see plans',pzv:'Open to view only',pzord:'Paused account: pending orders cancelled ({n})',limitAcc:'With your plan you can have {n} paper accounts.',hide:'Hide the bar',show:'Show',offline:'Rebuilding what happened while the app was closed…',rebuilt:'Updated: {n} trades closed while you were away',note:'Simulated account with real prices and a simulated spread. No real money. Past results don’t guarantee future ones.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y}?',at:'at',dist:'Distance',size:'Size',dur:'Duration',from:'Open',to:'Close',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'You risk {v} ({p} of the account)',rewx:'Target {v}',rr:'R/R',calc:'Size from risk',riskp:'Risk %',swap:'No commissions or swaps: the paper account is simplified.',lotsx:'1 lot = {c}',levx:'More leverage = less margin to open, but the account withstands losses less. It applies to every instrument.'},es:{name:'Paper trading',barT:'Barra del paper trading en el gráfico',barx:'Saldo y Vender/Comprar encima de los controles del gráfico',levEd:'Cambiar el apalancamiento',levOk:'Apalancamiento cambiado a 1:{l}',levNo:'Con este apalancamiento el margen no basta para las posiciones abiertas',fAll:'Todas',fMan:'Manuales',fSum:'{n} operaciones · {p}',fNone:'Ninguna operación con este filtro',pdfBtn:'Exportar el PDF de la cuenta',pdfPv:'Vista previa del PDF',pdfDl:'Descargar el PDF',pdfMk:'Preparando el PDF…',pdfT1:'Informe de la cuenta',pdfT2:'Historial de operaciones',pdfMeta:'Cuenta «{n}» · Divisa {c} · Apalancamiento 1:{l} · Periodo {a} – {b} · Creada el {d}',pdfEqF:'EQUITY FINAL',pdfB0:'Saldo inicial',pdfDD:'Drawdown máximo',pdfCurve:'CURVA DEL SALDO',pdfSym:'P&L POR INSTRUMENTO',pdfEach:'RESULTADO DE CADA OPERACIÓN',pdfCols:'APERTURA|DURACIÓN|SÍMBOLO|LADO|LOTES|CIERRE|MOTIVO|P&L',pdfPg:'Página {i} de {n}',pdfOp:'Operación',pdfP1:'página',pdfPn:'páginas',pdfT3:'Análisis de las operaciones',pdfTz:'Días y horas de apertura, en la hora de tu teléfono',pdfDay:'RESULTADO POR DÍA DE LA SEMANA',pdfHour:'RESULTADO POR HORA DEL DÍA',pdfSide:'COMPRAR Y VENDER',pdfDur:'DURACIÓN MEDIA',pdfDurW:'Operaciones ganadoras',pdfDurL:'Operaciones perdedoras',pdfStk:'RACHAS',pdfStW:'Ganancias seguidas (máx.)',pdfStL:'Pérdidas seguidas (máx.)',pdfStN:'Racha actual',pdfDark:'Fondo negro',pdfLight:'Fondo blanco',pdfPer:'Periodo',pdfFrom:'Desde',pdfTo:'Hasta',pdfToday:'Hoy',pdfW1:'Última semana',pdfM1:'Último mes',pdfM3:'Últimos 3 meses',pdfM6:'Últimos 6 meses',pdfY1:'Último año',pdfCus:'Personalizado',pdfOk:'Listo',pdfNoT:'Ninguna operación cerrada en este periodo',typeSw:'Ahora es una orden {t}',ordCanc:'Orden cancelada',sinceStart:'Desde el inicio',rename:'Cambiar el nombre',start:'Inicio',tradeN:'Operación {n}',setT:'Ajustes de trading',one:'Trading con un toque',onex:'Vender y Comprar de la barra abren al instante a mercado, sin el ticket.',dlots:'Lotes por defecto',asl:'Stop loss automático',atp:'Take profit automático',autox:'En pips, 0 = apagado. Vale para las nuevas órdenes.',cfm:'Confirmar antes de cerrar',lns:'Líneas y punto de entrada en el gráfico',vib:'Vibración',buyat:'Comprar a {p}',sellat:'Vender a {p}',offw:'Apagado',tag:'Cuenta simulada',open:'Abre una cuenta paper',openx:'Practica con dinero ficticio y precios reales. Sin riesgo, sin bróker.',bal:'Saldo inicial',custom:'Otra cantidad',lev:'Apalancamiento',more:'Otras',hubx:'Precios reales, cero riesgo',cur:'Divisa de la cuenta',accname:'Nombre de la cuenta',accdef:'Mi cuenta',create:'Abrir la cuenta',buy:'Comprar',sell:'Vender',market:'Mercado',limit:'Límite',stop:'Stop',price:'Precio',lots:'Lotes',sl:'Stop loss',tp:'Take profit',none:'Ninguno',risk:'Riesgo',reward:'Objetivo',margin:'Margen',free:'Margen libre',equity:'Equity',balance:'Saldo',mlevel:'Nivel de margen',pnl:'P&L',order:'Orden',positions:'Posiciones',orders:'Pendientes',history:'Historial',account:'Cuenta',place:'{s} {l} lotes',placep:'Colocar orden {t}',noPos:'No hay posiciones abiertas',noOrd:'No hay órdenes pendientes',noHist:'Aún no hay operaciones cerradas',close:'Cerrar',closeAll:'Cerrar todas',edit:'Editar',cancel:'Cancelar',save:'Guardar',partial:'Cerrar una parte',closed:'Posición cerrada: {p}',opened:'{s} {l} lotes {y} a {p}',placed:'Orden {t} colocada a {p}',filled:'Orden ejecutada: {s} {l} {y} a {p}',hitSL:'Stop loss en {y}: {p}',hitTP:'Take profit en {y}: {p}',so:'Stop-out: margen demasiado bajo, cerrada {y}',nomoney:'Margen libre insuficiente',badsl:'El stop loss debe estar del lado de la pérdida',badtp:'El take profit debe estar del lado de la ganancia',badpx:'Precio no válido para este tipo de orden',closedMkt:'Mercado cerrado: ahora no se puede abrir a mercado. Puedes poner una orden límite o stop, se activa cuando el mercado reabra.',noprice:'Precio no disponible, inténtalo en un momento',stats:'Estadísticas',trades:'Operaciones',winrate:'Ganadoras',pf:'Profit factor',avgw:'Ganancia media',avgl:'Pérdida media',best:'Mejor',worst:'Peor',dd:'Drawdown máx.',ret:'Rendimiento',reset:'Reiniciar la cuenta',resetq:'¿Reiniciar «{n}»?',resetx:'Se borran posiciones, órdenes e historial y el saldo vuelve a {b}.',del:'Eliminar la cuenta',delq:'¿Eliminar «{n}»?',delx:'La cuenta y todo su historial desaparecen. No se puede deshacer.',newacc:'Nueva cuenta',accs:'Tus cuentas',active:'En uso',use:'Usar',pz:'En pausa',pzt:'Esta cuenta está en pausa',pzx:'Puedes ver el saldo y el historial y cerrar las operaciones abiertas, pero no abrir nuevas.',pzgo:'Actívala o mira los planes',pzv:'Abrir solo para ver',pzord:'Cuenta en pausa: órdenes pendientes canceladas ({n})',limitAcc:'Con tu plan puedes tener {n} cuentas paper.',hide:'Ocultar la barra',show:'Mostrar',offline:'Reconstruyo lo que pasó mientras la app estaba cerrada…',rebuilt:'Actualizado: {n} operaciones cerradas mientras no estabas',note:'Cuenta simulada con precios reales y spread simulado. Sin dinero real. Los resultados pasados no garantizan los futuros.',pips:'pips',pts:'pt',openq:'¿{s} {l} lotes {y}?',at:'a',dist:'Distancia',size:'Tamaño',dur:'Duración',from:'Apertura',to:'Cierre',why_sl:'SL',why_tp:'TP',why_man:'Manual',why_so:'Stop-out',riskx:'Arriesgas {v} ({p} de la cuenta)',rewx:'Objetivo {v}',rr:'R/R',calc:'Lotes según el riesgo',riskp:'Riesgo %',swap:'Sin comisiones ni swaps: la cuenta paper es simplificada.',lotsx:'1 lote = {c}',levx:'Más apalancamiento = menos margen para abrir, pero la cuenta aguanta menos las pérdidas. Vale para todos los instrumentos.'},fr:{name:'Paper trading',barT:'Barre du paper trading sur le graphique',barx:'Solde et Vendre/Acheter au-dessus des commandes du graphique',levEd:'Modifier l’effet de levier',levOk:'Effet de levier passé à 1:{l}',levNo:'Avec cet effet de levier, la marge ne suffit pas pour les positions ouvertes',fAll:'Toutes',fMan:'Manuelles',fSum:'{n} positions · {p}',fNone:'Aucune position avec ce filtre',pdfBtn:'Exporter le PDF du compte',pdfPv:'Aperçu du PDF',pdfDl:'Télécharger le PDF',pdfMk:'Préparation du PDF…',pdfT1:'Rapport du compte',pdfT2:'Historique des positions',pdfMeta:'Compte « {n} » · Devise {c} · Levier 1:{l} · Période {a} – {b} · Créé le {d}',pdfEqF:'ÉQUITÉ FINALE',pdfB0:'Solde initial',pdfDD:'Drawdown maximal',pdfCurve:'COURBE DU SOLDE',pdfSym:'P&L PAR INSTRUMENT',pdfEach:'RÉSULTAT DE CHAQUE POSITION',pdfCols:'OUVERTURE|DURÉE|SYMBOLE|SENS|LOTS|CLÔTURE|MOTIF|P&L',pdfPg:'Page {i} sur {n}',pdfOp:'Position',pdfP1:'page',pdfPn:'pages',pdfT3:'Analyse des positions',pdfTz:'Jours et heures d’ouverture, à l’heure de ton téléphone',pdfDay:'RÉSULTAT PAR JOUR DE LA SEMAINE',pdfHour:'RÉSULTAT PAR HEURE DE LA JOURNÉE',pdfSide:'ACHAT ET VENTE',pdfDur:'DURÉE MOYENNE',pdfDurW:'Positions gagnantes',pdfDurL:'Positions perdantes',pdfStk:'SÉRIES',pdfStW:'Gains d’affilée (max)',pdfStL:'Pertes d’affilée (max)',pdfStN:'Série en cours',pdfDark:'Fond noir',pdfLight:'Fond blanc',pdfPer:'Période',pdfFrom:'Du',pdfTo:'Au',pdfToday:'Aujourd’hui',pdfW1:'Semaine dernière',pdfM1:'Mois dernier',pdfM3:'3 derniers mois',pdfM6:'6 derniers mois',pdfY1:'Année dernière',pdfCus:'Personnalisée',pdfOk:'OK',pdfNoT:'Aucune position clôturée sur cette période',typeSw:'C’est maintenant un ordre {t}',ordCanc:'Ordre annulé',sinceStart:'Depuis le début',rename:'Renommer le compte',start:'Début',tradeN:'Opération {n}',setT:'Réglages de trading',one:'Trading en un geste',onex:'Vendre et Acheter de la barre ouvrent tout de suite au marché, sans le ticket.',dlots:'Lots par défaut',asl:'Stop loss automatique',atp:'Take profit automatique',autox:'En pips, 0 = désactivé. Vaut pour les nouveaux ordres.',cfm:'Confirmer avant de clôturer',lns:'Lignes et point d’entrée sur le graphique',vib:'Vibration',buyat:'Acheter à {p}',sellat:'Vendre à {p}',offw:'Désactivé',tag:'Compte simulé',open:'Ouvre un compte paper',openx:'Entraîne-toi avec de l’argent fictif et des prix réels. Aucun risque, aucun courtier.',bal:'Solde de départ',custom:'Autre montant',lev:'Levier',more:'Autres',hubx:'Prix réels, zéro risque',cur:'Devise du compte',accname:'Nom du compte',accdef:'Mon compte',create:'Ouvrir le compte',buy:'Acheter',sell:'Vendre',market:'Marché',limit:'Limite',stop:'Stop',price:'Prix',lots:'Lots',sl:'Stop loss',tp:'Take profit',none:'Aucun',risk:'Risque',reward:'Objectif',margin:'Marge',free:'Marge libre',equity:'Équité',balance:'Solde',mlevel:'Niveau de marge',pnl:'P&L',order:'Ordre',positions:'Positions',orders:'En attente',history:'Historique',account:'Compte',place:'{s} {l} lots',placep:'Placer l’ordre {t}',noPos:'Aucune position ouverte',noOrd:'Aucun ordre en attente',noHist:'Pas encore d’opération clôturée',close:'Clôturer',closeAll:'Tout clôturer',edit:'Modifier',cancel:'Annuler',save:'Enregistrer',partial:'Clôturer une partie',closed:'Position clôturée : {p}',opened:'{s} {l} lots {y} à {p}',placed:'Ordre {t} placé à {p}',filled:'Ordre exécuté : {s} {l} {y} à {p}',hitSL:'Stop loss sur {y} : {p}',hitTP:'Take profit sur {y} : {p}',so:'Stop-out : marge trop faible, {y} clôturé',nomoney:'Marge libre insuffisante',badsl:'Le stop loss doit être du côté de la perte',badtp:'Le take profit doit être du côté du gain',badpx:'Prix non valide pour ce type d’ordre',closedMkt:'Marché fermé : impossible d’ouvrir au marché maintenant. Tu peux placer un ordre limite ou stop, il se déclenche à la réouverture.',noprice:'Prix indisponible, réessaie dans un instant',stats:'Statistiques',trades:'Opérations',winrate:'Gagnantes',pf:'Profit factor',avgw:'Gain moyen',avgl:'Perte moyenne',best:'Meilleure',worst:'Pire',dd:'Drawdown max',ret:'Rendement',reset:'Recommencer le compte',resetq:'Recommencer « {n} » ?',resetx:'Positions, ordres et historique sont effacés et le solde revient à {b}.',del:'Supprimer le compte',delq:'Supprimer « {n} » ?',delx:'Le compte et tout son historique disparaissent. Impossible d’annuler.',newacc:'Nouveau compte',accs:'Tes comptes',active:'Utilisé',use:'Utiliser',pz:'En pause',pzt:'Ce compte est en pause',pzx:'Tu peux voir le solde et l’historique et clôturer les positions ouvertes, mais pas en ouvrir de nouvelles.',pzgo:'L’activer ou voir les formules',pzv:'Ouvrir pour consulter',pzord:'Compte en pause : ordres en attente annulés ({n})',limitAcc:'Avec ta formule tu peux avoir {n} comptes paper.',hide:'Masquer la barre',show:'Afficher',offline:'Je reconstruis ce qui s’est passé pendant que l’app était fermée…',rebuilt:'Mis à jour : {n} opérations clôturées pendant ton absence',note:'Compte simulé avec des prix réels et un spread simulé. Pas d’argent réel. Les résultats passés ne garantissent pas les futurs.',pips:'pips',pts:'pts',openq:'{s} {l} lots {y} ?',at:'à',dist:'Distance',size:'Taille',dur:'Durée',from:'Ouverture',to:'Clôture',why_sl:'SL',why_tp:'TP',why_man:'Manuel',why_so:'Stop-out',riskx:'Tu risques {v} ({p} du compte)',rewx:'Objectif {v}',rr:'R/R',calc:'Lots selon le risque',riskp:'Risque %',swap:'Ni commissions ni swaps : le compte paper est simplifié.',lotsx:'1 lot = {c}',levx:'Plus de levier = moins de marge pour ouvrir, mais le compte encaisse moins les pertes. Valable pour tous les instruments.'},de:{name:'Paper Trading',barT:'Paper-Trading-Leiste im Chart',barx:'Saldo und Verkaufen/Kaufen über den Chart-Steuerelementen',levEd:'Hebel ändern',levOk:'Hebel auf 1:{l} geändert',levNo:'Mit diesem Hebel reicht die Margin für die offenen Positionen nicht',fAll:'Alle',fMan:'Manuell',fSum:'{n} Trades · {p}',fNone:'Keine Trades mit diesem Filter',pdfBtn:'Konto als PDF exportieren',pdfPv:'PDF-Vorschau',pdfDl:'PDF herunterladen',pdfMk:'PDF wird erstellt…',pdfT1:'Kontobericht',pdfT2:'Trade-Verlauf',pdfMeta:'Konto „{n}“ · Währung {c} · Hebel 1:{l} · Zeitraum {a} – {b} · Erstellt am {d}',pdfEqF:'END-EQUITY',pdfB0:'Startsaldo',pdfDD:'Max. Drawdown',pdfCurve:'SALDOKURVE',pdfSym:'P&L JE INSTRUMENT',pdfEach:'ERGEBNIS JEDES TRADES',pdfCols:'ERÖFFNUNG|DAUER|SYMBOL|SEITE|LOTS|SCHLUSS|GRUND|P&L',pdfPg:'Seite {i} von {n}',pdfOp:'Trade',pdfP1:'Seite',pdfPn:'Seiten',pdfT3:'Trade-Analyse',pdfTz:'Eröffnungstage und -zeiten, in der Uhrzeit deines Handys',pdfDay:'ERGEBNIS JE WOCHENTAG',pdfHour:'ERGEBNIS JE TAGESSTUNDE',pdfSide:'KAUFEN UND VERKAUFEN',pdfDur:'DURCHSCHNITTLICHE DAUER',pdfDurW:'Gewinn-Trades',pdfDurL:'Verlust-Trades',pdfStk:'SERIEN',pdfStW:'Gewinne in Folge (max.)',pdfStL:'Verluste in Folge (max.)',pdfStN:'Aktuelle Serie',pdfDark:'Schwarzer Hintergrund',pdfLight:'Weißer Hintergrund',pdfPer:'Zeitraum',pdfFrom:'Von',pdfTo:'Bis',pdfToday:'Heute',pdfW1:'Letzte Woche',pdfM1:'Letzter Monat',pdfM3:'Letzte 3 Monate',pdfM6:'Letzte 6 Monate',pdfY1:'Letztes Jahr',pdfCus:'Benutzerdefiniert',pdfOk:'Fertig',pdfNoT:'Keine geschlossenen Trades in diesem Zeitraum',typeSw:'Jetzt eine {t}-Order',ordCanc:'Order storniert',sinceStart:'Seit Beginn',rename:'Konto umbenennen',start:'Start',tradeN:'Trade {n}',setT:'Trading-Einstellungen',one:'Trading mit einem Tipp',onex:'Verkaufen und Kaufen in der Leiste öffnen sofort zum Marktpreis, ohne Ticket.',dlots:'Standard-Lots',asl:'Automatischer Stop Loss',atp:'Automatischer Take Profit',autox:'In Pips, 0 = aus. Gilt für neue Orders.',cfm:'Vor dem Schließen bestätigen',lns:'Linien und Einstiegspunkt im Chart',vib:'Vibration',buyat:'Kaufen zu {p}',sellat:'Verkaufen zu {p}',offw:'Aus',tag:'Simuliertes Konto',open:'Paper-Konto eröffnen',openx:'Übe mit Spielgeld und echten Preisen. Kein Risiko, kein Broker.',bal:'Startguthaben',custom:'Anderer Betrag',lev:'Hebel',more:'Weitere',hubx:'Echte Preise, null Risiko',cur:'Kontowährung',accname:'Kontoname',accdef:'Mein Konto',create:'Konto eröffnen',buy:'Kaufen',sell:'Verkaufen',market:'Markt',limit:'Limit',stop:'Stop',price:'Preis',lots:'Lots',sl:'Stop Loss',tp:'Take Profit',none:'Keiner',risk:'Risiko',reward:'Ziel',margin:'Margin',free:'Freie Margin',equity:'Equity',balance:'Guthaben',mlevel:'Margin-Level',pnl:'G&V',order:'Order',positions:'Positionen',orders:'Wartend',history:'Verlauf',account:'Konto',place:'{s} {l} Lots',placep:'{t}-Order platzieren',noPos:'Keine offenen Positionen',noOrd:'Keine wartenden Orders',noHist:'Noch keine geschlossenen Trades',close:'Schließen',closeAll:'Alle schließen',edit:'Ändern',cancel:'Abbrechen',save:'Speichern',partial:'Teil schließen',closed:'Position geschlossen: {p}',opened:'{s} {l} Lots {y} zu {p}',placed:'{t}-Order bei {p} platziert',filled:'Order ausgeführt: {s} {l} {y} zu {p}',hitSL:'Stop Loss bei {y}: {p}',hitTP:'Take Profit bei {y}: {p}',so:'Stop-out: Margin zu niedrig, {y} geschlossen',nomoney:'Nicht genug freie Margin',badsl:'Der Stop Loss muss auf der Verlustseite liegen',badtp:'Der Take Profit muss auf der Gewinnseite liegen',badpx:'Ungültiger Preis für diesen Ordertyp',closedMkt:'Markt geschlossen: Markt-Orders gehen gerade nicht. Du kannst eine Limit- oder Stop-Order setzen, sie wird bei Marktöffnung ausgelöst.',noprice:'Preis nicht verfügbar, versuch es gleich nochmal',stats:'Statistiken',trades:'Trades',winrate:'Gewinnquote',pf:'Profitfaktor',avgw:'Ø Gewinn',avgl:'Ø Verlust',best:'Bester',worst:'Schlechtester',dd:'Max. Drawdown',ret:'Rendite',reset:'Konto neu starten',resetq:'„{n}“ neu starten?',resetx:'Positionen, Orders und Verlauf werden gelöscht, das Guthaben geht zurück auf {b}.',del:'Konto löschen',delq:'„{n}“ löschen?',delx:'Das Konto und sein ganzer Verlauf verschwinden. Das kann nicht rückgängig gemacht werden.',newacc:'Neues Konto',accs:'Deine Konten',active:'Aktiv',use:'Nutzen',pz:'Pausiert',pzt:'Dieses Konto ist pausiert',pzx:'Du kannst Kontostand und Verlauf ansehen und offene Trades schließen, aber keine neuen eröffnen.',pzgo:'Aktivieren oder Pläne ansehen',pzv:'Nur zum Ansehen öffnen',pzord:'Pausiertes Konto: wartende Orders storniert ({n})',limitAcc:'Mit deinem Plan kannst du {n} Paper-Konten haben.',hide:'Leiste ausblenden',show:'Anzeigen',offline:'Ich rekonstruiere, was passiert ist, während die App geschlossen war…',rebuilt:'Aktualisiert: {n} Trades wurden geschlossen, während du weg warst',note:'Simuliertes Konto mit echten Preisen und simuliertem Spread. Kein echtes Geld. Vergangene Ergebnisse garantieren keine zukünftigen.',pips:'Pips',pts:'Pkt',openq:'{s} {l} Lots {y}?',at:'zu',dist:'Abstand',size:'Größe',dur:'Dauer',from:'Eröffnung',to:'Schließung',why_sl:'SL',why_tp:'TP',why_man:'Manuell',why_so:'Stop-out',riskx:'Du riskierst {v} ({p} des Kontos)',rewx:'Ziel {v}',rr:'R/R',calc:'Lots aus dem Risiko',riskp:'Risiko %',swap:'Keine Kommissionen oder Swaps: Das Paper-Konto ist vereinfacht.',lotsx:'1 Lot = {c}',levx:'Mehr Hebel = weniger Margin zum Eröffnen, aber das Konto verkraftet Verluste schlechter. Gilt für alle Instrumente.'}}
 function T(k,o){var L=PT[lang]||PT.en,s=L[k]!=null?L[k]:PT.en[k]
 if(o)Object.keys(o).forEach((function(q){s=String(s).split('{'+q+'}').join(o[q])}))

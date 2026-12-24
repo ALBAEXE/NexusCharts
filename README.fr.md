@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.88.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.88.0 — Un éditeur plus vif et un seul graphique en un geste
+### 🆕 Nouveautés de la 1.89.0 — Des barres en verre et le retour d’un doigt
+
+- 🫧 Transparence : choisis des barres et des panneaux pleins, mats ou en vrai verre, dans les réglages. Avec le verre, la page se courbe et se floute en passant sous la barre.
+- 👉 Glisse vers la droite pour revenir en arrière, dans ton profil et dans le Hub du graphique : la page précédente apparaît sous ton doigt, et tu peux changer d’avis à mi-chemin.
+- 📌 En revenant, tu retrouves l’endroit exact où tu étais.
+- ⭕ Mini graphique : le cercle qui tourne est maintenant entièrement visible.
+- 🛠️ Corrigé : quand le forfait baisse, les alertes en pause ne sont plus affichées comme déclenchées ni supprimées avec les inactives ; watchlists, indicateurs et scripts en pause sont clairement signalés.
+
+### Auparavant, dans la 1.88.0 — Un éditeur plus vif et un seul graphique en un geste
 
 - ⌨️ Éditeur de scripts : le code est vérifié pendant que tu écris. La ligne fautive s’allume avec la raison à côté, et l’icône du terminal indique combien d’erreurs il reste.
 - ▶️ « Au graphique » est toujours à portée de doigt en bas, et devient « Actualiser » quand le script y est déjà.
@@ -83,13 +91,16 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📄 Les Conditions d’utilisation et la Politique de Confidentialité sont accessibles partout où tu entres.
 - 🛠️ Corrigé : des erreurs qui restaient affichées après correction, des textes coupés sur les petits téléphones et la page avec le téléphone tourné.
 
-### Auparavant, dans la 1.86.0 — Une roue sans fin et les indicateurs en orbite
+<details>
+<summary>Auparavant, dans la 1.86.0 — Une roue sans fin et les indicateurs en orbite</summary>
 
 - 🎡 Roue des symboles et des unités de temps : elle tourne sans fin sous le doigt, la barre tourne avec elle et le graphique change dès que tu t’arrêtes.
 - 🪐 Indicateurs : chaque indicateur actif gravite autour de ton instrument avec sa couleur. Avec deux graphiques, chacun a son système.
 - 🗂️ Indicateurs par famille, avec de vrais exemples dessinés sur les prix en direct et un aperçu dans les réglages.
 - ✨ Un seul style dans toute l’app, jusqu’aux plus petites fenêtres.
 - 🛠️ Corrigé : des menus qui restaient ouverts en changeant d’onglet, la clôture anticipée des indices allemand et européen avant les fêtes de fin d’année et plusieurs petits alignements.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.85.0 — Des mises en page avec miniatures et un hub du graphique complet</summary>
@@ -110,16 +121,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔐 Compte : des pages plus claires pour l’email, le mot de passe, les sessions actives et la suppression du compte. Tu peux afficher le mot de passe et les règles s’allument pendant que tu écris.
 - 🔔 Notifications : un interrupteur pour chaque type, directement sur la page, et un exemple de ce qui arrive.
 - 🛠️ Corrigé : les icônes des dessins n’étaient pas centrées.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.83.0 — Un nouveau hub du graphique et ton fuseau horaire</summary>
-
-- 🪐 Le hub du graphique est nouveau : en haut ton graphique en direct en miniature, en dessous des cases qui disent où en est chaque outil.
-- 🕯️ Les 18 types de graphique sont dessinés avec tes prix : tu les vois avant de choisir. L’apparence du graphique est maintenant une liste claire avec aperçu en direct.
-- 🕒 Date et heure : fuseau horaire avec recherche, 24 ou 12 heures et quatre formats de date, pour le graphique, Bar Replay, les alertes et le paper trading.
-- 🛠️ Corrigé : en hiver, les bougies d’été s’affichaient une heure trop tôt.
 
 </details>
 
@@ -296,7 +297,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.88.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.89.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

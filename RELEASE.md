@@ -1,20 +1,17 @@
-# v1.88.0 — A sharper script editor, and one chart in a single move
+# v1.89.0 — Glass bars, and a swipe to go back
 
 ### New
-- Script editor: live checking while you type, with the reason shown next to the wrong line and a marker on the code minimap.
-- Script editor: “Add to chart” / “Update” button always visible at the bottom.
-- Two charts: a handle between them to go back to one, by dragging or by choosing which one to keep.
-- Scripts already on the chart are marked in the script list.
+- Transparency setting: solid, frosted or glass bars and panels, with an animated switch between the three.
+- Swipe right to go back in the profile pages and in the chart hub, with the previous page visible underneath and the option to cancel halfway.
 
 ### Improved
-- Script error messages in 5 languages.
-- The terminal icon shows the state of the script: all good, number of errors, just fixed.
+- Going back returns to the exact scroll position.
+- The plan cards keep the plan you were looking at when the page refreshes.
+- Mini chart: the spinning ring is fully visible inside the bar.
 
 ### Fixed
-- Charts no longer go blank while they change size (chart engine 1.0.8).
-- Older scripts that use study() are no longer reported as wrong.
-- Custom methods called on built-in values, such as close.myMethod(), are recognized.
-- The same script error is no longer listed twice.
+- Paused price alerts are no longer shown as triggered, cannot be re-enabled over the plan limit, and are not removed with inactive alerts.
+- Clear “paused” labels on watchlists, indicators and scripts after a plan change.
 
 ### Documentation
 - README updated in 5 languages.
