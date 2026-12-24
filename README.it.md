@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.89.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.89.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.89.0 — Barre di vetro e indietro con un dito
+### 🆕 Novità della 1.89.1 — Il vetro segue il tuo grafico
+
+- 🫧 Col vetro, le barre sul grafico seguono il colore del grafico e non il tema dell’app: su un grafico nero sono scure, su uno bianco sono chiare.
+- 🎨 La pagina del grafico ha il colore del tuo grafico fino al bordo in alto, con qualsiasi sfondo.
+- 📈 Anche il paper trading, i piani e gli altri pannelli seguono la Trasparenza.
+- 📌 In Disegni, Indicatori e Watchlist le categorie restano attaccate al titolo e l’elenco non si intravede più.
+- 🛠️ Corretti: nel Bar Replay la parte coperta segue il colore del grafico, e col tema chiaro le ombre sono più leggere.
+
+### In precedenza, nella 1.89.0 — Barre di vetro e indietro con un dito
 
 - 🫧 Trasparenza: scegli barre e pannelli solidi, opachi o di vetro vero, nelle Impostazioni. Col vetro la pagina si piega e si sfoca mentre passa sotto la barra.
 - 👉 Trascina verso destra per tornare indietro, nel profilo e nell’Hub del grafico: la pagina di prima compare sotto il dito, e puoi ripensarci a metà.
@@ -83,13 +91,16 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌍 Gli errori degli script sono spiegati nella tua lingua.
 - 🛠️ Corretti: grafici che sparivano mentre cambiavano misura, vecchi script con study() dati per sbagliati, metodi personali sui valori integrati e lo stesso errore scritto due volte.
 
-### In precedenza, nella 1.87.0 — Un ingresso più chiaro
+<details>
+<summary>In precedenza, nella 1.87.0 — Un ingresso più chiaro</summary>
 
 - 🚪 Nuove schermate di accesso, registrazione e codice amico: ogni strada ha il suo colore, così capisci subito dove toccare.
 - ✉️ Il codice via email si può incollare anche con testo e spazi, e ti aspetta se esci dall’app per leggere la posta.
 - 🔎 Gli errori di battitura nell’email vengono segnalati prima di inviare il codice, e le password uguali hanno un segno verde.
 - 📄 Termini di servizio e Informativa Privacy sono a portata di tocco da dove entri.
 - 🛠️ Corretti: errori che restavano dopo la correzione, scritte tagliate sui telefoni piccoli e la pagina con il telefono girato.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.86.0 — Una ruota senza fine e gli indicatori in orbita</summary>
@@ -110,17 +121,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - ⚖️ Confronta: tutti gli strumenti, divisi per categoria, con le due linee in percentuale.
 - 🔎 Dettagli simbolo e Tecnici: pagine più corte, il grafico del periodo che scegli e un pallino col giudizio sui timeframe principali.
 - 🛠️ Corretto: toccare il layout in uso non fa più perdere le ultime modifiche.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.84.0 — Disegni che si vedono all’opera e un Profilo più ordinato</summary>
-
-- ✏️ Disegni: ognuno dei 29 strumenti si vede all’opera sul prezzo, in un elenco compatto: lo riconosci al volo.
-- 🎛️ Riquadri del Profilo: una sola finestra per scegliere i tuoi tre, con i valori dal vivo e la ricerca dello strumento.
-- 🔐 Account: pagine più chiare per email, password, sessioni attive ed eliminazione dell’account. Puoi vedere la password e le regole si accendono mentre scrivi.
-- 🔔 Notifiche: un interruttore per ogni tipo, direttamente nella pagina, e un esempio di come arriva.
-- 🛠️ Corretto: le icone dei disegni non erano centrate.
 
 </details>
 
@@ -297,7 +297,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.89.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.89.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.89.0 — Leisten aus Glas und Zurück mit einem Wisch
+### 🆕 Neu in 1.89.1 — Das Glas folgt deinem Chart
+
+- 🫧 Mit Glas folgen die Leisten auf dem Chart der Farbe des Charts und nicht dem Design der App: auf einem schwarzen Chart sind sie dunkel, auf einem weißen hell.
+- 🎨 Die Chart-Seite hat die Farbe deines Charts bis zum oberen Rand, mit jedem Hintergrund.
+- 📈 Auch Paper Trading, Pläne und die anderen Flächen folgen der Transparenz.
+- 📌 In Zeichnungen, Indikatoren und Watchlist bleiben die Kategorien direkt am Titel, und die Liste scheint nicht mehr durch.
+- 🛠️ Behoben: Im Bar Replay folgt der verdeckte Teil der Chartfarbe, und im hellen Design sind die Schatten weicher.
+
+### Vorher in 1.89.0 — Leisten aus Glas und Zurück mit einem Wisch
 
 - 🫧 Transparenz: Wähle deckende, matte oder echte Glasleisten und -flächen in den Einstellungen. Bei Glas krümmt und verwischt sich die Seite, wenn sie unter der Leiste durchgleitet.
 - 👉 Wische nach rechts, um zurückzugehen, im Profil und im Chart-Hub: Die vorige Seite erscheint unter deinem Finger, und du kannst es dir auf halbem Weg anders überlegen.
@@ -83,13 +91,16 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🌍 Skriptfehler werden in deiner Sprache erklärt.
 - 🛠️ Behoben: Charts, die beim Ändern der Größe verschwanden, alte study()-Skripte, die als falsch galten, eigene Methoden auf eingebauten Werten und doppelt angezeigte Fehler.
 
-### Vorher in 1.87.0 — Ein klarerer Einstieg
+<details>
+<summary>Vorher in 1.87.0 — Ein klarerer Einstieg</summary>
 
 - 🚪 Neue Seiten für Anmeldung, Registrierung und Freundescode: Jeder Weg hat seine Farbe, du siehst sofort, wo du tippen musst.
 - ✉️ Der E-Mail-Code lässt sich auch mit Text und Leerzeichen einfügen und wartet auf dich, wenn du die App zum Lesen verlässt.
 - 🔎 Tippfehler in der E-Mail-Adresse werden vor dem Senden des Codes erkannt, und gleiche Passwörter bekommen einen grünen Haken.
 - 📄 Nutzungsbedingungen und Datenschutzerklärung sind überall erreichbar, wo du eintrittst.
 - 🛠️ Behoben: Fehlermeldungen, die nach der Korrektur stehen blieben, abgeschnittene Texte auf kleinen Handys und die Seite im Querformat.
+
+</details>
 
 <details>
 <summary>Vorher in 1.86.0 — Ein endloses Rad und Indikatoren im Orbit</summary>
@@ -110,17 +121,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⚖️ Vergleichen: alle Instrumente nach Kategorie, mit beiden Linien in Prozent.
 - 🔎 Symboldetails und technische Analyse: kürzere Seiten, der Chart des gewählten Zeitraums und ein Punkt mit dem Urteil bei den wichtigsten Zeiteinheiten.
 - 🛠️ Behoben: Ein Tipp auf das aktive Layout verwirft nicht mehr die letzten Änderungen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.84.0 — Zeichnungen, die du im Einsatz siehst, und ein klareres Profil</summary>
-
-- ✏️ Zeichnungen: Jedes der 29 Werkzeuge siehst du im Einsatz am Preis, in einer kompakten Liste: Du erkennst es sofort.
-- 🎛️ Kacheln im Profil: ein einziges Fenster, um deine drei auszuwählen, mit Live-Werten und Instrumentensuche.
-- 🔐 Konto: klarere Seiten für E-Mail, Passwort, aktive Sitzungen und das Löschen des Kontos. Du kannst das Passwort anzeigen, und die Regeln leuchten beim Tippen auf.
-- 🔔 Benachrichtigungen: ein Schalter für jede Art, direkt auf der Seite, und ein Beispiel, wie sie ankommt.
-- 🛠️ Behoben: Die Symbole der Zeichnungen waren nicht zentriert.
 
 </details>
 
@@ -298,7 +298,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -1,17 +1,14 @@
-# v1.89.0 — Glass bars, and a swipe to go back
-
-### New
-- Transparency setting: solid, frosted or glass bars and panels, with an animated switch between the three.
-- Swipe right to go back in the profile pages and in the chart hub, with the previous page visible underneath and the option to cancel halfway.
+# v1.89.1 — Glass that follows your chart
 
 ### Improved
-- Going back returns to the exact scroll position.
-- The plan cards keep the plan you were looking at when the page refreshes.
-- Mini chart: the spinning ring is fully visible inside the bar.
+- With the glass setting, the bars over the chart follow the chart background instead of the app theme.
+- The chart page uses the chart colour up to the top edge, with any solid or gradient background.
+- The transparency setting now also covers paper trading, plan, pause, replay date and list panels.
+- Softer shadows in the light theme.
 
 ### Fixed
-- Paused price alerts are no longer shown as triggered, cannot be re-enabled over the plan limit, and are not removed with inactive alerts.
-- Clear “paused” labels on watchlists, indicators and scripts after a plan change.
+- Category bars in Drawings, Indicators and the Watchlist: no gap above them and no colour step against the panel.
+- Bar Replay: the covered area follows the chart colour.
 
 ### Documentation
 - README updated in 5 languages.

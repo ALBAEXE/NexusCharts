@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.89.0 — Barras de cristal y volver con un dedo
+### 🆕 Novedades de la 1.89.1 — El cristal sigue tu gráfico
+
+- 🫧 Con el cristal, las barras del gráfico siguen el color del gráfico y no el tema de la app: sobre un gráfico negro son oscuras, sobre uno blanco son claras.
+- 🎨 La página del gráfico tiene el color de tu gráfico hasta el borde superior, con cualquier fondo.
+- 📈 También el paper trading, los planes y los demás paneles siguen la Transparencia.
+- 📌 En Dibujos, Indicadores y Watchlist las categorías quedan pegadas al título y la lista ya no se ve por detrás.
+- 🛠️ Corregido: en el Bar Replay la parte cubierta sigue el color del gráfico, y con el tema claro las sombras son más suaves.
+
+### Anteriormente, en la 1.89.0 — Barras de cristal y volver con un dedo
 
 - 🫧 Transparencia: elige barras y paneles sólidos, mate o de cristal de verdad, en Ajustes. Con el cristal, la página se curva y se difumina al pasar bajo la barra.
 - 👉 Desliza a la derecha para volver, en tu perfil y en el Hub del gráfico: la página anterior aparece bajo el dedo, y puedes cambiar de idea a mitad.
@@ -83,13 +91,16 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🌍 Los errores de los scripts se explican en tu idioma.
 - 🛠️ Corregido: gráficos que desaparecían al cambiar de tamaño, scripts antiguos con study() dados por erróneos, métodos propios sobre valores integrados y el mismo error escrito dos veces.
 
-### Anteriormente, en la 1.87.0 — Una entrada más clara
+<details>
+<summary>Anteriormente, en la 1.87.0 — Una entrada más clara</summary>
 
 - 🚪 Nuevas pantallas de acceso, registro y código amigo: cada camino tiene su color, y sabes al instante dónde tocar.
 - ✉️ El código del correo se puede pegar también con texto y espacios, y te espera si sales de la app para leerlo.
 - 🔎 Los errores al escribir el correo se avisan antes de enviar el código, y las contraseñas iguales tienen una marca verde.
 - 📄 Los Términos del servicio y la Política de Privacidad están a un toque desde donde entres.
 - 🛠️ Corregido: errores que seguían en pantalla tras corregirlos, textos cortados en móviles pequeños y la página con el móvil girado.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.86.0 — Una rueda sin fin y los indicadores en órbita</summary>
@@ -110,17 +121,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⚖️ Comparar: todos los instrumentos, por categoría, con las dos líneas en porcentaje.
 - 🔎 Detalles del símbolo y Técnicos: páginas más cortas, el gráfico del período que eliges y un punto con el veredicto en las temporalidades principales.
 - 🛠️ Corregido: tocar el diseño en uso ya no descarta los últimos cambios.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.84.0 — Dibujos que ves en acción y un Perfil más ordenado</summary>
-
-- ✏️ Dibujos: cada una de las 29 herramientas se ve en acción sobre el precio, en una lista compacta: la reconoces al instante.
-- 🎛️ Recuadros del Perfil: una sola ventana para elegir tus tres, con valores en vivo y búsqueda del instrumento.
-- 🔐 Cuenta: páginas más claras para el email, la contraseña, las sesiones activas y la eliminación de la cuenta. Puedes ver la contraseña y las reglas se encienden mientras escribes.
-- 🔔 Notificaciones: un interruptor para cada tipo, en la misma página, y un ejemplo de cómo llega.
-- 🛠️ Corregido: los iconos de los dibujos no estaban centrados.
 
 </details>
 
@@ -297,7 +297,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

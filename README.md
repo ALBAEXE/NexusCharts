@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.89.0 — Glass bars, and a swipe to go back
+### 🆕 New in 1.89.1 — Glass that follows your chart
+
+- 🫧 With glass, the bars on the chart now follow the colour of your chart, not the app theme: on a black chart they are dark, on a white one they are light.
+- 🎨 The chart page takes the colour of your chart all the way to the top edge, with any background.
+- 📈 Paper trading, plans and the other panels now follow the Transparency setting too.
+- 📌 In Drawings, Indicators and the Watchlist, the categories stay attached to the title and the list no longer shows through.
+- 🛠️ Fixed: in Bar Replay the covered part now follows the chart colour, and shadows are softer in the light theme.
+
+### Previously in 1.89.0 — Glass bars, and a swipe to go back
 
 - 🫧 Transparency: choose solid, frosted or real glass for bars and panels, in Settings. With glass, the page bends and blurs as it slides under the bar.
 - 👉 Swipe right to go back, in your profile and in the chart hub: the previous page appears under your finger, and you can change your mind halfway.
@@ -83,13 +91,16 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🌍 Script errors are now explained in your language.
 - 🛠️ Fixed: charts going blank while changing size, older study() scripts reported as wrong, custom methods on built-in values, and the same error listed twice.
 
-### Previously in 1.87.0 — A clearer way in
+<details>
+<summary>Previously in 1.87.0 — A clearer way in</summary>
 
 - 🚪 New sign-in, sign-up and friend code screens: each path has its own color, so you know where to tap at first glance.
 - ✉️ The email code now accepts pasted text and spaces, and it waits for you if you leave the app to check your inbox.
 - 🔎 Typos in the email domain are spotted before the code is sent, and matching passwords get a green check.
 - 📄 The Terms of Service and the Privacy Policy are linked wherever you enter.
 - 🛠️ Fixed: errors that stayed on screen after being corrected, labels cut on small phones, and the layout with the phone turned sideways.
+
+</details>
 
 <details>
 <summary>Previously in 1.86.0 — A wheel that never ends, and indicators in orbit</summary>
@@ -110,17 +121,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⚖️ Compare: every instrument, by category, with the two lines in percent.
 - 🔎 Symbol details and Technicals: shorter pages, the chart of the period you choose, and a verdict dot on the main timeframes.
 - 🛠️ Fixed: tapping the layout in use no longer discards your latest changes.
-
-</details>
-
-<details>
-<summary>Previously in 1.84.0 — Drawings you can see at work, and a cleaner Profile</summary>
-
-- ✏️ Drawings: each of the 29 tools is shown at work on the price, in a compact list, so you recognise it at a glance.
-- 🎛️ Profile tiles: one window to choose your three tiles, with live values and instrument search.
-- 🔐 Account: clearer pages for email, password, active sessions and account deletion. You can show the password and see its rules light up as you type.
-- 🔔 Notifications: a switch for each type, right on the page, and an example of how it arrives.
-- 🛠️ Fixed: the drawing icons were off centre.
 
 </details>
 
@@ -297,7 +297,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.
