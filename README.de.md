@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.87.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.88.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.87.0 — Ein klarerer Einstieg
+### 🆕 Neu in 1.88.0 — Ein wacherer Editor und ein einzelner Chart mit einer Geste
+
+- ⌨️ Skript-Editor: Der Code wird beim Schreiben geprüft. Die fehlerhafte Zeile leuchtet auf, der Grund steht daneben, und das Terminal-Symbol zeigt, wie viele Fehler noch offen sind.
+- ▶️ „Zum Chart“ ist unten immer griffbereit und wird zu „Aktualisieren“, wenn das Skript schon im Chart ist.
+- ↕️ Zwei Charts: Zieh den Griff in der Mitte, um nur einen zu behalten, oder tippe ihn an und wähle, welcher bleibt.
+- 🌍 Skriptfehler werden in deiner Sprache erklärt.
+- 🛠️ Behoben: Charts, die beim Ändern der Größe verschwanden, alte study()-Skripte, die als falsch galten, eigene Methoden auf eingebauten Werten und doppelt angezeigte Fehler.
+
+### Vorher in 1.87.0 — Ein klarerer Einstieg
 
 - 🚪 Neue Seiten für Anmeldung, Registrierung und Freundescode: Jeder Weg hat seine Farbe, du siehst sofort, wo du tippen musst.
 - ✉️ Der E-Mail-Code lässt sich auch mit Text und Leerzeichen einfügen und wartet auf dich, wenn du die App zum Lesen verlässt.
@@ -83,13 +91,16 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✨ Ein einheitlicher Stil in der ganzen App, bis in die kleinsten Fenster.
 - 🛠️ Behoben: Menüs, die beim Wechsel des Tabs offen blieben, der vorzeitige Handelsschluss des deutschen und europäischen Index vor den Feiertagen zum Jahresende und mehrere kleine Ausrichtungsfehler.
 
-### Vorher in 1.85.0 — Layouts mit Miniaturen und ein fertiger Chart-Hub
+<details>
+<summary>Vorher in 1.85.0 — Layouts mit Miniaturen und ein fertiger Chart-Hub</summary>
 
 - 🗂️ Layouts: eine einzige Seite zum Speichern, Öffnen und Umbenennen, mit einer Miniatur jedes Charts.
 - 🔔 Alarme: Zieh die Linie im Chart oder nutze die schnellen Prozentwerte; du siehst immer den Abstand zum Preis.
 - ⚖️ Vergleichen: alle Instrumente nach Kategorie, mit beiden Linien in Prozent.
 - 🔎 Symboldetails und technische Analyse: kürzere Seiten, der Chart des gewählten Zeitraums und ein Punkt mit dem Urteil bei den wichtigsten Zeiteinheiten.
 - 🛠️ Behoben: Ein Tipp auf das aktive Layout verwirft nicht mehr die letzten Änderungen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.84.0 — Zeichnungen, die du im Einsatz siehst, und ein klareres Profil</summary>
@@ -109,15 +120,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🕯️ Alle 18 Chart-Typen werden mit deinen Kursen gezeichnet: Du siehst sie vor der Auswahl. Die Chart-Darstellung ist jetzt eine übersichtliche Liste mit Live-Vorschau.
 - 🕒 Datum und Uhrzeit: Zeitzone mit Suche, 24 oder 12 Stunden und vier Datumsformate, für Chart, Bar Replay, Alarme und Paper Trading.
 - 🛠️ Behoben: Im Winter wurden Sommerkerzen eine Stunde zu früh angezeigt.
-
-</details>
-
-<details>
-<summary>Vorher in 1.82.0 — Deine Lieblingszeichnungen im Chart</summary>
-
-- ✏️ Schalte in Zeichnungen Im Chart anzeigen ein, und deine Favoriten liegen in einer kleinen Leiste, einen Tipp entfernt.
-- 🧲 Zieh sie, wohin du willst: Sie rastet am nächsten Rand ein und verdeckt nie Preise oder Zeiten. Tippe auf die Punkte, um sie einzuklappen.
-- 🔒 Halte ein Werkzeug auf der Leiste gedrückt, damit es aktiv bleibt und du mehrere hintereinander zeichnen kannst. Funktioniert auch im Bar Replay.
 
 </details>
 
@@ -295,7 +297,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.87.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.88.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

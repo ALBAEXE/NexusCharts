@@ -22,7 +22,7 @@
       }
     }else{
       if(S.getItem('theme')==='light')document.documentElement.dataset.theme='light';
-      W.NXLP=fetch('land/page.html?v=1.87.0').then(function(r){if(!r.ok)throw new Error('page '+r.status);return r.text()});
+      W.NXLP=fetch('land/page.html?v=1.88.0').then(function(r){if(!r.ok)throw new Error('page '+r.status);return r.text()});
       W.NXLP.catch(function(){});
     }
   }catch(e){W.NXLAND=false}
@@ -142,7 +142,7 @@ html,body{margin:0;background:#000}
 <script>
 /* 1.49.0: motore del grafico NexusCharts Engine, con 3 tentativi; l'errore si segnala solo se fallisce anche l'ultimo */
 (function(){var n=0;window.NXENG=add;if(!window.NXLAND)add();function add(){var s=document.createElement('script');s.async=true;s.id='nxeng';s.dataset.left=String(3-n);
-  s.src='nexus-engine.js?v=1.0.7'+(n?'&r='+n:'');s.onerror=function(){s.remove();if(n<3){n++;setTimeout(add,[800,2000,4000][n-1])}};document.head.appendChild(s)}})();
+  s.src='nexus-engine.js?v=1.0.8'+(n?'&r='+n:'');s.onerror=function(){s.remove();if(n<3){n++;setTimeout(add,[800,2000,4000][n-1])}};document.head.appendChild(s)}})();
 </script>
 <script>
 /* Guscio fisso: mostra subito il logo al centro e scarica app.js nuovo a ogni apertura.
@@ -178,7 +178,7 @@ html,body{margin:0;background:#000}
     e=[].slice.call(d.querySelectorAll('style'));for(i=0;i<e.length;i++)document.head.appendChild(e[i]);
     var r=document.getElementById('root');if(r)r.remove();
     e=[].slice.call(d.body.childNodes);for(i=0;i<e.length;i++)document.body.appendChild(e[i]);
-    return new Promise(function(ok,no){var s=document.createElement('script');s.src='land/land.js?v=1.87.0';s.onload=ok;s.onerror=function(){no(new Error('land.js'))};document.body.appendChild(s)});
+    return new Promise(function(ok,no){var s=document.createElement('script');s.src='land/land.js?v=1.88.0';s.onload=ok;s.onerror=function(){no(new Error('land.js'))};document.body.appendChild(s)});
   }
   if(window.NXLAND){
     if(document.documentElement.dataset.theme==='light')document.getElementById('splash').style.background='#f4f5f9';

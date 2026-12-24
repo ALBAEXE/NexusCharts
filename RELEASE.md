@@ -1,20 +1,20 @@
-# v1.87.0 — A clearer way in
+# v1.88.0 — A sharper script editor, and one chart in a single move
 
 ### New
-- Redesigned sign-in, sign-up and friend code screens, with one color for each path.
-- A pending email code is restored when you come back to the app.
-- Email domain typos are detected before the code is sent.
-- Terms of Service linked and accepted at sign-up; both documents linked on the friend code screen.
+- Script editor: live checking while you type, with the reason shown next to the wrong line and a marker on the code minimap.
+- Script editor: “Add to chart” / “Update” button always visible at the bottom.
+- Two charts: a handle between them to go back to one, by dragging or by choosing which one to keep.
+- Scripts already on the chart are marked in the script list.
 
 ### Improved
-- Side-by-side layout with the phone in landscape.
-- The cursor moves to the field that needs attention, and matching passwords show a check.
+- Script error messages in 5 languages.
+- The terminal icon shows the state of the script: all good, number of errors, just fixed.
 
 ### Fixed
-- Pasting an email code with text or spaces no longer cuts it.
-- Error messages clear as soon as the field is corrected.
-- Entering an incomplete friend code now explains what is missing.
-- Labels cut on small screens in French and German.
+- Charts no longer go blank while they change size (chart engine 1.0.8).
+- Older scripts that use study() are no longer reported as wrong.
+- Custom methods called on built-in values, such as close.myMethod(), are recognized.
+- The same script error is no longer listed twice.
 
 ### Documentation
 - README updated in 5 languages.

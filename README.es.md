@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.87.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.88.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.87.0 — Una entrada más clara
+### 🆕 Novedades de la 1.88.0 — Un editor más despierto y un solo gráfico en un gesto
+
+- ⌨️ Editor de scripts: el código se revisa mientras escribes. La línea con el error se ilumina con el motivo al lado, y el icono del terminal dice cuántos errores quedan.
+- ▶️ «Al gráfico» está siempre a mano abajo, y pasa a «Actualizar» cuando el script ya está puesto.
+- ↕️ Dos gráficos: arrastra el tirador del centro para dejar uno solo, o tócalo y elige cuál se queda.
+- 🌍 Los errores de los scripts se explican en tu idioma.
+- 🛠️ Corregido: gráficos que desaparecían al cambiar de tamaño, scripts antiguos con study() dados por erróneos, métodos propios sobre valores integrados y el mismo error escrito dos veces.
+
+### Anteriormente, en la 1.87.0 — Una entrada más clara
 
 - 🚪 Nuevas pantallas de acceso, registro y código amigo: cada camino tiene su color, y sabes al instante dónde tocar.
 - ✉️ El código del correo se puede pegar también con texto y espacios, y te espera si sales de la app para leerlo.
@@ -83,13 +91,16 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✨ Un único estilo en toda la app, hasta en las ventanas más pequeñas.
 - 🛠️ Corregido: menús que quedaban abiertos al cambiar de pestaña, el cierre anticipado de los índices alemán y europeo antes de los festivos de fin de año y varios pequeños ajustes de alineación.
 
-### Anteriormente, en la 1.85.0 — Diseños con miniaturas y un centro del gráfico completo
+<details>
+<summary>Anteriormente, en la 1.85.0 — Diseños con miniaturas y un centro del gráfico completo</summary>
 
 - 🗂️ Diseños: una sola página para guardar, abrir y renombrar, con la miniatura de cada gráfico.
 - 🔔 Alertas: arrastra la línea en el gráfico o usa los porcentajes rápidos; siempre ves cuánto falta para el precio.
 - ⚖️ Comparar: todos los instrumentos, por categoría, con las dos líneas en porcentaje.
 - 🔎 Detalles del símbolo y Técnicos: páginas más cortas, el gráfico del período que eliges y un punto con el veredicto en las temporalidades principales.
 - 🛠️ Corregido: tocar el diseño en uso ya no descarta los últimos cambios.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.84.0 — Dibujos que ves en acción y un Perfil más ordenado</summary>
@@ -109,15 +120,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🕯️ Los 18 tipos de gráfico se dibujan con tus precios: los ves antes de elegir. Aspecto del gráfico es ahora una lista ordenada con vista previa en vivo.
 - 🕒 Fecha y hora: zona horaria con búsqueda, 24 o 12 horas y cuatro formatos de fecha, para el gráfico, Bar Replay, alertas y paper trading.
 - 🛠️ Corregido: en invierno las velas de verano salían una hora antes.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.82.0 — Tus dibujos favoritos, en el gráfico</summary>
-
-- ✏️ Activa Mostrar en el gráfico en Dibujos y tus favoritos quedan en una pequeña tira, a un toque.
-- 🧲 Arrástrala donde quieras: se ajusta al borde más cercano y nunca tapa precios ni horas. Toca los puntos para reducirla.
-- 🔒 Mantén pulsada una herramienta en la tira para dejarla activa y hacer varios dibujos seguidos. También funciona en Bar Replay.
 
 </details>
 
@@ -294,7 +296,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.87.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.88.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
