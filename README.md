@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.5-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.89.4 — Exact hours for the last days of the year
+### 🆕 New in 1.89.5 — Theme switching, steadier than ever
+
+- 🌗 Switching between light and dark several times in a row now always works, with no hiccups on Chrome and Android.
+
+### Previously in 1.89.4 — Exact hours for the last days of the year
 
 - 🕐 The early closes of 24 and 31 December are now exact for French and UK indices, oil, gas and US stocks, every year.
 - 🪐 The market page shows closing times to the minute, instead of rounding them to the quarter hour.
@@ -79,11 +83,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🌗 Switching between light and dark is cleaner on iPhone.
 - 🛠️ Fixed: a faint shadow at the bottom of the pages, and the grey tint when opening a paper trading account with glass and the light theme.
 
-### Previously in 1.89.2 — Smoother going back, and your plan first
+<details>
+<summary>Previously in 1.89.2 — Smoother going back, and your plan first</summary>
 
 - 👉 Swiping back in the chart hub is now steady: the page stays still when you lift your finger, and a quick flick is enough.
 - 💳 The Plan page opens on the plan you have. If you come from a locked feature, it opens on the plan that unlocks it.
 - 🛠️ Fixed: the hub title no longer jumps when you start the swipe.
+
+</details>
 
 <details>
 <summary>Previously in 1.89.1 — Glass that follows your chart</summary>
@@ -104,17 +111,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📌 Going back takes you to the exact point you left.
 - ⭕ Mini chart: the spinning ring is now fully visible.
 - 🛠️ Fixed: when a plan goes down, paused alerts are no longer shown as triggered or deleted with the inactive ones, and paused watchlists, indicators and scripts are clearly marked.
-
-</details>
-
-<details>
-<summary>Previously in 1.88.0 — A sharper script editor, and one chart in a single move</summary>
-
-- ⌨️ Script editor: your code is checked while you type. The wrong line lights up with the reason next to it, and the terminal icon shows how many errors are left.
-- ▶️ “Add to chart” is always one tap away at the bottom of the editor, and it becomes “Update” when the script is already on the chart.
-- ↕️ Two charts: drag the handle between them to keep just one, or tap it and choose which one stays.
-- 🌍 Script errors are now explained in your language.
-- 🛠️ Fixed: charts going blank while changing size, older study() scripts reported as wrong, custom methods on built-in values, and the same error listed twice.
 
 </details>
 
@@ -291,7 +287,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.4):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.5):
 
 - **First number**: big changes.
 - **Middle number**: new features.

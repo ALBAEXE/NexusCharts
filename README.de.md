@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.89.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.89.5-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.89.4 — Genaue Zeiten für die letzten Tage des Jahres
+### 🆕 Neu in 1.89.5 — Zuverlässiger Themenwechsel
+
+- 🌗 Mehrmals hintereinander zwischen Hell und Dunkel zu wechseln klappt jetzt immer, ohne Hänger in Chrome und Android.
+
+### Vorher in 1.89.4 — Genaue Zeiten für die letzten Tage des Jahres
 
 - 🕐 Der frühere Handelsschluss am 24. und 31. Dezember ist jetzt genau: für den französischen und britischen Index, Öl, Gas und US-Aktien, jedes Jahr.
 - 🪐 Die Marktseite zeigt die genaue Schlusszeit, statt sie auf die Viertelstunde zu runden.
@@ -79,11 +83,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🌗 Der Wechsel zwischen Hell und Dunkel ist auf dem iPhone sauberer.
 - 🛠️ Behoben: ein leichter Schatten am unteren Seitenrand und der graue Ton beim Eröffnen eines Paper-Trading-Kontos mit Glas und hellem Design.
 
-### Vorher in 1.89.2 — Flüssiger zurück, und dein Plan zuerst
+<details>
+<summary>Vorher in 1.89.2 — Flüssiger zurück, und dein Plan zuerst</summary>
 
 - 👉 Zurückwischen im Chart-Hub ist jetzt ruhig: Die Seite bleibt stehen, wenn du den Finger hebst, und ein schneller Wisch genügt.
 - 💳 Die Seite Plan öffnet sich bei dem Plan, den du hast. Kommst du von einer gesperrten Funktion, öffnet sie sich beim passenden Plan.
 - 🛠️ Behoben: Der Titel des Hubs springt nicht mehr, wenn du zu wischen beginnst.
+
+</details>
 
 <details>
 <summary>Vorher in 1.89.1 — Das Glas folgt deinem Chart</summary>
@@ -104,17 +111,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📌 Beim Zurückgehen landest du genau dort, wo du warst.
 - ⭕ Mini-Chart: Der drehende Ring ist jetzt ganz zu sehen.
 - 🛠️ Behoben: Bei einem kleineren Plan gelten pausierte Alarme nicht mehr als ausgelöst und werden nicht mit den inaktiven gelöscht; pausierte Watchlists, Indikatoren und Skripte sind klar markiert.
-
-</details>
-
-<details>
-<summary>Vorher in 1.88.0 — Ein wacherer Editor und ein einzelner Chart mit einer Geste</summary>
-
-- ⌨️ Skript-Editor: Der Code wird beim Schreiben geprüft. Die fehlerhafte Zeile leuchtet auf, der Grund steht daneben, und das Terminal-Symbol zeigt, wie viele Fehler noch offen sind.
-- ▶️ „Zum Chart“ ist unten immer griffbereit und wird zu „Aktualisieren“, wenn das Skript schon im Chart ist.
-- ↕️ Zwei Charts: Zieh den Griff in der Mitte, um nur einen zu behalten, oder tippe ihn an und wähle, welcher bleibt.
-- 🌍 Skriptfehler werden in deiner Sprache erklärt.
-- 🛠️ Behoben: Charts, die beim Ändern der Größe verschwanden, alte study()-Skripte, die als falsch galten, eigene Methoden auf eingebauten Werten und doppelt angezeigte Fehler.
 
 </details>
 
@@ -292,7 +288,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.4):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.5):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.4-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.5-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.89.4 — Horarios exactos para los últimos días del año
+### 🆕 Novedades de la 1.89.5 — Cambio de tema más sólido
+
+- 🌗 Pasar de claro a oscuro varias veces seguidas ahora funciona siempre, sin tropiezos en Chrome y Android.
+
+### Anteriormente, en la 1.89.4 — Horarios exactos para los últimos días del año
 
 - 🕐 Los cierres anticipados del 24 y el 31 de diciembre ya son exactos para los índices francés e inglés, el petróleo, el gas y las acciones de EE. UU., cada año.
 - 🪐 La ficha del mercado muestra la hora exacta de cierre, sin redondearla al cuarto de hora.
@@ -79,11 +83,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🌗 El cambio entre claro y oscuro es más limpio en iPhone.
 - 🛠️ Corregido: una sombra leve al final de las páginas, y el gris que aparecía al abrir una cuenta de paper trading con cristal y tema claro.
 
-### Anteriormente, en la 1.89.2 — Volver más fluido, y primero tu plan
+<details>
+<summary>Anteriormente, en la 1.89.2 — Volver más fluido, y primero tu plan</summary>
 
 - 👉 Volver con el dedo en el Hub del gráfico ahora es estable: la página se queda quieta al levantar el dedo, y basta un toque rápido.
 - 💳 La página Plan se abre en el plan que tienes. Si vienes de una función bloqueada, se abre en el plan que la desbloquea.
 - 🛠️ Corregido: el título del Hub ya no salta al empezar a deslizar.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.89.1 — El cristal sigue tu gráfico</summary>
@@ -104,17 +111,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📌 Al volver encuentras el punto exacto donde estabas.
 - ⭕ Mini gráfico: el círculo que gira ahora se ve entero.
 - 🛠️ Corregido: cuando baja el plan, las alertas en pausa ya no aparecen como saltadas ni se borran con las inactivas; las watchlists, los indicadores y los scripts en pausa se marcan con claridad.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.88.0 — Un editor más despierto y un solo gráfico en un gesto</summary>
-
-- ⌨️ Editor de scripts: el código se revisa mientras escribes. La línea con el error se ilumina con el motivo al lado, y el icono del terminal dice cuántos errores quedan.
-- ▶️ «Al gráfico» está siempre a mano abajo, y pasa a «Actualizar» cuando el script ya está puesto.
-- ↕️ Dos gráficos: arrastra el tirador del centro para dejar uno solo, o tócalo y elige cuál se queda.
-- 🌍 Los errores de los scripts se explican en tu idioma.
-- 🛠️ Corregido: gráficos que desaparecían al cambiar de tamaño, scripts antiguos con study() dados por erróneos, métodos propios sobre valores integrados y el mismo error escrito dos veces.
 
 </details>
 
@@ -291,7 +287,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.4):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.5):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
