@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.5-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.90.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.89.5 — Un changement de thème plus solide
+### 🆕 Nouveautés de la 1.90.0 — Des fonds animés derrière les bougies
+
+- 🌌 Onze fonds en mouvement dans notre style : poussière, orbite, horizon, étoiles, éclipse, Saturne, vagues, aurore, nébuleuse, galaxie et trou noir. Ils sont dans Apparence du graphique › Fond.
+- 🎚️ Choisissez la couleur, la luminosité et le mouvement. Les bougies restent toujours au premier plan.
+- 🆓 Poussière, orbite et horizon sont gratuits pour tous ; les huit autres sont inclus dans Advanced et Premium.
+- 🕯️ La page Bougies suit maintenant le type de graphique utilisé, avec son aperçu et ses réglages. La ligne et l’aire ont leur propre couleur.
+
+### Auparavant, dans la 1.89.5 — Un changement de thème plus solide
 
 - 🌗 Passer du clair au sombre plusieurs fois de suite fonctionne maintenant toujours, sans accroc sur Chrome et Android.
 
@@ -76,12 +83,15 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🕐 Les fermetures anticipées des 24 et 31 décembre sont désormais exactes pour les indices français et anglais, le pétrole, le gaz et les actions américaines, chaque année.
 - 🪐 La fiche du marché affiche l’heure exacte de fermeture, sans l’arrondir au quart d’heure.
 
-### Auparavant, dans la 1.89.3 — Un aspect plus net, avec deux choix
+<details>
+<summary>Auparavant, dans la 1.89.3 — Un aspect plus net, avec deux choix</summary>
 
 - 🫧 Transparence propose maintenant deux choix clairs, mat et verre, en grandes tuiles comme celles de clair et sombre.
 - ✏️ Dans Dessins, la catégorie choisie porte la petite comète, comme dans Indicateurs et Watchlist.
 - 🌗 Le passage entre clair et sombre est plus net sur iPhone.
 - 🛠️ Corrigé : une ombre légère en bas des pages, et le gris qui apparaissait en ouvrant un compte de paper trading avec le verre et le thème clair.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.89.2 — Un retour plus fluide, et ta formule d’abord</summary>
@@ -103,17 +113,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 </details>
 
-<details>
-<summary>Auparavant, dans la 1.89.0 — Des barres en verre et le retour d’un doigt</summary>
-
-- 🫧 Transparence : choisis des barres et des panneaux mats ou en vrai verre, dans les réglages. Avec le verre, la page se courbe et se floute en passant sous la barre.
-- 👉 Glisse vers la droite pour revenir en arrière, dans ton profil et dans le Hub du graphique : la page précédente apparaît sous ton doigt, et tu peux changer d’avis à mi-chemin.
-- 📌 En revenant, tu retrouves l’endroit exact où tu étais.
-- ⭕ Mini graphique : le cercle qui tourne est maintenant entièrement visible.
-- 🛠️ Corrigé : quand le forfait baisse, les alertes en pause ne sont plus affichées comme déclenchées ni supprimées avec les inactives ; watchlists, indicateurs et scripts en pause sont clairement signalés.
-
-</details>
-
 ---
 
 ## 🚀 Fonctions
@@ -130,7 +129,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - Graphique plein écran avec **mise à jour en direct** et **compte à rebours** de la bougie
 - **Unités de temps :** minutes 1m · 3m · 5m · 15m · 30m · 45m — heures 1H · 2H · 3H · 4H — jours 1D · 1W · 1M · 3M · 6M · 12M — plus tes **unités personnalisées** (ex. 7m, 90m, 2D) et tes **favoris**
 - **Types de graphique (18) :** Bougies · Bougies creuses · Heikin Ashi · Barres · Colonnes · Bougies de volume · Haut-bas · Ligne · Ligne avec points · Ligne en escalier · Aire · Aire HLC · Ligne de base · et basés sur le prix : Renko · Line Break · Kagi · Point & Figure · Range (box ATR ou fixe)
-- **Apparence du graphique :** bougies, fond, grille et légende sur une seule page avec aperçu en direct
+- **Apparence du graphique :** bougies, fond (dont 11 fonds animés), grille et légende sur une seule page avec aperçu en direct
 - **Roue des symboles :** touche le symbole sous le graphique pour parcourir ta watchlist, ou touche **Rechercher** pour ouvrir n’importe quel instrument sans l’ajouter
 - **Fenêtre des unités de temps :** touche l'unité pour les voir toutes ; maintiens-la sur le graphique pour la roue de tes favoris
 - **Réticule** avec étiquettes de prix et d'heure et **bouton « + »** pour créer des alertes rapides
@@ -287,7 +286,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.89.5) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.90.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

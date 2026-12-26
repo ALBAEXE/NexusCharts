@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.89.5-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.90.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.89.5 — Theme switching, steadier than ever
+### 🆕 New in 1.90.0 — Live backgrounds behind your candles
+
+- 🌌 Eleven moving backgrounds in our own style: Dust, Orbit, Horizon, Stars, Eclipse, Saturn, Waves, Aurora, Nebula, Galaxy and Black hole. Find them in Chart appearance › Background.
+- 🎚️ Choose the colour, the brightness and whether they move. Candles always stay in the foreground.
+- 🆓 Dust, Orbit and Horizon are free for everyone; the other eight come with Advanced and Premium.
+- 🕯️ The Candles page now follows the chart type you use, with its own preview and controls. Line and area have their own colour.
+
+### Previously in 1.89.5 — Theme switching, steadier than ever
 
 - 🌗 Switching between light and dark several times in a row now always works, with no hiccups on Chrome and Android.
 
@@ -76,12 +83,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🕐 The early closes of 24 and 31 December are now exact for French and UK indices, oil, gas and US stocks, every year.
 - 🪐 The market page shows closing times to the minute, instead of rounding them to the quarter hour.
 
-### Previously in 1.89.3 — A cleaner look, down to two
+<details>
+<summary>Previously in 1.89.3 — A cleaner look, down to two</summary>
 
 - 🫧 Transparency now has two clear choices, frosted and glass, shown as large tiles just like light and dark.
 - ✏️ In Drawings, the chosen category is marked by the little comet, as in Indicators and Watchlist.
 - 🌗 Switching between light and dark is cleaner on iPhone.
 - 🛠️ Fixed: a faint shadow at the bottom of the pages, and the grey tint when opening a paper trading account with glass and the light theme.
+
+</details>
 
 <details>
 <summary>Previously in 1.89.2 — Smoother going back, and your plan first</summary>
@@ -103,17 +113,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 </details>
 
-<details>
-<summary>Previously in 1.89.0 — Glass bars, and a swipe to go back</summary>
-
-- 🫧 Transparency: choose frosted or real glass for bars and panels, in Settings. With glass, the page bends and blurs as it slides under the bar.
-- 👉 Swipe right to go back, in your profile and in the chart hub: the previous page appears under your finger, and you can change your mind halfway.
-- 📌 Going back takes you to the exact point you left.
-- ⭕ Mini chart: the spinning ring is now fully visible.
-- 🛠️ Fixed: when a plan goes down, paused alerts are no longer shown as triggered or deleted with the inactive ones, and paused watchlists, indicators and scripts are clearly marked.
-
-</details>
-
 ---
 
 ## 🚀 Features
@@ -130,7 +129,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - Full-screen chart with **live updates** and a candle **countdown**
 - **Timeframes:** minutes 1m · 3m · 5m · 15m · 30m · 45m — hours 1H · 2H · 3H · 4H — days 1D · 1W · 1M · 3M · 6M · 12M — plus your own **custom timeframes** (e.g. 7m, 90m, 2D) and **favourites**
 - **Chart types (18):** Candles · Hollow candles · Heikin Ashi · Bars · Columns · Volume candles · High-low · Line · Line with markers · Step line · Area · HLC area · Baseline · and price-based: Renko · Line Break · Kagi · Point & Figure · Range (ATR or fixed box)
-- **Chart appearance:** candles, background, grid and legend in one page with a live preview
+- **Chart appearance:** candles, background (including 11 live ones), grid and legend in one page with a live preview
 - **Symbol wheel:** tap the symbol under the chart to scroll your watchlist, or tap **Search** to open any instrument without adding it
 - **Timeframe window:** tap the timeframe for every timeframe; press and hold it on the chart for the wheel of your favourites
 - **Crosshair** with price and time labels and a **"+" button** for quick alerts
@@ -287,7 +286,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.89.5):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.90.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

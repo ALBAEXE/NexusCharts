@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.89.5-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.90.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.89.5 — Zuverlässiger Themenwechsel
+### 🆕 Neu in 1.90.0 — Lebendige Hintergründe hinter den Kerzen
+
+- 🌌 Elf bewegte Hintergründe in unserem Stil: Staub, Orbit, Horizont, Sterne, Finsternis, Saturn, Wellen, Aurora, Nebel, Galaxie und Loch. Du findest sie unter Chart-Darstellung › Hintergrund.
+- 🎚️ Wähle Farbe, Helligkeit und Bewegung. Die Kerzen bleiben immer im Vordergrund.
+- 🆓 Staub, Orbit und Horizont sind für alle kostenlos; die anderen acht sind in Advanced und Premium enthalten.
+- 🕯️ Die Seite Kerzen folgt jetzt deinem Chart-Typ, mit eigener Vorschau und passenden Reglern. Linie und Fläche haben ihre eigene Farbe.
+
+### Vorher in 1.89.5 — Zuverlässiger Themenwechsel
 
 - 🌗 Mehrmals hintereinander zwischen Hell und Dunkel zu wechseln klappt jetzt immer, ohne Hänger in Chrome und Android.
 
@@ -76,12 +83,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🕐 Der frühere Handelsschluss am 24. und 31. Dezember ist jetzt genau: für den französischen und britischen Index, Öl, Gas und US-Aktien, jedes Jahr.
 - 🪐 Die Marktseite zeigt die genaue Schlusszeit, statt sie auf die Viertelstunde zu runden.
 
-### Vorher in 1.89.3 — Klarerer Look mit zwei Optionen
+<details>
+<summary>Vorher in 1.89.3 — Klarerer Look mit zwei Optionen</summary>
 
 - 🫧 Transparenz hat jetzt zwei klare Optionen, Matt und Glas, als große Kacheln wie bei Hell und Dunkel.
 - ✏️ In den Zeichnungen trägt die gewählte Kategorie den kleinen Kometen, wie bei Indikatoren und Watchlist.
 - 🌗 Der Wechsel zwischen Hell und Dunkel ist auf dem iPhone sauberer.
 - 🛠️ Behoben: ein leichter Schatten am unteren Seitenrand und der graue Ton beim Eröffnen eines Paper-Trading-Kontos mit Glas und hellem Design.
+
+</details>
 
 <details>
 <summary>Vorher in 1.89.2 — Flüssiger zurück, und dein Plan zuerst</summary>
@@ -103,17 +113,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 </details>
 
-<details>
-<summary>Vorher in 1.89.0 — Leisten aus Glas und Zurück mit einem Wisch</summary>
-
-- 🫧 Transparenz: Wähle matte oder echte Glasleisten und -flächen in den Einstellungen. Bei Glas krümmt und verwischt sich die Seite, wenn sie unter der Leiste durchgleitet.
-- 👉 Wische nach rechts, um zurückzugehen, im Profil und im Chart-Hub: Die vorige Seite erscheint unter deinem Finger, und du kannst es dir auf halbem Weg anders überlegen.
-- 📌 Beim Zurückgehen landest du genau dort, wo du warst.
-- ⭕ Mini-Chart: Der drehende Ring ist jetzt ganz zu sehen.
-- 🛠️ Behoben: Bei einem kleineren Plan gelten pausierte Alarme nicht mehr als ausgelöst und werden nicht mit den inaktiven gelöscht; pausierte Watchlists, Indikatoren und Skripte sind klar markiert.
-
-</details>
-
 ---
 
 ## 🚀 Funktionen
@@ -130,7 +129,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - Vollbild-Chart mit **Live-Aktualisierung** und **Countdown** der Kerze
 - **Zeiteinheiten:** Minuten 1m · 3m · 5m · 15m · 30m · 45m — Stunden 1H · 2H · 3H · 4H — Tage 1D · 1W · 1M · 3M · 6M · 12M — dazu deine **eigenen Zeiteinheiten** (z. B. 7m, 90m, 2D) und **Favoriten**
 - **Chart-Typen (18):** Kerzen · Hohle Kerzen · Heikin Ashi · Balken · Säulen · Volumenkerzen · Hoch-Tief · Linie · Linie mit Punkten · Stufenlinie · Fläche · HLC-Fläche · Basislinie · und preisbasiert: Renko · Line Break · Kagi · Point & Figure · Range (ATR- oder feste Box)
-- **Chart-Darstellung:** Kerzen, Hintergrund, Raster und Legende auf einer Seite mit Live-Vorschau
+- **Chart-Darstellung:** Kerzen, Hintergrund (auch 11 lebendige), Raster und Legende auf einer Seite mit Live-Vorschau
 - **Symbolrad:** tippe auf das Symbol unter dem Chart, um durch deine Watchlist zu scrollen, oder tippe auf **Suchen**, um jedes Instrument zu öffnen, ohne es hinzuzufügen
 - **Zeiteinheiten-Fenster:** tippe auf die Zeiteinheit für alle; halte sie im Chart gedrückt für das Rad deiner Favoriten
 - **Fadenkreuz** mit Preis- und Zeitangabe und einer **„+“-Taste** für schnelle Alarme
@@ -288,7 +287,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.89.5):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.90.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

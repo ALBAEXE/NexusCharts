@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.89.5-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.90.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.89.5 — Cambio de tema más sólido
+### 🆕 Novedades de la 1.90.0 — Fondos vivos detrás de las velas
+
+- 🌌 Once fondos en movimiento con nuestro estilo: Polvo, Órbita, Horizonte, Estrellas, Eclipse, Saturno, Olas, Aurora, Nebulosa, Galaxia y Agujero. Están en Aspecto del gráfico › Fondo.
+- 🎚️ Elige el color, el brillo y si se mueven. Las velas siguen siendo siempre las protagonistas.
+- 🆓 Polvo, Órbita y Horizonte son gratis para todos; los otros ocho están incluidos en Advanced y Premium.
+- 🕯️ La página Velas ahora sigue el tipo de gráfico que usas, con su vista previa y sus controles. Línea y área tienen su propio color.
+
+### Anteriormente, en la 1.89.5 — Cambio de tema más sólido
 
 - 🌗 Pasar de claro a oscuro varias veces seguidas ahora funciona siempre, sin tropiezos en Chrome y Android.
 
@@ -76,12 +83,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🕐 Los cierres anticipados del 24 y el 31 de diciembre ya son exactos para los índices francés e inglés, el petróleo, el gas y las acciones de EE. UU., cada año.
 - 🪐 La ficha del mercado muestra la hora exacta de cierre, sin redondearla al cuarto de hora.
 
-### Anteriormente, en la 1.89.3 — Un aspecto más limpio, con dos opciones
+<details>
+<summary>Anteriormente, en la 1.89.3 — Un aspecto más limpio, con dos opciones</summary>
 
 - 🫧 Transparencia tiene ahora dos opciones claras, mate y cristal, en recuadros grandes como los de claro y oscuro.
 - ✏️ En Dibujos, la categoría elegida lleva el pequeño cometa, como en Indicadores y Watchlist.
 - 🌗 El cambio entre claro y oscuro es más limpio en iPhone.
 - 🛠️ Corregido: una sombra leve al final de las páginas, y el gris que aparecía al abrir una cuenta de paper trading con cristal y tema claro.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.89.2 — Volver más fluido, y primero tu plan</summary>
@@ -103,17 +113,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 </details>
 
-<details>
-<summary>Anteriormente, en la 1.89.0 — Barras de cristal y volver con un dedo</summary>
-
-- 🫧 Transparencia: elige barras y paneles mate o de cristal de verdad, en Ajustes. Con el cristal, la página se curva y se difumina al pasar bajo la barra.
-- 👉 Desliza a la derecha para volver, en tu perfil y en el Hub del gráfico: la página anterior aparece bajo el dedo, y puedes cambiar de idea a mitad.
-- 📌 Al volver encuentras el punto exacto donde estabas.
-- ⭕ Mini gráfico: el círculo que gira ahora se ve entero.
-- 🛠️ Corregido: cuando baja el plan, las alertas en pausa ya no aparecen como saltadas ni se borran con las inactivas; las watchlists, los indicadores y los scripts en pausa se marcan con claridad.
-
-</details>
-
 ---
 
 ## 🚀 Funciones
@@ -130,7 +129,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - Gráfico a pantalla completa con **actualización en vivo** y **cuenta atrás** de la vela
 - **Temporalidades:** minutos 1m · 3m · 5m · 15m · 30m · 45m — horas 1H · 2H · 3H · 4H — días 1D · 1W · 1M · 3M · 6M · 12M — además de tus **temporalidades personalizadas** (p. ej. 7m, 90m, 2D) y **favoritas**
 - **Tipos de gráfico (18):** Velas · Velas huecas · Heikin Ashi · Barras · Columnas · Velas de volumen · Máximo-mínimo · Línea · Línea con puntos · Línea escalonada · Área · Área HLC · Línea base · y basados en el precio: Renko · Line Break · Kagi · Punto y figura · Rango (caja ATR o fija)
-- **Aspecto del gráfico:** velas, fondo, cuadrícula y leyenda en una sola página con vista previa en directo
+- **Aspecto del gráfico:** velas, fondo (también 11 fondos vivos), cuadrícula y leyenda en una sola página con vista previa en directo
 - **Rueda de símbolos:** toca el símbolo debajo del gráfico para recorrer tu watchlist, o toca **Buscar** para abrir cualquier instrumento sin añadirlo
 - **Ventana de temporalidades:** toca la temporalidad para verlas todas; mantenla pulsada en el gráfico para la rueda de tus favoritas
 - **Retícula** con etiquetas de precio y hora y **botón "+"** para crear alertas rápidas
@@ -287,7 +286,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.89.5):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.90.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
