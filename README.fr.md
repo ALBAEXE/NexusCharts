@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.90.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.91.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.90.0 — Des fonds animés derrière les bougies
+### 🆕 Nouveautés de la 1.91.0 — La journée de votre marché en 3D
+
+- 🏔️ Journée en 3D : les 5, 10 ou 20 derniers jours deviennent un paysage que vous tournez du doigt. Plus la montagne est haute, plus le marché a bougé.
+- 🕐 Glissez sur la barre des heures pour éclairer la même heure sur tous les jours : vous voyez combien elle bouge d’habitude et combien de fois elle a monté.
+- 🌍 Sydney, Tokyo, Londres et New York sont à un geste, et vous pouvez regarder un seul jour de la semaine.
+- 💎 Elle se trouve dans le Hub du graphique › Analyse. Elle est incluse dans Premium ; tout le monde peut la voir tourner en direct sur son marché.
+
+### Auparavant, dans la 1.90.0 — Des fonds animés derrière les bougies
 
 - 🌌 Onze fonds en mouvement dans notre style : poussière, orbite, horizon, étoiles, éclipse, Saturne, vagues, aurore, nébuleuse, galaxie et trou noir. Ils sont dans Apparence du graphique › Fond.
 - 🎚️ Choisissez la couleur, la luminosité et le mouvement. Les bougies restent toujours au premier plan.
@@ -78,10 +85,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🌗 Passer du clair au sombre plusieurs fois de suite fonctionne maintenant toujours, sans accroc sur Chrome et Android.
 
-### Auparavant, dans la 1.89.4 — Des horaires exacts pour les derniers jours de l’année
+<details>
+<summary>Auparavant, dans la 1.89.4 — Des horaires exacts pour les derniers jours de l’année</summary>
 
 - 🕐 Les fermetures anticipées des 24 et 31 décembre sont désormais exactes pour les indices français et anglais, le pétrole, le gaz et les actions américaines, chaque année.
 - 🪐 La fiche du marché affiche l’heure exacte de fermeture, sans l’arrondir au quart d’heure.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.89.3 — Un aspect plus net, avec deux choix</summary>
@@ -99,17 +109,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 👉 Revenir en arrière du doigt dans le Hub du graphique est maintenant stable : la page reste immobile quand tu lèves le doigt, et un petit geste rapide suffit.
 - 💳 La page Formule s’ouvre sur la formule que tu as. Si tu viens d’une fonction verrouillée, elle s’ouvre sur la formule qui la débloque.
 - 🛠️ Corrigé : le titre du Hub ne saute plus quand tu commences à glisser.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.89.1 — Le verre suit ton graphique</summary>
-
-- 🫧 Avec le verre, les barres du graphique suivent la couleur du graphique et non le thème de l’app : sombres sur un graphique noir, claires sur un graphique blanc.
-- 🎨 La page du graphique prend la couleur de ton graphique jusqu’au bord supérieur, avec n’importe quel fond.
-- 📈 Le paper trading, les forfaits et les autres panneaux suivent aussi la Transparence.
-- 📌 Dans Dessins, Indicateurs et Watchlist, les catégories restent collées au titre et la liste ne se voit plus derrière.
-- 🛠️ Corrigé : dans le Bar Replay, la partie couverte suit la couleur du graphique, et les ombres sont plus douces avec le thème clair.
 
 </details>
 
@@ -188,7 +187,8 @@ Les niveaux de **Fibonacci**, c'est toi qui les choisis : active-les ou non, cha
 |---|---|
 | **Mises en page** | Nouveau · Enregistrer · Ouvrir tes configurations de graphique |
 | **Graphique** | Type de graphique · Apparence du graphique · Détails du symbole · Plein écran · Multi-graphique |
-| **Analyse** | Comparer · Bar Replay · Alertes · Techniques · Éditeur de scripts |
+| **Analyse** | Comparer · Bar Replay · Journée en 3D · Alertes · Techniques · Éditeur de scripts |
+| **Journée en 3D** | Les 20 derniers jours en paysage : à quelles heures et sessions le marché bouge le plus (Premium) |
 | **Techniques** | Jauge achat/vente à partir des oscillateurs et des moyennes mobiles |
 | **Partager** | Photo ou courte vidéo animée (originale ou verticale 9:16, 6 ou 11 secondes) |
 
@@ -286,7 +286,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.90.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.91.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

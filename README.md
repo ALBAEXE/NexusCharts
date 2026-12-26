@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.90.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.91.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.90.0 — Live backgrounds behind your candles
+### 🆕 New in 1.91.0 — Your market’s day in 3D
+
+- 🏔️ Day in 3D: the last 5, 10 or 20 days become a landscape you turn with your finger. The higher the mountain, the more the market moved.
+- 🕐 Slide along the hour bar to light up the same hour on every day, and see how much it usually moves and how often it closed higher.
+- 🌍 Sydney, Tokyo, London and New York are one tap away, and you can look at a single weekday.
+- 💎 Find it in Chart Hub › Analysis. It is part of Premium; everyone can see it turning live on their own market.
+
+### Previously in 1.90.0 — Live backgrounds behind your candles
 
 - 🌌 Eleven moving backgrounds in our own style: Dust, Orbit, Horizon, Stars, Eclipse, Saturn, Waves, Aurora, Nebula, Galaxy and Black hole. Find them in Chart appearance › Background.
 - 🎚️ Choose the colour, the brightness and whether they move. Candles always stay in the foreground.
@@ -78,10 +85,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🌗 Switching between light and dark several times in a row now always works, with no hiccups on Chrome and Android.
 
-### Previously in 1.89.4 — Exact hours for the last days of the year
+<details>
+<summary>Previously in 1.89.4 — Exact hours for the last days of the year</summary>
 
 - 🕐 The early closes of 24 and 31 December are now exact for French and UK indices, oil, gas and US stocks, every year.
 - 🪐 The market page shows closing times to the minute, instead of rounding them to the quarter hour.
+
+</details>
 
 <details>
 <summary>Previously in 1.89.3 — A cleaner look, down to two</summary>
@@ -99,17 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 👉 Swiping back in the chart hub is now steady: the page stays still when you lift your finger, and a quick flick is enough.
 - 💳 The Plan page opens on the plan you have. If you come from a locked feature, it opens on the plan that unlocks it.
 - 🛠️ Fixed: the hub title no longer jumps when you start the swipe.
-
-</details>
-
-<details>
-<summary>Previously in 1.89.1 — Glass that follows your chart</summary>
-
-- 🫧 With glass, the bars on the chart now follow the colour of your chart, not the app theme: on a black chart they are dark, on a white one they are light.
-- 🎨 The chart page takes the colour of your chart all the way to the top edge, with any background.
-- 📈 Paper trading, plans and the other panels now follow the Transparency setting too.
-- 📌 In Drawings, Indicators and the Watchlist, the categories stay attached to the title and the list no longer shows through.
-- 🛠️ Fixed: in Bar Replay the covered part now follows the chart colour, and shadows are softer in the light theme.
 
 </details>
 
@@ -188,7 +187,8 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 |---|---|
 | **Layouts** | New · Save · Open your saved chart setups |
 | **Chart** | Chart type · Chart appearance · Symbol details · Full screen · Multi-chart |
-| **Analysis** | Compare · Bar Replay · Alerts · Technicals · Script editor |
+| **Analysis** | Compare · Bar Replay · Day in 3D · Alerts · Technicals · Script editor |
+| **Day in 3D** | The last 20 days as a landscape: which hours and sessions move the market most (Premium) |
 | **Technicals** | Buy/sell gauge from oscillators and moving averages |
 | **Share** | Photo or short animated video (original or vertical 9:16, 6 or 11 seconds) |
 
@@ -286,7 +286,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.90.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.91.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.

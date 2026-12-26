@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.90.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.91.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.90.0 — Lebendige Hintergründe hinter den Kerzen
+### 🆕 Neu in 1.91.0 — Der Tag deines Marktes in 3D
+
+- 🏔️ Tag in 3D: Die letzten 5, 10 oder 20 Tage werden zu einer Landschaft, die du mit dem Finger drehst. Je höher der Berg, desto stärker hat sich der Markt bewegt.
+- 🕐 Wische über die Stundenleiste, um dieselbe Stunde an allen Tagen aufleuchten zu lassen: Du siehst, wie stark sie sich sonst bewegt und wie oft sie gestiegen ist.
+- 🌍 Sydney, Tokio, London und New York sind einen Tipp entfernt, und du kannst einen einzelnen Wochentag ansehen.
+- 💎 Du findest ihn im Chart-Hub › Analyse. Er ist in Premium enthalten; alle können ihn live auf ihrem Markt drehen sehen.
+
+### Vorher in 1.90.0 — Lebendige Hintergründe hinter den Kerzen
 
 - 🌌 Elf bewegte Hintergründe in unserem Stil: Staub, Orbit, Horizont, Sterne, Finsternis, Saturn, Wellen, Aurora, Nebel, Galaxie und Loch. Du findest sie unter Chart-Darstellung › Hintergrund.
 - 🎚️ Wähle Farbe, Helligkeit und Bewegung. Die Kerzen bleiben immer im Vordergrund.
@@ -78,10 +85,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🌗 Mehrmals hintereinander zwischen Hell und Dunkel zu wechseln klappt jetzt immer, ohne Hänger in Chrome und Android.
 
-### Vorher in 1.89.4 — Genaue Zeiten für die letzten Tage des Jahres
+<details>
+<summary>Vorher in 1.89.4 — Genaue Zeiten für die letzten Tage des Jahres</summary>
 
 - 🕐 Der frühere Handelsschluss am 24. und 31. Dezember ist jetzt genau: für den französischen und britischen Index, Öl, Gas und US-Aktien, jedes Jahr.
 - 🪐 Die Marktseite zeigt die genaue Schlusszeit, statt sie auf die Viertelstunde zu runden.
+
+</details>
 
 <details>
 <summary>Vorher in 1.89.3 — Klarerer Look mit zwei Optionen</summary>
@@ -99,17 +109,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 👉 Zurückwischen im Chart-Hub ist jetzt ruhig: Die Seite bleibt stehen, wenn du den Finger hebst, und ein schneller Wisch genügt.
 - 💳 Die Seite Plan öffnet sich bei dem Plan, den du hast. Kommst du von einer gesperrten Funktion, öffnet sie sich beim passenden Plan.
 - 🛠️ Behoben: Der Titel des Hubs springt nicht mehr, wenn du zu wischen beginnst.
-
-</details>
-
-<details>
-<summary>Vorher in 1.89.1 — Das Glas folgt deinem Chart</summary>
-
-- 🫧 Mit Glas folgen die Leisten auf dem Chart der Farbe des Charts und nicht dem Design der App: auf einem schwarzen Chart sind sie dunkel, auf einem weißen hell.
-- 🎨 Die Chart-Seite hat die Farbe deines Charts bis zum oberen Rand, mit jedem Hintergrund.
-- 📈 Auch Paper Trading, Pläne und die anderen Flächen folgen der Transparenz.
-- 📌 In Zeichnungen, Indikatoren und Watchlist bleiben die Kategorien direkt am Titel, und die Liste scheint nicht mehr durch.
-- 🛠️ Behoben: Im Bar Replay folgt der verdeckte Teil der Chartfarbe, und im hellen Design sind die Schatten weicher.
 
 </details>
 
@@ -189,7 +188,8 @@ Die **Fibonacci**-Level bestimmst du: ein- oder ausschalten, Werte und Farben ä
 |---|---|
 | **Layouts** | Neu · Speichern · Öffnen deiner gespeicherten Chart-Einstellungen |
 | **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails · Vollbild · Multi-Chart |
-| **Analyse** | Vergleichen · Bar Replay · Alarme · Technische Analyse · Skript-Editor |
+| **Analyse** | Vergleichen · Bar Replay · Tag in 3D · Alarme · Technische Analyse · Skript-Editor |
+| **Tag in 3D** | Die letzten 20 Tage als Landschaft: in welchen Stunden und Sitzungen sich der Markt am meisten bewegt (Premium) |
 | **Technische Analyse** | Kauf-/Verkaufsanzeige aus Oszillatoren und gleitenden Durchschnitten |
 | **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16, 6 oder 11 Sekunden) |
 
@@ -287,7 +287,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.90.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.91.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

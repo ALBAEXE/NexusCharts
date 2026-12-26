@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.90.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.91.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.90.0 — Fondos vivos detrás de las velas
+### 🆕 Novedades de la 1.91.0 — El día de tu mercado en 3D
+
+- 🏔️ Día en 3D: los últimos 5, 10 o 20 días se convierten en un paisaje que giras con el dedo. Cuanto más alta la montaña, más se movió el mercado.
+- 🕐 Desliza por la barra de horas para iluminar la misma hora en todos los días: ves cuánto se mueve normalmente y cuántas veces subió.
+- 🌍 Sídney, Tokio, Londres y Nueva York están a un toque, y puedes mirar un solo día de la semana.
+- 💎 Está en el Hub del gráfico › Análisis. Está incluido en Premium; todos pueden verlo girar en vivo en su mercado.
+
+### Anteriormente, en la 1.90.0 — Fondos vivos detrás de las velas
 
 - 🌌 Once fondos en movimiento con nuestro estilo: Polvo, Órbita, Horizonte, Estrellas, Eclipse, Saturno, Olas, Aurora, Nebulosa, Galaxia y Agujero. Están en Aspecto del gráfico › Fondo.
 - 🎚️ Elige el color, el brillo y si se mueven. Las velas siguen siendo siempre las protagonistas.
@@ -78,10 +85,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🌗 Pasar de claro a oscuro varias veces seguidas ahora funciona siempre, sin tropiezos en Chrome y Android.
 
-### Anteriormente, en la 1.89.4 — Horarios exactos para los últimos días del año
+<details>
+<summary>Anteriormente, en la 1.89.4 — Horarios exactos para los últimos días del año</summary>
 
 - 🕐 Los cierres anticipados del 24 y el 31 de diciembre ya son exactos para los índices francés e inglés, el petróleo, el gas y las acciones de EE. UU., cada año.
 - 🪐 La ficha del mercado muestra la hora exacta de cierre, sin redondearla al cuarto de hora.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.89.3 — Un aspecto más limpio, con dos opciones</summary>
@@ -99,17 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 👉 Volver con el dedo en el Hub del gráfico ahora es estable: la página se queda quieta al levantar el dedo, y basta un toque rápido.
 - 💳 La página Plan se abre en el plan que tienes. Si vienes de una función bloqueada, se abre en el plan que la desbloquea.
 - 🛠️ Corregido: el título del Hub ya no salta al empezar a deslizar.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.89.1 — El cristal sigue tu gráfico</summary>
-
-- 🫧 Con el cristal, las barras del gráfico siguen el color del gráfico y no el tema de la app: sobre un gráfico negro son oscuras, sobre uno blanco son claras.
-- 🎨 La página del gráfico tiene el color de tu gráfico hasta el borde superior, con cualquier fondo.
-- 📈 También el paper trading, los planes y los demás paneles siguen la Transparencia.
-- 📌 En Dibujos, Indicadores y Watchlist las categorías quedan pegadas al título y la lista ya no se ve por detrás.
-- 🛠️ Corregido: en el Bar Replay la parte cubierta sigue el color del gráfico, y con el tema claro las sombras son más suaves.
 
 </details>
 
@@ -188,7 +187,8 @@ Los niveles de **Fibonacci** los decides tú: actívalos o desactívalos, cambia
 |---|---|
 | **Diseños** | Nuevo · Guardar · Abrir tus configuraciones del gráfico |
 | **Gráfico** | Tipo de gráfico · Aspecto del gráfico · Detalles del símbolo · Pantalla completa · Multigráfico |
-| **Análisis** | Comparar · Bar Replay · Alertas · Técnicos · Editor de scripts |
+| **Análisis** | Comparar · Bar Replay · Día en 3D · Alertas · Técnicos · Editor de scripts |
+| **Día en 3D** | Los últimos 20 días como un paisaje: en qué horas y sesiones se mueve más el mercado (Premium) |
 | **Técnicos** | Indicador de compra/venta a partir de osciladores y medias móviles |
 | **Compartir** | Foto o vídeo animado corto (original o vertical 9:16, 6 u 11 segundos) |
 
@@ -286,7 +286,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.90.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.91.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

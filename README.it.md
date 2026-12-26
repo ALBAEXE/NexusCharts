@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.90.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.91.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.90.0 — Sfondi vivi dietro alle candele
+### 🆕 Novità della 1.91.0 — La giornata del tuo mercato in 3D
+
+- 🏔️ Giornata in 3D: gli ultimi 5, 10 o 20 giorni diventano un paesaggio che giri con il dito. Più la montagna è alta, più il mercato si è mosso.
+- 🕐 Scorri la barra delle ore per accendere la stessa ora in tutti i giorni: vedi quanto si muove di solito e quante volte è salito.
+- 🌍 Sydney, Tokyo, Londra e New York sono a un tocco, e puoi guardare un solo giorno della settimana.
+- 💎 La trovi in Hub del grafico › Analisi. È inclusa in Premium; tutti possono vederla girare dal vivo sul proprio mercato.
+
+### In precedenza, nella 1.90.0 — Sfondi vivi dietro alle candele
 
 - 🌌 Undici sfondi in movimento nel nostro stile: Polvere, Orbita, Orizzonte, Stelle, Eclissi, Saturno, Onde, Aurora, Nebulosa, Galassia e Buco. Li trovi in Aspetto del grafico › Sfondo.
 - 🎚️ Scegli colore, luminosità e se farli muovere. Le candele restano sempre protagoniste.
@@ -78,10 +85,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🌗 Passare da chiaro a scuro più volte di fila ora funziona sempre, senza intoppi su Chrome e Android.
 
-### In precedenza, nella 1.89.4 — Orari precisi per gli ultimi giorni dell’anno
+<details>
+<summary>In precedenza, nella 1.89.4 — Orari precisi per gli ultimi giorni dell’anno</summary>
 
 - 🕐 Le chiusure anticipate del 24 e del 31 dicembre ora sono precise per indice francese e inglese, petrolio, gas e azioni USA, ogni anno.
 - 🪐 La scheda del mercato mostra l’ora di chiusura esatta, senza arrotondarla al quarto d’ora.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.89.3 — Un aspetto più pulito, con due scelte</summary>
@@ -99,17 +109,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 👉 Tornare indietro col dito nell’Hub del grafico ora è stabile: la pagina resta ferma quando alzi il dito, e basta un colpetto veloce.
 - 💳 La pagina Piano si apre sul piano che hai. Se arrivi da una funzione bloccata, si apre sul piano che la sblocca.
 - 🛠️ Corretto: il titolo dell’Hub non salta più quando inizi a trascinare.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.89.1 — Il vetro segue il tuo grafico</summary>
-
-- 🫧 Col vetro, le barre sul grafico seguono il colore del grafico e non il tema dell’app: su un grafico nero sono scure, su uno bianco sono chiare.
-- 🎨 La pagina del grafico ha il colore del tuo grafico fino al bordo in alto, con qualsiasi sfondo.
-- 📈 Anche il paper trading, i piani e gli altri pannelli seguono la Trasparenza.
-- 📌 In Disegni, Indicatori e Watchlist le categorie restano attaccate al titolo e l’elenco non si intravede più.
-- 🛠️ Corretti: nel Bar Replay la parte coperta segue il colore del grafico, e col tema chiaro le ombre sono più leggere.
 
 </details>
 
@@ -188,7 +187,8 @@ I livelli di **Fibonacci** li decidi tu: accendili o spegnili, cambia valori e c
 |---|---|
 | **Layout** | Nuovo · Salva · Apri le tue configurazioni del grafico |
 | **Grafico** | Tipologia di grafico · Aspetto del grafico · Dettagli simbolo · Schermo intero · Multi-grafico |
-| **Analisi** | Confronta · Bar Replay · Alert · Tecnici · Editor script |
+| **Analisi** | Confronta · Bar Replay · Giornata in 3D · Alert · Tecnici · Editor script |
+| **Giornata in 3D** | Gli ultimi 20 giorni come un paesaggio: in quali ore e sessioni il mercato si muove di più (Premium) |
 | **Tecnici** | Indicatore compra/vendi da oscillatori e medie mobili |
 | **Condividi** | Foto o breve video animato (originale o verticale 9:16, 6 o 11 secondi) |
 
@@ -286,7 +286,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.90.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.91.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
