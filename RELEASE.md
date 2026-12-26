@@ -1,11 +1,11 @@
-# v1.91.0 — Day in 3D
+# v1.92.0 — Session globe
 
 ### Added
-- Day in 3D (Chart Hub › Analysis): the last 5, 10 or 20 days shown as a landscape, where height is how much the market moved.
-- Hour bar: slide to highlight one hour on every day, with its usual move and how often it closed higher.
-- Sydney, Tokyo, London and New York sessions, and a weekday filter.
-- Tap a peak to see its day, time and move, and open that point on the chart.
-- Day in 3D is included in Premium, with a live preview on the open market for everyone.
+- Session globe: tap the Sessions panel in Profile to open a 3D Earth lit by the real position of the sun.
+- Sydney, Tokyo, London and New York light up while they are open, and an arc joins sessions that are open together.
+- Hour bar: slide through the day; at the weekend it shows the next trading day.
+- Local time and time to open or close for each city; tap a city to fly there.
+- Included in every plan.
 
 ### Documentation
 - README updated in 5 languages.

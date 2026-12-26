@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.91.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.92.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.91.0 — La journée de votre marché en 3D
+### 🆕 Nouveautés de la 1.92.0 — La Terre des séances de marché
+
+- 🌍 Terre des séances : touchez le panneau Séances de votre profil et une Terre en 3D s’ouvre, éclairée par la position réelle du soleil.
+- 💡 Sydney, Tokyo, Londres et New York s’allument avec leurs couleurs quand elles sont ouvertes, et un arc les relie quand deux le sont en même temps.
+- 🕐 Faites défiler les heures pour voir le jour et la nuit tourner autour du monde ; chaque ville affiche son heure locale et le temps avant l’ouverture ou la fermeture.
+- 🎁 Gratuit avec tous les plans.
+
+### Auparavant, dans la 1.91.0 — La journée de votre marché en 3D
 
 - 🏔️ Journée en 3D : les 5, 10 ou 20 derniers jours deviennent un paysage que vous tournez du doigt. Plus la montagne est haute, plus le marché a bougé.
 - 🕐 Glissez sur la barre des heures pour éclairer la même heure sur tous les jours : vous voyez combien elle bouge d’habitude et combien de fois elle a monté.
@@ -81,9 +88,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🆓 Poussière, orbite et horizon sont gratuits pour tous ; les huit autres sont inclus dans Advanced et Premium.
 - 🕯️ La page Bougies suit maintenant le type de graphique utilisé, avec son aperçu et ses réglages. La ligne et l’aire ont leur propre couleur.
 
-### Auparavant, dans la 1.89.5 — Un changement de thème plus solide
+<details>
+<summary>Auparavant, dans la 1.89.5 — Un changement de thème plus solide</summary>
 
 - 🌗 Passer du clair au sombre plusieurs fois de suite fonctionne maintenant toujours, sans accroc sur Chrome et Android.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.89.4 — Des horaires exacts pour les derniers jours de l’année</summary>
@@ -100,15 +110,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - ✏️ Dans Dessins, la catégorie choisie porte la petite comète, comme dans Indicateurs et Watchlist.
 - 🌗 Le passage entre clair et sombre est plus net sur iPhone.
 - 🛠️ Corrigé : une ombre légère en bas des pages, et le gris qui apparaissait en ouvrant un compte de paper trading avec le verre et le thème clair.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.89.2 — Un retour plus fluide, et ta formule d’abord</summary>
-
-- 👉 Revenir en arrière du doigt dans le Hub du graphique est maintenant stable : la page reste immobile quand tu lèves le doigt, et un petit geste rapide suffit.
-- 💳 La page Formule s’ouvre sur la formule que tu as. Si tu viens d’une fonction verrouillée, elle s’ouvre sur la formule qui la débloque.
-- 🛠️ Corrigé : le titre du Hub ne saute plus quand tu commences à glisser.
 
 </details>
 
@@ -197,6 +198,7 @@ Les niveaux de **Fibonacci**, c'est toi qui les choisis : active-les ou non, cha
 - **Formule** : visible à côté du nom d’utilisateur ; Free, Advanced ou Premium, avec la comparaison, votre utilisation et la gestion de l’abonnement
 - Thème (sombre/clair), langue et notifications
 - **Tableau de bord personnel :** trois cases au choix (watchlist, alertes, ADR, variation, séances, clôtures…) et le panneau des séances de marché
+- **Terre des séances :** un globe en 3D avec la vraie lumière du soleil et les quatre séances de marché, ouvert depuis le panneau des séances
 - **Musique de fond** facultative, créée par l'app
 - Connexion avec **Face ID** par clé d'identification
 - **À propos de NexusCharts** : version, mises à jour et mentions légales
@@ -286,7 +288,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.91.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.92.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

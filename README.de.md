@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.91.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.92.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.91.0 — Der Tag deines Marktes in 3D
+### 🆕 Neu in 1.92.0 — Die Erde der Marktsitzungen
+
+- 🌍 Erde der Sitzungen: Tippe im Profil auf das Panel Sitzungen, und eine 3D-Erde öffnet sich, beleuchtet nach dem echten Stand der Sonne.
+- 💡 Sydney, Tokio, London und New York leuchten in ihren Farben, wenn sie offen sind, und ein Bogen verbindet sie, wenn zwei zugleich offen sind.
+- 🕐 Wische durch die Stunden und sieh Tag und Nacht um die Welt wandern; jede Stadt zeigt ihre Ortszeit und die Zeit bis zur Öffnung oder Schließung.
+- 🎁 Kostenlos in allen Plänen.
+
+### Vorher in 1.91.0 — Der Tag deines Marktes in 3D
 
 - 🏔️ Tag in 3D: Die letzten 5, 10 oder 20 Tage werden zu einer Landschaft, die du mit dem Finger drehst. Je höher der Berg, desto stärker hat sich der Markt bewegt.
 - 🕐 Wische über die Stundenleiste, um dieselbe Stunde an allen Tagen aufleuchten zu lassen: Du siehst, wie stark sie sich sonst bewegt und wie oft sie gestiegen ist.
@@ -81,9 +88,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🆓 Staub, Orbit und Horizont sind für alle kostenlos; die anderen acht sind in Advanced und Premium enthalten.
 - 🕯️ Die Seite Kerzen folgt jetzt deinem Chart-Typ, mit eigener Vorschau und passenden Reglern. Linie und Fläche haben ihre eigene Farbe.
 
-### Vorher in 1.89.5 — Zuverlässiger Themenwechsel
+<details>
+<summary>Vorher in 1.89.5 — Zuverlässiger Themenwechsel</summary>
 
 - 🌗 Mehrmals hintereinander zwischen Hell und Dunkel zu wechseln klappt jetzt immer, ohne Hänger in Chrome und Android.
+
+</details>
 
 <details>
 <summary>Vorher in 1.89.4 — Genaue Zeiten für die letzten Tage des Jahres</summary>
@@ -100,15 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ✏️ In den Zeichnungen trägt die gewählte Kategorie den kleinen Kometen, wie bei Indikatoren und Watchlist.
 - 🌗 Der Wechsel zwischen Hell und Dunkel ist auf dem iPhone sauberer.
 - 🛠️ Behoben: ein leichter Schatten am unteren Seitenrand und der graue Ton beim Eröffnen eines Paper-Trading-Kontos mit Glas und hellem Design.
-
-</details>
-
-<details>
-<summary>Vorher in 1.89.2 — Flüssiger zurück, und dein Plan zuerst</summary>
-
-- 👉 Zurückwischen im Chart-Hub ist jetzt ruhig: Die Seite bleibt stehen, wenn du den Finger hebst, und ein schneller Wisch genügt.
-- 💳 Die Seite Plan öffnet sich bei dem Plan, den du hast. Kommst du von einer gesperrten Funktion, öffnet sie sich beim passenden Plan.
-- 🛠️ Behoben: Der Titel des Hubs springt nicht mehr, wenn du zu wischen beginnst.
 
 </details>
 
@@ -198,6 +199,7 @@ Die **Fibonacci**-Level bestimmst du: ein- oder ausschalten, Werte und Farben ä
 - **Plan**: neben deinem Benutzernamen sichtbar; Free, Advanced oder Premium, mit Vergleich, deiner Nutzung und Abo-Verwaltung
 - Design (dunkel/hell), Sprache und Benachrichtigungen
 - **Persönliches Dashboard:** drei frei wählbare Kacheln (Watchlist, Alarme, ADR, Veränderung, Sitzungen, Schlusskurse…) und das Panel der Marktsitzungen
+- **Erde der Sitzungen:** ein 3D-Globus im echten Sonnenlicht mit den vier Marktsitzungen, geöffnet über das Panel der Marktsitzungen
 - Optionale **Hintergrundmusik**, live von der App erzeugt
 - Anmeldung mit **Face ID** per Passkey
 - **Über NexusCharts**: Version, Updates und rechtliche Hinweise
@@ -287,7 +289,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.91.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.92.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

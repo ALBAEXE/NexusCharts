@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.91.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.92.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.91.0 — El día de tu mercado en 3D
+### 🆕 Novedades de la 1.92.0 — La Tierra de las sesiones de mercado
+
+- 🌍 Tierra de las sesiones: toca el panel Sesiones en tu perfil y se abre una Tierra en 3D, iluminada por la posición real del sol.
+- 💡 Sídney, Tokio, Londres y Nueva York se encienden con sus colores cuando están abiertas, y un arco las une cuando dos están abiertas a la vez.
+- 🕐 Desliza por las horas para ver el día y la noche recorrer el mundo; cada ciudad muestra su hora local y cuánto falta para que abra o cierre.
+- 🎁 Gratis en todos los planes.
+
+### Anteriormente, en la 1.91.0 — El día de tu mercado en 3D
 
 - 🏔️ Día en 3D: los últimos 5, 10 o 20 días se convierten en un paisaje que giras con el dedo. Cuanto más alta la montaña, más se movió el mercado.
 - 🕐 Desliza por la barra de horas para iluminar la misma hora en todos los días: ves cuánto se mueve normalmente y cuántas veces subió.
@@ -81,9 +88,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🆓 Polvo, Órbita y Horizonte son gratis para todos; los otros ocho están incluidos en Advanced y Premium.
 - 🕯️ La página Velas ahora sigue el tipo de gráfico que usas, con su vista previa y sus controles. Línea y área tienen su propio color.
 
-### Anteriormente, en la 1.89.5 — Cambio de tema más sólido
+<details>
+<summary>Anteriormente, en la 1.89.5 — Cambio de tema más sólido</summary>
 
 - 🌗 Pasar de claro a oscuro varias veces seguidas ahora funciona siempre, sin tropiezos en Chrome y Android.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.89.4 — Horarios exactos para los últimos días del año</summary>
@@ -100,15 +110,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ✏️ En Dibujos, la categoría elegida lleva el pequeño cometa, como en Indicadores y Watchlist.
 - 🌗 El cambio entre claro y oscuro es más limpio en iPhone.
 - 🛠️ Corregido: una sombra leve al final de las páginas, y el gris que aparecía al abrir una cuenta de paper trading con cristal y tema claro.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.89.2 — Volver más fluido, y primero tu plan</summary>
-
-- 👉 Volver con el dedo en el Hub del gráfico ahora es estable: la página se queda quieta al levantar el dedo, y basta un toque rápido.
-- 💳 La página Plan se abre en el plan que tienes. Si vienes de una función bloqueada, se abre en el plan que la desbloquea.
-- 🛠️ Corregido: el título del Hub ya no salta al empezar a deslizar.
 
 </details>
 
@@ -197,6 +198,7 @@ Los niveles de **Fibonacci** los decides tú: actívalos o desactívalos, cambia
 - **Plan**: visible junto a tu nombre de usuario; Free, Advanced o Premium, con la comparación, tu uso y la gestión de la suscripción
 - Tema (oscuro/claro), idioma y notificaciones
 - **Panel personal:** tres recuadros a elegir (watchlist, alertas, ADR, variación, sesiones, cierres…) y el panel de sesiones de mercado
+- **Tierra de las sesiones:** un globo en 3D con la luz real del sol y las cuatro sesiones de mercado, se abre desde el panel de sesiones
 - **Música de fondo** opcional, creada por la app
 - Acceso con **Face ID** mediante llave de acceso
 - **Acerca de NexusCharts**: versión, actualizaciones y notas legales
@@ -286,7 +288,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.91.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.92.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
