@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.92.1'
+const VERSION='1.92.3'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -4197,17 +4197,17 @@ if(ip)ip.value=v
 if(sc)sc.scrollTop=st}}catch(e){}}}
 var AL_ACK=[],alSyncT=0
 function alPushOn(){try{return localStorage.getItem('tc_alpush')!=='0'}catch(e){return true}}function alSync(delay){clearTimeout(alSyncT)
-alSyncT=setTimeout(alSyncNow,delay==null?1200:delay)}async function alSyncNow(){try{if(typeof pushState!=='function'||await pushState()!=='on')return
+alSyncT=setTimeout(alSyncNow,delay==null?1200:delay)}function alBig(b){return b.length>6e4||new Blob([b]).size>6e4}async function alSyncNow(){try{if(typeof pushState!=='function'||await pushState()!=='on')return
 const r=await swReady(),s=r&&await r.pushManager.getSubscription()
 if(!s)return
 const nxk=n=>{try{const r=window.NXReg&&NXReg.regOf(n)
 return r&&NXReg.active(n)?r.k:null}catch(e){return null}}
-const list=alPushOn()?ALERTS.filter((a=>a.active&&BYN[a.sym])).map((a=>({id:a.id,sym:a.sym,tid:BYN[a.sym].tid,route:BYN[a.sym].route,k:nxk(a.sym),p:a.price,dir:a.dir,dec:alDec(a.sym),ts:a.ts}))).filter((x=>x.k||!BYN[x.sym].nx)).slice(0,50):[]
+const mk=()=>alPushOn()?ALERTS.filter((a=>a.active&&BYN[a.sym])).map((a=>({id:a.id,sym:a.sym,tid:BYN[a.sym].tid,route:BYN[a.sym].route,k:nxk(a.sym),p:a.price,dir:a.dir,dec:alDec(a.sym),ts:a.ts}))).filter((x=>x.k||!BYN[x.sym].nx)).slice(0,2e3):[],list=mk()
 const ack=AL_ACK.slice()
 let pp=[]
 try{if(window.NXPAPER)pp=NXPAPER.pp()}catch(e){}const pq=Date.now()
 try{window.__nxSub=s.toJSON()
-window.__nxAlList=()=>alPushOn()?ALERTS.filter((a=>a.active&&BYN[a.sym])).map((a=>({id:a.id,sym:a.sym,tid:BYN[a.sym].tid,route:BYN[a.sym].route,k:nxk(a.sym),p:a.price,dir:a.dir,dec:alDec(a.sym),ts:a.ts}))).filter((x=>x.k||!BYN[x.sym].nx)).slice(0,50):[]}catch(e){}const res=await fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:s.toJSON(),lang,alerts:list,ack,pp,pq})})
+window.__nxAlList=mk}catch(e){}const body=JSON.stringify({sub:s.toJSON(),lang,alerts:list,ack,pp,pq}),res=await fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:!alBig(body),headers:{'Content-Type':'application/json'},body})
 window.__nxPPsent=pp.length>0
 if(!res.ok)return
 AL_ACK=AL_ACK.filter((x=>!ack.includes(x)))
@@ -4225,7 +4225,10 @@ if(HUB.open)hubRender()}alSync(300)}}catch(e){}}setTimeout((()=>alSync(0)),7e3)
 function alSyncHidden(){try{if(!window.__nxSub||!window.NXPAPER)return
 const pp=NXPAPER.pp()
 if(!pp.length&&!window.__nxPPsent)return
-fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:window.__nxSub,lang,alerts:window.__nxAlList?window.__nxAlList():[],ack:AL_ACK.slice(),pp,pq:Date.now()})}).catch((()=>{}))
+const o={sub:window.__nxSub,lang,alerts:window.__nxAlList?window.__nxAlList():[],ack:AL_ACK.slice(),pp,pq:Date.now()}
+let b=JSON.stringify(o)
+if(alBig(b)){delete o.alerts
+b=JSON.stringify(o)}fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:b}).catch((()=>{}))
 window.__nxPPsent=pp.length>0}catch(e){}}let ppSig="[]",ppChkT=0
 window.nxPPChg=function(){if(ppChkT)return
 ppChkT=setTimeout((()=>{ppChkT=0

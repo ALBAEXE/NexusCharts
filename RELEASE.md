@@ -1,4 +1,4 @@
-# v1.92.1 — Session globe fix
+# v1.92.3 — Every alert counts
 
 ### Fixed
-- Session globe: closing it no longer raises an internal error.
+- Price alerts: every active alert is now checked with the app closed, not only the first 50.
