@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.92.0'
+const VERSION='1.92.1'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -24340,9 +24340,10 @@ if(!S)return
 const dt=S.lt?Math.min(50,t-S.lt):16
 S.lt=t
 let more=!still()
-if(S.anim&&S.anim(t)===false){S.anim=null}if(!S)return
-if(S.anim)more=true
-const e=1-Math.exp(-dt/210)
+if(S.anim){const go=S.anim(t)!==false
+if(!S)return
+if(go)more=true
+else S.anim=null}const e=1-Math.exp(-dt/210)
 for(let i=0;i<4;i++){const d=(S.on[i]?1:0)-S.a[i]
 if(Math.abs(d)>.002){S.a[i]+=d*(still()?1:e)
 more=true}else S.a[i]=S.on[i]?1:0}for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){const q=i*4+j,g=S.on[i]&&S.on[j]?1:0,d=g-(S.ar[q]||0)
