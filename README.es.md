@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.1-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.2-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.93.1 — Alertas de precio y de indicadores, cada una con su interruptor
+### 🆕 Novedades de la 1.93.2 — Página Acerca de más clara
+
+- 📄 Términos y Privacidad: el texto completo está arriba, con un breve resumen debajo.
+- 🧭 La página Acerca de tiene una entrada por tema, sin duplicados y con los mismos iconos.
+- 🙏 En los Créditos está el enlace a Dukascopy Bank SA, de donde procede parte del historial de precios.
+
+### Anteriormente, en la 1.93.1 — Alertas de precio y de indicadores, cada una con su interruptor
 
 - 🔔 En Perfil › Notificaciones ahora hay dos opciones: alertas de precio y alertas de indicadores. Activa o desactiva cada una por separado.
 - 💡 Si las de indicadores están desactivadas, te lo dicen la campana del indicador y la página Alertas.
@@ -79,12 +85,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧩 Funciona también con tus scripts (alertcondition y alert).
 - 📋 Están en la página Alertas junto a las de precio: las detienes, reactivas o eliminas con un toque.
 
-### Anteriormente, en la 1.92.1 — La Tierra de las sesiones de mercado
+<details>
+<summary>Anteriormente, en la 1.92.1 — La Tierra de las sesiones de mercado</summary>
 
 - 🌍 Tierra de las sesiones: toca el panel Sesiones en tu perfil y se abre una Tierra en 3D, iluminada por la posición real del sol.
 - 💡 Sídney, Tokio, Londres y Nueva York se encienden con sus colores cuando están abiertas, y un arco las une cuando dos están abiertas a la vez.
 - 🕐 Desliza por las horas para ver el día y la noche recorrer el mundo; cada ciudad muestra su hora local y cuánto falta para que abra o cierre.
 - 🎁 Gratis en todos los planes.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.91.0 — El día de tu mercado en 3D</summary>
@@ -103,13 +112,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🎚️ Elige el color, el brillo y si se mueven. Las velas siguen siendo siempre las protagonistas.
 - 🆓 Polvo, Órbita y Horizonte son gratis para todos; los otros ocho están incluidos en Advanced y Premium.
 - 🕯️ La página Velas ahora sigue el tipo de gráfico que usas, con su vista previa y sus controles. Línea y área tienen su propio color.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.89.5 — Cambio de tema más sólido</summary>
-
-- 🌗 Pasar de claro a oscuro varias veces seguidas ahora funciona siempre, sin tropiezos en Chrome y Android.
 
 </details>
 
@@ -288,7 +290,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.2):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -372,7 +374,7 @@ Sí, con la cuenta de NexusCharts: la watchlist, los dibujos, los indicadores, l
 ## 🙏 Créditos
 
 - Gráficos dibujados por NexusCharts Engine, el motor gráfico creado para NexusCharts.
-- Parte del historial de precios (desde 2011) procede de Dukascopy Bank SA.
+- Parte del historial de precios procede de [Dukascopy Bank SA](https://www.dukascopy.com).
 - Datos de mercado servidos por los servidores de NexusCharts. Los precios son para análisis y pueden diferir de los de tu bróker.
 - Iconos cripto de [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Logotipos de las acciones: Apple, NVIDIA, Google, Meta y Tesla de [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft y Amazon de [Wikimedia Commons](https://commons.wikimedia.org) (dominio público). Los logotipos son marcas de sus respectivos propietarios y solo sirven para reconocer el valor; NexusCharts no está vinculada a estas empresas.

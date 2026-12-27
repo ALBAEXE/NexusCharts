@@ -1,5 +1,6 @@
-# v1.93.1 — Separate switches for price and indicator alerts
+# v1.93.2 — A clearer About page
 
 ### Improved
-- Notifications now have two separate entries, price alerts and indicator alerts: turn each one on or off on its own. Your current choice is kept.
-- When indicator alerts are off, the indicator's alert panel and the Alerts page tell you.
+- Terms and Privacy: the full text is now right at the top, with a short summary below.
+- About page: one entry per topic, no duplicates, and the same icon inside each page.
+- Credits now link to Dukascopy Bank SA, the source of part of the price history.

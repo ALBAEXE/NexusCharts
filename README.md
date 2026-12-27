@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.1 — Separate switches for price and indicator alerts
+### 🆕 New in 1.93.2 — A clearer About page
+
+- 📄 Terms and Privacy: the full text is right at the top, with a short summary below.
+- 🧭 The About page has one entry per topic, with no duplicates and matching icons.
+- 🙏 Credits now link to Dukascopy Bank SA, the source of part of the price history.
+
+### Previously in 1.93.1 — Separate switches for price and indicator alerts
 
 - 🔔 Profile › Notifications now has two entries: price alerts and indicator alerts. Turn each one on or off on its own.
 - 💡 If indicator alerts are off, the indicator’s bell and the Alerts page tell you.
@@ -79,12 +85,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧩 It works with your own scripts too (alertcondition and alert).
 - 📋 Find them on the Alerts page together with price alerts: stop, restart or delete them in one tap.
 
-### Previously in 1.92.1 — The Earth of the market sessions
+<details>
+<summary>Previously in 1.92.1 — The Earth of the market sessions</summary>
 
 - 🌍 Session globe: tap the Sessions panel in your profile and it opens as a 3D Earth, lit by the real position of the sun.
 - 💡 Sydney, Tokyo, London and New York light up in their colors when they are open, and an arc joins them when two are open together.
 - 🕐 Slide along the hours to watch day and night move around the world; each city shows its local time and how long until it opens or closes.
 - 🎁 Free on every plan.
+
+</details>
 
 <details>
 <summary>Previously in 1.91.0 — Your market’s day in 3D</summary>
@@ -103,13 +112,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎚️ Choose the colour, the brightness and whether they move. Candles always stay in the foreground.
 - 🆓 Dust, Orbit and Horizon are free for everyone; the other eight come with Advanced and Premium.
 - 🕯️ The Candles page now follows the chart type you use, with its own preview and controls. Line and area have their own colour.
-
-</details>
-
-<details>
-<summary>Previously in 1.89.5 — Theme switching, steadier than ever</summary>
-
-- 🌗 Switching between light and dark several times in a row now always works, with no hiccups on Chrome and Android.
 
 </details>
 
@@ -288,7 +290,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -372,7 +374,7 @@ Yes, with a NexusCharts account: watchlists, drawings, indicators, scripts, layo
 ## 🙏 Credits
 
 - Charts drawn by NexusCharts Engine, the chart engine written for NexusCharts.
-- Part of the price history (from 2011) comes from Dukascopy Bank SA.
+- Part of the price history comes from [Dukascopy Bank SA](https://www.dukascopy.com).
 - Market data served by the NexusCharts servers. Prices are for analysis and may differ from your broker's.
 - Crypto icons from [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Stock logos: Apple, NVIDIA, Google, Meta and Tesla from [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft and Amazon from [Wikimedia Commons](https://commons.wikimedia.org) (public domain). The logos are trademarks of their respective owners and are only used to identify the stock; NexusCharts is not affiliated with these companies.
