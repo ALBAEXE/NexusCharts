@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.0-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.1-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.93.0 — Alertas de indicadores, también con la app cerrada
+### 🆕 Novedades de la 1.93.1 — Alertas de precio y de indicadores, cada una con su interruptor
+
+- 🔔 En Perfil › Notificaciones ahora hay dos opciones: alertas de precio y alertas de indicadores. Activa o desactiva cada una por separado.
+- 💡 Si las de indicadores están desactivadas, te lo dicen la campana del indicador y la página Alertas.
+
+### Anteriormente, en la 1.93.0 — Alertas de indicadores, también con la app cerrada
 
 - 🔔 Activa un aviso en un indicador con la campana: ahora llega al móvil aunque NexusCharts esté cerrada.
 - 📌 Cada alerta se queda en su símbolo y marco temporal, aunque cambies de gráfico o quites el indicador.
@@ -81,12 +86,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🕐 Desliza por las horas para ver el día y la noche recorrer el mundo; cada ciudad muestra su hora local y cuánto falta para que abra o cierre.
 - 🎁 Gratis en todos los planes.
 
-### Anteriormente, en la 1.91.0 — El día de tu mercado en 3D
+<details>
+<summary>Anteriormente, en la 1.91.0 — El día de tu mercado en 3D</summary>
 
 - 🏔️ Día en 3D: los últimos 5, 10 o 20 días se convierten en un paisaje que giras con el dedo. Cuanto más alta la montaña, más se movió el mercado.
 - 🕐 Desliza por la barra de horas para iluminar la misma hora en todos los días: ves cuánto se mueve normalmente y cuántas veces subió.
 - 🌍 Sídney, Tokio, Londres y Nueva York están a un toque, y puedes mirar un solo día de la semana.
 - 💎 Está en el Hub del gráfico › Análisis. Está incluido en Premium; todos pueden verlo girar en vivo en su mercado.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.90.0 — Fondos vivos detrás de las velas</summary>
@@ -102,14 +110,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 <summary>Anteriormente, en la 1.89.5 — Cambio de tema más sólido</summary>
 
 - 🌗 Pasar de claro a oscuro varias veces seguidas ahora funciona siempre, sin tropiezos en Chrome y Android.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.89.4 — Horarios exactos para los últimos días del año</summary>
-
-- 🕐 Los cierres anticipados del 24 y el 31 de diciembre ya son exactos para los índices francés e inglés, el petróleo, el gas y las acciones de EE. UU., cada año.
-- 🪐 La ficha del mercado muestra la hora exacta de cierre, sin redondearla al cuarto de hora.
 
 </details>
 
@@ -288,7 +288,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.0):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.1):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

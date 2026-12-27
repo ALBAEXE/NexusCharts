@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.0 — Indicator alerts, even with the app closed
+### 🆕 New in 1.93.1 — Separate switches for price and indicator alerts
+
+- 🔔 Profile › Notifications now has two entries: price alerts and indicator alerts. Turn each one on or off on its own.
+- 💡 If indicator alerts are off, the indicator’s bell and the Alerts page tell you.
+
+### Previously in 1.93.0 — Indicator alerts, even with the app closed
 
 - 🔔 Turn on an alert on any indicator with the bell: it now reaches your phone even when NexusCharts is closed.
 - 📌 Each alert stays on its symbol and timeframe, even if you change chart or remove the indicator.
@@ -81,12 +86,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🕐 Slide along the hours to watch day and night move around the world; each city shows its local time and how long until it opens or closes.
 - 🎁 Free on every plan.
 
-### Previously in 1.91.0 — Your market’s day in 3D
+<details>
+<summary>Previously in 1.91.0 — Your market’s day in 3D</summary>
 
 - 🏔️ Day in 3D: the last 5, 10 or 20 days become a landscape you turn with your finger. The higher the mountain, the more the market moved.
 - 🕐 Slide along the hour bar to light up the same hour on every day, and see how much it usually moves and how often it closed higher.
 - 🌍 Sydney, Tokyo, London and New York are one tap away, and you can look at a single weekday.
 - 💎 Find it in Chart Hub › Analysis. It is part of Premium; everyone can see it turning live on their own market.
+
+</details>
 
 <details>
 <summary>Previously in 1.90.0 — Live backgrounds behind your candles</summary>
@@ -102,14 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.89.5 — Theme switching, steadier than ever</summary>
 
 - 🌗 Switching between light and dark several times in a row now always works, with no hiccups on Chrome and Android.
-
-</details>
-
-<details>
-<summary>Previously in 1.89.4 — Exact hours for the last days of the year</summary>
-
-- 🕐 The early closes of 24 and 31 December are now exact for French and UK indices, oil, gas and US stocks, every year.
-- 🪐 The market page shows closing times to the minute, instead of rounding them to the quarter hour.
 
 </details>
 
@@ -288,7 +288,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.

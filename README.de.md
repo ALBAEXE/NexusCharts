@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.93.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.1-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.93.0 — Indikator-Alarme, auch bei geschlossener App
+### 🆕 Neu in 1.93.1 — Preis- und Indikator-Alarme mit eigenem Schalter
+
+- 🔔 Unter Profil › Mitteilungen gibt es jetzt zwei Einträge: Preisalarme und Indikator-Alarme. Jeder lässt sich einzeln ein- und ausschalten.
+- 💡 Sind Indikator-Alarme aus, zeigen es dir die Glocke des Indikators und die Seite Alarme.
+
+### Vorher in 1.93.0 — Indikator-Alarme, auch bei geschlossener App
 
 - 🔔 Schalte mit der Glocke einen Alarm für einen Indikator ein: Er erreicht dein Telefon jetzt auch, wenn NexusCharts geschlossen ist.
 - 📌 Jeder Alarm bleibt auf seinem Symbol und seiner Zeiteinheit, auch wenn du den Chart wechselst oder den Indikator entfernst.
@@ -81,12 +86,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🕐 Wische durch die Stunden und sieh Tag und Nacht um die Welt wandern; jede Stadt zeigt ihre Ortszeit und die Zeit bis zur Öffnung oder Schließung.
 - 🎁 Kostenlos in allen Plänen.
 
-### Vorher in 1.91.0 — Der Tag deines Marktes in 3D
+<details>
+<summary>Vorher in 1.91.0 — Der Tag deines Marktes in 3D</summary>
 
 - 🏔️ Tag in 3D: Die letzten 5, 10 oder 20 Tage werden zu einer Landschaft, die du mit dem Finger drehst. Je höher der Berg, desto stärker hat sich der Markt bewegt.
 - 🕐 Wische über die Stundenleiste, um dieselbe Stunde an allen Tagen aufleuchten zu lassen: Du siehst, wie stark sie sich sonst bewegt und wie oft sie gestiegen ist.
 - 🌍 Sydney, Tokio, London und New York sind einen Tipp entfernt, und du kannst einen einzelnen Wochentag ansehen.
 - 💎 Du findest ihn im Chart-Hub › Analyse. Er ist in Premium enthalten; alle können ihn live auf ihrem Markt drehen sehen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.90.0 — Lebendige Hintergründe hinter den Kerzen</summary>
@@ -102,14 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.89.5 — Zuverlässiger Themenwechsel</summary>
 
 - 🌗 Mehrmals hintereinander zwischen Hell und Dunkel zu wechseln klappt jetzt immer, ohne Hänger in Chrome und Android.
-
-</details>
-
-<details>
-<summary>Vorher in 1.89.4 — Genaue Zeiten für die letzten Tage des Jahres</summary>
-
-- 🕐 Der frühere Handelsschluss am 24. und 31. Dezember ist jetzt genau: für den französischen und britischen Index, Öl, Gas und US-Aktien, jedes Jahr.
-- 🪐 Die Marktseite zeigt die genaue Schlusszeit, statt sie auf die Viertelstunde zu runden.
 
 </details>
 
@@ -289,7 +289,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.0):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.1):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

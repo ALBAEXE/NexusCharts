@@ -1,9 +1,5 @@
-# v1.93.0 — Indicator alerts with the app closed
+# v1.93.1 — Separate switches for price and indicator alerts
 
-### New
-- Indicator alerts now reach your phone even when the app is closed, including alerts from your own scripts (`alertcondition` and `alert`).
-- Each alert stays on the symbol and timeframe where you turned it on, even if you change chart or remove the indicator.
-- Indicator alerts are listed on the Alerts page, next to price alerts: stop, restart or delete them there.
-
-### Fixed
-- Indicator alerts are no longer lost when you close and reopen the app.
+### Improved
+- Notifications now have two separate entries, price alerts and indicator alerts: turn each one on or off on its own. Your current choice is kept.
+- When indicator alerts are off, the indicator's alert panel and the Alerts page tell you.

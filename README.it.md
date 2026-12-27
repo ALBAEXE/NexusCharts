@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.93.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.93.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.93.0 — Alert degli indicatori, anche ad app chiusa
+### 🆕 Novità della 1.93.1 — Alert di prezzo e degli indicatori, ognuno col suo interruttore
+
+- 🔔 In Profilo › Notifiche ora ci sono due voci: alert di prezzo e alert degli indicatori. Accendi o spegni ognuna per conto suo.
+- 💡 Se quelli degli indicatori sono spenti, te lo dicono la campanella dell’indicatore e la pagina Alert.
+
+### In precedenza, nella 1.93.0 — Alert degli indicatori, anche ad app chiusa
 
 - 🔔 Accendi un avviso su un indicatore con la campanella: ora arriva sul telefono anche quando NexusCharts è chiusa.
 - 📌 Ogni alert resta sul suo strumento e timeframe, anche se cambi grafico o togli l’indicatore.
@@ -81,12 +86,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🕐 Scorri le ore per vedere giorno e notte girare intorno al mondo; ogni città mostra la sua ora locale e quanto manca ad apertura o chiusura.
 - 🎁 Gratis con tutti i piani.
 
-### In precedenza, nella 1.91.0 — La giornata del tuo mercato in 3D
+<details>
+<summary>In precedenza, nella 1.91.0 — La giornata del tuo mercato in 3D</summary>
 
 - 🏔️ Giornata in 3D: gli ultimi 5, 10 o 20 giorni diventano un paesaggio che giri con il dito. Più la montagna è alta, più il mercato si è mosso.
 - 🕐 Scorri la barra delle ore per accendere la stessa ora in tutti i giorni: vedi quanto si muove di solito e quante volte è salito.
 - 🌍 Sydney, Tokyo, Londra e New York sono a un tocco, e puoi guardare un solo giorno della settimana.
 - 💎 La trovi in Hub del grafico › Analisi. È inclusa in Premium; tutti possono vederla girare dal vivo sul proprio mercato.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.90.0 — Sfondi vivi dietro alle candele</summary>
@@ -102,14 +110,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 <summary>In precedenza, nella 1.89.5 — Cambio tema più solido</summary>
 
 - 🌗 Passare da chiaro a scuro più volte di fila ora funziona sempre, senza intoppi su Chrome e Android.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.89.4 — Orari precisi per gli ultimi giorni dell’anno</summary>
-
-- 🕐 Le chiusure anticipate del 24 e del 31 dicembre ora sono precise per indice francese e inglese, petrolio, gas e azioni USA, ogni anno.
-- 🪐 La scheda del mercato mostra l’ora di chiusura esatta, senza arrotondarla al quarto d’ora.
 
 </details>
 
@@ -288,7 +288,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.93.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.93.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
