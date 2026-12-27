@@ -1,10 +1,10 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.92.3'
+const VERSION='1.93.0'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
 var SP=Storage.prototype,oSet=SP.setItem,oRem=SP.removeItem,oGet=SP.getItem
-var EX={tc_paper:1,tc_watch:1,tc_sym:1,'nexuscharts.watchlists.v1':1,tc_chart:1,tc_ind:1,tc_indfav:1,tc_inddef:1,tc_scripts:1,tc_sdraft:1,tc_layouts:1,tc_lycur:1,tc_alerts:1,tc_tffav:1,tc_tfcus:1,tc_dfav:1,tc_dcolc:1,tc_fibdef:1,tc_multi:1,tc_pfdash:1,tc_wmtx2:1,tc_time:1}
+var EX={tc_paper:1,tc_watch:1,tc_sym:1,'nexuscharts.watchlists.v1':1,tc_chart:1,tc_ind:1,tc_indfav:1,tc_inddef:1,tc_scripts:1,tc_sdraft:1,tc_layouts:1,tc_lycur:1,tc_alerts:1,tc_ialerts:1,tc_tffav:1,tc_tfcus:1,tc_dfav:1,tc_dcolc:1,tc_fibdef:1,tc_multi:1,tc_pfdash:1,tc_wmtx2:1,tc_time:1}
 var PRE=/^tc_(draw|note)_[A-Za-z0-9_.:-]{1,120}$/
 function isS(k){k=String(k)
 return EX[k]===1||PRE.test(k)}function g(k){try{return oGet.call(LS,k)}catch(e){return null}}function s(k,v){try{oSet.call(LS,k,v)
@@ -4197,7 +4197,23 @@ if(ip)ip.value=v
 if(sc)sc.scrollTop=st}}catch(e){}}}
 var AL_ACK=[],alSyncT=0
 function alPushOn(){try{return localStorage.getItem('tc_alpush')!=='0'}catch(e){return true}}function alSync(delay){clearTimeout(alSyncT)
-alSyncT=setTimeout(alSyncNow,delay==null?1200:delay)}function alBig(b){return b.length>6e4||new Blob([b]).size>6e4}async function alSyncNow(){try{if(typeof pushState!=='function'||await pushState()!=='on')return
+alSyncT=setTimeout(alSyncNow,delay==null?1200:delay)}function alBig(b){return b.length>6e4||new Blob([b]).size>6e4}var IALACK=[],ialFull=false
+function ialH(s){let a=3735928559,b=1103547991
+for(let i=0;i<s.length;i++){const c=s.charCodeAt(i)
+a=Math.imul(a^c,2654435761)
+b=Math.imul(b^c,1597334677)}a=Math.imul(a^a>>>16,2246822507)^Math.imul(b^b>>>13,3266489909)
+b=Math.imul(b^b>>>16,2246822507)^Math.imul(a^a>>>13,3266489909)
+return(4294967296*(2097151&b)+(a>>>0)).toString(36)}function ialPack(){const C=[],ix=c=>{let i=C.indexOf(c)
+if(i<0)i=C.push(c)-1
+return i},nk=n=>{try{const r=window.NXReg&&NXReg.regOf(n)
+return r&&NXReg.active(n)?r.k:null}catch(e){return null}},ex=e=>{if(!e)return undefined
+const o={}
+Object.keys(e).forEach((k=>{o[k]={c:ix(e[k].code),in:e[k].inputs,plot:e[k].plot,ext:ex(e[k].ext)}}))
+return o}
+const L=!alPushOn()?[]:IALERTS.filter((a=>a.active&&a.code&&nk(a.sym)&&!ialLocal(a.code,a.res))).map((a=>{const p=TF_PLAN[a.res]
+return{id:a.id,sym:a.sym,k:nk(a.sym),res:a.res,pl:p&&!TF_NATIVE[a.res]?{b:p.base,k:p.k,n:p.n,ms:p.ms}:undefined,tf:RES_TF[a.res]||'5',dec:alDec(a.sym),nm:String(a.name||'').slice(0,40),c:ix(a.code),in:a.inputs,ext:ex(a.ext),hb:ialMine(a.code)?500:1500,key:a.key,m:a.key==='__alert'?'':String(ialTr(a.m||a.key)).slice(0,200),fq:a.fq,ts:a.ts}}))
+const s=JSON.stringify({l:L,c:C})
+return{sig:L.length?ialH(s):'0',l:L,c:C}}async function alSyncNow(){try{if(typeof pushState!=='function'||await pushState()!=='on')return
 const r=await swReady(),s=r&&await r.pushManager.getSubscription()
 if(!s)return
 const nxk=n=>{try{const r=window.NXReg&&NXReg.regOf(n)
@@ -4207,12 +4223,32 @@ const ack=AL_ACK.slice()
 let pp=[]
 try{if(window.NXPAPER)pp=NXPAPER.pp()}catch(e){}const pq=Date.now()
 try{window.__nxSub=s.toJSON()
-window.__nxAlList=mk}catch(e){}const body=JSON.stringify({sub:s.toJSON(),lang,alerts:list,ack,pp,pq}),res=await fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:!alBig(body),headers:{'Content-Type':'application/json'},body})
+window.__nxAlList=mk}catch(e){}const IP=ialPack(),iack=IALACK.slice(),bo={sub:s.toJSON(),lang,alerts:list,ack,pp,pq,is:IP.sig,iack}
+if(ialFull){bo.ia=IP.l
+bo.ic=IP.c}ialFull=false
+const body=JSON.stringify(bo),res=await fetch(WORKER+'/alerts/sync',{method:'POST',keepalive:!alBig(body),headers:{'Content-Type':'application/json'},body})
 window.__nxPPsent=pp.length>0
 if(!res.ok)return
 AL_ACK=AL_ACK.filter((x=>!ack.includes(x)))
 const j=await res.json()
-const fired=j&&j.fired||[]
+IALACK=IALACK.filter((x=>!iack.includes(x)))
+if(j&&j.ian){ialFull=true
+alSync(150)}if(j&&j.ok&&IP.l.length){let ch=false
+IALERTS.forEach((a=>{const e=j.ierr&&j.ierr[a.id]||''
+if((a.er||'')!==e){if(e)a.er=e
+else delete a.er
+ch=true}}))
+if(ch){lsSet('tc_ialerts',IALERTS)
+if(HUB.open)hubRender()}}if(j&&Array.isArray(j.ifired)&&j.ifired.length){let ch=false
+j.ifired.forEach((f=>{IALACK.push(f.id+':'+f.ft)
+const a=IALERTS.find((x=>x.id===f.id))
+if(!a||(a.ft||0)>=f.ft)return
+a.ft=f.ft
+a.n=(a.n||0)+(f.n||1)
+if(a.fq==='once'){a.active=false
+a.st='fired'}ch=true}))
+if(ch){lsSet('tc_ialerts',IALERTS)
+try{indLegend()}catch(e){}if(HUB.open)hubRender()}alSync(400)}const fired=j&&j.fired||[]
 if(fired.length){let ch=false
 fired.forEach((f=>{const a=ALERTS.find((x=>x.id===f.id))
 if(a&&a.active){a.active=false
@@ -7286,64 +7322,120 @@ pp.click()
 return}}catch(x){}}))
 const IALTR={"{{ticker}}: %B crossed above the upper level":["{{ticker}}: %B ha incrociato al rialzo il livello superiore","{{ticker}}: %B cruzó al alza el nivel superior","{{ticker}}: %B a croisé à la hausse le niveau supérieur","{{ticker}}: %B hat das obere Niveau nach oben gekreuzt"],"{{ticker}}: %B crossed below the lower level":["{{ticker}}: %B ha incrociato al ribasso il livello inferiore","{{ticker}}: %B cruzó a la baja el nivel inferior","{{ticker}}: %B a croisé à la baisse le niveau inférieur","{{ticker}}: %B hat das untere Niveau nach unten gekreuzt"],"{{ticker}}: %K crossed above %D":["{{ticker}}: %K ha incrociato al rialzo %D","{{ticker}}: %K cruzó al alza %D","{{ticker}}: %K a croisé à la hausse %D","{{ticker}}: %K hat %D nach oben gekreuzt"],"{{ticker}}: %K crossed below %D":["{{ticker}}: %K ha incrociato al ribasso %D","{{ticker}}: %K cruzó a la baja %D","{{ticker}}: %K a croisé à la baisse %D","{{ticker}}: %K hat %D nach unten gekreuzt"],"{{ticker}}: +DI crossed above -DI":["{{ticker}}: +DI ha incrociato al rialzo -DI","{{ticker}}: +DI cruzó al alza -DI","{{ticker}}: +DI a croisé à la hausse -DI","{{ticker}}: +DI hat -DI nach oben gekreuzt"],"{{ticker}}: +DI crossed below -DI":["{{ticker}}: +DI ha incrociato al ribasso -DI","{{ticker}}: +DI cruzó a la baja -DI","{{ticker}}: +DI a croisé à la baisse -DI","{{ticker}}: +DI hat -DI nach unten gekreuzt"],"{{ticker}}: ADX crossed above the key level":["{{ticker}}: ADX ha incrociato al rialzo il livello chiave","{{ticker}}: ADX cruzó al alza el nivel clave","{{ticker}}: ADX a croisé à la hausse le niveau clé","{{ticker}}: ADX hat das Schlüsselniveau nach oben gekreuzt"],"{{ticker}}: Accumulation/Distribution crossed above its average":["{{ticker}}: Accumulation/Distribution ha incrociato al rialzo la sua media","{{ticker}}: Accumulation/Distribution cruzó al alza su media","{{ticker}}: Accumulation/Distribution a croisé à la hausse sa moyenne","{{ticker}}: Accumulation/Distribution hat seinen Durchschnitt nach oben gekreuzt"],"{{ticker}}: Accumulation/Distribution crossed below its average":["{{ticker}}: Accumulation/Distribution ha incrociato al ribasso la sua media","{{ticker}}: Accumulation/Distribution cruzó a la baja su media","{{ticker}}: Accumulation/Distribution a croisé à la baisse sa moyenne","{{ticker}}: Accumulation/Distribution hat seinen Durchschnitt nach unten gekreuzt"],"{{ticker}}: Alligator lines ordered down (lips < teeth < jaw)":["{{ticker}}: Alligator: linee in ordine ribassista (labbra < denti < mascella)","{{ticker}}: Alligator: líneas en orden bajista (labios < dientes < mandíbula)","{{ticker}}: Alligator : lignes en ordre baissier (lèvres < dents < mâchoire)","{{ticker}}: Alligator: Linien abwärts geordnet (Lippen < Zähne < Kiefer)"],"{{ticker}}: Alligator lines ordered up (lips > teeth > jaw)":["{{ticker}}: Alligator: linee in ordine rialzista (labbra > denti > mascella)","{{ticker}}: Alligator: líneas en orden alcista (labios > dientes > mandíbula)","{{ticker}}: Alligator : lignes en ordre haussier (lèvres > dents > mâchoire)","{{ticker}}: Alligator: Linien aufwärts geordnet (Lippen > Zähne > Kiefer)"],"{{ticker}}: Alligator lips crossed teeth":["{{ticker}}: Alligator: le labbra hanno incrociato i denti","{{ticker}}: Alligator: los labios cruzaron los dientes","{{ticker}}: Alligator : les lèvres ont croisé les dents","{{ticker}}: Alligator: Lippen haben die Zähne gekreuzt"],"{{ticker}}: Aroon Up crossed above Aroon Down":["{{ticker}}: Aroon Up ha incrociato al rialzo Aroon Down","{{ticker}}: Aroon Up cruzó al alza Aroon Down","{{ticker}}: Aroon Up a croisé à la hausse Aroon Down","{{ticker}}: Aroon Up hat Aroon Down nach oben gekreuzt"],"{{ticker}}: Aroon Up crossed below Aroon Down":["{{ticker}}: Aroon Up ha incrociato al ribasso Aroon Down","{{ticker}}: Aroon Up cruzó a la baja Aroon Down","{{ticker}}: Aroon Up a croisé à la baisse Aroon Down","{{ticker}}: Aroon Up hat Aroon Down nach unten gekreuzt"],"{{ticker}}: Awesome Oscillator crossed above zero":["{{ticker}}: Awesome Oscillator ha incrociato al rialzo lo zero","{{ticker}}: Awesome Oscillator cruzó al alza el cero","{{ticker}}: Awesome Oscillator a croisé à la hausse zéro","{{ticker}}: Awesome Oscillator hat die Nulllinie nach oben gekreuzt"],"{{ticker}}: Awesome Oscillator crossed below zero":["{{ticker}}: Awesome Oscillator ha incrociato al ribasso lo zero","{{ticker}}: Awesome Oscillator cruzó a la baja el cero","{{ticker}}: Awesome Oscillator a croisé à la baisse zéro","{{ticker}}: Awesome Oscillator hat die Nulllinie nach unten gekreuzt"],"{{ticker}}: Balance of Power crossed zero":["{{ticker}}: Balance of Power ha incrociato lo zero","{{ticker}}: Balance of Power cruzó el cero","{{ticker}}: Balance of Power a croisé zéro","{{ticker}}: Balance of Power hat die Nulllinie gekreuzt"],"{{ticker}}: CCI crossed above the upper band":["{{ticker}}: CCI ha incrociato al rialzo la banda superiore","{{ticker}}: CCI cruzó al alza la banda superior","{{ticker}}: CCI a croisé à la hausse la bande supérieure","{{ticker}}: CCI hat das obere Band nach oben gekreuzt"],"{{ticker}}: CCI crossed below the lower band":["{{ticker}}: CCI ha incrociato al ribasso la banda inferiore","{{ticker}}: CCI cruzó a la baja la banda inferior","{{ticker}}: CCI a croisé à la baisse la bande inférieure","{{ticker}}: CCI hat das untere Band nach unten gekreuzt"],"{{ticker}}: CMF crossed zero":["{{ticker}}: CMF ha incrociato lo zero","{{ticker}}: CMF cruzó el cero","{{ticker}}: CMF a croisé zéro","{{ticker}}: CMF hat die Nulllinie gekreuzt"],"{{ticker}}: CRSI above the overbought level":["{{ticker}}: CRSI sopra il livello di ipercomprato","{{ticker}}: CRSI por encima del nivel de sobrecompra","{{ticker}}: CRSI au-dessus du niveau de surachat","{{ticker}}: CRSI über dem überkauften Niveau"],"{{ticker}}: CRSI below the oversold level":["{{ticker}}: CRSI sotto il livello di ipervenduto","{{ticker}}: CRSI por debajo del nivel de sobreventa","{{ticker}}: CRSI sous le niveau de survente","{{ticker}}: CRSI unter dem überverkauften Niveau"],"{{ticker}}: Chaikin Oscillator crossed zero":["{{ticker}}: Chaikin Oscillator ha incrociato lo zero","{{ticker}}: Chaikin Oscillator cruzó el cero","{{ticker}}: Chaikin Oscillator a croisé zéro","{{ticker}}: Chaikin Oscillator hat die Nulllinie gekreuzt"],"{{ticker}}: Chande MO above the overbought level":["{{ticker}}: Chande MO sopra il livello di ipercomprato","{{ticker}}: Chande MO por encima del nivel de sobrecompra","{{ticker}}: Chande MO au-dessus du niveau de surachat","{{ticker}}: Chande MO über dem überkauften Niveau"],"{{ticker}}: Chande MO below the oversold level":["{{ticker}}: Chande MO sotto il livello di ipervenduto","{{ticker}}: Chande MO por debajo del nivel de sobreventa","{{ticker}}: Chande MO sous le niveau de survente","{{ticker}}: Chande MO unter dem überverkauften Niveau"],"{{ticker}}: Chande MO crossed zero":["{{ticker}}: Chande MO ha incrociato lo zero","{{ticker}}: Chande MO cruzó el cero","{{ticker}}: Chande MO a croisé zéro","{{ticker}}: Chande MO hat die Nulllinie gekreuzt"],"{{ticker}}: Chop Zone turned strong down":["{{ticker}}: Chop Zone è diventata fortemente ribassista","{{ticker}}: Chop Zone pasó a fuertemente bajista","{{ticker}}: Chop Zone est devenue fortement baissière","{{ticker}}: Chop Zone ist stark abwärts gedreht"],"{{ticker}}: Chop Zone turned strong up":["{{ticker}}: Chop Zone è diventata fortemente rialzista","{{ticker}}: Chop Zone pasó a fuertemente alcista","{{ticker}}: Chop Zone est devenue fortement haussière","{{ticker}}: Chop Zone ist stark aufwärts gedreht"],"{{ticker}}: Choppiness above the upper band (choppy market)":["{{ticker}}: Choppiness sopra la banda superiore (mercato laterale)","{{ticker}}: Choppiness por encima de la banda superior (mercado lateral)","{{ticker}}: Choppiness au-dessus de la bande supérieure (marché sans tendance)","{{ticker}}: Choppiness über dem oberen Band (Seitwärtsmarkt)"],"{{ticker}}: Choppiness below the lower band (trending market)":["{{ticker}}: Choppiness sotto la banda inferiore (mercato in tendenza)","{{ticker}}: Choppiness por debajo de la banda inferior (mercado en tendencia)","{{ticker}}: Choppiness sous la bande inférieure (marché en tendance)","{{ticker}}: Choppiness unter dem unteren Band (Trendmarkt)"],"{{ticker}}: Coppock Curve crossed zero":["{{ticker}}: Coppock Curve ha incrociato lo zero","{{ticker}}: Coppock Curve cruzó el cero","{{ticker}}: Coppock Curve a croisé zéro","{{ticker}}: Coppock Curve hat die Nulllinie gekreuzt"],"{{ticker}}: Coppock Curve turned up below zero":["{{ticker}}: Coppock Curve ha girato al rialzo sotto lo zero","{{ticker}}: Coppock Curve giró al alza por debajo de cero","{{ticker}}: Coppock Curve s'est retournée à la hausse sous zéro","{{ticker}}: Coppock Curve hat unter null nach oben gedreht"],"{{ticker}}: DPO crossed zero":["{{ticker}}: DPO ha incrociato lo zero","{{ticker}}: DPO cruzó el cero","{{ticker}}: DPO a croisé zéro","{{ticker}}: DPO hat die Nulllinie gekreuzt"],"{{ticker}}: Ease of Movement crossed zero":["{{ticker}}: Ease of Movement ha incrociato lo zero","{{ticker}}: Ease of Movement cruzó el cero","{{ticker}}: Ease of Movement a croisé zéro","{{ticker}}: Ease of Movement hat die Nulllinie gekreuzt"],"{{ticker}}: Elder Force Index crossed zero":["{{ticker}}: Elder Force Index ha incrociato lo zero","{{ticker}}: Elder Force Index cruzó el cero","{{ticker}}: Elder Force Index a croisé zéro","{{ticker}}: Elder Force Index hat die Nulllinie gekreuzt"],"{{ticker}}: Fisher crossed above the trigger":["{{ticker}}: Fisher ha incrociato al rialzo il trigger","{{ticker}}: Fisher cruzó al alza el disparador","{{ticker}}: Fisher a croisé à la hausse le déclencheur","{{ticker}}: Fisher hat den Trigger nach oben gekreuzt"],"{{ticker}}: Fisher crossed below the trigger":["{{ticker}}: Fisher ha incrociato al ribasso il trigger","{{ticker}}: Fisher cruzó a la baja el disparador","{{ticker}}: Fisher a croisé à la baisse le déclencheur","{{ticker}}: Fisher hat den Trigger nach unten gekreuzt"],"{{ticker}}: GMMA short group above the long group":["{{ticker}}: GMMA: gruppo breve sopra il gruppo lungo","{{ticker}}: GMMA: grupo corto por encima del grupo largo","{{ticker}}: GMMA : groupe court au-dessus du groupe long","{{ticker}}: GMMA: kurze Gruppe über der langen Gruppe"],"{{ticker}}: GMMA short group below the long group":["{{ticker}}: GMMA: gruppo breve sotto il gruppo lungo","{{ticker}}: GMMA: grupo corto por debajo del grupo largo","{{ticker}}: GMMA : groupe court sous le groupe long","{{ticker}}: GMMA: kurze Gruppe unter der langen Gruppe"],"{{ticker}}: Ichimoku conversion line crossed above the base line":["{{ticker}}: la linea di conversione Ichimoku ha incrociato al rialzo la linea base","{{ticker}}: la línea de conversión Ichimoku cruzó al alza la línea base","{{ticker}}: la ligne de conversion Ichimoku a croisé à la hausse la ligne de base","{{ticker}}: die Ichimoku-Umwandlungslinie hat die Basislinie nach oben gekreuzt"],"{{ticker}}: Ichimoku conversion line crossed below the base line":["{{ticker}}: la linea di conversione Ichimoku ha incrociato al ribasso la linea base","{{ticker}}: la línea de conversión Ichimoku cruzó a la baja la línea base","{{ticker}}: la ligne de conversion Ichimoku a croisé à la baisse la ligne de base","{{ticker}}: die Ichimoku-Umwandlungslinie hat die Basislinie nach unten gekreuzt"],"{{ticker}}: KST crossed above its signal line":["{{ticker}}: KST ha incrociato al rialzo la sua linea del segnale","{{ticker}}: KST cruzó al alza su línea de señal","{{ticker}}: KST a croisé à la hausse sa ligne de signal","{{ticker}}: KST hat seine Signallinie nach oben gekreuzt"],"{{ticker}}: KST crossed below its signal line":["{{ticker}}: KST ha incrociato al ribasso la sua linea del segnale","{{ticker}}: KST cruzó a la baja su línea de señal","{{ticker}}: KST a croisé à la baisse sa ligne de signal","{{ticker}}: KST hat seine Signallinie nach unten gekreuzt"],"{{ticker}}: Klinger crossed above its signal":["{{ticker}}: Klinger ha incrociato al rialzo il suo segnale","{{ticker}}: Klinger cruzó al alza su señal","{{ticker}}: Klinger a croisé à la hausse son signal","{{ticker}}: Klinger hat sein Signal nach oben gekreuzt"],"{{ticker}}: Klinger crossed below its signal":["{{ticker}}: Klinger ha incrociato al ribasso il suo segnale","{{ticker}}: Klinger cruzó a la baja su señal","{{ticker}}: Klinger a croisé à la baisse son signal","{{ticker}}: Klinger hat sein Signal nach unten gekreuzt"],"{{ticker}}: MACD crossed above the signal line":["{{ticker}}: MACD ha incrociato al rialzo la linea del segnale","{{ticker}}: MACD cruzó al alza la línea de señal","{{ticker}}: MACD a croisé à la hausse la ligne de signal","{{ticker}}: MACD hat die Signallinie nach oben gekreuzt"],"{{ticker}}: MACD crossed below the signal line":["{{ticker}}: MACD ha incrociato al ribasso la linea del segnale","{{ticker}}: MACD cruzó a la baja la línea de señal","{{ticker}}: MACD a croisé à la baisse la ligne de signal","{{ticker}}: MACD hat die Signallinie nach unten gekreuzt"],"{{ticker}}: MACD crossed the zero line":["{{ticker}}: MACD ha incrociato la linea dello zero","{{ticker}}: MACD cruzó la línea cero","{{ticker}}: MACD a croisé la ligne zéro","{{ticker}}: MACD hat die Nulllinie gekreuzt"],"{{ticker}}: MFI crossed above overbought":["{{ticker}}: MFI è entrato in ipercomprato","{{ticker}}: MFI entró en sobrecompra","{{ticker}}: MFI est entré en surachat","{{ticker}}: MFI ist in den überkauften Bereich gestiegen"],"{{ticker}}: MFI crossed below oversold":["{{ticker}}: MFI è entrato in ipervenduto","{{ticker}}: MFI entró en sobreventa","{{ticker}}: MFI est entré en survente","{{ticker}}: MFI ist in den überverkauften Bereich gefallen"],"{{ticker}}: Mass Index above the upper level":["{{ticker}}: Mass Index sopra il livello superiore","{{ticker}}: Mass Index por encima del nivel superior","{{ticker}}: Mass Index au-dessus du niveau supérieur","{{ticker}}: Mass Index über dem oberen Niveau"],"{{ticker}}: Mass Index below the lower level":["{{ticker}}: Mass Index sotto il livello inferiore","{{ticker}}: Mass Index por debajo del nivel inferior","{{ticker}}: Mass Index sous le niveau inférieur","{{ticker}}: Mass Index unter dem unteren Niveau"],"{{ticker}}: PPO crossed above its signal line":["{{ticker}}: PPO ha incrociato al rialzo la sua linea del segnale","{{ticker}}: PPO cruzó al alza su línea de señal","{{ticker}}: PPO a croisé à la hausse sa ligne de signal","{{ticker}}: PPO hat seine Signallinie nach oben gekreuzt"],"{{ticker}}: PPO crossed below its signal line":["{{ticker}}: PPO ha incrociato al ribasso la sua linea del segnale","{{ticker}}: PPO cruzó a la baja su línea de señal","{{ticker}}: PPO a croisé à la baisse sa ligne de signal","{{ticker}}: PPO hat seine Signallinie nach unten gekreuzt"],"{{ticker}}: PPO crossed zero":["{{ticker}}: PPO ha incrociato lo zero","{{ticker}}: PPO cruzó el cero","{{ticker}}: PPO a croisé zéro","{{ticker}}: PPO hat die Nulllinie gekreuzt"],"{{ticker}}: PVT crossed above its signal":["{{ticker}}: PVT ha incrociato al rialzo il suo segnale","{{ticker}}: PVT cruzó al alza su señal","{{ticker}}: PVT a croisé à la hausse son signal","{{ticker}}: PVT hat sein Signal nach oben gekreuzt"],"{{ticker}}: PVT crossed below its signal":["{{ticker}}: PVT ha incrociato al ribasso il suo segnale","{{ticker}}: PVT cruzó a la baja su señal","{{ticker}}: PVT a croisé à la baisse son signal","{{ticker}}: PVT hat sein Signal nach unten gekreuzt"],"{{ticker}}: Parabolic SAR reversal":["{{ticker}}: inversione del Parabolic SAR","{{ticker}}: reversión del Parabolic SAR","{{ticker}}: retournement du Parabolic SAR","{{ticker}}: Parabolic-SAR-Umkehr"],"{{ticker}}: Parabolic SAR turned down":["{{ticker}}: il Parabolic SAR è girato al ribasso","{{ticker}}: el Parabolic SAR giró a la baja","{{ticker}}: le Parabolic SAR s'est retourné à la baisse","{{ticker}}: Parabolic SAR hat nach unten gedreht"],"{{ticker}}: Parabolic SAR turned up":["{{ticker}}: il Parabolic SAR è girato al rialzo","{{ticker}}: el Parabolic SAR giró al alza","{{ticker}}: le Parabolic SAR s'est retourné à la hausse","{{ticker}}: Parabolic SAR hat nach oben gedreht"],"{{ticker}}: ROC crossed zero":["{{ticker}}: ROC ha incrociato lo zero","{{ticker}}: ROC cruzó el cero","{{ticker}}: ROC a croisé zéro","{{ticker}}: ROC hat die Nulllinie gekreuzt"],"{{ticker}}: RSI crossed above the upper band":["{{ticker}}: RSI ha incrociato al rialzo la banda superiore","{{ticker}}: RSI cruzó al alza la banda superior","{{ticker}}: RSI a croisé à la hausse la bande supérieure","{{ticker}}: RSI hat das obere Band nach oben gekreuzt"],"{{ticker}}: RSI crossed below the lower band":["{{ticker}}: RSI ha incrociato al ribasso la banda inferiore","{{ticker}}: RSI cruzó a la baja la banda inferior","{{ticker}}: RSI a croisé à la baisse la bande inférieure","{{ticker}}: RSI hat das untere Band nach unten gekreuzt"],"{{ticker}}: RVGI crossed above its signal line":["{{ticker}}: RVGI ha incrociato al rialzo la sua linea del segnale","{{ticker}}: RVGI cruzó al alza su línea de señal","{{ticker}}: RVGI a croisé à la hausse sa ligne de signal","{{ticker}}: RVGI hat seine Signallinie nach oben gekreuzt"],"{{ticker}}: RVGI crossed below its signal line":["{{ticker}}: RVGI ha incrociato al ribasso la sua linea del segnale","{{ticker}}: RVGI cruzó a la baja su línea de señal","{{ticker}}: RVGI a croisé à la baisse sa ligne de signal","{{ticker}}: RVGI hat seine Signallinie nach unten gekreuzt"],"{{ticker}}: RVI above the upper band":["{{ticker}}: RVI sopra la banda superiore","{{ticker}}: RVI por encima de la banda superior","{{ticker}}: RVI au-dessus de la bande supérieure","{{ticker}}: RVI über dem oberen Band"],"{{ticker}}: RVI below the lower band":["{{ticker}}: RVI sotto la banda inferiore","{{ticker}}: RVI por debajo de la banda inferior","{{ticker}}: RVI sous la bande inférieure","{{ticker}}: RVI unter dem unteren Band"],"{{ticker}}: SMI Ergodic crossed above its signal line":["{{ticker}}: SMI Ergodic ha incrociato al rialzo la sua linea del segnale","{{ticker}}: SMI Ergodic cruzó al alza su línea de señal","{{ticker}}: SMI Ergodic a croisé à la hausse sa ligne de signal","{{ticker}}: SMI Ergodic hat seine Signallinie nach oben gekreuzt"],"{{ticker}}: SMI Ergodic crossed below its signal line":["{{ticker}}: SMI Ergodic ha incrociato al ribasso la sua linea del segnale","{{ticker}}: SMI Ergodic cruzó a la baja su línea de señal","{{ticker}}: SMI Ergodic a croisé à la baisse sa ligne de signal","{{ticker}}: SMI Ergodic hat seine Signallinie nach unten gekreuzt"],"{{ticker}}: Stoch RSI K crossed above D":["{{ticker}}: Stoch RSI K ha incrociato al rialzo D","{{ticker}}: Stoch RSI K cruzó al alza D","{{ticker}}: Stoch RSI K a croisé à la hausse D","{{ticker}}: Stoch RSI K hat D nach oben gekreuzt"],"{{ticker}}: Stoch RSI K crossed below D":["{{ticker}}: Stoch RSI K ha incrociato al ribasso D","{{ticker}}: Stoch RSI K cruzó a la baja D","{{ticker}}: Stoch RSI K a croisé à la baisse D","{{ticker}}: Stoch RSI K hat D nach unten gekreuzt"],"{{ticker}}: Supertrend changed direction":["{{ticker}}: il Supertrend ha cambiato direzione","{{ticker}}: el Supertrend cambió de dirección","{{ticker}}: le Supertrend a changé de direction","{{ticker}}: Supertrend hat die Richtung gewechselt"],"{{ticker}}: Supertrend turned down":["{{ticker}}: il Supertrend è girato al ribasso","{{ticker}}: el Supertrend giró a la baja","{{ticker}}: le Supertrend s'est retourné à la baisse","{{ticker}}: Supertrend hat nach unten gedreht"],"{{ticker}}: Supertrend turned up":["{{ticker}}: il Supertrend è girato al rialzo","{{ticker}}: el Supertrend giró al alza","{{ticker}}: le Supertrend s'est retourné à la hausse","{{ticker}}: Supertrend hat nach oben gedreht"],"{{ticker}}: TRIX crossed above its signal line":["{{ticker}}: TRIX ha incrociato al rialzo la sua linea del segnale","{{ticker}}: TRIX cruzó al alza su línea de señal","{{ticker}}: TRIX a croisé à la hausse sa ligne de signal","{{ticker}}: TRIX hat seine Signallinie nach oben gekreuzt"],"{{ticker}}: TRIX crossed below its signal line":["{{ticker}}: TRIX ha incrociato al ribasso la sua linea del segnale","{{ticker}}: TRIX cruzó a la baja su línea de señal","{{ticker}}: TRIX a croisé à la baisse sa ligne de signal","{{ticker}}: TRIX hat seine Signallinie nach unten gekreuzt"],"{{ticker}}: TRIX crossed the zero line":["{{ticker}}: TRIX ha incrociato la linea dello zero","{{ticker}}: TRIX cruzó la línea cero","{{ticker}}: TRIX a croisé la ligne zéro","{{ticker}}: TRIX hat die Nulllinie gekreuzt"],"{{ticker}}: TSI crossed above its signal line":["{{ticker}}: TSI ha incrociato al rialzo la sua linea del segnale","{{ticker}}: TSI cruzó al alza su línea de señal","{{ticker}}: TSI a croisé à la hausse sa ligne de signal","{{ticker}}: TSI hat seine Signallinie nach oben gekreuzt"],"{{ticker}}: TSI crossed below its signal line":["{{ticker}}: TSI ha incrociato al ribasso la sua linea del segnale","{{ticker}}: TSI cruzó a la baja su línea de señal","{{ticker}}: TSI a croisé à la baisse sa ligne de signal","{{ticker}}: TSI hat seine Signallinie nach unten gekreuzt"],"{{ticker}}: TSI crossed the zero line":["{{ticker}}: TSI ha incrociato la linea dello zero","{{ticker}}: TSI cruzó la línea cero","{{ticker}}: TSI a croisé la ligne zéro","{{ticker}}: TSI hat die Nulllinie gekreuzt"],"{{ticker}}: Volume Oscillator crossed zero":["{{ticker}}: Volume Oscillator ha incrociato lo zero","{{ticker}}: Volume Oscillator cruzó el cero","{{ticker}}: Volume Oscillator a croisé zéro","{{ticker}}: Volume Oscillator hat die Nulllinie gekreuzt"],"{{ticker}}: Vortex VI+ crossed above VI-":["{{ticker}}: Vortex VI+ ha incrociato al rialzo VI-","{{ticker}}: Vortex VI+ cruzó al alza VI-","{{ticker}}: Vortex VI+ a croisé à la hausse VI-","{{ticker}}: Vortex VI+ hat VI- nach oben gekreuzt"],"{{ticker}}: Vortex VI+ crossed below VI-":["{{ticker}}: Vortex VI+ ha incrociato al ribasso VI-","{{ticker}}: Vortex VI+ cruzó a la baja VI-","{{ticker}}: Vortex VI+ a croisé à la baisse VI-","{{ticker}}: Vortex VI+ hat VI- nach unten gekreuzt"],"{{ticker}}: Williams %R crossed above the upper band":["{{ticker}}: Williams %R ha incrociato al rialzo la banda superiore","{{ticker}}: Williams %R cruzó al alza la banda superior","{{ticker}}: Williams %R a croisé à la hausse la bande supérieure","{{ticker}}: Williams %R hat das obere Band nach oben gekreuzt"],"{{ticker}}: Williams %R crossed below the lower band":["{{ticker}}: Williams %R ha incrociato al ribasso la banda inferiore","{{ticker}}: Williams %R cruzó a la baja la banda inferior","{{ticker}}: Williams %R a croisé à la baisse la bande inférieure","{{ticker}}: Williams %R hat das untere Band nach unten gekreuzt"],"{{ticker}}: bearish divergence":["{{ticker}}: divergenza ribassista","{{ticker}}: divergencia bajista","{{ticker}}: divergence baissière","{{ticker}}: bärische Divergenz"],"{{ticker}}: bullish divergence":["{{ticker}}: divergenza rialzista","{{ticker}}: divergencia alcista","{{ticker}}: divergence haussière","{{ticker}}: bullische Divergenz"],"{{ticker}}: correlation above the strong positive level":["{{ticker}}: correlazione sopra il livello fortemente positivo","{{ticker}}: correlación por encima del nivel fuertemente positivo","{{ticker}}: corrélation au-dessus du niveau fortement positif","{{ticker}}: Korrelation über dem stark positiven Niveau"],"{{ticker}}: correlation below the strong negative level":["{{ticker}}: correlazione sotto il livello fortemente negativo","{{ticker}}: correlación por debajo del nivel fuertemente negativo","{{ticker}}: corrélation sous le niveau fortement négatif","{{ticker}}: Korrelation unter dem stark negativen Niveau"],"{{ticker}}: fast MA crossed above slow MA":["{{ticker}}: la media veloce ha incrociato al rialzo la media lenta","{{ticker}}: la media rápida cruzó al alza la media lenta","{{ticker}}: la moyenne rapide a croisé à la hausse la moyenne lente","{{ticker}}: der schnelle MA hat den langsamen MA nach oben gekreuzt"],"{{ticker}}: fast MA crossed below slow MA":["{{ticker}}: la media veloce ha incrociato al ribasso la media lenta","{{ticker}}: la media rápida cruzó a la baja la media lenta","{{ticker}}: la moyenne rapide a croisé à la baisse la moyenne lente","{{ticker}}: der schnelle MA hat den langsamen MA nach unten gekreuzt"],"{{ticker}}: momentum crossed zero":["{{ticker}}: il momentum ha incrociato lo zero","{{ticker}}: el momentum cruzó el cero","{{ticker}}: le momentum a croisé zéro","{{ticker}}: das Momentum hat die Nulllinie gekreuzt"],"{{ticker}}: new Donchian high":["{{ticker}}: nuovo massimo di Donchian","{{ticker}}: nuevo máximo de Donchian","{{ticker}}: nouveau plus haut de Donchian","{{ticker}}: neues Donchian-Hoch"],"{{ticker}}: new Donchian low":["{{ticker}}: nuovo minimo di Donchian","{{ticker}}: nuevo mínimo de Donchian","{{ticker}}: nouveau plus bas de Donchian","{{ticker}}: neues Donchian-Tief"],"{{ticker}}: new down fractal":["{{ticker}}: nuovo frattale ribassista","{{ticker}}: nuevo fractal bajista","{{ticker}}: nouvelle fractale baissière","{{ticker}}: neues Abwärts-Fraktal"],"{{ticker}}: new high of the period":["{{ticker}}: nuovo massimo del periodo","{{ticker}}: nuevo máximo del período","{{ticker}}: nouveau plus haut de la période","{{ticker}}: neues Hoch des Zeitraums"],"{{ticker}}: new low of the period":["{{ticker}}: nuovo minimo del periodo","{{ticker}}: nuevo mínimo del período","{{ticker}}: nouveau plus bas de la période","{{ticker}}: neues Tief des Zeitraums"],"{{ticker}}: new pivot high":["{{ticker}}: nuovo pivot high","{{ticker}}: nuevo pivot high","{{ticker}}: nouveau pivot haut","{{ticker}}: neues Pivot-Hoch"],"{{ticker}}: new pivot low":["{{ticker}}: nuovo pivot low","{{ticker}}: nuevo pivot low","{{ticker}}: nouveau pivot bas","{{ticker}}: neues Pivot-Tief"],"{{ticker}}: new up fractal":["{{ticker}}: nuovo frattale rialzista","{{ticker}}: nuevo fractal alcista","{{ticker}}: nouvelle fractale haussière","{{ticker}}: neues Aufwärts-Fraktal"],"{{ticker}}: price closed above an up fractal":["{{ticker}}: il prezzo ha chiuso sopra un frattale rialzista","{{ticker}}: el precio cerró por encima de un fractal alcista","{{ticker}}: le prix a clôturé au-dessus d'une fractale haussière","{{ticker}}: der Kurs hat über einem Aufwärts-Fraktal geschlossen"],"{{ticker}}: price closed below a down fractal":["{{ticker}}: il prezzo ha chiuso sotto un frattale ribassista","{{ticker}}: el precio cerró por debajo de un fractal bajista","{{ticker}}: le prix a clôturé sous une fractale baissière","{{ticker}}: der Kurs hat unter einem Abwärts-Fraktal geschlossen"],"{{ticker}}: price crossed above ALMA":["{{ticker}}: il prezzo ha incrociato al rialzo ALMA","{{ticker}}: el precio cruzó al alza ALMA","{{ticker}}: le prix a croisé à la hausse ALMA","{{ticker}}: der Kurs hat ALMA nach oben gekreuzt"],"{{ticker}}: price crossed above DEMA":["{{ticker}}: il prezzo ha incrociato al rialzo DEMA","{{ticker}}: el precio cruzó al alza DEMA","{{ticker}}: le prix a croisé à la hausse DEMA","{{ticker}}: der Kurs hat DEMA nach oben gekreuzt"],"{{ticker}}: price crossed above EMA":["{{ticker}}: il prezzo ha incrociato al rialzo EMA","{{ticker}}: el precio cruzó al alza EMA","{{ticker}}: le prix a croisé à la hausse EMA","{{ticker}}: der Kurs hat EMA nach oben gekreuzt"],"{{ticker}}: price crossed above HMA":["{{ticker}}: il prezzo ha incrociato al rialzo HMA","{{ticker}}: el precio cruzó al alza HMA","{{ticker}}: le prix a croisé à la hausse HMA","{{ticker}}: der Kurs hat HMA nach oben gekreuzt"],"{{ticker}}: price crossed above LSMA":["{{ticker}}: il prezzo ha incrociato al rialzo LSMA","{{ticker}}: el precio cruzó al alza LSMA","{{ticker}}: le prix a croisé à la hausse LSMA","{{ticker}}: der Kurs hat LSMA nach oben gekreuzt"],"{{ticker}}: price crossed above McGinley":["{{ticker}}: il prezzo ha incrociato al rialzo McGinley","{{ticker}}: el precio cruzó al alza McGinley","{{ticker}}: le prix a croisé à la hausse McGinley","{{ticker}}: der Kurs hat McGinley nach oben gekreuzt"],"{{ticker}}: price crossed above SMA":["{{ticker}}: il prezzo ha incrociato al rialzo SMA","{{ticker}}: el precio cruzó al alza SMA","{{ticker}}: le prix a croisé à la hausse SMA","{{ticker}}: der Kurs hat SMA nach oben gekreuzt"],"{{ticker}}: price crossed above SMMA":["{{ticker}}: il prezzo ha incrociato al rialzo SMMA","{{ticker}}: el precio cruzó al alza SMMA","{{ticker}}: le prix a croisé à la hausse SMMA","{{ticker}}: der Kurs hat SMMA nach oben gekreuzt"],"{{ticker}}: price crossed above TEMA":["{{ticker}}: il prezzo ha incrociato al rialzo TEMA","{{ticker}}: el precio cruzó al alza TEMA","{{ticker}}: le prix a croisé à la hausse TEMA","{{ticker}}: der Kurs hat TEMA nach oben gekreuzt"],"{{ticker}}: price crossed above VWMA":["{{ticker}}: il prezzo ha incrociato al rialzo VWMA","{{ticker}}: el precio cruzó al alza VWMA","{{ticker}}: le prix a croisé à la hausse VWMA","{{ticker}}: der Kurs hat VWMA nach oben gekreuzt"],"{{ticker}}: price crossed above WMA":["{{ticker}}: il prezzo ha incrociato al rialzo WMA","{{ticker}}: el precio cruzó al alza WMA","{{ticker}}: le prix a croisé à la hausse WMA","{{ticker}}: der Kurs hat WMA nach oben gekreuzt"],"{{ticker}}: price crossed above the previous day high":["{{ticker}}: il prezzo ha incrociato al rialzo il massimo del giorno precedente","{{ticker}}: el precio cruzó al alza el máximo del día anterior","{{ticker}}: le prix a croisé à la hausse le plus haut de la veille","{{ticker}}: der Kurs hat das Hoch des Vortages nach oben gekreuzt"],"{{ticker}}: price crossed above the previous week high":["{{ticker}}: il prezzo ha incrociato al rialzo il massimo della settimana precedente","{{ticker}}: el precio cruzó al alza el máximo de la semana anterior","{{ticker}}: le prix a croisé à la hausse le plus haut de la semaine précédente","{{ticker}}: der Kurs hat das Hoch der Vorwoche nach oben gekreuzt"],"{{ticker}}: price crossed above the upper Bollinger Band":["{{ticker}}: il prezzo ha incrociato al rialzo la banda superiore di Bollinger","{{ticker}}: el precio cruzó al alza la banda superior de Bollinger","{{ticker}}: le prix a croisé à la hausse la bande de Bollinger supérieure","{{ticker}}: der Kurs hat das obere Bollinger-Band nach oben gekreuzt"],"{{ticker}}: price crossed above the upper Keltner band":["{{ticker}}: il prezzo ha incrociato al rialzo la banda superiore di Keltner","{{ticker}}: el precio cruzó al alza la banda superior de Keltner","{{ticker}}: le prix a croisé à la hausse la bande de Keltner supérieure","{{ticker}}: der Kurs hat das obere Keltner-Band nach oben gekreuzt"],"{{ticker}}: price crossed below ALMA":["{{ticker}}: il prezzo ha incrociato al ribasso ALMA","{{ticker}}: el precio cruzó a la baja ALMA","{{ticker}}: le prix a croisé à la baisse ALMA","{{ticker}}: der Kurs hat ALMA nach unten gekreuzt"],"{{ticker}}: price crossed below DEMA":["{{ticker}}: il prezzo ha incrociato al ribasso DEMA","{{ticker}}: el precio cruzó a la baja DEMA","{{ticker}}: le prix a croisé à la baisse DEMA","{{ticker}}: der Kurs hat DEMA nach unten gekreuzt"],"{{ticker}}: price crossed below EMA":["{{ticker}}: il prezzo ha incrociato al ribasso EMA","{{ticker}}: el precio cruzó a la baja EMA","{{ticker}}: le prix a croisé à la baisse EMA","{{ticker}}: der Kurs hat EMA nach unten gekreuzt"],"{{ticker}}: price crossed below HMA":["{{ticker}}: il prezzo ha incrociato al ribasso HMA","{{ticker}}: el precio cruzó a la baja HMA","{{ticker}}: le prix a croisé à la baisse HMA","{{ticker}}: der Kurs hat HMA nach unten gekreuzt"],"{{ticker}}: price crossed below LSMA":["{{ticker}}: il prezzo ha incrociato al ribasso LSMA","{{ticker}}: el precio cruzó a la baja LSMA","{{ticker}}: le prix a croisé à la baisse LSMA","{{ticker}}: der Kurs hat LSMA nach unten gekreuzt"],"{{ticker}}: price crossed below McGinley":["{{ticker}}: il prezzo ha incrociato al ribasso McGinley","{{ticker}}: el precio cruzó a la baja McGinley","{{ticker}}: le prix a croisé à la baisse McGinley","{{ticker}}: der Kurs hat McGinley nach unten gekreuzt"],"{{ticker}}: price crossed below SMA":["{{ticker}}: il prezzo ha incrociato al ribasso SMA","{{ticker}}: el precio cruzó a la baja SMA","{{ticker}}: le prix a croisé à la baisse SMA","{{ticker}}: der Kurs hat SMA nach unten gekreuzt"],"{{ticker}}: price crossed below SMMA":["{{ticker}}: il prezzo ha incrociato al ribasso SMMA","{{ticker}}: el precio cruzó a la baja SMMA","{{ticker}}: le prix a croisé à la baisse SMMA","{{ticker}}: der Kurs hat SMMA nach unten gekreuzt"],"{{ticker}}: price crossed below TEMA":["{{ticker}}: il prezzo ha incrociato al ribasso TEMA","{{ticker}}: el precio cruzó a la baja TEMA","{{ticker}}: le prix a croisé à la baisse TEMA","{{ticker}}: der Kurs hat TEMA nach unten gekreuzt"],"{{ticker}}: price crossed below VWMA":["{{ticker}}: il prezzo ha incrociato al ribasso VWMA","{{ticker}}: el precio cruzó a la baja VWMA","{{ticker}}: le prix a croisé à la baisse VWMA","{{ticker}}: der Kurs hat VWMA nach unten gekreuzt"],"{{ticker}}: price crossed below WMA":["{{ticker}}: il prezzo ha incrociato al ribasso WMA","{{ticker}}: el precio cruzó a la baja WMA","{{ticker}}: le prix a croisé à la baisse WMA","{{ticker}}: der Kurs hat WMA nach unten gekreuzt"],"{{ticker}}: price crossed below the lower Bollinger Band":["{{ticker}}: il prezzo ha incrociato al ribasso la banda inferiore di Bollinger","{{ticker}}: el precio cruzó a la baja la banda inferior de Bollinger","{{ticker}}: le prix a croisé à la baisse la bande de Bollinger inférieure","{{ticker}}: der Kurs hat das untere Bollinger-Band nach unten gekreuzt"],"{{ticker}}: price crossed below the lower Keltner band":["{{ticker}}: il prezzo ha incrociato al ribasso la banda inferiore di Keltner","{{ticker}}: el precio cruzó a la baja la banda inferior de Keltner","{{ticker}}: le prix a croisé à la baisse la bande de Keltner inférieure","{{ticker}}: der Kurs hat das untere Keltner-Band nach unten gekreuzt"],"{{ticker}}: price crossed below the previous day low":["{{ticker}}: il prezzo ha incrociato al ribasso il minimo del giorno precedente","{{ticker}}: el precio cruzó a la baja el mínimo del día anterior","{{ticker}}: le prix a croisé à la baisse le plus bas de la veille","{{ticker}}: der Kurs hat das Tief des Vortages nach unten gekreuzt"],"{{ticker}}: price crossed below the previous week low":["{{ticker}}: il prezzo ha incrociato al ribasso il minimo della settimana precedente","{{ticker}}: el precio cruzó a la baja el mínimo de la semana anterior","{{ticker}}: le prix a croisé à la baisse le plus bas de la semaine précédente","{{ticker}}: der Kurs hat das Tief der Vorwoche nach unten gekreuzt"],"{{ticker}}: price crossed the VWAP":["{{ticker}}: il prezzo ha incrociato il VWAP","{{ticker}}: el precio cruzó el VWAP","{{ticker}}: le prix a croisé le VWAP","{{ticker}}: der Kurs hat den VWAP gekreuzt"],"{{ticker}}: today's range is above the average daily range":["{{ticker}}: il range di oggi supera il range medio giornaliero","{{ticker}}: el rango de hoy supera el rango diario medio","{{ticker}}: le range du jour dépasse le range quotidien moyen","{{ticker}}: die heutige Spanne liegt über der durchschnittlichen Tagesspanne"],"{{ticker}}: volume above the average":["{{ticker}}: volume sopra la media","{{ticker}}: volumen por encima de la media","{{ticker}}: volume au-dessus de la moyenne","{{ticker}}: Volumen über dem Durchschnitt"]}
 function ialTr(m){const t=IALTR[m],i=['it','es','fr','de'].indexOf(lang)
-return t&&i>=0?t[i]:m}function indAlHas(ind,r){return!!(r&&r.condMeta&&r.condMeta.length||/(^|[^.\w])alert\s*\(/.test(String(ind.code||'').replace(/alertcondition/g,'')))}function indAlOn(ind){const o=ind.al&&ind.al.on
-return!!(o&&Object.keys(o).some((k=>o[k])))}function indAlerts(ind,r,D){const n=D.t.length
-if(n<2||!indAlOn(ind))return
-const al=ind.al,on=al.on
-if(al.since&&D.t[n-1]<al.since)return
-const bt=D.t[n-2],list=[];(r.condsC||[]).forEach((c=>{const k=c.title||c.msg
-if(on[k])list.push([k,c.msg||c.title])}))
-if(on.__alert)(r.alertsC||[]).forEach((m=>list.push(['__alert',m])))
+return t&&i>=0?t[i]:m}var IALERTS=lsGet('tc_ialerts',[])
+if(!Array.isArray(IALERTS))IALERTS=[]
+function ialSave(){lsSet('tc_ialerts',IALERTS)
+try{alSync()}catch(e){}}function ialSame(a,ind){return a.uid===ind.uid||a.code===ind.code&&JSON.stringify(a.inputs||{})===JSON.stringify(ind.inputs||{})&&!IND.some((x=>x.uid===a.uid))}function ialOf(ind){return IALERTS.filter((a=>a.sym===cur&&a.res===res&&ialSame(a,ind)))}function ialExt(ind,dd){const o={}
+let n=0
+if((dd||0)<3)Object.values(ind.inputs||{}).forEach((v=>{if(typeof v!=='string'||v.indexOf('ext:')!==0||o[v])return
+const p=v.split(':'),x=IND.find((q=>q.uid===p[1]))
+if(!x)return
+const e=ialExt(x,(dd||0)+1)
+o[v]={code:x.code,inputs:JSON.parse(JSON.stringify(x.inputs||{})),plot:p[2]}
+if(e)o[v].ext=e
+n++}))
+return n?o:null}function ialSnap(a,ind){a.uid=ind.uid
+a.name=ind.name||'Script'
+a.code=ind.code
+a.inputs=JSON.parse(JSON.stringify(ind.inputs||{}))
+const e=ialExt(ind)
+if(e)a.ext=e
+else delete a.ext
+delete a.er}function ialFollow(){if(!IALERTS.length)return
 let ch=false
-list.forEach((([k,m])=>{const kk=ind.uid+'|'+bt+'|'+m
-if(IALS[kk])return
+IALERTS.forEach((a=>{const x=IND.find((q=>q.uid===a.uid))
+if(!x)return
+const e=ialExt(x)
+if(a.code===x.code&&JSON.stringify(a.inputs||{})===JSON.stringify(x.inputs||{})&&JSON.stringify(a.ext||null)===JSON.stringify(e)&&a.name===(x.name||'Script'))return
+ialSnap(a,x)
+a.ts=Date.now()
+ch=true}))
+if(ch)ialSave()}function ialMine(code){return typeof IND_LIB!=='undefined'&&IND_LIB.some((x=>x[3]===code))}function ialLocal(code,rs){return typeof tfIsSec==='function'&&tfIsSec(rs)?'sec':/visible_bar_time/.test(code||'')?'vis':''}function indAlHas(ind,r){return!!(r&&r.condMeta&&r.condMeta.length||/(^|[^.\w])alert\s*\(/.test(String(ind.code||'').replace(/alertcondition/g,'')))}function indAlOn(ind){return ialOf(ind).some((a=>a.active))}function indAlerts(ind,r,D){const n=D.t.length
+if(n<2)return
+const L=ialOf(ind).filter((a=>a.active))
+if(!L.length)return
+const bt=D.t[n-2]
+let ch=false
+L.forEach((a=>{if(a.ts&&D.t[n-1]<a.ts)return
+let H=[]
+if(a.key==='__alert')H=(r.alertsC||[]).slice(-3)
+else{const c=(r.condsC||[]).find((c=>(c.title||c.msg)===a.key))
+if(c)H=[c.msg||c.title]}H.forEach((m=>{const kk=a.id+'|'+bt+'|'+m
+if(IALS[kk]||!a.active)return
 IALS[kk]=1
-msg('🔔 '+(ind.name||'')+': '+String(ialTr(m)).replace(/\{\{ticker\}\}/g,cur).replace(/\{\{interval\}\}/g,res).replace(/\{\{close\}\}/g,fmt(D.c[n-2],dec)))
+ch=true
+msg('🔔 '+(a.name||'')+': '+String(ialTr(m)).replace(/\{\{ticker\}\}/g,cur).replace(/\{\{interval\}\}/g,res).replace(/\{\{close\}\}/g,fmt(D.c[n-2],dec)))
 haptic()
-try{beep()}catch(e){}if(al.fq==='once'){on[k]=false
-ch=true}}))
-if(ch){indSave()
-try{indLegend()}catch(e){}}const ks=Object.keys(IALS)
+try{beep()}catch(e){}a.ft=Date.now()
+a.n=(a.n||0)+1
+if(a.fq==='once'){a.active=false
+a.st='fired'}}))}))
+if(!ch)return
+ialSave()
+try{indLegend()}catch(e){}try{if(typeof HUB!=='undefined'&&HUB.open&&document.getElementById('alprice')){const v=document.getElementById('alprice').value,sc=document.querySelector('#hubbody'),st=sc?sc.scrollTop:0
+hubRender()
+const ip=document.getElementById('alprice')
+if(ip)ip.value=v
+if(sc)sc.scrollTop=st}}catch(e){}const ks=Object.keys(IALS)
 if(ks.length>300)ks.slice(0,ks.length-200).forEach((k=>delete IALS[k]))
-lsSet('tc_ialseen',IALS)}const IAL_T={it:{t:'Avvisi',bell:'Avvisi dell’indicatore',fq:'Quando',once:'Una volta',bar:'Ogni chiusura candela',scr:'Avvisi dello script (alert)',none:'Questo indicatore non ha condizioni di avviso.',note:'Gli avvisi scattano alla chiusura della candela, con l’app aperta. Gli avvisi ad app chiusa per gli indicatori arriveranno presto.',on:'Avviso acceso',off:'Avviso spento'},en:{t:'Alerts',bell:'Indicator alerts',fq:'When',once:'Once',bar:'Every candle close',scr:'Script alerts (alert)',none:'This indicator has no alert conditions.',note:'Alerts fire at candle close while the app is open. Indicator alerts with the app closed are coming soon.',on:'Alert on',off:'Alert off'},es:{t:'Avisos',bell:'Avisos del indicador',fq:'Cuándo',once:'Una vez',bar:'Cada cierre de vela',scr:'Avisos del script (alert)',none:'Este indicador no tiene condiciones de aviso.',note:'Los avisos saltan al cierre de la vela, con la app abierta. Los avisos de indicadores con la app cerrada llegarán pronto.',on:'Aviso activado',off:'Aviso desactivado'},fr:{t:'Alertes',bell:'Alertes de l’indicateur',fq:'Quand',once:'Une fois',bar:'À chaque clôture de bougie',scr:'Alertes du script (alert)',none:'Cet indicateur n’a pas de conditions d’alerte.',note:'Les alertes se déclenchent à la clôture de la bougie, avec l’app ouverte. Les alertes d’indicateurs app fermée arrivent bientôt.',on:'Alerte activée',off:'Alerte désactivée'},de:{t:'Hinweise',bell:'Indikator-Hinweise',fq:'Wann',once:'Einmal',bar:'Bei jedem Kerzenschluss',scr:'Skript-Hinweise (alert)',none:'Dieser Indikator hat keine Hinweis-Bedingungen.',note:'Hinweise kommen beim Kerzenschluss, solange die App offen ist. Indikator-Hinweise bei geschlossener App folgen bald.',on:'Hinweis an',off:'Hinweis aus'}}
+lsSet('tc_ialseen',IALS)}const IAL_T={it:{err:'Con l’app chiusa non riesce a girare:',t:'Avvisi',bell:'Avvisi dell’indicatore',fq:'Quando',once:'Una volta',bar:'Ogni chiusura candela',scr:'Avvisi dello script (alert)',none:'Questo indicatore non ha condizioni di avviso.',note:'Scattano alla chiusura della candela, anche con l’app chiusa. Restano su {s} {t} anche se cambi grafico o togli l’indicatore: li ritrovi nella pagina Alert.',sec:'Sui timeframe in secondi gli avvisi funzionano solo con l’app aperta.',vis:'Questo indicatore dipende da ciò che vedi sullo schermo: avvisa solo con l’app aperta.',np:'Per riceverli con l’app chiusa accendi le notifiche: Profilo › Notifiche.',on:'Avviso acceso',off:'Avviso spento',nt:'{n} volte',nt1:'1 volta',go:'Vedi tutti gli alert'},en:{err:'It can’t run with the app closed:',t:'Alerts',bell:'Indicator alerts',fq:'When',once:'Once',bar:'Every candle close',scr:'Script alerts (alert)',none:'This indicator has no alert conditions.',note:'They fire at candle close, even with the app closed. They stay on {s} {t} even if you change chart or remove the indicator: find them on the Alerts page.',sec:'On timeframes in seconds, alerts only work while the app is open.',vis:'This indicator depends on what you see on screen: it only alerts while the app is open.',np:'To get them with the app closed, turn on notifications: Profile › Notifications.',on:'Alert on',off:'Alert off',nt:'{n} times',nt1:'once',go:'See all alerts'},es:{err:'Con la app cerrada no puede funcionar:',t:'Avisos',bell:'Avisos del indicador',fq:'Cuándo',once:'Una vez',bar:'Cada cierre de vela',scr:'Avisos del script (alert)',none:'Este indicador no tiene condiciones de aviso.',note:'Saltan al cierre de la vela, también con la app cerrada. Se quedan en {s} {t} aunque cambies de gráfico o quites el indicador: están en la página Alertas.',sec:'En los marcos temporales en segundos los avisos solo funcionan con la app abierta.',vis:'Este indicador depende de lo que ves en pantalla: solo avisa con la app abierta.',np:'Para recibirlos con la app cerrada activa las notificaciones: Perfil › Notificaciones.',on:'Aviso activado',off:'Aviso desactivado',nt:'{n} veces',nt1:'1 vez',go:'Ver todas las alertas'},fr:{err:'Impossible de fonctionner app fermée :',t:'Alertes',bell:'Alertes de l’indicateur',fq:'Quand',once:'Une fois',bar:'À chaque clôture de bougie',scr:'Alertes du script (alert)',none:'Cet indicateur n’a pas de conditions d’alerte.',note:'Elles se déclenchent à la clôture de la bougie, même app fermée. Elles restent sur {s} {t} même si tu changes de graphique ou retires l’indicateur : retrouve-les dans la page Alertes.',sec:'Sur les unités de temps en secondes, les alertes ne fonctionnent qu’app ouverte.',vis:'Cet indicateur dépend de ce que tu vois à l’écran : il n’alerte qu’app ouverte.',np:'Pour les recevoir app fermée, active les notifications : Profil › Notifications.',on:'Alerte activée',off:'Alerte désactivée',nt:'{n} fois',nt1:'1 fois',go:'Voir toutes les alertes'},de:{err:'Läuft bei geschlossener App nicht:',t:'Alarme',bell:'Indikator-Alarme',fq:'Wann',once:'Einmal',bar:'Bei jedem Kerzenschluss',scr:'Skript-Alarme (alert)',none:'Dieser Indikator hat keine Alarm-Bedingungen.',note:'Sie lösen beim Kerzenschluss aus, auch bei geschlossener App. Sie bleiben auf {s} {t}, auch wenn du den Chart wechselst oder den Indikator entfernst: Du findest sie auf der Seite Alarme.',sec:'In Sekunden-Zeiteinheiten funktionieren Alarme nur bei geöffneter App.',vis:'Dieser Indikator hängt davon ab, was du auf dem Bildschirm siehst: Er meldet sich nur bei geöffneter App.',np:'Um sie bei geschlossener App zu erhalten, aktiviere die Mitteilungen: Profil › Mitteilungen.',on:'Alarm an',off:'Alarm aus',nt:'{n}-mal',nt1:'1-mal',go:'Alle Alarme ansehen'}}
 function ialx(k){return(IAL_T[lang]||IAL_T.it)[k]}function ialLabel(c){const m=c.msg||c.title||''
 let t=String(ialTr(m)).replace(/^\{\{ticker\}\}:\s*/,'').replace(/\{\{\w+\}\}/g,'').trim()
 if(!t)t=c.title||''
-return t.charAt(0).toUpperCase()+t.slice(1)}function pageIndAlerts(b,ind){const r=IR.get(ind.uid)
-ind.al=ind.al||{on:{},fq:'bar'}
-const al=ind.al
+return t.charAt(0).toUpperCase()+t.slice(1)}function pageIndAlerts(b,ind){const r=IR.get(ind.uid),sy=cur,rs=res
 const metas=r&&r.condMeta||[],scr=/(^|[^.\w])alert\s*\(/.test(String(ind.code||'').replace(/alertcondition/g,''))
 if(!metas.length&&!scr){shEl(b,'sh-note',ialx('none'))
-return}const set=(k,v)=>{if(v&&!al.on[k]&&window.nxLimHit&&nxLimHit('alt',nxUsed('alt')+1))return false
-al.on[k]=v
-if(al.pz)delete al.pz[k]
-if(v)al.since=Date.now()
-indSave()
+return}const mine=()=>cur===sy&&res===rs?ialOf(ind):[],get=k=>mine().find((a=>a.key===k))
+let fq=(mine()[0]||{}).fq||'bar'
+const set=(k,m,v)=>{const a=get(k)
+if(v){if(a&&a.active)return true
+if(window.nxLimHit&&nxLimHit('alt',nxUsed('alt')+1))return false
+const x=a||{id:'i'+Date.now().toString(36)+Math.random().toString(36).slice(2,5)}
+ialSnap(x,ind)
+Object.assign(x,{sym:sy,res:rs,key:k,m,fq,ts:Date.now(),active:true})
+delete x.st
+delete x.ft
+delete x.lk
+x.n=0
+if(!a)IALERTS.push(x)}else if(a)IALERTS=IALERTS.filter((x=>x!==a))
+ialSave()
 try{indLegend()}catch(e){}try{haptic()}catch(e){}return true}
-const swOf=k=>{const w=cvSwitch(!!al.on[k],(v=>{if(!set(k,v))setTimeout((()=>{w.checked=false}),0)}))
+const swOf=(k,m)=>{const a=get(k),w=cvSwitch(!!(a&&a.active),(v=>{if(!set(k,m,v))setTimeout((()=>{w.checked=false}),0)}))
 return w}
-shEl(b,'sh-l',ind.name||'Script')
+const h=shEl(b,'sh-l ialh','')
+h.innerHTML='<b></b><span></span>'
+h.firstChild.textContent=ind.name||'Script'
+h.lastChild.textContent=sy+' · '+rs
 metas.forEach((c=>{const k=c.title||c.msg
-shItem(b,ialLabel(c),{right:swOf(k)})}))
-if(scr)shItem(b,ialx('scr'),{right:swOf('__alert')})
-shEl(b,'sh-l',ialx('fq'))
+shItem(b,ialLabel(c),{right:swOf(k,c.msg||c.title)})
+b.lastElementChild.classList.add('ialr')}))
+if(scr){shItem(b,ialx('scr'),{right:swOf('__alert','')})
+b.lastElementChild.classList.add('ialr')}shEl(b,'sh-l',ialx('fq'))
 const cw=document.createElement('div')
 cw.className='alcond'
 cw.setAttribute('role','radiogroup')
 cw.setAttribute('aria-label',ialx('fq'));['bar','once'].forEach((k=>{const c=document.createElement('button')
 c.type='button'
-c.className='alc'+((al.fq||'bar')===k?' on':'')
+c.className='alc'+(fq===k?' on':'')
 c.setAttribute('role','radio')
-c.setAttribute('aria-checked',(al.fq||'bar')===k?'true':'false')
+c.setAttribute('aria-checked',fq===k?'true':'false')
 c.textContent=ialx(k)
-c.onclick=()=>{al.fq=k
-indSave()
+c.onclick=()=>{fq=k
+let ch=false
+mine().forEach((a=>{if(a.fq!==k){a.fq=k
+ch=true}}))
+if(ch)ialSave()
 cw.querySelectorAll('.alc').forEach((x=>{const o=x===c
 x.classList.toggle('on',o)
 x.setAttribute('aria-checked',o?'true':'false')}))}
 cw.appendChild(c)}))
 b.appendChild(cw)
-shEl(b,'sh-note',ialx('note'))}(function(){const o=afterData
+const loc=ialLocal(ind.code,rs)
+shEl(b,'sh-note',loc?ialx(loc):ialx('note').replace('{s}',sy).replace('{t}',rs))
+if(!loc&&typeof pushState==='function'){const w=shEl(b,'sh-note','')
+w.hidden=true
+pushState().then((v=>{if(v!=='on'&&w.isConnected){w.textContent=ialx('np')
+w.hidden=false}})).catch((()=>{}))}}(function(){const o=afterData
 afterData=function(){o.apply(this,arguments)
 try{indSchedule(false)}catch(e){}}})();(function(){const o=rebuildSeries
 rebuildSeries=function(){o.apply(this,arguments)
@@ -8652,7 +8744,8 @@ const c=tfCat()
 if(v[c]===false)return true
 const rg=v[c+'r']
 if(rg&&rg.length===2){const n=parseInt(res,10)||1
-if(n<rg[0]||n>rg[1])return true}return false}indSave=function(){lsSet('tc_ind',IND.map((x=>({uid:x.uid,name:x.name,sid:x.sid||null,code:x.code,inputs:x.inputs||{},vis:x.vis!==false,style:x.style||{},tfv:x.tfv||{}}))))};(function(){const o=indAdd
+if(n<rg[0]||n>rg[1])return true}return false}indSave=function(){lsSet('tc_ind',IND.map((x=>({uid:x.uid,name:x.name,sid:x.sid||null,code:x.code,inputs:x.inputs||{},vis:x.vis!==false,style:x.style||{},tfv:x.tfv||{}}))))
+try{ialFollow()}catch(e){}};(function(){const o=indAdd
 indAdd=function(code,name,sid){const n0=IND.length,r=o.apply(this,arguments)
 if(r&&r.ok&&IND.length>n0){const d=IDEF[indKey(r.ind)]
 if(d){r.ind.inputs=JSON.parse(JSON.stringify(d.inputs||{}))
@@ -18702,8 +18795,7 @@ if(k==='scr')return ED.list.length
 if(k==='ly')return LAYOUTS.length
 if(k==='ppa'){var ps=window.NXPAPER&&NXPAPER.state()
 return ps&&ps.acc?ps.acc.length:0}if(k==='alp')return ALERTS.filter((function(a){return a&&a.active!==false&&a.price!=null})).length
-if(k==='alt')return IND.reduce((function(t,x){var o=!x.lk&&x.al&&x.al.on
-return t+(o?Object.keys(o).filter((function(q){return o[q]})).length:0)}),0)
+if(k==='alt')return IALERTS.filter((function(a){return a&&a.active})).length
 if(k==='wl'){var st=window.NXLists&&NXLists._state()
 return 1+(st&&st.S?st.S.lists.length:0)}if(k==='wsy'){var st2=window.NXLists&&NXLists._state(),m=WATCH.length
 if(st2){m=Math.max(m,(st2.MAIN||[]).length);(st2.S.lists||[]).forEach((function(x){m=Math.max(m,x.syms.length)}))}return m}}catch(e){}return 0}window.nxUsed=used
@@ -19045,23 +19137,18 @@ if(re){var o=re.onclick
 re.onclick=function(e){if(on()&&actAl().length>=N('alp')){e.stopPropagation()
 a.lk?sheet('alp',a.sym):sheet('alt','')
 return}delete a.lk
-return o.call(this,e)}}}catch(e){}return r}}catch(e){}function altFix(){var n=N('alt'),c=0,ch=false
-IND.forEach((function(x){var al=x.al
-if(!al||!al.on)return
-Object.keys(al.on).forEach((function(k){if(!al.on[k]||x.lk)return
-if(c<n)c++
-else{al.on[k]=false
-al.pz=al.pz||{}
-al.pz[k]=1
-ch=true}}))}))
-IND.forEach((function(x){var al=x.al
-if(!al||!al.pz||x.lk)return
-Object.keys(al.pz).forEach((function(k){if(c<n){al.on[k]=true
-al.since=Date.now()
-delete al.pz[k]
-c++
-ch=true}}))}))
-if(ch){try{indSave()
+return o.call(this,e)}}}catch(e){}return r}}catch(e){}function altFix(){var n=N('alt'),ch=false,act=IALERTS.filter((function(a){return a&&a.active})).sort((function(x,y){return(x.ts||0)-(y.ts||0)}))
+if(act.length>n){act.slice(n).forEach((function(a){a.active=false
+a.st='paused'
+a.lk=1
+ch=true}))}else{var fr=n-act.length
+IALERTS.filter((function(a){return a&&a.lk})).sort((function(x,y){return(x.ts||0)-(y.ts||0)})).forEach((function(a){if(fr<=0)return
+a.active=true
+a.ts=Date.now()
+delete a.st
+delete a.lk
+fr--
+ch=true}))}if(ch){try{ialSave()
 indLegend()}catch(e){}}}function fixAll(){if(!window.NXACCT&&!on())return
 try{indFix()}catch(e){}try{alFix()}catch(e){}try{wlFix()}catch(e){}try{altFix()}catch(e){}try{featFix()}catch(e){}}function featFix(){if(!on()){try{featFix.b=cvRes().live||''
 applyCanvas()}catch(e){}return}if(CMP.sym&&!nxHas('cmp'))cmpSet(null)
@@ -20820,7 +20907,8 @@ live(c,600,paint)
 const A=ALERTS.filter((a=>a.active)).sort(((x,y)=>y.ts-x.ts)),N=ALERTS.filter((a=>!a.active)).sort(((x,y)=>(y.ft||y.ts)-(x.ft||x.ts))),sv=k=>{saveAlerts()
 refreshAlertLines()
 alSync()
-hubRender()}
+hubRender()},IA=IALERTS.filter((a=>a.active)).sort(((x,y)=>y.ts-x.ts)),IN=IALERTS.filter((a=>!a.active)).sort(((x,y)=>(y.ft||y.ts)-(x.ft||x.ts))),isv=()=>{ialSave()
+try{indLegend()}catch(e){}hubRender()}
 const list=(L,on)=>{const w=$$(b,'nll')
 L.forEach((a=>{const rw=$$(w,'nlr al'+(on?'':' off')),I=BYN[a.sym]
 if(I)rw.appendChild(iconEl(I,30))
@@ -20852,16 +20940,52 @@ sv()}))
 bt('del',t('del'),(()=>ncConfirm({title:alt('delt'),text:alt('deltx',{n:a.sym+' '+cd+' '+fmt(a.price,alDec(a.sym))}),ok:t('del'),cancel:t('cancel')}).then((y=>{if(!y)return
 ALERTS=ALERTS.filter((x=>x!==a))
 sv()}))))}))}
-shEl(b,'sh-l',alt('act')+' ('+A.length+')')
+const listI=(L,on)=>{const w=$$(b,'nll')
+L.forEach((a=>{const rw=$$(w,'nlr al ial'+(on?'':' off')),I=BYN[a.sym]
+if(I)rw.appendChild(iconEl(I,30))
+const tx=$$(rw,'t')
+tx.innerHTML='<b></b><small></small>'
+const lb=a.key==='__alert'?ialx('scr'):ialLabel({msg:a.m,title:a.key})
+tx.children[0].textContent=a.name+' · '+a.sym+' '+a.res
+tx.children[1].textContent=lb+' · '+(on?ialx(a.fq==='once'?'once':'bar')+(a.ft?' · '+alt('fired')+' '+alWhen(a.ft)+(a.n>1?' ('+ialx('nt').replace('{n}',a.n)+')':''):''):a.lk?'':alt(a.st==='stopped'?'stopped':'fired')+' '+alWhen(a.ft||a.ts))
+if(on&&a.er){tx.children[1].textContent=ialx('err')+' '+nxPTr(a.er)
+tx.children[1].style.color='var(--down)'}if(a.lk){rw.classList.add('nxpz')
+tx.children[1].textContent=lb
+try{tx.children[1].appendChild(nxPzChip())}catch(e){}}const bt=(k,l,fn)=>{const x=$$(rw,'x '+k,'button')
+x.type='button'
+x.innerHTML=X[k]
+x.setAttribute('aria-label',l+' '+a.name+' '+a.sym)
+x.onclick=()=>{hp()
+fn()}}
+if(on)bt('stop',alt('stop'),(()=>{a.active=false
+a.st='stopped'
+a.ft=Date.now()
+isv()}))
+else bt('re',alt('re'),(()=>{if(window.nxLimHit&&nxLimHit('alt',nxUsed('alt')+1))return
+delete a.lk
+delete a.st
+delete a.ft
+a.n=0
+a.active=true
+a.ts=Date.now()
+isv()}))
+bt('del',t('del'),(()=>ncConfirm({title:alt('delt'),text:alt('deltx',{n:a.name+' · '+a.sym+' '+a.res+' · '+lb}),ok:t('del'),cancel:t('cancel')}).then((y=>{if(!y)return
+IALERTS=IALERTS.filter((x=>x!==a))
+isv()}))))}))}
+shEl(b,'sh-l',alt('act')+' ('+(A.length+IA.length)+')')
 if(A.length)list(A,1)
-else shEl(b,'nln',alt('none'))
-if(N.length){shEl(b,'sh-l',alt('inact')+' ('+N.length+')')
-list(N,0)
+if(IA.length)listI(IA,1)
+if(!A.length&&!IA.length)shEl(b,'nln',alt('none'))
+if(N.length||IN.length){shEl(b,'sh-l',alt('inact')+' ('+(N.length+IN.length)+')')
+if(N.length)list(N,0)
+if(IN.length)listI(IN,0)
 const d=btn(b,alt('delin'),'red',(()=>ncConfirm({title:alt('delin')+'?',text:alt('delinq'),ok:t('del'),cancel:t('cancel')}).then((y=>{if(!y)return
 ALERTS=ALERTS.filter((a=>a.active||a.lk))
+IALERTS=IALERTS.filter((a=>a.active||a.lk))
 saveAlerts()
+ialSave()
 hubRender()}))))
-d.hidden=!N.some((a=>!a.lk))
+d.hidden=!N.concat(IN).some((a=>!a.lk))
 d.style.cssText='width:auto;margin:0 auto 14px;min-height:42px;padding:4px 20px'}shEl(b,'nln',alt('tip'))}
 function two(cv,A,B,ca,cb){const w=cv.clientWidth,h=cv.clientHeight,d=Math.min(3,devicePixelRatio||1)
 if(!w||A.length<2||B.length<2)return null
@@ -21956,7 +22080,9 @@ return}const w=shEl(d,'nln',ipt('calc'))
 w.style.marginTop='14px'
 let n=0;(function lp(){if(!d.isConnected)return
 if(IR.get(ind.uid)||++n>90){paint()
-return}setTimeout(lp,250)})()}})();(function(){const root=document.getElementById('login'),L0=window.NXLG
+return}setTimeout(lp,250)})()}})();(function(){const st=document.createElement('style')
+st.textContent='.sh-l.ialh{display:flex;justify-content:space-between;gap:10px;text-transform:none}.sh-l.ialh b{font:inherit;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sh-l.ialh span{flex:0 0 auto;font-variant-numeric:tabular-nums;color:var(--fg)}#hub .nlr.ial small{white-space:normal}.ialr>:last-child{margin-left:auto!important;flex:0 0 auto}'
+document.head.appendChild(st)})();(function(){const root=document.getElementById('login'),L0=window.NXLG
 if(!root||!L0)return
 const B=document.body,mk=(p,c,t)=>{const e=document.createElement(t||'div')
 if(c)e.className=c

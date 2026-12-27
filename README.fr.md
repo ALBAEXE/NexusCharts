@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.92.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.0-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.92.1 — La Terre des séances de marché
+### 🆕 Nouveautés de la 1.93.0 — Alertes d’indicateurs, même app fermée
+
+- 🔔 Activez une alerte sur un indicateur avec la cloche : elle arrive désormais sur votre téléphone même si NexusCharts est fermée.
+- 📌 Chaque alerte reste sur son symbole et son unité de temps, même si vous changez de graphique ou retirez l’indicateur.
+- 🧩 Elle fonctionne aussi avec vos propres scripts (alertcondition et alert).
+- 📋 Retrouvez-les dans la page Alertes avec celles de prix : arrêtez, relancez ou supprimez-les d’un geste.
+
+### Auparavant, dans la 1.92.1 — La Terre des séances de marché
 
 - 🌍 Terre des séances : touchez le panneau Séances de votre profil et une Terre en 3D s’ouvre, éclairée par la position réelle du soleil.
 - 💡 Sydney, Tokyo, Londres et New York s’allument avec leurs couleurs quand elles sont ouvertes, et un arc les relie quand deux le sont en même temps.
@@ -81,12 +88,15 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🌍 Sydney, Tokyo, Londres et New York sont à un geste, et vous pouvez regarder un seul jour de la semaine.
 - 💎 Elle se trouve dans le Hub du graphique › Analyse. Elle est incluse dans Premium ; tout le monde peut la voir tourner en direct sur son marché.
 
-### Auparavant, dans la 1.90.0 — Des fonds animés derrière les bougies
+<details>
+<summary>Auparavant, dans la 1.90.0 — Des fonds animés derrière les bougies</summary>
 
 - 🌌 Onze fonds en mouvement dans notre style : poussière, orbite, horizon, étoiles, éclipse, Saturne, vagues, aurore, nébuleuse, galaxie et trou noir. Ils sont dans Apparence du graphique › Fond.
 - 🎚️ Choisissez la couleur, la luminosité et le mouvement. Les bougies restent toujours au premier plan.
 - 🆓 Poussière, orbite et horizon sont gratuits pour tous ; les huit autres sont inclus dans Advanced et Premium.
 - 🕯️ La page Bougies suit maintenant le type de graphique utilisé, avec son aperçu et ses réglages. La ligne et l’aire ont leur propre couleur.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.89.5 — Un changement de thème plus solide</summary>
@@ -100,16 +110,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🕐 Les fermetures anticipées des 24 et 31 décembre sont désormais exactes pour les indices français et anglais, le pétrole, le gaz et les actions américaines, chaque année.
 - 🪐 La fiche du marché affiche l’heure exacte de fermeture, sans l’arrondir au quart d’heure.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.89.3 — Un aspect plus net, avec deux choix</summary>
-
-- 🫧 Transparence propose maintenant deux choix clairs, mat et verre, en grandes tuiles comme celles de clair et sombre.
-- ✏️ Dans Dessins, la catégorie choisie porte la petite comète, comme dans Indicateurs et Watchlist.
-- 🌗 Le passage entre clair et sombre est plus net sur iPhone.
-- 🛠️ Corrigé : une ombre légère en bas des pages, et le gris qui apparaissait en ouvrant un compte de paper trading avec le verre et le thème clair.
 
 </details>
 
@@ -288,7 +288,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.92.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.0) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

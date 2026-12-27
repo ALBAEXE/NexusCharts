@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.92.3-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.93.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.92.1 — La Terra delle sessioni di mercato
+### 🆕 Novità della 1.93.0 — Alert degli indicatori, anche ad app chiusa
+
+- 🔔 Accendi un avviso su un indicatore con la campanella: ora arriva sul telefono anche quando NexusCharts è chiusa.
+- 📌 Ogni alert resta sul suo strumento e timeframe, anche se cambi grafico o togli l’indicatore.
+- 🧩 Funziona anche con i tuoi script (alertcondition e alert).
+- 📋 Li trovi nella pagina Alert insieme a quelli di prezzo: li fermi, riattivi o elimini con un tocco.
+
+### In precedenza, nella 1.92.1 — La Terra delle sessioni di mercato
 
 - 🌍 Terra delle sessioni: tocca il pannello Sessioni nel profilo e si apre una Terra in 3D, illuminata dalla posizione vera del sole.
 - 💡 Sydney, Tokyo, Londra e New York si accendono con i loro colori quando sono aperte, e un arco le unisce quando due sono aperte insieme.
@@ -81,12 +88,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌍 Sydney, Tokyo, Londra e New York sono a un tocco, e puoi guardare un solo giorno della settimana.
 - 💎 La trovi in Hub del grafico › Analisi. È inclusa in Premium; tutti possono vederla girare dal vivo sul proprio mercato.
 
-### In precedenza, nella 1.90.0 — Sfondi vivi dietro alle candele
+<details>
+<summary>In precedenza, nella 1.90.0 — Sfondi vivi dietro alle candele</summary>
 
 - 🌌 Undici sfondi in movimento nel nostro stile: Polvere, Orbita, Orizzonte, Stelle, Eclissi, Saturno, Onde, Aurora, Nebulosa, Galassia e Buco. Li trovi in Aspetto del grafico › Sfondo.
 - 🎚️ Scegli colore, luminosità e se farli muovere. Le candele restano sempre protagoniste.
 - 🆓 Polvere, Orbita e Orizzonte sono gratis per tutti; gli altri otto sono inclusi in Advanced e Premium.
 - 🕯️ La pagina Candele ora segue il tipo di grafico che usi, con la sua anteprima e i suoi comandi. Linea e area hanno un colore tutto loro.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.89.5 — Cambio tema più solido</summary>
@@ -100,16 +110,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🕐 Le chiusure anticipate del 24 e del 31 dicembre ora sono precise per indice francese e inglese, petrolio, gas e azioni USA, ogni anno.
 - 🪐 La scheda del mercato mostra l’ora di chiusura esatta, senza arrotondarla al quarto d’ora.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.89.3 — Un aspetto più pulito, con due scelte</summary>
-
-- 🫧 Trasparenza ora ha due scelte chiare, opaco e vetro, in riquadri grandi come quelli di chiaro e scuro.
-- ✏️ Nei Disegni la categoria scelta ha la piccola cometa, come in Indicatori e Watchlist.
-- 🌗 Il passaggio tra chiaro e scuro è più pulito su iPhone.
-- 🛠️ Corretto: un’ombra leggera in fondo alle pagine, e il grigio che compariva aprendo un conto di paper trading con vetro e tema chiaro.
 
 </details>
 
@@ -288,7 +288,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.92.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.93.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

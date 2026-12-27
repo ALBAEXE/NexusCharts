@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.92.3-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.0-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.92.1 — La Tierra de las sesiones de mercado
+### 🆕 Novedades de la 1.93.0 — Alertas de indicadores, también con la app cerrada
+
+- 🔔 Activa un aviso en un indicador con la campana: ahora llega al móvil aunque NexusCharts esté cerrada.
+- 📌 Cada alerta se queda en su símbolo y marco temporal, aunque cambies de gráfico o quites el indicador.
+- 🧩 Funciona también con tus scripts (alertcondition y alert).
+- 📋 Están en la página Alertas junto a las de precio: las detienes, reactivas o eliminas con un toque.
+
+### Anteriormente, en la 1.92.1 — La Tierra de las sesiones de mercado
 
 - 🌍 Tierra de las sesiones: toca el panel Sesiones en tu perfil y se abre una Tierra en 3D, iluminada por la posición real del sol.
 - 💡 Sídney, Tokio, Londres y Nueva York se encienden con sus colores cuando están abiertas, y un arco las une cuando dos están abiertas a la vez.
@@ -81,12 +88,15 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🌍 Sídney, Tokio, Londres y Nueva York están a un toque, y puedes mirar un solo día de la semana.
 - 💎 Está en el Hub del gráfico › Análisis. Está incluido en Premium; todos pueden verlo girar en vivo en su mercado.
 
-### Anteriormente, en la 1.90.0 — Fondos vivos detrás de las velas
+<details>
+<summary>Anteriormente, en la 1.90.0 — Fondos vivos detrás de las velas</summary>
 
 - 🌌 Once fondos en movimiento con nuestro estilo: Polvo, Órbita, Horizonte, Estrellas, Eclipse, Saturno, Olas, Aurora, Nebulosa, Galaxia y Agujero. Están en Aspecto del gráfico › Fondo.
 - 🎚️ Elige el color, el brillo y si se mueven. Las velas siguen siendo siempre las protagonistas.
 - 🆓 Polvo, Órbita y Horizonte son gratis para todos; los otros ocho están incluidos en Advanced y Premium.
 - 🕯️ La página Velas ahora sigue el tipo de gráfico que usas, con su vista previa y sus controles. Línea y área tienen su propio color.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.89.5 — Cambio de tema más sólido</summary>
@@ -100,16 +110,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 🕐 Los cierres anticipados del 24 y el 31 de diciembre ya son exactos para los índices francés e inglés, el petróleo, el gas y las acciones de EE. UU., cada año.
 - 🪐 La ficha del mercado muestra la hora exacta de cierre, sin redondearla al cuarto de hora.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.89.3 — Un aspecto más limpio, con dos opciones</summary>
-
-- 🫧 Transparencia tiene ahora dos opciones claras, mate y cristal, en recuadros grandes como los de claro y oscuro.
-- ✏️ En Dibujos, la categoría elegida lleva el pequeño cometa, como en Indicadores y Watchlist.
-- 🌗 El cambio entre claro y oscuro es más limpio en iPhone.
-- 🛠️ Corregido: una sombra leve al final de las páginas, y el gris que aparecía al abrir una cuenta de paper trading con cristal y tema claro.
 
 </details>
 
@@ -288,7 +288,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.92.1):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.0):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

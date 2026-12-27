@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.92.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.0-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.92.1 — The Earth of the market sessions
+### 🆕 New in 1.93.0 — Indicator alerts, even with the app closed
+
+- 🔔 Turn on an alert on any indicator with the bell: it now reaches your phone even when NexusCharts is closed.
+- 📌 Each alert stays on its symbol and timeframe, even if you change chart or remove the indicator.
+- 🧩 It works with your own scripts too (alertcondition and alert).
+- 📋 Find them on the Alerts page together with price alerts: stop, restart or delete them in one tap.
+
+### Previously in 1.92.1 — The Earth of the market sessions
 
 - 🌍 Session globe: tap the Sessions panel in your profile and it opens as a 3D Earth, lit by the real position of the sun.
 - 💡 Sydney, Tokyo, London and New York light up in their colors when they are open, and an arc joins them when two are open together.
@@ -81,12 +88,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🌍 Sydney, Tokyo, London and New York are one tap away, and you can look at a single weekday.
 - 💎 Find it in Chart Hub › Analysis. It is part of Premium; everyone can see it turning live on their own market.
 
-### Previously in 1.90.0 — Live backgrounds behind your candles
+<details>
+<summary>Previously in 1.90.0 — Live backgrounds behind your candles</summary>
 
 - 🌌 Eleven moving backgrounds in our own style: Dust, Orbit, Horizon, Stars, Eclipse, Saturn, Waves, Aurora, Nebula, Galaxy and Black hole. Find them in Chart appearance › Background.
 - 🎚️ Choose the colour, the brightness and whether they move. Candles always stay in the foreground.
 - 🆓 Dust, Orbit and Horizon are free for everyone; the other eight come with Advanced and Premium.
 - 🕯️ The Candles page now follows the chart type you use, with its own preview and controls. Line and area have their own colour.
+
+</details>
 
 <details>
 <summary>Previously in 1.89.5 — Theme switching, steadier than ever</summary>
@@ -100,16 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🕐 The early closes of 24 and 31 December are now exact for French and UK indices, oil, gas and US stocks, every year.
 - 🪐 The market page shows closing times to the minute, instead of rounding them to the quarter hour.
-
-</details>
-
-<details>
-<summary>Previously in 1.89.3 — A cleaner look, down to two</summary>
-
-- 🫧 Transparency now has two clear choices, frosted and glass, shown as large tiles just like light and dark.
-- ✏️ In Drawings, the chosen category is marked by the little comet, as in Indicators and Watchlist.
-- 🌗 Switching between light and dark is cleaner on iPhone.
-- 🛠️ Fixed: a faint shadow at the bottom of the pages, and the grey tint when opening a paper trading account with glass and the light theme.
 
 </details>
 
@@ -288,7 +288,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.92.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.0):
 
 - **First number**: big changes.
 - **Middle number**: new features.
