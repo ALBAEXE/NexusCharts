@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.7-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.8-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.93.7 — Des pages plus claires, une par sujet
+### 🆕 Nouveautés de la 1.93.8 — Pages légales à portée de main
+
+- 📄 Dans Profil › À propos, il y a aussi Résiliation et rétractation.
+- 👆 Risques, Conditions, Résiliation, Confidentialité et Crédits ouvrent tout de suite la page complète, dans l’app.
+
+### Auparavant, dans la 1.93.7 — Des pages plus claires, une par sujet
 
 - 📄 Nouvelles pages courtes : Résiliation et rétractation, Avertissement sur les risques, Crédits et Contact.
 - 🪐 Conditions et Confidentialité ont une nouvelle présentation, avec une scène animée et un sommaire qui suit la lecture. Le texte n’a pas changé.
@@ -79,10 +84,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎬 Chaque entrée d’Outils ouvre sa démonstration en direct dans la page.
 - 🌍 Les fiches Journée en 3D et Terre des séances affichent maintenant leur animation.
 
-### Auparavant, dans la 1.93.3 — Plus légère, toujours en direct
+<details>
+<summary>Auparavant, dans la 1.93.3 — Plus légère, toujours en direct</summary>
 
 - ⚡ Les bougies sont actualisées par la connexion des prix déjà ouverte, avec bien moins de requêtes.
 - 🔄 Si la connexion est coupée, l’app revient d’elle-même à la méthode habituelle.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.2 — Page À propos plus claire</summary>
@@ -98,16 +106,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🔔 Dans Profil › Notifications, il y a désormais deux entrées : alertes de prix et alertes d’indicateurs. Activez ou désactivez chacune séparément.
 - 💡 Si celles d’indicateurs sont désactivées, la cloche de l’indicateur et la page Alertes vous le disent.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.0 — Alertes d’indicateurs, même app fermée</summary>
-
-- 🔔 Activez une alerte sur un indicateur avec la cloche : elle arrive désormais sur votre téléphone même si NexusCharts est fermée.
-- 📌 Chaque alerte reste sur son symbole et son unité de temps, même si vous changez de graphique ou retirez l’indicateur.
-- 🧩 Elle fonctionne aussi avec vos propres scripts (alertcondition et alert).
-- 📋 Retrouvez-les dans la page Alertes avec celles de prix : arrêtez, relancez ou supprimez-les d’un geste.
 
 </details>
 
@@ -286,7 +284,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.7) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.8) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

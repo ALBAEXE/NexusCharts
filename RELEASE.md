@@ -1,9 +1,11 @@
-# v1.93.7 — Clearer pages, one topic each
+# v1.93.8 — Legal pages, one tap away
 
 ### Added
-- Short pages for Cancelling and withdrawal, Risk warning, Credits and Contact.
-- The support address can be copied with one tap.
+- Cancelling and withdrawal is now listed in Profile › About.
 
 ### Improved
-- Terms and Privacy have a new layout: an animated scene at the top and an index that follows your reading. The text has not changed.
-- The footer links straight to each page.
+- Risk warning, Terms, Cancelling, Privacy and Credits open their full page straight away, inside the app.
+
+### Fixed
+- The scene at the top of Terms and Privacy is visible when opened from the sign-in screen with the light theme saved.
+- The chart engine version shown in Profile › About is now correct.
