@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.93.12-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.93.13-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 | | |
 |---|---|
 | ⚡ **Prezzi live** | I prezzi arrivano in diretta dal nostro server dati, spesso più volte al secondo |
-| 📈 **113 indicatori + i tuoi script** | Libreria integrata e un motore compatibile con Pine Script™ |
+| 📈 **118 indicatori + i tuoi script** | Libreria integrata e un motore compatibile con Pine Script™ |
 | 🔔 **Alert veri** | Notifiche push anche ad app chiusa |
 | 📱 **Come un'app vera** | Tutto schermo, vibrazione al tocco, animazioni fluide, niente barre del browser |
 | 🔄 **Sempre aggiornata** | Ogni volta che la apri hai l'ultima versione, in automatico |
@@ -67,7 +67,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.93.12 — Orari delle feste
+### 🆕 Novità della 1.93.13 — Sistemi completi
+
+- 🧭 Cinque sistemi completi: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse e Scalping Radar.
+- 🎯 Entrata, stop e target sul grafico, risultati sempre visibili, alert anche ad app chiusa. I segnali passati non cambiano mai.
+
+### In precedenza, nella 1.93.12 — Orari delle feste
 
 - 🕰️ Indici tedesco, europeo e francese mostrano l’orario giusto di apertura il primo giorno dopo Natale e Capodanno.
 - ⚪ Platino e palladio hanno orari e festività propri.
@@ -78,11 +83,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🧩 Tabelle e indicatori sul prezzo non vengono più tagliati quando c’è un altro indicatore nel riquadro sotto.
 - 🌍 La pagina di presentazione ha schermate nuove, con la Giornata in 3D e la Terra delle sessioni.
 
-### In precedenza, nella 1.93.10 — 30 indicatori nuovi
+<details>
+<summary>In precedenza, nella 1.93.10 — 30 indicatori nuovi</summary>
 
-- 📈 113 indicatori integrati: Squeeze, Chandelier Exit, KAMA, trendline e Fibonacci automatici, forza delle valute, trend su più timeframe e altri.
+- 📈 118 indicatori integrati: Squeeze, Chandelier Exit, KAMA, trendline e Fibonacci automatici, forza delle valute, trend su più timeframe e altri.
 - 🧩 Nuovo gruppo Smart Money: Fair Value Gap, Order Block, BOS / CHoCH, liquidità, killzones, domanda e offerta.
 - 🛠️ Livelli del giorno e della settimana prima, pivot e variazione del giorno ora usano il periodo appena chiuso; gli script che leggono altri timeframe sono più precisi.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.93.9 — Un tema chiaro più pulito</summary>
@@ -98,15 +106,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 📄 In Profilo › Informazioni c’è anche Disdetta e recesso.
 - 👆 Rischi, Termini, Disdetta, Privacy e Crediti aprono subito la pagina intera, dentro l’app.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.93.7 — Pagine più chiare, una per argomento</summary>
-
-- 📄 Nuove pagine brevi: Disdetta e recesso, Avvertenza sui rischi, Crediti e Contatti.
-- 🪐 Termini e Privacy hanno una nuova veste, con una scena animata e un indice che segue la lettura. Il testo non è cambiato.
-- ✉️ L’indirizzo del supporto si copia con un tocco.
 
 </details>
 
@@ -285,7 +284,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.93.12):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.93.13):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
@@ -338,7 +337,7 @@ Sì, con l'account NexusCharts: watchlist, disegni, indicatori, script, layout e
 |---|---|
 | ✅ | Watchlist, grafico live, timeframe, tipi di grafico, colori personalizzati |
 | ✅ | Strumenti di disegno, Bar Replay, Hub del grafico, layout |
-| ✅ | 113 indicatori integrati, preferiti, impostazioni indicatore |
+| ✅ | 118 indicatori integrati, preferiti, impostazioni indicatore |
 | ✅ | Motore compatibile con Pine Script™ ed editor script |
 | ✅ | Alert sul prezzo con notifiche push |
 | ✅ | 5 lingue (tedesco dalla 0.44.0), tema scuro e chiaro |

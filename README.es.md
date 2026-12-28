@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.12-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.13-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 | | |
 |---|---|
 | ⚡ **Precios en vivo** | Los precios llegan en directo desde nuestro servidor de datos, a menudo varias veces por segundo |
-| 📈 **113 indicadores + tus scripts** | Biblioteca integrada y un motor compatible con Pine Script™ |
+| 📈 **118 indicadores + tus scripts** | Biblioteca integrada y un motor compatible con Pine Script™ |
 | 🔔 **Alertas de verdad** | Notificaciones push incluso con la app cerrada |
 | 📱 **Como una app nativa** | Pantalla completa, vibración al tocar, animaciones fluidas, sin barras del navegador |
 | 🔄 **Siempre actualizada** | Cada vez que la abres tienes la última versión, automáticamente |
@@ -67,7 +67,12 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.93.12 — Horarios de los festivos
+### 🆕 Novedades de la 1.93.13 — Sistemas completos
+
+- 🧭 Cinco sistemas completos: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse y Scalping Radar.
+- 🎯 Entrada, stop y objetivos en el gráfico, resultados siempre visibles, alertas incluso con la app cerrada. Las señales pasadas nunca cambian.
+
+### Anteriormente, en la 1.93.12 — Horarios de los festivos
 
 - 🕰️ Los índices alemán, europeo y francés muestran la hora correcta de apertura el primer día después de Navidad y Año Nuevo.
 - ⚪ El platino y el paladio tienen sus propios horarios y festivos.
@@ -78,11 +83,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧩 Las tablas y los indicadores sobre el precio ya no se cortan cuando hay otro indicador en un panel inferior.
 - 🌍 La página de presentación tiene pantallas nuevas, con el Día en 3D y la Tierra de las sesiones.
 
-### Anteriormente, en la 1.93.10 — 30 indicadores nuevos
+<details>
+<summary>Anteriormente, en la 1.93.10 — 30 indicadores nuevos</summary>
 
-- 📈 113 indicadores integrados: Squeeze, Chandelier Exit, KAMA, líneas de tendencia y Fibonacci automáticos, fuerza de las divisas, tendencia en varias temporalidades y más.
+- 📈 118 indicadores integrados: Squeeze, Chandelier Exit, KAMA, líneas de tendencia y Fibonacci automáticos, fuerza de las divisas, tendencia en varias temporalidades y más.
 - 🧩 Nuevo grupo Smart Money: Fair Value Gap, Order Block, BOS / CHoCH, liquidez, killzones, oferta y demanda.
 - 🛠️ Los niveles del día y la semana anteriores, los pivotes y la variación del día usan ahora el periodo recién cerrado; los scripts que leen otras temporalidades son más precisos.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.93.9 — Un tema claro más limpio</summary>
@@ -98,15 +106,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 - 📄 En Perfil › Acerca de está también Cancelación y desistimiento.
 - 👆 Riesgos, Términos, Cancelación, Privacidad y Créditos abren enseguida la página completa, dentro de la app.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.93.7 — Páginas más claras, una por tema</summary>
-
-- 📄 Nuevas páginas breves: Cancelación y desistimiento, Advertencia de riesgo, Créditos y Contacto.
-- 🪐 Términos y Privacidad estrenan diseño, con una escena animada y un índice que sigue la lectura. El texto no ha cambiado.
-- ✉️ La dirección de soporte se copia con un toque.
 
 </details>
 
@@ -285,7 +284,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.12):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.13):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
@@ -338,7 +337,7 @@ Sí, con la cuenta de NexusCharts: la watchlist, los dibujos, los indicadores, l
 |---|---|
 | ✅ | Watchlist, gráfico en vivo, temporalidades, tipos de gráfico, colores personalizados |
 | ✅ | Herramientas de dibujo, Bar Replay, Centro del gráfico, diseños |
-| ✅ | 113 indicadores integrados, favoritos, ajustes de indicador |
+| ✅ | 118 indicadores integrados, favoritos, ajustes de indicador |
 | ✅ | Motor compatible con Pine Script™ y editor de scripts |
 | ✅ | Alertas de precio con notificaciones push |
 | ✅ | 5 idiomas (alemán desde la 0.44.0), tema oscuro y claro |

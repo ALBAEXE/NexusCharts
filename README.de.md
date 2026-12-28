@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.93.12-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.13-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 | | |
 |---|---|
 | ⚡ **Live-Preise** | Preise kommen live von unserem eigenen Datenserver, oft mehrmals pro Sekunde |
-| 📈 **113 Indikatoren + deine Skripte** | Integrierte Bibliothek und eine mit Pine Script™ kompatible Engine |
+| 📈 **118 Indikatoren + deine Skripte** | Integrierte Bibliothek und eine mit Pine Script™ kompatible Engine |
 | 🔔 **Echte Alarme** | Push-Benachrichtigungen, auch wenn die App geschlossen ist |
 | 📱 **Wie eine native App** | Vollbild, haptisches Feedback, flüssige Animationen, keine Browserleisten |
 | 🔄 **Immer aktuell** | Bei jedem Öffnen bekommst du automatisch die neueste Version |
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.93.12 — Feiertagszeiten
+### 🆕 Neu in 1.93.13 — Komplette Systeme
+
+- 🧭 Fünf komplette Systeme: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse und Scalping Radar.
+- 🎯 Einstieg, Stop und Ziele im Chart, Ergebnisse immer sichtbar, Alarme auch bei geschlossener App. Vergangene Signale ändern sich nie.
+
+### Vorher in 1.93.12 — Feiertagszeiten
 
 - 🕰️ Deutsche, europäische und französische Indizes zeigen am ersten Tag nach Weihnachten und Neujahr die richtige Öffnungszeit.
 - ⚪ Platin und Palladium haben eigene Handelszeiten und Feiertage.
@@ -78,11 +83,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🧩 Tabellen und Indikatoren auf dem Preis werden nicht mehr abgeschnitten, wenn ein anderer Indikator im Bereich darunter liegt.
 - 🌍 Die Präsentationsseite hat neue Ansichten, mit dem Tag in 3D und der Erde der Sitzungen.
 
-### Vorher in 1.93.10 — 30 neue Indikatoren
+<details>
+<summary>Vorher in 1.93.10 — 30 neue Indikatoren</summary>
 
-- 📈 113 integrierte Indikatoren: Squeeze, Chandelier Exit, KAMA, automatische Trendlinien und Fibonacci, Währungsstärke, Trend über mehrere Zeiteinheiten und mehr.
+- 📈 118 integrierte Indikatoren: Squeeze, Chandelier Exit, KAMA, automatische Trendlinien und Fibonacci, Währungsstärke, Trend über mehrere Zeiteinheiten und mehr.
 - 🧩 Neue Gruppe Smart Money: Fair Value Gap, Order Block, BOS / CHoCH, Liquidität, Killzones, Angebot und Nachfrage.
 - 🛠️ Vortages- und Vorwochenniveaus, Pivots und Tagesveränderung nutzen jetzt den gerade abgeschlossenen Zeitraum; Skripte mit anderen Zeiteinheiten sind genauer.
+
+</details>
 
 <details>
 <summary>Vorher in 1.93.9 — Ein klareres helles Design</summary>
@@ -98,15 +106,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 📄 Unter Profil › Über gibt es jetzt auch Kündigung und Widerruf.
 - 👆 Risiken, Bedingungen, Kündigung, Datenschutz und Credits öffnen sofort die ganze Seite, direkt in der App.
-
-</details>
-
-<details>
-<summary>Vorher in 1.93.7 — Klarere Seiten, eine pro Thema</summary>
-
-- 📄 Neue kurze Seiten: Kündigung und Widerruf, Risikohinweis, Credits und Kontakt.
-- 🪐 Bedingungen und Datenschutz haben ein neues Layout mit animierter Szene und einem Inhaltsverzeichnis, das dem Lesen folgt. Der Text ist unverändert.
-- ✉️ Die Support-Adresse lässt sich mit einem Tipp kopieren.
 
 </details>
 
@@ -286,7 +285,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.12):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.13):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -339,7 +338,7 @@ Ja, mit einem NexusCharts-Konto: Watchlist, Zeichnungen, Indikatoren, Skripte, L
 |---|---|
 | ✅ | Watchlist, Live-Chart, Zeiteinheiten, Chart-Typen, eigene Farben |
 | ✅ | Zeichenwerkzeuge, Bar Replay, Chart-Hub, Layouts |
-| ✅ | 113 integrierte Indikatoren, Favoriten, Indikator-Einstellungen |
+| ✅ | 118 integrierte Indikatoren, Favoriten, Indikator-Einstellungen |
 | ✅ | Mit Pine Script™ kompatible Engine und Skript-Editor |
 | ✅ | Preisalarme mit Push-Benachrichtigungen |
 | ✅ | Dunkles und helles Design |
