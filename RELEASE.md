@@ -1,11 +1,9 @@
-# v1.93.8 — Legal pages, one tap away
-
-### Added
-- Cancelling and withdrawal is now listed in Profile › About.
+# v1.93.9 — A cleaner light theme
 
 ### Improved
-- Risk warning, Terms, Cancelling, Privacy and Credits open their full page straight away, inside the app.
+- The welcome, Terms and other legal pages use a true white background in the light theme, with crisper borders.
+- The arrows that scroll the cards on the welcome page are easier to see, in both themes.
+- A shorter footer.
 
 ### Fixed
-- The scene at the top of Terms and Privacy is visible when opened from the sign-in screen with the light theme saved.
-- The chart engine version shown in Profile › About is now correct.
+- A dark band could appear near the end of the welcome page in the light theme.

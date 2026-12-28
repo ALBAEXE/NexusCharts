@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.8-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.9-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.8 — Legal pages, one tap away
+### 🆕 New in 1.93.9 — A cleaner light theme
+
+- 🤍 True white background on the welcome and legal pages in the light theme, with crisper borders.
+- 👉 The arrows that scroll the cards are easier to see, in both themes.
+- 🧭 A shorter footer.
+
+### Previously in 1.93.8 — Legal pages, one tap away
 
 - 📄 Profile › About now lists Cancelling and withdrawal.
 - 👆 Risk warning, Terms, Cancelling, Privacy and Credits open their full page straight away, inside the app.
@@ -78,11 +84,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🪐 Terms and Privacy have a new layout, with an animated scene and an index that follows your reading. The text has not changed.
 - ✉️ The support address can be copied with one tap.
 
-### Previously in 1.93.6 — A tidier welcome page
+<details>
+<summary>Previously in 1.93.6 — A tidier welcome page</summary>
 
 - 🧭 New footer on the welcome, Terms and Privacy pages: smaller, foldable, in two columns.
 - 🎬 Each entry under Tools opens its live demo on the page.
 - 🌍 The Day in 3D and Session globe cards now show their animation.
+
+</details>
 
 <details>
 <summary>Previously in 1.93.3 — Lighter on data, just as live</summary>
@@ -98,14 +107,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📄 Terms and Privacy: the full text is right at the top, with a short summary below.
 - 🧭 The About page has one entry per topic, with no duplicates and matching icons.
 - 🙏 Credits now link to Dukascopy Bank SA, the source of part of the price history.
-
-</details>
-
-<details>
-<summary>Previously in 1.93.1 — Separate switches for price and indicator alerts</summary>
-
-- 🔔 Profile › Notifications now has two entries: price alerts and indicator alerts. Turn each one on or off on its own.
-- 💡 If indicator alerts are off, the indicator’s bell and the Alerts page tell you.
 
 </details>
 
@@ -284,7 +285,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.8):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.9):
 
 - **First number**: big changes.
 - **Middle number**: new features.

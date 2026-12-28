@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.93.8-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.93.9-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.93.8 — Pagine legali a un tocco
+### 🆕 Novità della 1.93.9 — Un tema chiaro più pulito
+
+- 🤍 Sfondo bianco vero nella presentazione e nelle pagine legali con il tema chiaro, e bordi più netti.
+- 👉 Le frecce che scorrono le schede si vedono meglio, nei due temi.
+- 🧭 Fondo pagina più corto.
+
+### In precedenza, nella 1.93.8 — Pagine legali a un tocco
 
 - 📄 In Profilo › Informazioni c’è anche Disdetta e recesso.
 - 👆 Rischi, Termini, Disdetta, Privacy e Crediti aprono subito la pagina intera, dentro l’app.
@@ -78,11 +84,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🪐 Termini e Privacy hanno una nuova veste, con una scena animata e un indice che segue la lettura. Il testo non è cambiato.
 - ✉️ L’indirizzo del supporto si copia con un tocco.
 
-### In precedenza, nella 1.93.6 — Una pagina di benvenuto più ordinata
+<details>
+<summary>In precedenza, nella 1.93.6 — Una pagina di benvenuto più ordinata</summary>
 
 - 🧭 Nuovo fondo pagina per presentazione, Termini e Privacy: più piccolo, apribile, su due colonne.
 - 🎬 Ogni voce di Strumenti apre la sua dimostrazione dal vivo nella pagina.
 - 🌍 Le schede Giornata in 3D e Terra delle sessioni ora mostrano la loro animazione.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.93.3 — Più leggera, sempre dal vivo</summary>
@@ -98,14 +107,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📄 Termini e Privacy: il testo completo è subito in alto, con un breve riassunto sotto.
 - 🧭 La pagina Informazioni ha una voce per argomento, senza doppioni e con le stesse icone.
 - 🙏 Nei Crediti c’è il link a Dukascopy Bank SA, da cui viene parte dello storico dei prezzi.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.93.1 — Alert di prezzo e degli indicatori, ognuno col suo interruttore</summary>
-
-- 🔔 In Profilo › Notifiche ora ci sono due voci: alert di prezzo e alert degli indicatori. Accendi o spegni ognuna per conto suo.
-- 💡 Se quelli degli indicatori sono spenti, te lo dicono la campanella dell’indicatore e la pagina Alert.
 
 </details>
 
@@ -284,7 +285,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.93.8):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.93.9):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

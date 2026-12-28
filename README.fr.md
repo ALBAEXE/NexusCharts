@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.8-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.9-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.93.8 — Pages légales à portée de main
+### 🆕 Nouveautés de la 1.93.9 — Un thème clair plus net
+
+- 🤍 Fond vraiment blanc sur l’accueil et les pages légales avec le thème clair, et bordures plus nettes.
+- 👉 Les flèches qui font défiler les fiches se voient mieux, dans les deux thèmes.
+- 🧭 Pied de page plus court.
+
+### Auparavant, dans la 1.93.8 — Pages légales à portée de main
 
 - 📄 Dans Profil › À propos, il y a aussi Résiliation et rétractation.
 - 👆 Risques, Conditions, Résiliation, Confidentialité et Crédits ouvrent tout de suite la page complète, dans l’app.
@@ -78,11 +84,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🪐 Conditions et Confidentialité ont une nouvelle présentation, avec une scène animée et un sommaire qui suit la lecture. Le texte n’a pas changé.
 - ✉️ L’adresse du support se copie d’un geste.
 
-### Auparavant, dans la 1.93.6 — Une page d’accueil plus ordonnée
+<details>
+<summary>Auparavant, dans la 1.93.6 — Une page d’accueil plus ordonnée</summary>
 
 - 🧭 Nouveau pied de page pour l’accueil, les Conditions et la Confidentialité : plus petit, dépliable, sur deux colonnes.
 - 🎬 Chaque entrée d’Outils ouvre sa démonstration en direct dans la page.
 - 🌍 Les fiches Journée en 3D et Terre des séances affichent maintenant leur animation.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.3 — Plus légère, toujours en direct</summary>
@@ -98,14 +107,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📄 Conditions et Confidentialité : le texte complet est tout en haut, avec un court résumé en dessous.
 - 🧭 La page À propos a une entrée par sujet, sans doublons et avec les mêmes icônes.
 - 🙏 Les Crédits renvoient vers Dukascopy Bank SA, d’où provient une partie de l’historique des prix.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.1 — Alertes de prix et d’indicateurs, chacune son interrupteur</summary>
-
-- 🔔 Dans Profil › Notifications, il y a désormais deux entrées : alertes de prix et alertes d’indicateurs. Activez ou désactivez chacune séparément.
-- 💡 Si celles d’indicateurs sont désactivées, la cloche de l’indicateur et la page Alertes vous le disent.
 
 </details>
 
@@ -284,7 +285,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.8) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.9) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
