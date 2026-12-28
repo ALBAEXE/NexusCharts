@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.93.2'
+const VERSION='1.93.3'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -9046,7 +9046,7 @@ else{q.then(once)
 setTimeout(once,2500)}}else once()}catch(e){once()}if(off&&navigator.sendBeacon){try{const b={dev:devId(),plat:presPlat(),ver:VERSION,off:true,nt:PRES.nt?1:0}
 if(h.Authorization)b.code=h.Authorization.replace(/^Bearer\s+/,'')
 if(h['X-Account'])b.acct=h['X-Account']
-navigator.sendBeacon(WORKER+'/hello',new Blob([JSON.stringify(b)],{type:'text/plain'}))}catch(e){}}}setInterval((()=>{if(!document.hidden)presSend(false)}),15e3)
+navigator.sendBeacon(WORKER+'/hello',new Blob([JSON.stringify(b)],{type:'text/plain'}))}catch(e){}}}setInterval((()=>{if(!document.hidden)presSend(false)}),6e4)
 document.addEventListener('visibilitychange',(()=>{presSend(document.hidden)}))
 window.addEventListener('pagehide',(()=>presSend(true)));(function(){const o=start
 start=function(){const r=o.apply(this,arguments)
@@ -12249,12 +12249,26 @@ INST.forEach((function(it){var s=symOf(it.name)
 if(s)(REV.m[s]=REV.m[s]||[]).push(it.name)}))}}catch(e){}return REV.m[sym]||[]}function cred(){try{if(FRIEND)return'c='+encodeURIComponent(FRIEND)+'&d='+encodeURIComponent(devId())}catch(e){}try{var at=window.NXACCT&&NXACCT()&&window.NXAuth&&NXAuth.token()
 if(at)return't='+encodeURIComponent(at)}catch(e){}return''}var S={off:0,ok:0,fails:0,ws:null,wsOk:0,last:{},lat:[],frames:0,raf:0,pend:{},retry:0,hideT:0,pingT:0,srv:0}
 window.NXData=S
-function usable(){return!!cred()&&Date.now()>S.off}async function nxCandles(sym,reso,from,to){var u=NXD+'/v2/candles?symbol='+sym+'&tf='+TFM[reso]+'&from='+Math.floor(+from||0)+'&to='+Math.floor(+to||Date.now())+(TFM[reso]==='1D'||TFM[reso]==='4H'?'&ny=1':'')+'&hist=1&'+cred()
-var r=await fetch(u,{cache:'no-store'})
+function usable(){return!!cred()&&Date.now()>S.off}function wsBars(sym,reso,from,to){var tf=TFM[reso],now=Date.now(),ws=S.ws
+if(!S.wc||!ws||ws.readyState!==1||to<now-3e3||!(from>now-SECS[reso]*59e3))return Promise.resolve(null)
+return new Promise((function(ok){var id=S.wn=(S.wn||0)+1,end=function(j){clearTimeout(tm)
+delete S.wq[id]
+ok(j&&j.candles?j:null)},tm=setTimeout((function(){if(++S.wf>=2)S.wc=0
+end(null)}),4e3)
+S.wq[id]=end
+try{ws.send(JSON.stringify({c:[sym,tf,Math.floor(from),id,tf==='1D'||tf==='4H'?1:0]}))}catch(e){end(null)}}))}function wsDrop(){S.wc=0
+S.wf=0
+var q=S.wq
+S.wq={}
+for(var k in q)try{q[k](null)}catch(e){}}S.wq={}
+S.wf=0
+async function nxCandles(sym,reso,from,to){var wj=await wsBars(sym,reso,+from||0,+to||Date.now())
+var u=NXD+'/v2/candles?symbol='+sym+'&tf='+TFM[reso]+'&from='+Math.floor(+from||0)+'&to='+Math.floor(+to||Date.now())+(TFM[reso]==='1D'||TFM[reso]==='4H'?'&ny=1':'')+'&hist=1&'+cred()
+var j=wj
+if(!j){var r=await fetch(u,{cache:'no-store'})
 if(!r.ok){var e=new Error('nexus '+r.status)
 e.status=r.status
-throw e}var j=await r.json()
-var out=(j.candles||[]).map((function(b){return{t:b[0]*1e3,o:b[1],h:b[2],l:b[3],c:b[4],v:b[5]||0}}))
+throw e}j=await r.json()}var out=(j.candles||[]).map((function(b){return{t:b[0]*1e3,o:b[1],h:b[2],l:b[3],c:b[4],v:b[5]||0}}))
 return TFM[reso]==='1D'?noSun(out):out}var NYF=null,NYM={}
 function nyKind(name){try{var r=NXReg.regOf(name)
 return!!(r&&r.cls!=='cry'&&r.cls!=='stk')}catch(e){return false}}function nyTDay(ms){var k=Math.floor(ms/36e5)
@@ -12315,7 +12329,10 @@ sub()
 clearInterval(S.pingT)
 S.pingT=setInterval((function(){try{ws.send('ping')}catch(e){}}),2e4)}
 ws.onmessage=function(ev){var m
-try{m=JSON.parse(ev.data)}catch(e){return}if(m&&m.type==='nx'){if(m.k==='mkx'){try{mktXset(m.m)}catch(e){}return}try{window.nxPush&&window.nxPush(m)}catch(e){}return}if(m&&m.mk){try{mktXset(m.mk)}catch(e){}}if(!m||!m.q)return
+try{m=JSON.parse(ev.data)}catch(e){return}if(m&&m.type==='nx'){if(m.k==='mkx'){try{mktXset(m.m)}catch(e){}return}try{window.nxPush&&window.nxPush(m)}catch(e){}return}if(m&&m.mk){try{mktXset(m.mk)}catch(e){}}if(m&&m.wc&&S.ws===ws){S.wc=1
+S.wf=0}if(m&&m.type==='c'){var cb=S.wq[m.id]
+if(cb){S.wf=0
+cb(m.j)}return}if(!m||!m.q)return
 var now=Date.now()
 S.wsOk=now
 if(m.type==='q'&&m.t){S.srv=m.t-now}for(var s in m.q){var x=m.q[s]
@@ -12327,11 +12344,13 @@ if(S.lat.length>300)S.lat.shift()}}if(!S.raf)S.raf=requestAnimationFrame(frame)}
 ws.onclose=ws.onerror=function(){if(S.ws!==ws)return
 S.ws=null
 clearInterval(S.pingT)
+wsDrop()
 later()}}function later(){if(document.hidden)return
 S.retry=Math.min(S.retry+1,6)
 setTimeout(open,Math.min(3e4,1e3*Math.pow(2,S.retry)))}function close(){clearInterval(S.pingT)
 var w=S.ws
 S.ws=null
+wsDrop()
 if(w){try{w.close()}catch(e){}}}document.addEventListener('visibilitychange',(function(){clearTimeout(S.hideT)
 if(document.hidden)S.hideT=setTimeout(close,3e4)
 else{S.retry=0

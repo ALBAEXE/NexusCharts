@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.93.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.93.2 — Übersichtlichere Über-Seite
+### 🆕 Neu in 1.93.3 — Sparsamer und weiterhin live
+
+- ⚡ Kerzen werden über die bereits offene Kursverbindung aktualisiert, mit deutlich weniger Anfragen.
+- 🔄 Bricht die Verbindung ab, wechselt die App von selbst zum gewohnten Weg.
+
+### Vorher in 1.93.2 — Übersichtlichere Über-Seite
 
 - 📄 Nutzungsbedingungen und Datenschutz: Der vollständige Text steht ganz oben, darunter eine kurze Zusammenfassung.
 - 🧭 Die Über-Seite hat einen Eintrag pro Thema, ohne Dopplungen und mit einheitlichen Symbolen.
@@ -78,12 +83,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔔 Unter Profil › Mitteilungen gibt es jetzt zwei Einträge: Preisalarme und Indikator-Alarme. Jeder lässt sich einzeln ein- und ausschalten.
 - 💡 Sind Indikator-Alarme aus, zeigen es dir die Glocke des Indikators und die Seite Alarme.
 
-### Vorher in 1.93.0 — Indikator-Alarme, auch bei geschlossener App
+<details>
+<summary>Vorher in 1.93.0 — Indikator-Alarme, auch bei geschlossener App</summary>
 
 - 🔔 Schalte mit der Glocke einen Alarm für einen Indikator ein: Er erreicht dein Telefon jetzt auch, wenn NexusCharts geschlossen ist.
 - 📌 Jeder Alarm bleibt auf seinem Symbol und seiner Zeiteinheit, auch wenn du den Chart wechselst oder den Indikator entfernst.
 - 🧩 Funktioniert auch mit deinen eigenen Skripten (alertcondition und alert).
 - 📋 Du findest sie auf der Seite Alarme zusammen mit den Preisalarmen: mit einem Tipp stoppen, neu starten oder löschen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.92.1 — Die Erde der Marktsitzungen</summary>
@@ -102,16 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🕐 Wische über die Stundenleiste, um dieselbe Stunde an allen Tagen aufleuchten zu lassen: Du siehst, wie stark sie sich sonst bewegt und wie oft sie gestiegen ist.
 - 🌍 Sydney, Tokio, London und New York sind einen Tipp entfernt, und du kannst einen einzelnen Wochentag ansehen.
 - 💎 Du findest ihn im Chart-Hub › Analyse. Er ist in Premium enthalten; alle können ihn live auf ihrem Markt drehen sehen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.90.0 — Lebendige Hintergründe hinter den Kerzen</summary>
-
-- 🌌 Elf bewegte Hintergründe in unserem Stil: Staub, Orbit, Horizont, Sterne, Finsternis, Saturn, Wellen, Aurora, Nebel, Galaxie und Loch. Du findest sie unter Chart-Darstellung › Hintergrund.
-- 🎚️ Wähle Farbe, Helligkeit und Bewegung. Die Kerzen bleiben immer im Vordergrund.
-- 🆓 Staub, Orbit und Horizont sind für alle kostenlos; die anderen acht sind in Advanced und Premium enthalten.
-- 🕯️ Die Seite Kerzen folgt jetzt deinem Chart-Typ, mit eigener Vorschau und passenden Reglern. Linie und Fläche haben ihre eigene Farbe.
 
 </details>
 
@@ -291,7 +289,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

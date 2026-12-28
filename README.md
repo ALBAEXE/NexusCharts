@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.3-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.2 — A clearer About page
+### 🆕 New in 1.93.3 — Lighter on data, just as live
+
+- ⚡ Candles are now refreshed through the live price connection that is already open, with far fewer requests.
+- 🔄 If the connection drops, the app goes back to the usual way by itself.
+
+### Previously in 1.93.2 — A clearer About page
 
 - 📄 Terms and Privacy: the full text is right at the top, with a short summary below.
 - 🧭 The About page has one entry per topic, with no duplicates and matching icons.
@@ -78,12 +83,15 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🔔 Profile › Notifications now has two entries: price alerts and indicator alerts. Turn each one on or off on its own.
 - 💡 If indicator alerts are off, the indicator’s bell and the Alerts page tell you.
 
-### Previously in 1.93.0 — Indicator alerts, even with the app closed
+<details>
+<summary>Previously in 1.93.0 — Indicator alerts, even with the app closed</summary>
 
 - 🔔 Turn on an alert on any indicator with the bell: it now reaches your phone even when NexusCharts is closed.
 - 📌 Each alert stays on its symbol and timeframe, even if you change chart or remove the indicator.
 - 🧩 It works with your own scripts too (alertcondition and alert).
 - 📋 Find them on the Alerts page together with price alerts: stop, restart or delete them in one tap.
+
+</details>
 
 <details>
 <summary>Previously in 1.92.1 — The Earth of the market sessions</summary>
@@ -102,16 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🕐 Slide along the hour bar to light up the same hour on every day, and see how much it usually moves and how often it closed higher.
 - 🌍 Sydney, Tokyo, London and New York are one tap away, and you can look at a single weekday.
 - 💎 Find it in Chart Hub › Analysis. It is part of Premium; everyone can see it turning live on their own market.
-
-</details>
-
-<details>
-<summary>Previously in 1.90.0 — Live backgrounds behind your candles</summary>
-
-- 🌌 Eleven moving backgrounds in our own style: Dust, Orbit, Horizon, Stars, Eclipse, Saturn, Waves, Aurora, Nebula, Galaxy and Black hole. Find them in Chart appearance › Background.
-- 🎚️ Choose the colour, the brightness and whether they move. Candles always stay in the foreground.
-- 🆓 Dust, Orbit and Horizon are free for everyone; the other eight come with Advanced and Premium.
-- 🕯️ The Candles page now follows the chart type you use, with its own preview and controls. Line and area have their own colour.
 
 </details>
 
@@ -290,7 +288,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.2):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.3):
 
 - **First number**: big changes.
 - **Middle number**: new features.

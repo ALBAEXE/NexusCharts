@@ -1,6 +1,5 @@
-# v1.93.2 — A clearer About page
+# v1.93.3 — Lighter on data, just as live
 
 ### Improved
-- Terms and Privacy: the full text is now right at the top, with a short summary below.
-- About page: one entry per topic, no duplicates, and the same icon inside each page.
-- Credits now link to Dukascopy Bank SA, the source of part of the price history.
+- Candles are refreshed through the live price connection that is already open, with far fewer requests.
+- If the connection drops or does not answer, the app goes back to the usual way by itself.

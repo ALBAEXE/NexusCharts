@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.3-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.93.2 — Page À propos plus claire
+### 🆕 Nouveautés de la 1.93.3 — Plus légère, toujours en direct
+
+- ⚡ Les bougies sont actualisées par la connexion des prix déjà ouverte, avec bien moins de requêtes.
+- 🔄 Si la connexion est coupée, l’app revient d’elle-même à la méthode habituelle.
+
+### Auparavant, dans la 1.93.2 — Page À propos plus claire
 
 - 📄 Conditions et Confidentialité : le texte complet est tout en haut, avec un court résumé en dessous.
 - 🧭 La page À propos a une entrée par sujet, sans doublons et avec les mêmes icônes.
@@ -78,12 +83,15 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🔔 Dans Profil › Notifications, il y a désormais deux entrées : alertes de prix et alertes d’indicateurs. Activez ou désactivez chacune séparément.
 - 💡 Si celles d’indicateurs sont désactivées, la cloche de l’indicateur et la page Alertes vous le disent.
 
-### Auparavant, dans la 1.93.0 — Alertes d’indicateurs, même app fermée
+<details>
+<summary>Auparavant, dans la 1.93.0 — Alertes d’indicateurs, même app fermée</summary>
 
 - 🔔 Activez une alerte sur un indicateur avec la cloche : elle arrive désormais sur votre téléphone même si NexusCharts est fermée.
 - 📌 Chaque alerte reste sur son symbole et son unité de temps, même si vous changez de graphique ou retirez l’indicateur.
 - 🧩 Elle fonctionne aussi avec vos propres scripts (alertcondition et alert).
 - 📋 Retrouvez-les dans la page Alertes avec celles de prix : arrêtez, relancez ou supprimez-les d’un geste.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.92.1 — La Terre des séances de marché</summary>
@@ -102,16 +110,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🕐 Glissez sur la barre des heures pour éclairer la même heure sur tous les jours : vous voyez combien elle bouge d’habitude et combien de fois elle a monté.
 - 🌍 Sydney, Tokyo, Londres et New York sont à un geste, et vous pouvez regarder un seul jour de la semaine.
 - 💎 Elle se trouve dans le Hub du graphique › Analyse. Elle est incluse dans Premium ; tout le monde peut la voir tourner en direct sur son marché.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.90.0 — Des fonds animés derrière les bougies</summary>
-
-- 🌌 Onze fonds en mouvement dans notre style : poussière, orbite, horizon, étoiles, éclipse, Saturne, vagues, aurore, nébuleuse, galaxie et trou noir. Ils sont dans Apparence du graphique › Fond.
-- 🎚️ Choisissez la couleur, la luminosité et le mouvement. Les bougies restent toujours au premier plan.
-- 🆓 Poussière, orbite et horizon sont gratuits pour tous ; les huit autres sont inclus dans Advanced et Premium.
-- 🕯️ La page Bougies suit maintenant le type de graphique utilisé, avec son aperçu et ses réglages. La ligne et l’aire ont leur propre couleur.
 
 </details>
 
@@ -290,7 +288,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.2) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.3) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
