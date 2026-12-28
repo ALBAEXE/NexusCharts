@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.6-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.3 — Lighter on data, just as live
+### 🆕 New in 1.93.6 — A tidier welcome page
+
+- 🧭 New footer on the welcome, Terms and Privacy pages: smaller, foldable, in two columns.
+- 🎬 Each entry under Tools opens its live demo on the page.
+- 🌍 The Day in 3D and Session globe cards now show their animation.
+
+### Previously in 1.93.3 — Lighter on data, just as live
 
 - ⚡ Candles are now refreshed through the live price connection that is already open, with far fewer requests.
 - 🔄 If the connection drops, the app goes back to the usual way by itself.
@@ -78,10 +84,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧭 The About page has one entry per topic, with no duplicates and matching icons.
 - 🙏 Credits now link to Dukascopy Bank SA, the source of part of the price history.
 
-### Previously in 1.93.1 — Separate switches for price and indicator alerts
+<details>
+<summary>Previously in 1.93.1 — Separate switches for price and indicator alerts</summary>
 
 - 🔔 Profile › Notifications now has two entries: price alerts and indicator alerts. Turn each one on or off on its own.
 - 💡 If indicator alerts are off, the indicator’s bell and the Alerts page tell you.
+
+</details>
 
 <details>
 <summary>Previously in 1.93.0 — Indicator alerts, even with the app closed</summary>
@@ -100,16 +109,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 💡 Sydney, Tokyo, London and New York light up in their colors when they are open, and an arc joins them when two are open together.
 - 🕐 Slide along the hours to watch day and night move around the world; each city shows its local time and how long until it opens or closes.
 - 🎁 Free on every plan.
-
-</details>
-
-<details>
-<summary>Previously in 1.91.0 — Your market’s day in 3D</summary>
-
-- 🏔️ Day in 3D: the last 5, 10 or 20 days become a landscape you turn with your finger. The higher the mountain, the more the market moved.
-- 🕐 Slide along the hour bar to light up the same hour on every day, and see how much it usually moves and how often it closed higher.
-- 🌍 Sydney, Tokyo, London and New York are one tap away, and you can look at a single weekday.
-- 💎 Find it in Chart Hub › Analysis. It is part of Premium; everyone can see it turning live on their own market.
 
 </details>
 
@@ -288,7 +287,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.3):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.6):
 
 - **First number**: big changes.
 - **Middle number**: new features.

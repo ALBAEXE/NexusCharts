@@ -1,5 +1,10 @@
-# v1.93.3 — Lighter on data, just as live
+# v1.93.6 — A tidier welcome page
 
 ### Improved
-- Candles are refreshed through the live price connection that is already open, with far fewer requests.
-- If the connection drops or does not answer, the app goes back to the usual way by itself.
+- New footer on the welcome, Terms and Privacy pages: smaller, foldable, in two columns.
+- Each entry under Tools opens its live demo on the page.
+- Cancellation and withdrawal can be reached directly from the footer.
+- Questions open and close smoothly, without the page jumping.
+
+### Fixed
+- The Day in 3D and Session globe cards now show their animation.

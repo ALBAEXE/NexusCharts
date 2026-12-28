@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.3-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.6-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.93.3 — Más ligera, siempre en directo
+### 🆕 Novedades de la 1.93.6 — Una página de bienvenida más ordenada
+
+- 🧭 Nuevo pie de página en la bienvenida, los Términos y la Privacidad: más pequeño, desplegable y en dos columnas.
+- 🎬 Cada entrada de Herramientas abre su demostración en directo en la página.
+- 🌍 Las fichas Día en 3D y Tierra de las sesiones ya muestran su animación.
+
+### Anteriormente, en la 1.93.3 — Más ligera, siempre en directo
 
 - ⚡ Las velas se actualizan por la conexión de precios que ya está abierta, con muchas menos peticiones.
 - 🔄 Si la conexión se corta, la app vuelve sola al método habitual.
@@ -78,10 +84,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 🧭 La página Acerca de tiene una entrada por tema, sin duplicados y con los mismos iconos.
 - 🙏 En los Créditos está el enlace a Dukascopy Bank SA, de donde procede parte del historial de precios.
 
-### Anteriormente, en la 1.93.1 — Alertas de precio y de indicadores, cada una con su interruptor
+<details>
+<summary>Anteriormente, en la 1.93.1 — Alertas de precio y de indicadores, cada una con su interruptor</summary>
 
 - 🔔 En Perfil › Notificaciones ahora hay dos opciones: alertas de precio y alertas de indicadores. Activa o desactiva cada una por separado.
 - 💡 Si las de indicadores están desactivadas, te lo dicen la campana del indicador y la página Alertas.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.93.0 — Alertas de indicadores, también con la app cerrada</summary>
@@ -100,16 +109,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 💡 Sídney, Tokio, Londres y Nueva York se encienden con sus colores cuando están abiertas, y un arco las une cuando dos están abiertas a la vez.
 - 🕐 Desliza por las horas para ver el día y la noche recorrer el mundo; cada ciudad muestra su hora local y cuánto falta para que abra o cierre.
 - 🎁 Gratis en todos los planes.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.91.0 — El día de tu mercado en 3D</summary>
-
-- 🏔️ Día en 3D: los últimos 5, 10 o 20 días se convierten en un paisaje que giras con el dedo. Cuanto más alta la montaña, más se movió el mercado.
-- 🕐 Desliza por la barra de horas para iluminar la misma hora en todos los días: ves cuánto se mueve normalmente y cuántas veces subió.
-- 🌍 Sídney, Tokio, Londres y Nueva York están a un toque, y puedes mirar un solo día de la semana.
-- 💎 Está en el Hub del gráfico › Análisis. Está incluido en Premium; todos pueden verlo girar en vivo en su mercado.
 
 </details>
 
@@ -288,7 +287,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.3):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.6):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.
