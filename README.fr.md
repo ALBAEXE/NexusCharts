@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.10-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.11-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.93.10 — 30 nouveaux indicateurs
+### 🆕 Nouveautés de la 1.93.11 — Des aperçus qui montrent l’indicateur
+
+- 👁️ Les aperçus des indicateurs, petits et grands, s’ouvrent sur une partie du graphique où l’indicateur est à l’œuvre.
+- 🧩 Les tableaux et les indicateurs sur le prix ne sont plus coupés quand un autre indicateur occupe un panneau en dessous.
+- 🌍 La page de présentation a de nouveaux écrans, avec la Journée en 3D et la Terre des séances.
+
+### Auparavant, dans la 1.93.10 — 30 nouveaux indicateurs
 
 - 📈 113 indicateurs intégrés : Squeeze, Chandelier Exit, KAMA, lignes de tendance et Fibonacci automatiques, force des devises, tendance multi-unités et plus.
 - 🧩 Nouveau groupe Smart Money : Fair Value Gap, Order Block, BOS / CHoCH, liquidité, killzones, offre et demande.
@@ -79,10 +85,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 👉 Les flèches qui font défiler les fiches se voient mieux, dans les deux thèmes.
 - 🧭 Pied de page plus court.
 
-### Auparavant, dans la 1.93.8 — Pages légales à portée de main
+<details>
+<summary>Auparavant, dans la 1.93.8 — Pages légales à portée de main</summary>
 
 - 📄 Dans Profil › À propos, il y a aussi Résiliation et rétractation.
 - 👆 Risques, Conditions, Résiliation, Confidentialité et Crédits ouvrent tout de suite la page complète, dans l’app.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.7 — Des pages plus claires, une par sujet</summary>
@@ -99,14 +108,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧭 Nouveau pied de page pour l’accueil, les Conditions et la Confidentialité : plus petit, dépliable, sur deux colonnes.
 - 🎬 Chaque entrée d’Outils ouvre sa démonstration en direct dans la page.
 - 🌍 Les fiches Journée en 3D et Terre des séances affichent maintenant leur animation.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.3 — Plus légère, toujours en direct</summary>
-
-- ⚡ Les bougies sont actualisées par la connexion des prix déjà ouverte, avec bien moins de requêtes.
-- 🔄 Si la connexion est coupée, l’app revient d’elle-même à la méthode habituelle.
 
 </details>
 
@@ -285,7 +286,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.10) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.11) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

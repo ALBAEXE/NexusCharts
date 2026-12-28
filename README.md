@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.10-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.11-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.10 — 30 new indicators
+### 🆕 New in 1.93.11 — Previews that show the indicator
+
+- 👁️ Indicator previews, small and large, now open on a part of the chart where the indicator is at work.
+- 🧩 Tables and price indicators are no longer cut off when another indicator is in a panel below.
+- 🌍 The presentation page has new screens, with the Day in 3D and the Session globe.
+
+### Previously in 1.93.10 — 30 new indicators
 
 - 📈 113 built-in indicators: Squeeze, Chandelier Exit, KAMA, auto trendlines, auto Fibonacci, currency strength, multi-timeframe trend and more.
 - 🧩 New Smart Money group: Fair Value Gap, Order Block, BOS / CHoCH, liquidity, killzones, supply and demand.
@@ -79,10 +85,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 👉 The arrows that scroll the cards are easier to see, in both themes.
 - 🧭 A shorter footer.
 
-### Previously in 1.93.8 — Legal pages, one tap away
+<details>
+<summary>Previously in 1.93.8 — Legal pages, one tap away</summary>
 
 - 📄 Profile › About now lists Cancelling and withdrawal.
 - 👆 Risk warning, Terms, Cancelling, Privacy and Credits open their full page straight away, inside the app.
+
+</details>
 
 <details>
 <summary>Previously in 1.93.7 — Clearer pages, one topic each</summary>
@@ -99,14 +108,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🧭 New footer on the welcome, Terms and Privacy pages: smaller, foldable, in two columns.
 - 🎬 Each entry under Tools opens its live demo on the page.
 - 🌍 The Day in 3D and Session globe cards now show their animation.
-
-</details>
-
-<details>
-<summary>Previously in 1.93.3 — Lighter on data, just as live</summary>
-
-- ⚡ Candles are now refreshed through the live price connection that is already open, with far fewer requests.
-- 🔄 If the connection drops, the app goes back to the usual way by itself.
 
 </details>
 
@@ -285,7 +286,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.10):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.11):
 
 - **First number**: big changes.
 - **Middle number**: new features.
