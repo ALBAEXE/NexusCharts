@@ -1,0 +1,4 @@
+# Pages are served exactly as published: nothing added on the way.
+/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
