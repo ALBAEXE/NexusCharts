@@ -1,4 +1,25 @@
 # Pages are served exactly as published: nothing added on the way.
-/*
+/
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/terms
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/privacy
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/cancel
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/contact
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/risk
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/credits
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/land/page
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate, no-transform
