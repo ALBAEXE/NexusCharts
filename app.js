@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.93.11'
+const VERSION='1.93.12'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2576,6 +2576,7 @@ if(cat==='fx')return'fx'
 if(cat==='stk')return'stk'
 const b=it?info(it).b:''
 if(/^(DXY|USDX)/.test(b))return'fx'
+if(/^(XPT|XPD)/.test(b))return'pt'
 if(/^(XCU|COPPER)/.test(b))return'cu'
 if(/^(UKOIL|XBR|BRENT)/.test(b))return'br'
 if(/^(USOIL|XTI|WTI|OIL|XNG|NGAS)/.test(b))return'oil'
@@ -2596,7 +2597,8 @@ const nth=(m,w,n)=>{const f=U(m,1)
 return f+((w-wd(f)+7)%7+(n-1)*7)*D},last=(m,w)=>{const f=Date.UTC(y,m,0)
 return f-(wd(f)-w+7)%7*D}
 const add=(t,n,g,v)=>{const o=M[K(t)]||(M[K(t)]={n})
-g.split(' ').forEach((k=>{if(o[k]===undefined)o[k]=v}))}
+g.split(' ').forEach((k=>{if(o[k]===undefined)o[k]=v
+if(k==='daily'&&o.pt===undefined)o.pt=v}))}
 const obs=t=>wd(t)===6?t-D:wd(t)===0?t+D:t,uk=t=>wd(t)===6?t+2*D:wd(t)===0?t+D:t
 const c=Math.floor(y/100),g=y%19,h=(c-Math.floor(c/4)-Math.floor((8*c+13)/25)+19*g+15)%30,i=h-Math.floor(h/28)*(1-Math.floor(29/(h+1))*Math.floor((21-g)/11)),j=(y+Math.floor(y/4)+i+2-c+Math.floor(c/4))%7,l=i-j,em=3+Math.floor((l+40)/44),E=U(em,l+28-31*Math.floor(em/4))
 const US='daily oil br us',EU='de fr uk',H1=13*60
@@ -2643,6 +2645,7 @@ if(xw===6)add(xe,'xmas','daily oil br us stk',0)
 if(xw===0)add(x+D,'xmas','daily oil br us stk',0)
 add(xe,'xeve','stk',12*60)
 add(xe,'xeve','us',H1+15)
+add(xe,'xeve','pt',12*60+45)
 add(xe,'xeve','daily',H1+45)
 add(xe,'xeve','oil br',13*60+30)
 add(xe,'xeve','de',0)
@@ -2652,17 +2655,21 @@ const lb=t=>{while(wd(t)===0||wd(t)===6)t-=D
 return t}
 add(lb(xe),'xeve','au',-90)
 const bx=uk(U(12,26))
-add(xw===6?bx+0:xw===0?x+2*D:bx,'box','uk au cu',0)
-if(xw===6||xw===0)add(xw===6?x+3*D:x+D,'box','uk au cu',0)
+add(xw===6?bx+0:xw===0?x+2*D:bx,'box','uk au cu pt',0)
+if(xw===6||xw===0)add(xw===6?x+3*D:x+D,'box','uk au cu pt',0)
 const ne=U(12,31)
 add(ne,'nye','de',0)
 add(ne,'nye','fr',7*60)
 add(ne,'nye','uk',7*60+50)
 add(lb(ne),'nye','au',-90);[xe,ne].forEach((t=>{const v=t-D,w=wd(v)
 if(w>0&&w<5)add(v,'preh','de',16*60)}))
+const ro=t=>{do{t+=D}while(wd(t)===0||wd(t)===6)
+return t};[[ro(ny),'ny'],[ro(x),'xmas']].forEach((([t,n])=>{add(t,n,'deo',-285)
+add(t,n,'fro',120)}))
 return CALY[y]=M}function mktCal(kind,y,mo,d){const k=y+'-'+String(mo).padStart(2,'0')+'-'+String(d).padStart(2,'0'),o=calYear(y)[k]
 if(!o)return null
-if(kind==='au'&&o.auo!==undefined&&o.au===undefined)return{k,n:o.n,c:17*60,o:o.auo}
+const ao=o[kind+'o']
+if(ao!==undefined&&o[kind]===undefined)return{k,n:o.n,c:17*60,o:ao}
 return o[kind]!==undefined?{k,n:o.n,c:o[kind]}:null}function mktHol(kind,p){if(!p.y||kind==='always')return null
 if(kind!=='stk'&&p.h>=17){const t=new Date(Date.UTC(p.y,p.mo-1,p.d+1))
 return mktCal(kind,t.getUTCFullYear(),t.getUTCMonth()+1,t.getUTCDate())}return mktCal(kind,p.y,p.mo,p.d)}function nyDay(p){return p.y?p.y+'-'+String(p.mo).padStart(2,'0')+'-'+String(p.d).padStart(2,'0'):''}function stkHol(p){const h=mktHol('stk',p)

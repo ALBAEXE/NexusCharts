@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.11-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.12-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.93.11 — Des aperçus qui montrent l’indicateur
+### 🆕 Nouveautés de la 1.93.12 — Horaires des jours fériés
+
+- 🕰️ Les indices allemand, européen et français affichent la bonne heure d’ouverture le premier jour après Noël et le Jour de l’an.
+- ⚪ Le platine et le palladium ont leurs propres horaires et jours fériés.
+
+### Auparavant, dans la 1.93.11 — Des aperçus qui montrent l’indicateur
 
 - 👁️ Les aperçus des indicateurs, petits et grands, s’ouvrent sur une partie du graphique où l’indicateur est à l’œuvre.
 - 🧩 Les tableaux et les indicateurs sur le prix ne sont plus coupés quand un autre indicateur occupe un panneau en dessous.
@@ -79,11 +84,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🧩 Nouveau groupe Smart Money : Fair Value Gap, Order Block, BOS / CHoCH, liquidité, killzones, offre et demande.
 - 🛠️ Les niveaux du jour et de la semaine précédents, les pivots et la variation du jour utilisent maintenant la période qui vient de se clôturer ; les scripts qui lisent d’autres unités de temps sont plus précis.
 
-### Auparavant, dans la 1.93.9 — Un thème clair plus net
+<details>
+<summary>Auparavant, dans la 1.93.9 — Un thème clair plus net</summary>
 
 - 🤍 Fond vraiment blanc sur l’accueil et les pages légales avec le thème clair, et bordures plus nettes.
 - 👉 Les flèches qui font défiler les fiches se voient mieux, dans les deux thèmes.
 - 🧭 Pied de page plus court.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.8 — Pages légales à portée de main</summary>
@@ -99,15 +107,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📄 Nouvelles pages courtes : Résiliation et rétractation, Avertissement sur les risques, Crédits et Contact.
 - 🪐 Conditions et Confidentialité ont une nouvelle présentation, avec une scène animée et un sommaire qui suit la lecture. Le texte n’a pas changé.
 - ✉️ L’adresse du support se copie d’un geste.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.6 — Une page d’accueil plus ordonnée</summary>
-
-- 🧭 Nouveau pied de page pour l’accueil, les Conditions et la Confidentialité : plus petit, dépliable, sur deux colonnes.
-- 🎬 Chaque entrée d’Outils ouvre sa démonstration en direct dans la page.
-- 🌍 Les fiches Journée en 3D et Terre des séances affichent maintenant leur animation.
 
 </details>
 
@@ -286,7 +285,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.11) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.12) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
