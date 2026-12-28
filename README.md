@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.9-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.10-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 | | |
 |---|---|
 | ⚡ **Live prices** | Prices stream live from our own data server, often several times per second |
-| 📈 **83 indicators + your scripts** | Built-in library and a Pine Script™-compatible engine |
+| 📈 **113 indicators + your scripts** | Built-in library and a Pine Script™-compatible engine |
 | 🔔 **Real alerts** | Push notifications even when the app is closed |
 | 📱 **Native feel** | Full screen, haptic feedback, smooth animations, no browser bars |
 | 🔄 **Always updated** | Every time you open it you get the latest version automatically |
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.9 — A cleaner light theme
+### 🆕 New in 1.93.10 — 30 new indicators
+
+- 📈 113 built-in indicators: Squeeze, Chandelier Exit, KAMA, auto trendlines, auto Fibonacci, currency strength, multi-timeframe trend and more.
+- 🧩 New Smart Money group: Fair Value Gap, Order Block, BOS / CHoCH, liquidity, killzones, supply and demand.
+- 🛠️ Previous day and week levels, pivots and daily change now use the period that has just closed; scripts that read other timeframes are more accurate.
+
+### Previously in 1.93.9 — A cleaner light theme
 
 - 🤍 True white background on the welcome and legal pages in the light theme, with crisper borders.
 - 👉 The arrows that scroll the cards are easier to see, in both themes.
@@ -78,11 +84,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📄 Profile › About now lists Cancelling and withdrawal.
 - 👆 Risk warning, Terms, Cancelling, Privacy and Credits open their full page straight away, inside the app.
 
-### Previously in 1.93.7 — Clearer pages, one topic each
+<details>
+<summary>Previously in 1.93.7 — Clearer pages, one topic each</summary>
 
 - 📄 New short pages: Cancelling and withdrawal, Risk warning, Credits and Contact.
 - 🪐 Terms and Privacy have a new layout, with an animated scene and an index that follows your reading. The text has not changed.
 - ✉️ The support address can be copied with one tap.
+
+</details>
 
 <details>
 <summary>Previously in 1.93.6 — A tidier welcome page</summary>
@@ -98,15 +107,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - ⚡ Candles are now refreshed through the live price connection that is already open, with far fewer requests.
 - 🔄 If the connection drops, the app goes back to the usual way by itself.
-
-</details>
-
-<details>
-<summary>Previously in 1.93.2 — A clearer About page</summary>
-
-- 📄 Terms and Privacy: the full text is right at the top, with a short summary below.
-- 🧭 The About page has one entry per topic, with no duplicates and matching icons.
-- 🙏 Credits now link to Dukascopy Bank SA, the source of part of the price history.
 
 </details>
 
@@ -285,7 +285,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.9):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.10):
 
 - **First number**: big changes.
 - **Middle number**: new features.
@@ -338,7 +338,7 @@ Yes, with a NexusCharts account: watchlists, drawings, indicators, scripts, layo
 |---|---|
 | ✅ | Watchlist, live chart, timeframes, chart types, custom colors |
 | ✅ | Drawing tools, Bar Replay, Chart Hub, layouts |
-| ✅ | 83 built-in indicators, favorites, indicator settings |
+| ✅ | 113 built-in indicators, favorites, indicator settings |
 | ✅ | Pine Script™-compatible engine and script editor |
 | ✅ | Price alerts with push notifications |
 | ✅ | 5 languages (German added in 0.44.0), dark and light theme |

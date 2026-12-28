@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.9-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.10-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -59,7 +59,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 | | |
 |---|---|
 | ⚡ **Prix en direct** | Les prix arrivent en direct depuis notre serveur de données, souvent plusieurs fois par seconde |
-| 📈 **83 indicateurs + tes scripts** | Bibliothèque intégrée et un moteur compatible Pine Script™ |
+| 📈 **113 indicateurs + tes scripts** | Bibliothèque intégrée et un moteur compatible Pine Script™ |
 | 🔔 **De vraies alertes** | Notifications push même quand l'app est fermée |
 | 📱 **Comme une vraie app** | Plein écran, vibration au toucher, animations fluides, pas de barres du navigateur |
 | 🔄 **Toujours à jour** | À chaque ouverture tu as la dernière version, automatiquement |
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.93.9 — Un thème clair plus net
+### 🆕 Nouveautés de la 1.93.10 — 30 nouveaux indicateurs
+
+- 📈 113 indicateurs intégrés : Squeeze, Chandelier Exit, KAMA, lignes de tendance et Fibonacci automatiques, force des devises, tendance multi-unités et plus.
+- 🧩 Nouveau groupe Smart Money : Fair Value Gap, Order Block, BOS / CHoCH, liquidité, killzones, offre et demande.
+- 🛠️ Les niveaux du jour et de la semaine précédents, les pivots et la variation du jour utilisent maintenant la période qui vient de se clôturer ; les scripts qui lisent d’autres unités de temps sont plus précis.
+
+### Auparavant, dans la 1.93.9 — Un thème clair plus net
 
 - 🤍 Fond vraiment blanc sur l’accueil et les pages légales avec le thème clair, et bordures plus nettes.
 - 👉 Les flèches qui font défiler les fiches se voient mieux, dans les deux thèmes.
@@ -78,11 +84,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📄 Dans Profil › À propos, il y a aussi Résiliation et rétractation.
 - 👆 Risques, Conditions, Résiliation, Confidentialité et Crédits ouvrent tout de suite la page complète, dans l’app.
 
-### Auparavant, dans la 1.93.7 — Des pages plus claires, une par sujet
+<details>
+<summary>Auparavant, dans la 1.93.7 — Des pages plus claires, une par sujet</summary>
 
 - 📄 Nouvelles pages courtes : Résiliation et rétractation, Avertissement sur les risques, Crédits et Contact.
 - 🪐 Conditions et Confidentialité ont une nouvelle présentation, avec une scène animée et un sommaire qui suit la lecture. Le texte n’a pas changé.
 - ✉️ L’adresse du support se copie d’un geste.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.6 — Une page d’accueil plus ordonnée</summary>
@@ -98,15 +107,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - ⚡ Les bougies sont actualisées par la connexion des prix déjà ouverte, avec bien moins de requêtes.
 - 🔄 Si la connexion est coupée, l’app revient d’elle-même à la méthode habituelle.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.2 — Page À propos plus claire</summary>
-
-- 📄 Conditions et Confidentialité : le texte complet est tout en haut, avec un court résumé en dessous.
-- 🧭 La page À propos a une entrée par sujet, sans doublons et avec les mêmes icônes.
-- 🙏 Les Crédits renvoient vers Dukascopy Bank SA, d’où provient une partie de l’historique des prix.
 
 </details>
 
@@ -285,7 +285,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.9) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.10) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
@@ -338,7 +338,7 @@ Oui, avec un compte NexusCharts : watchlist, dessins, indicateurs, scripts, mise
 |---|---|
 | ✅ | Watchlist, graphique en direct, unités de temps, types de graphique, couleurs personnalisées |
 | ✅ | Outils de dessin, Bar Replay, Hub du graphique, mises en page |
-| ✅ | 83 indicateurs intégrés, favoris, réglages des indicateurs |
+| ✅ | 113 indicateurs intégrés, favoris, réglages des indicateurs |
 | ✅ | Moteur compatible Pine Script™ et éditeur de scripts |
 | ✅ | Alertes de prix avec notifications push |
 | ✅ | 5 langues (allemand depuis la 0.44.0), thème sombre et clair |

@@ -1,9 +1,5 @@
-# v1.93.9 — A cleaner light theme
+# v1.93.10 — 30 new indicators
 
-### Improved
-- The welcome, Terms and other legal pages use a true white background in the light theme, with crisper borders.
-- The arrows that scroll the cards on the welcome page are easier to see, in both themes.
-- A shorter footer.
-
-### Fixed
-- A dark band could appear near the end of the welcome page in the light theme.
+- 113 built-in indicators: Squeeze, Chandelier Exit, KAMA, auto trendlines, auto Fibonacci, currency strength, multi-timeframe trend and more.
+- New Smart Money group: Fair Value Gap, Order Block, BOS / CHoCH, liquidity, killzones, supply and demand.
+- Previous day and week levels, pivots and daily change now use the period that has just closed. Scripts that read other timeframes are more accurate.
