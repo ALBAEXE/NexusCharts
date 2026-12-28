@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.93.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.7-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.93.6 — Eine aufgeräumtere Startseite
+### 🆕 Neu in 1.93.7 — Klarere Seiten, eine pro Thema
+
+- 📄 Neue kurze Seiten: Kündigung und Widerruf, Risikohinweis, Credits und Kontakt.
+- 🪐 Bedingungen und Datenschutz haben ein neues Layout mit animierter Szene und einem Inhaltsverzeichnis, das dem Lesen folgt. Der Text ist unverändert.
+- ✉️ Die Support-Adresse lässt sich mit einem Tipp kopieren.
+
+### Vorher in 1.93.6 — Eine aufgeräumtere Startseite
 
 - 🧭 Neue Fußzeile für Startseite, Bedingungen und Datenschutz: kleiner, aufklappbar, zweispaltig.
 - 🎬 Jeder Eintrag unter Werkzeuge öffnet seine Live-Vorführung auf der Seite.
@@ -78,11 +84,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - ⚡ Kerzen werden über die bereits offene Kursverbindung aktualisiert, mit deutlich weniger Anfragen.
 - 🔄 Bricht die Verbindung ab, wechselt die App von selbst zum gewohnten Weg.
 
-### Vorher in 1.93.2 — Übersichtlichere Über-Seite
+<details>
+<summary>Vorher in 1.93.2 — Übersichtlichere Über-Seite</summary>
 
 - 📄 Nutzungsbedingungen und Datenschutz: Der vollständige Text steht ganz oben, darunter eine kurze Zusammenfassung.
 - 🧭 Die Über-Seite hat einen Eintrag pro Thema, ohne Dopplungen und mit einheitlichen Symbolen.
 - 🙏 Die Danksagungen verlinken auf Dukascopy Bank SA, von der ein Teil der Preishistorie stammt.
+
+</details>
 
 <details>
 <summary>Vorher in 1.93.1 — Preis- und Indikator-Alarme mit eigenem Schalter</summary>
@@ -99,16 +108,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📌 Jeder Alarm bleibt auf seinem Symbol und seiner Zeiteinheit, auch wenn du den Chart wechselst oder den Indikator entfernst.
 - 🧩 Funktioniert auch mit deinen eigenen Skripten (alertcondition und alert).
 - 📋 Du findest sie auf der Seite Alarme zusammen mit den Preisalarmen: mit einem Tipp stoppen, neu starten oder löschen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.92.1 — Die Erde der Marktsitzungen</summary>
-
-- 🌍 Erde der Sitzungen: Tippe im Profil auf das Panel Sitzungen, und eine 3D-Erde öffnet sich, beleuchtet nach dem echten Stand der Sonne.
-- 💡 Sydney, Tokio, London und New York leuchten in ihren Farben, wenn sie offen sind, und ein Bogen verbindet sie, wenn zwei zugleich offen sind.
-- 🕐 Wische durch die Stunden und sieh Tag und Nacht um die Welt wandern; jede Stadt zeigt ihre Ortszeit und die Zeit bis zur Öffnung oder Schließung.
-- 🎁 Kostenlos in allen Plänen.
 
 </details>
 
@@ -288,7 +287,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.6):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.7):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

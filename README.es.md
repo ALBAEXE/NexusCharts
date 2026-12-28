@@ -9,7 +9,7 @@ Una app de gráficos rápida y bonita para iPhone, Android y ordenador, con un d
 
 [English](README.md) · [Italiano](README.it.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.6-d9a441?style=for-the-badge)](../../releases)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.93.7-d9a441?style=for-the-badge)](../../releases)
 ![Plataforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordenador-web%20app-2962ff?style=for-the-badge)
 ![Idiomas](https://img.shields.io/badge/idiomas-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Precio](https://img.shields.io/badge/instalaci%C3%B3n-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 
 > 📝 Las novedades de cada versión están en la página [Releases](../../releases).
 
-### 🆕 Novedades de la 1.93.6 — Una página de bienvenida más ordenada
+### 🆕 Novedades de la 1.93.7 — Páginas más claras, una por tema
+
+- 📄 Nuevas páginas breves: Cancelación y desistimiento, Advertencia de riesgo, Créditos y Contacto.
+- 🪐 Términos y Privacidad estrenan diseño, con una escena animada y un índice que sigue la lectura. El texto no ha cambiado.
+- ✉️ La dirección de soporte se copia con un toque.
+
+### Anteriormente, en la 1.93.6 — Una página de bienvenida más ordenada
 
 - 🧭 Nuevo pie de página en la bienvenida, los Términos y la Privacidad: más pequeño, desplegable y en dos columnas.
 - 🎬 Cada entrada de Herramientas abre su demostración en directo en la página.
@@ -78,11 +84,14 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - ⚡ Las velas se actualizan por la conexión de precios que ya está abierta, con muchas menos peticiones.
 - 🔄 Si la conexión se corta, la app vuelve sola al método habitual.
 
-### Anteriormente, en la 1.93.2 — Página Acerca de más clara
+<details>
+<summary>Anteriormente, en la 1.93.2 — Página Acerca de más clara</summary>
 
 - 📄 Términos y Privacidad: el texto completo está arriba, con un breve resumen debajo.
 - 🧭 La página Acerca de tiene una entrada por tema, sin duplicados y con los mismos iconos.
 - 🙏 En los Créditos está el enlace a Dukascopy Bank SA, de donde procede parte del historial de precios.
+
+</details>
 
 <details>
 <summary>Anteriormente, en la 1.93.1 — Alertas de precio y de indicadores, cada una con su interruptor</summary>
@@ -99,16 +108,6 @@ Está pensada para traders que quieren **gráficos limpios, precios en tiempo re
 - 📌 Cada alerta se queda en su símbolo y marco temporal, aunque cambies de gráfico o quites el indicador.
 - 🧩 Funciona también con tus scripts (alertcondition y alert).
 - 📋 Están en la página Alertas junto a las de precio: las detienes, reactivas o eliminas con un toque.
-
-</details>
-
-<details>
-<summary>Anteriormente, en la 1.92.1 — La Tierra de las sesiones de mercado</summary>
-
-- 🌍 Tierra de las sesiones: toca el panel Sesiones en tu perfil y se abre una Tierra en 3D, iluminada por la posición real del sol.
-- 💡 Sídney, Tokio, Londres y Nueva York se encienden con sus colores cuando están abiertas, y un arco las une cuando dos están abiertas a la vez.
-- 🕐 Desliza por las horas para ver el día y la noche recorrer el mundo; cada ciudad muestra su hora local y cuánto falta para que abra o cierre.
-- 🎁 Gratis en todos los planes.
 
 </details>
 
@@ -287,7 +286,7 @@ A partir de ahí la app te deja entrar sola. Si cambias de teléfono, entra con 
 
 ## 🔢 Números de versión
 
-Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.6):
+Las versiones tienen tres números, **MAYOR.MENOR.CORRECCIÓN** (por ejemplo 1.93.7):
 
 - **Primer número**: cambios grandes.
 - **Número central**: funciones nuevas.

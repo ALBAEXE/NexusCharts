@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.6-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.7-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.93.6 — A tidier welcome page
+### 🆕 New in 1.93.7 — Clearer pages, one topic each
+
+- 📄 New short pages: Cancelling and withdrawal, Risk warning, Credits and Contact.
+- 🪐 Terms and Privacy have a new layout, with an animated scene and an index that follows your reading. The text has not changed.
+- ✉️ The support address can be copied with one tap.
+
+### Previously in 1.93.6 — A tidier welcome page
 
 - 🧭 New footer on the welcome, Terms and Privacy pages: smaller, foldable, in two columns.
 - 🎬 Each entry under Tools opens its live demo on the page.
@@ -78,11 +84,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - ⚡ Candles are now refreshed through the live price connection that is already open, with far fewer requests.
 - 🔄 If the connection drops, the app goes back to the usual way by itself.
 
-### Previously in 1.93.2 — A clearer About page
+<details>
+<summary>Previously in 1.93.2 — A clearer About page</summary>
 
 - 📄 Terms and Privacy: the full text is right at the top, with a short summary below.
 - 🧭 The About page has one entry per topic, with no duplicates and matching icons.
 - 🙏 Credits now link to Dukascopy Bank SA, the source of part of the price history.
+
+</details>
 
 <details>
 <summary>Previously in 1.93.1 — Separate switches for price and indicator alerts</summary>
@@ -99,16 +108,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📌 Each alert stays on its symbol and timeframe, even if you change chart or remove the indicator.
 - 🧩 It works with your own scripts too (alertcondition and alert).
 - 📋 Find them on the Alerts page together with price alerts: stop, restart or delete them in one tap.
-
-</details>
-
-<details>
-<summary>Previously in 1.92.1 — The Earth of the market sessions</summary>
-
-- 🌍 Session globe: tap the Sessions panel in your profile and it opens as a 3D Earth, lit by the real position of the sun.
-- 💡 Sydney, Tokyo, London and New York light up in their colors when they are open, and an arc joins them when two are open together.
-- 🕐 Slide along the hours to watch day and night move around the world; each city shows its local time and how long until it opens or closes.
-- 🎁 Free on every plan.
 
 </details>
 
@@ -287,7 +286,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.6):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.93.7):
 
 - **First number**: big changes.
 - **Middle number**: new features.
