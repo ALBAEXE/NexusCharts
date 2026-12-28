@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NexusCharts · 404</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<meta name="theme-color" content="#000000">
+<script>try{if(localStorage.getItem('theme')==='light'){document.documentElement.dataset.theme='light';document.querySelector('meta[name=theme-color]').content='#ffffff'}}catch(e){}</script>
+<style>
+@font-face{font-family:Inter;src:url(/land/fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/land/fonts/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(/land/fonts/Inter-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--dim:#b9bcc6;--line:#3a3b43;--up:#2fd08a;--dn:#f0505e;--btn:#000}
+:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#0c0e14;--dim:#4d515e;--line:#cfd2db;--up:#0ca66a;--dn:#e0394a;--btn:#fff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:var(--bg);color:var(--ink);font:400 17px/1.5 Inter,system-ui,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;padding:max(32px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(32px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
+main{width:100%;max-width:400px}
+svg.o{display:block;width:min(78vw,300px);margin:0 auto 28px;overflow:visible}
+.r{fill:none;stroke:var(--line);stroke-width:1}
+.lost{transform-origin:150px 150px;animation:g 16s linear infinite}
+.n{font:700 64px Inter,system-ui,sans-serif;letter-spacing:-3px;fill:var(--ink)}
+@keyframes g{to{transform:rotate(360deg)}}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+p{margin:0 0 28px;color:var(--dim);text-wrap:balance}
+a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:26px;background:var(--ink);color:var(--btn);font-weight:600;text-decoration:none}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.lost{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<svg class="o" viewBox="0 0 300 300" aria-hidden="true"><circle class="r" cx="150" cy="150" r="88"/><circle class="r" cx="150" cy="150" r="138" stroke-dasharray="2 7"/><g id="c"></g><g class="lost"><g transform="translate(150 12)"><path d="M0-15V15" stroke="var(--ink)" stroke-width="1.6"/><rect x="-4.5" y="-8" width="9" height="16" rx="1.5" fill="var(--ink)"/></g></g><text class="n" x="148" y="172" text-anchor="middle">404</text></svg>
+<h1 id="h"></h1><p id="p"></p><a id="a" href="/"></a>
+</main>
+<script>
+var T={it:['Questa pagina è fuori orbita.','L’indirizzo non esiste o è cambiato.','Torna a NexusCharts'],en:['This page is out of orbit.','The address doesn’t exist or has changed.','Back to NexusCharts'],es:['Esta página está fuera de órbita.','La dirección no existe o ha cambiado.','Volver a NexusCharts'],fr:['Cette page est hors orbite.','L’adresse n’existe pas ou a changé.','Retour à NexusCharts'],de:['Diese Seite ist aus der Umlaufbahn.','Die Adresse existiert nicht oder hat sich geändert.','Zurück zu NexusCharts']},l='';
+try{l=localStorage.getItem('lang')}catch(e){}
+if(!T[l]){l='en';(navigator.languages||[navigator.language||'en']).some(function(x){x=String(x).slice(0,2);if(T[x]){l=x;return true}})}
+document.documentElement.lang=l;document.getElementById('h').textContent=T[l][0];document.getElementById('p').textContent=T[l][1];document.getElementById('a').textContent=T[l][2];
+/* le candele in orbita: una si e' persa sull'anello di fuori */
+var s='',N=44;for(var i=1;i<N;i++){var k=Math.abs(Math.sin(i*12.9898)*43758.5453)%1,h=4+k*10,u=Math.sin(i*4.7)>-.1;s+='<g transform="rotate('+(i*360/N)+' 150 150) translate(150 62)"><path d="M0-'+(h/2+3)+'V'+(h/2+3)+'" stroke="var(--'+(u?'up':'dn')+')"/><rect x="-2.5" y="-'+h/2+'" width="5" height="'+h+'" rx=".8" fill="var(--'+(u?'up':'dn')+')"/></g>'}
+document.getElementById('c').innerHTML=s;
+</script>
+</body>
+</html>
