@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.93.13-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.14-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.93.13 — Systèmes complets
+### 🆕 Nouveautés de la 1.93.14 — Heures de réouverture
+
+- 🕑 Après Noël et le Nouvel An, l’indice britannique affiche désormais sa vraie heure de réouverture.
+
+### Auparavant, dans la 1.93.13 — Systèmes complets
 
 - 🧭 Cinq systèmes complets : Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse et Scalping Radar.
 - 🎯 Entrée, stop et objectifs sur le graphique, résultats toujours visibles, alertes même app fermée. Les signaux passés ne changent jamais.
@@ -77,11 +81,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🕰️ Les indices allemand, européen et français affichent la bonne heure d’ouverture le premier jour après Noël et le Jour de l’an.
 - ⚪ Le platine et le palladium ont leurs propres horaires et jours fériés.
 
-### Auparavant, dans la 1.93.11 — Des aperçus qui montrent l’indicateur
+<details>
+<summary>Auparavant, dans la 1.93.11 — Des aperçus qui montrent l’indicateur</summary>
 
 - 👁️ Les aperçus des indicateurs, petits et grands, s’ouvrent sur une partie du graphique où l’indicateur est à l’œuvre.
 - 🧩 Les tableaux et les indicateurs sur le prix ne sont plus coupés quand un autre indicateur occupe un panneau en dessous.
 - 🌍 La page de présentation a de nouveaux écrans, avec la Journée en 3D et la Terre des séances.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.10 — 30 nouveaux indicateurs</summary>
@@ -98,14 +105,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🤍 Fond vraiment blanc sur l’accueil et les pages légales avec le thème clair, et bordures plus nettes.
 - 👉 Les flèches qui font défiler les fiches se voient mieux, dans les deux thèmes.
 - 🧭 Pied de page plus court.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.8 — Pages légales à portée de main</summary>
-
-- 📄 Dans Profil › À propos, il y a aussi Résiliation et rétractation.
-- 👆 Risques, Conditions, Résiliation, Confidentialité et Crédits ouvrent tout de suite la page complète, dans l’app.
 
 </details>
 
@@ -284,7 +283,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.13) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.93.14) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

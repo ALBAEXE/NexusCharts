@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.93.13-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.93.14-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,11 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.93.13 — Komplette Systeme
+### 🆕 Neu in 1.93.14 — Wiedereröffnungszeiten
+
+- 🕑 Nach Weihnachten und Neujahr zeigt der britische Index jetzt seine echte Wiedereröffnungszeit.
+
+### Vorher in 1.93.13 — Komplette Systeme
 
 - 🧭 Fünf komplette Systeme: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse und Scalping Radar.
 - 🎯 Einstieg, Stop und Ziele im Chart, Ergebnisse immer sichtbar, Alarme auch bei geschlossener App. Vergangene Signale ändern sich nie.
@@ -77,11 +81,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🕰️ Deutsche, europäische und französische Indizes zeigen am ersten Tag nach Weihnachten und Neujahr die richtige Öffnungszeit.
 - ⚪ Platin und Palladium haben eigene Handelszeiten und Feiertage.
 
-### Vorher in 1.93.11 — Vorschauen, die den Indikator zeigen
+<details>
+<summary>Vorher in 1.93.11 — Vorschauen, die den Indikator zeigen</summary>
 
 - 👁️ Kleine und große Indikator-Vorschauen öffnen sich jetzt an einer Stelle im Chart, an der der Indikator etwas zeigt.
 - 🧩 Tabellen und Indikatoren auf dem Preis werden nicht mehr abgeschnitten, wenn ein anderer Indikator im Bereich darunter liegt.
 - 🌍 Die Präsentationsseite hat neue Ansichten, mit dem Tag in 3D und der Erde der Sitzungen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.93.10 — 30 neue Indikatoren</summary>
@@ -98,14 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🤍 Reinweißer Hintergrund auf der Startseite und den rechtlichen Seiten im hellen Design, mit klareren Rändern.
 - 👉 Die Pfeile zum Blättern der Karten sind in beiden Designs besser zu sehen.
 - 🧭 Kürzere Fußzeile.
-
-</details>
-
-<details>
-<summary>Vorher in 1.93.8 — Rechtliche Seiten mit einem Tipp</summary>
-
-- 📄 Unter Profil › Über gibt es jetzt auch Kündigung und Widerruf.
-- 👆 Risiken, Bedingungen, Kündigung, Datenschutz und Credits öffnen sofort die ganze Seite, direkt in der App.
 
 </details>
 
@@ -285,7 +284,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.13):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.14):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

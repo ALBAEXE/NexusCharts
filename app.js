@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.93.13'
+const VERSION='1.93.14'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2665,7 +2665,8 @@ add(lb(ne),'nye','au',-90);[xe,ne].forEach((t=>{const v=t-D,w=wd(v)
 if(w>0&&w<5)add(v,'preh','de',16*60)}))
 const ro=t=>{do{t+=D}while(wd(t)===0||wd(t)===6)
 return t};[[ro(ny),'ny'],[ro(x),'xmas']].forEach((([t,n])=>{add(t,n,'deo',-285)
-add(t,n,'fro',120)}))
+add(t,n,'fro',120)}));[[ny,'ny'],[x,'xmas']].forEach((([t,n])=>{do{t=ro(t)}while((M[K(t)]||{}).uk===0)
+add(t,n,'uko',-240)}))
 return CALY[y]=M}function mktCal(kind,y,mo,d){const k=y+'-'+String(mo).padStart(2,'0')+'-'+String(d).padStart(2,'0'),o=calYear(y)[k]
 if(!o)return null
 const ao=o[kind+'o']
