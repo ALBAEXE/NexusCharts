@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.94.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.4-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.94.3 — NexusDepth plus nette quand tu reviens en arrière
+### 🆕 Nouveautés de la 1.94.4 — Ta Watchlist en un geste
+
+- 👆 Touche le symbole sous le graphique : la Watchlist s’ouvre avec les prix en direct, tes listes, les signaux et la recherche sur tous les instruments.
+- 🎡 En le faisant glisser, la roue des symboles est toujours là, plus épurée.
+- 🌡️ NexusDepth a son propre signe, un guide mieux rangé et une carte plus nette : une fois lu, le guide se trouve dans les Réglages.
+
+### Auparavant, dans la 1.94.3 — NexusDepth plus nette quand tu reviens en arrière
 
 - ⏪ Reviens en arrière dans NexusDepth : la ligne du prix et les bulles s’arrêtent là où commencent les barres d’ordres.
 - 🏷️ Les chiffres de l’échelle ne passent plus sous l’étiquette du prix actuel.
@@ -80,11 +86,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🌌 Touche le logo en bas pour afficher le nom ; le bouton Depth apparaît maintenant avec les bougies.
 - 🛠️ Séparateur plus fluide, delta aussi sur un demi-écran, textes mieux rangés.
 
-### Auparavant, dans la 1.94.1 — Depth et bougies au même prix
+<details>
+<summary>Auparavant, dans la 1.94.1 — Depth et bougies au même prix</summary>
 
 - 🕯️ Avec NexusDepth sur la moitié de l’écran, les bougies du haut viennent aussi des futures Hyperliquid : même prix en haut et en bas, avec historique, indicateurs et dessins.
 - 🔁 Ferme la Depth et le prix habituel revient. Les alertes et le paper trading ne changent jamais de prix.
 - 🏷️ Des crédits plus clairs, dans l’app et sur le site.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.94.0 — NexusDepth</summary>
@@ -99,14 +108,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 <summary>Auparavant, dans la 1.93.14 — Heures de réouverture</summary>
 
 - 🕑 Après Noël et le Nouvel An, l’indice britannique affiche désormais sa vraie heure de réouverture.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.13 — Systèmes complets</summary>
-
-- 🧭 Cinq systèmes complets : Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse et Scalping Radar.
-- 🎯 Entrée, stop et objectifs sur le graphique, résultats toujours visibles, alertes même app fermée. Les signaux passés ne changent jamais.
 
 </details>
 
@@ -127,7 +128,7 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - **Unités de temps :** minutes 1m · 3m · 5m · 15m · 30m · 45m — heures 1H · 2H · 3H · 4H — jours 1D · 1W · 1M · 3M · 6M · 12M — plus tes **unités personnalisées** (ex. 7m, 90m, 2D) et tes **favoris**
 - **Types de graphique (18) :** Bougies · Bougies creuses · Heikin Ashi · Barres · Colonnes · Bougies de volume · Haut-bas · Ligne · Ligne avec points · Ligne en escalier · Aire · Aire HLC · Ligne de base · et basés sur le prix : Renko · Line Break · Kagi · Point & Figure · Range (box ATR ou fixe)
 - **Apparence du graphique :** bougies, fond (dont 11 fonds animés), grille et légende sur une seule page avec aperçu en direct
-- **Roue des symboles :** touche le symbole sous le graphique pour parcourir ta watchlist, ou touche **Rechercher** pour ouvrir n’importe quel instrument sans l’ajouter
+- **Symbole sous le graphique :** touche-le pour ouvrir ta Watchlist, avec prix en direct, listes, signaux et recherche ; fais-le glisser pour la **roue des symboles**
 - **Fenêtre des unités de temps :** touche l'unité pour les voir toutes ; maintiens-la sur le graphique pour la roue de tes favoris
 - **Réticule** avec étiquettes de prix et d'heure et **bouton « + »** pour créer des alertes rapides
 - **Compare** un second symbole en pourcentage
@@ -288,7 +289,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.94.3) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.94.4) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

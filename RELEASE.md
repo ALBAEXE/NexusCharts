@@ -1,5 +1,5 @@
-# v1.94.3 — NexusDepth, tidier when you scroll back
+# v1.94.4 — Your Watchlist, one tap away
 
-- Scroll back in NexusDepth and the price line and bubbles stop where the order bars begin.
-- The numbers on the price scale no longer end up under the current price label.
-- After a short break, the dashed line also passes through the trades recovered.
+- Tap the symbol under the chart: your Watchlist opens with live prices, your lists and signals, and search across every instrument.
+- Drag it and the symbol wheel is still there, now cleaner.
+- NexusDepth has its own mark, a tidier guide and a cleaner map: the guide moves to Settings once you’ve read it.

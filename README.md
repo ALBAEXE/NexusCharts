@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.94.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.4-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.94.3 — NexusDepth, tidier when you scroll back
+### 🆕 New in 1.94.4 — Your Watchlist, one tap away
+
+- 👆 Tap the symbol under the chart: your Watchlist opens with live prices, your lists and signals, and search across every instrument.
+- 🎡 Drag it and the symbol wheel is still there, now cleaner.
+- 🌡️ NexusDepth has its own mark, a tidier guide and a cleaner map: the guide moves to Settings once you’ve read it.
+
+### Previously in 1.94.3 — NexusDepth, tidier when you scroll back
 
 - ⏪ Scroll back in NexusDepth and the price line and bubbles stop where the order bars begin.
 - 🏷️ The numbers on the price scale no longer end up under the current price label.
@@ -80,11 +86,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🌌 Tap the logo at the bottom to show the name; the Depth button now appears together with the candles.
 - 🛠️ Smoother divider, delta on half the screen too, tidier labels.
 
-### Previously in 1.94.1 — Depth and candles at the same price
+<details>
+<summary>Previously in 1.94.1 — Depth and candles at the same price</summary>
 
 - 🕯️ With NexusDepth on half the screen, the candles above come from Hyperliquid futures too: same price above and below, with history, indicators and drawings.
 - 🔁 Close the Depth and the usual price is back. Alerts and paper trading never change price.
 - 🏷️ Clearer credits, in the app and on the website.
+
+</details>
 
 <details>
 <summary>Previously in 1.94.0 — NexusDepth</summary>
@@ -99,14 +108,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 <summary>Previously in 1.93.14 — Reopening hours</summary>
 
 - 🕑 After Christmas and New Year, the UK index now shows its real reopening time.
-
-</details>
-
-<details>
-<summary>Previously in 1.93.13 — Complete systems</summary>
-
-- 🧭 Five complete systems: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse and Scalping Radar.
-- 🎯 Entry, stop and targets on the chart, results always visible, alerts even with the app closed. Past signals never change.
 
 </details>
 
@@ -127,7 +128,7 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - **Timeframes:** minutes 1m · 3m · 5m · 15m · 30m · 45m — hours 1H · 2H · 3H · 4H — days 1D · 1W · 1M · 3M · 6M · 12M — plus your own **custom timeframes** (e.g. 7m, 90m, 2D) and **favourites**
 - **Chart types (18):** Candles · Hollow candles · Heikin Ashi · Bars · Columns · Volume candles · High-low · Line · Line with markers · Step line · Area · HLC area · Baseline · and price-based: Renko · Line Break · Kagi · Point & Figure · Range (ATR or fixed box)
 - **Chart appearance:** candles, background (including 11 live ones), grid and legend in one page with a live preview
-- **Symbol wheel:** tap the symbol under the chart to scroll your watchlist, or tap **Search** to open any instrument without adding it
+- **Symbol under the chart:** tap it to open your Watchlist, with live prices, lists, signals and search; drag it for the **symbol wheel**
 - **Timeframe window:** tap the timeframe for every timeframe; press and hold it on the chart for the wheel of your favourites
 - **Crosshair** with price and time labels and a **"+" button** for quick alerts
 - **Compare** a second symbol in percentage mode
@@ -288,7 +289,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.94.3):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.94.4):
 
 - **First number**: big changes.
 - **Middle number**: new features.

@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.94.3-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.4-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.94.3 — NexusDepth aufgeräumter beim Zurückscrollen
+### 🆕 Neu in 1.94.4 — Deine Watchlist mit einem Tipp
+
+- 👆 Tippe auf das Symbol unter dem Chart: Die Watchlist öffnet sich mit Live-Kursen, deinen Listen, Signalen und der Suche über alle Instrumente.
+- 🎡 Beim Ziehen gibt es weiterhin das Symbolrad, jetzt aufgeräumter.
+- 🌡️ NexusDepth hat ein eigenes Zeichen, eine übersichtlichere Anleitung und eine klarere Karte: Nach dem Lesen findest du die Anleitung in den Einstellungen.
+
+### Vorher in 1.94.3 — NexusDepth aufgeräumter beim Zurückscrollen
 
 - ⏪ Scrollst du in NexusDepth zurück, enden Preislinie und Blasen dort, wo die Orderbalken beginnen.
 - 🏷️ Die Zahlen der Preisskala verschwinden nicht mehr unter dem Schild des aktuellen Preises.
@@ -80,11 +86,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🌌 Tippe unten auf das Logo, um den Namen einzublenden; die Depth-Taste erscheint jetzt zusammen mit den Kerzen.
 - 🛠️ Flüssigerer Teiler, Delta auch auf halbem Bildschirm, aufgeräumtere Beschriftungen.
 
-### Vorher in 1.94.1 — Depth und Kerzen zum selben Preis
+<details>
+<summary>Vorher in 1.94.1 — Depth und Kerzen zum selben Preis</summary>
 
 - 🕯️ Mit NexusDepth auf dem halben Bildschirm kommen auch die Kerzen oben von den Hyperliquid-Futures: gleicher Preis oben und unten, mit Historie, Indikatoren und Zeichnungen.
 - 🔁 Schließ die Depth und der gewohnte Preis ist zurück. Alarme und Paper Trading wechseln nie den Preis.
 - 🏷️ Klarere Credits, in der App und auf der Website.
+
+</details>
 
 <details>
 <summary>Vorher in 1.94.0 — NexusDepth</summary>
@@ -99,14 +108,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 <summary>Vorher in 1.93.14 — Wiedereröffnungszeiten</summary>
 
 - 🕑 Nach Weihnachten und Neujahr zeigt der britische Index jetzt seine echte Wiedereröffnungszeit.
-
-</details>
-
-<details>
-<summary>Vorher in 1.93.13 — Komplette Systeme</summary>
-
-- 🧭 Fünf komplette Systeme: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse und Scalping Radar.
-- 🎯 Einstieg, Stop und Ziele im Chart, Ergebnisse immer sichtbar, Alarme auch bei geschlossener App. Vergangene Signale ändern sich nie.
 
 </details>
 
@@ -127,7 +128,7 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - **Zeiteinheiten:** Minuten 1m · 3m · 5m · 15m · 30m · 45m — Stunden 1H · 2H · 3H · 4H — Tage 1D · 1W · 1M · 3M · 6M · 12M — dazu deine **eigenen Zeiteinheiten** (z. B. 7m, 90m, 2D) und **Favoriten**
 - **Chart-Typen (18):** Kerzen · Hohle Kerzen · Heikin Ashi · Balken · Säulen · Volumenkerzen · Hoch-Tief · Linie · Linie mit Punkten · Stufenlinie · Fläche · HLC-Fläche · Basislinie · und preisbasiert: Renko · Line Break · Kagi · Point & Figure · Range (ATR- oder feste Box)
 - **Chart-Darstellung:** Kerzen, Hintergrund (auch 11 lebendige), Raster und Legende auf einer Seite mit Live-Vorschau
-- **Symbolrad:** tippe auf das Symbol unter dem Chart, um durch deine Watchlist zu scrollen, oder tippe auf **Suchen**, um jedes Instrument zu öffnen, ohne es hinzuzufügen
+- **Symbol unter dem Chart:** tippe darauf, um deine Watchlist mit Live-Kursen, Listen, Signalen und Suche zu öffnen; ziehe es für das **Symbolrad**
 - **Zeiteinheiten-Fenster:** tippe auf die Zeiteinheit für alle; halte sie im Chart gedrückt für das Rad deiner Favoriten
 - **Fadenkreuz** mit Preis- und Zeitangabe und einer **„+“-Taste** für schnelle Alarme
 - **Vergleiche** ein zweites Symbol in Prozent
@@ -289,7 +290,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.3):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.4):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
