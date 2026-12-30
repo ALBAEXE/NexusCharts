@@ -1,6 +1,5 @@
-# v1.94.0 — NexusDepth
+# v1.94.1 — Depth and candles at the same price
 
-- NexusDepth: a live heatmap of real orders waiting on Bitcoin, Ethereum, Solana and XRP.
-- Walls, delta, CVD, trades and possible spoofing, with six styles and a filter for the smaller walls.
-- The presentation page has a new section where you can try the map with your finger.
-- Market data in NexusDepth comes from the Hyperliquid exchange.
+- With NexusDepth on half the screen, the candles above come from Hyperliquid futures too: same price above and below, with history, indicators and drawings.
+- Close the Depth and the usual price is back. Alerts and paper trading never change price.
+- Clearer credits, in the app and on the website.

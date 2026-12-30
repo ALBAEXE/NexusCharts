@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.94.0-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.94.1-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.94.0 — NexusDepth
+### 🆕 Novità della 1.94.1 — Depth e candele allo stesso prezzo
+
+- 🕯️ Con NexusDepth a metà schermo anche le candele sopra sono dei futures di Hyperliquid: stesso prezzo sopra e sotto, con storico, indicatori e disegni.
+- 🔁 Chiudi la Depth e torna il prezzo di sempre. Alert e paper trading non cambiano mai prezzo.
+- 🏷️ Crediti più chiari, nell’app e sul sito.
+
+### In precedenza, nella 1.94.0 — NexusDepth
 
 - 🌡️ NexusDepth: la mappa di calore in diretta degli ordini reali in attesa su Bitcoin, Ethereum, Solana e XRP.
 - 📊 Muri, delta, CVD, scambi e possibile spoofing, con sei stili e un filtro per i muri più piccoli.
@@ -77,10 +83,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🕑 Dopo Natale e Capodanno l’indice inglese mostra ora la sua vera ora di riapertura.
 
-### In precedenza, nella 1.93.13 — Sistemi completi
+<details>
+<summary>In precedenza, nella 1.93.13 — Sistemi completi</summary>
 
 - 🧭 Cinque sistemi completi: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse e Scalping Radar.
 - 🎯 Entrata, stop e target sul grafico, risultati sempre visibili, alert anche ad app chiusa. I segnali passati non cambiano mai.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.93.12 — Orari delle feste</summary>
@@ -96,15 +105,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 👁️ Le anteprime degli indicatori, piccole e grandi, si aprono su un punto del grafico dove l’indicatore è al lavoro.
 - 🧩 Tabelle e indicatori sul prezzo non vengono più tagliati quando c’è un altro indicatore nel riquadro sotto.
 - 🌍 La pagina di presentazione ha schermate nuove, con la Giornata in 3D e la Terra delle sessioni.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.93.10 — 30 indicatori nuovi</summary>
-
-- 📈 118 indicatori integrati: Squeeze, Chandelier Exit, KAMA, trendline e Fibonacci automatici, forza delle valute, trend su più timeframe e altri.
-- 🧩 Nuovo gruppo Smart Money: Fair Value Gap, Order Block, BOS / CHoCH, liquidità, killzones, domanda e offerta.
-- 🛠️ Livelli del giorno e della settimana prima, pivot e variazione del giorno ora usano il periodo appena chiuso; gli script che leggono altri timeframe sono più precisi.
 
 </details>
 
@@ -284,7 +284,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.94.0):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.94.1):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

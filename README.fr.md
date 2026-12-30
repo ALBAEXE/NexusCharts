@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.94.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.94.0 — NexusDepth
+### 🆕 Nouveautés de la 1.94.1 — Depth et bougies au même prix
+
+- 🕯️ Avec NexusDepth sur la moitié de l’écran, les bougies du haut viennent aussi des futures Hyperliquid : même prix en haut et en bas, avec historique, indicateurs et dessins.
+- 🔁 Ferme la Depth et le prix habituel revient. Les alertes et le paper trading ne changent jamais de prix.
+- 🏷️ Des crédits plus clairs, dans l’app et sur le site.
+
+### Auparavant, dans la 1.94.0 — NexusDepth
 
 - 🌡️ NexusDepth : la carte de chaleur en direct des ordres réels en attente sur Bitcoin, Ethereum, Solana et XRP.
 - 📊 Murs, delta, CVD, échanges et spoofing possible, avec six styles et un filtre pour les murs plus petits.
@@ -77,10 +83,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🕑 Après Noël et le Nouvel An, l’indice britannique affiche désormais sa vraie heure de réouverture.
 
-### Auparavant, dans la 1.93.13 — Systèmes complets
+<details>
+<summary>Auparavant, dans la 1.93.13 — Systèmes complets</summary>
 
 - 🧭 Cinq systèmes complets : Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse et Scalping Radar.
 - 🎯 Entrée, stop et objectifs sur le graphique, résultats toujours visibles, alertes même app fermée. Les signaux passés ne changent jamais.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.12 — Horaires des jours fériés</summary>
@@ -96,15 +105,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 👁️ Les aperçus des indicateurs, petits et grands, s’ouvrent sur une partie du graphique où l’indicateur est à l’œuvre.
 - 🧩 Les tableaux et les indicateurs sur le prix ne sont plus coupés quand un autre indicateur occupe un panneau en dessous.
 - 🌍 La page de présentation a de nouveaux écrans, avec la Journée en 3D et la Terre des séances.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.10 — 30 nouveaux indicateurs</summary>
-
-- 📈 118 indicateurs intégrés : Squeeze, Chandelier Exit, KAMA, lignes de tendance et Fibonacci automatiques, force des devises, tendance multi-unités et plus.
-- 🧩 Nouveau groupe Smart Money : Fair Value Gap, Order Block, BOS / CHoCH, liquidité, killzones, offre et demande.
-- 🛠️ Les niveaux du jour et de la semaine précédents, les pivots et la variation du jour utilisent maintenant la période qui vient de se clôturer ; les scripts qui lisent d’autres unités de temps sont plus précis.
 
 </details>
 
@@ -284,7 +284,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.94.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.94.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.

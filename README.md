@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.94.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.94.0 — NexusDepth
+### 🆕 New in 1.94.1 — Depth and candles at the same price
+
+- 🕯️ With NexusDepth on half the screen, the candles above come from Hyperliquid futures too: same price above and below, with history, indicators and drawings.
+- 🔁 Close the Depth and the usual price is back. Alerts and paper trading never change price.
+- 🏷️ Clearer credits, in the app and on the website.
+
+### Previously in 1.94.0 — NexusDepth
 
 - 🌡️ NexusDepth: a live heatmap of real orders waiting on Bitcoin, Ethereum, Solana and XRP.
 - 📊 Walls, delta, CVD, trades and possible spoofing, with six styles and a filter for the smaller walls.
@@ -77,10 +83,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🕑 After Christmas and New Year, the UK index now shows its real reopening time.
 
-### Previously in 1.93.13 — Complete systems
+<details>
+<summary>Previously in 1.93.13 — Complete systems</summary>
 
 - 🧭 Five complete systems: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse and Scalping Radar.
 - 🎯 Entry, stop and targets on the chart, results always visible, alerts even with the app closed. Past signals never change.
+
+</details>
 
 <details>
 <summary>Previously in 1.93.12 — Holiday hours</summary>
@@ -96,15 +105,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 👁️ Indicator previews, small and large, now open on a part of the chart where the indicator is at work.
 - 🧩 Tables and price indicators are no longer cut off when another indicator is in a panel below.
 - 🌍 The presentation page has new screens, with the Day in 3D and the Session globe.
-
-</details>
-
-<details>
-<summary>Previously in 1.93.10 — 30 new indicators</summary>
-
-- 📈 118 built-in indicators: Squeeze, Chandelier Exit, KAMA, auto trendlines, auto Fibonacci, currency strength, multi-timeframe trend and more.
-- 🧩 New Smart Money group: Fair Value Gap, Order Block, BOS / CHoCH, liquidity, killzones, supply and demand.
-- 🛠️ Previous day and week levels, pivots and daily change now use the period that has just closed; scripts that read other timeframes are more accurate.
 
 </details>
 
@@ -284,7 +284,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.94.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.94.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.
