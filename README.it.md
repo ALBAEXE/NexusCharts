@@ -19,16 +19,22 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="25%"><img src="screenshots/it/01-welcome.png" width="190" alt="Benvenuto"><br><sub>1. Benvenuto</sub></td>
-    <td align="center" width="25%"><img src="screenshots/it/02-sign-in.png" width="190" alt="Accesso"><br><sub>2. Accesso</sub></td>
-    <td align="center" width="25%"><img src="screenshots/it/03-watchlist.png" width="190" alt="Watchlist"><br><sub>3. Watchlist</sub></td>
-    <td align="center" width="25%"><img src="screenshots/it/04-signals.png" width="190" alt="Segnali"><br><sub>4. Segnali</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/01-watchlist.webp" width="190" alt="Watchlist"><br><sub>1. Watchlist</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/02-chart.webp" width="190" alt="Grafico e indicatori"><br><sub>2. Grafico e indicatori</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/03-depth.webp" width="190" alt="NexusDepth · Heatmap"><br><sub>3. NexusDepth · Heatmap</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/04-footprint.webp" width="190" alt="NexusDepth · Footprint"><br><sub>4. NexusDepth · Footprint</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="screenshots/it/05-chart-drawings.png" width="190" alt="Grafico e disegni"><br><sub>5. Grafico e disegni</sub></td>
-    <td align="center" width="25%"><img src="screenshots/it/06-indicators.png" width="190" alt="Indicatori"><br><sub>6. Indicatori</sub></td>
-    <td align="center" width="25%"><img src="screenshots/it/07-script-editor.png" width="190" alt="Editor di script"><br><sub>7. Editor di script</sub></td>
-    <td align="center" width="25%"><img src="screenshots/it/08-bar-replay.png" width="190" alt="Bar Replay"><br><sub>8. Bar Replay</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/05-indicators.webp" width="190" alt="Indicatori"><br><sub>5. Indicatori</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/06-drawings.webp" width="190" alt="Strumenti di disegno"><br><sub>6. Strumenti di disegno</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/07-script-editor.webp" width="190" alt="Editor script"><br><sub>7. Editor script</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/08-bar-replay.webp" width="190" alt="Bar Replay"><br><sub>8. Bar Replay</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="screenshots/it/09-alerts.webp" width="190" alt="Alert"><br><sub>9. Alert</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/10-paper-trading.webp" width="190" alt="Paper trading"><br><sub>10. Paper trading</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/11-day-3d.webp" width="190" alt="Giornata in 3D"><br><sub>11. Giornata in 3D</sub></td>
+    <td align="center" width="25%"><img src="screenshots/it/12-sessions.webp" width="190" alt="Sessioni di mercato"><br><sub>12. Sessioni di mercato</sub></td>
   </tr>
 </table>
 </div>
@@ -60,7 +66,9 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 |---|---|
 | ⚡ **Prezzi live** | I prezzi arrivano in diretta dal nostro server dati, spesso più volte al secondo |
 | 📈 **118 indicatori + i tuoi script** | Libreria integrata e un motore compatibile con Pine Script™ |
-| 🔔 **Alert veri** | Notifiche push anche ad app chiusa |
+| 🔔 **Alert veri** | Di prezzo, degli indicatori e delle sessioni: arrivano anche ad app chiusa |
+| 🌡️ **NexusDepth** | Gli ordini dal vivo di Bitcoin, Ethereum, Solana e XRP, come heatmap e come footprint |
+| 🎓 **Paper trading** | Ti alleni con prezzi reali e soldi finti |
 | 📱 **Come un'app vera** | Tutto schermo, vibrazione al tocco, animazioni fluide, niente barre del browser |
 | 🔄 **Sempre aggiornata** | Ogni volta che la apri hai l'ultima versione, in automatico |
 | 🌍 **5 lingue · 2 temi** | Italiano, inglese, spagnolo, francese, tedesco · Scuro e chiaro |
@@ -140,8 +148,9 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 ### 📈 Indicatori
 - Schermata **Indicatori e metriche** con ricerca, **Preferiti** (tocca la stellina) e **I miei script**
 - **Anteprima** di ogni indicatore e script prima di aggiungerlo: mini grafico dal vivo, spiegazione e «come si legge»; libreria divisa in categorie
-- **75 Tecnici:** medie mobili (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bande e canali (Bollinger, Keltner, Donchian, Envelopes, Regressione lineare), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillatori (RSI, Stoch RSI, Stocastico, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR e SVP) e livelli (Pivot Points, ZigZag)
-- **8 Fondamentali** (calcolati dai prezzi): massimo/minimo del giorno e della settimana precedente, apertura giornaliera, range medio giornaliero, variazione giornaliera %, volatilità storica, massimo/minimo a 52 settimane, massimo/minimo di sessione
+- **5 sistemi completi:** Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse e Scalping Radar
+- **102 Tecnici:** medie mobili (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bande e canali (Bollinger, Keltner, Donchian, Envelopes, Regressione lineare), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillatori (RSI, Stoch RSI, Stocastico, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR e SVP), livelli (Pivot Points, supporti e resistenze, Fibonacci automatico, trendline automatiche, ZigZag) e Smart Money (Fair Value Gap, Order Block, struttura di mercato, liquidità, Premium / Discount, Killzones, domanda e offerta)
+- **11 Fondamentali** (calcolati dai prezzi): massimo/minimo del giorno e della settimana precedente, apertura giornaliera, range medio giornaliero, variazione giornaliera %, volatilità storica, massimo/minimo a 52 settimane, massimo/minimo di sessione, Opening Range, attività ora per ora, stagionalità mensile
 - **Legenda compatta:** tocca un indicatore per **mostrarlo/nasconderlo**, aprire le **impostazioni** o **toglierlo**
 - **Finestra impostazioni** con **Input**, **Stile** (visibilità, colore e spessore di ogni linea) e **Visibilità** (minuti / ore / giorni)
 - **Menu •••:** ripristina le impostazioni o **salva come predefinito** per la prossima volta che lo aggiungi
@@ -174,6 +183,7 @@ I livelli di **Fibonacci** li decidi tu: accendili o spegnili, cambia valori e c
 
 ### 🔔 Alert
 - Crea un alert sul prezzo dal **"+"** del mirino o dalla gestione **Alert**
+- **Alert degli indicatori:** un segnale quando un indicatore o un tuo script arriva dove vuoi tu, anche ad app chiusa
 - Linea dell'alert sul grafico: toccala per eliminarla
 - Elenco attivi / non attivi, annulla ed elimina
 - **Notifiche push anche ad app chiusa** (si disattivano da Profilo › Notifiche)
@@ -186,6 +196,18 @@ I livelli di **Fibonacci** li decidi tu: accendili o spegnili, cambia valori e c
 ### 🌡️ NexusDepth
 - La mappa di calore in diretta degli ordini reali su Bitcoin, Ethereum, Solana e XRP: muri, delta, CVD e possibile spoofing
 - Footprint: gli scambi dentro ogni candela, dal vivo, come Bid/Ask, Volume o Delta
+- Torni indietro sugli ordini degli ultimi 10 giorni, registrati una volta al minuto
+- Scegli quali muri e quali bolle vedere: Auto, tutti o da un importo. Sette temi di colore, uno con i colori che vuoi tu
+- A schermo intero o a metà, con le tue candele sopra; candele o linea sulla mappa
+- Una guida dentro l’app spiega come leggere Heatmap e Footprint
+
+### 🎓 Paper trading
+- Prezzi reali, soldi finti: nessun ordine arriva mai a un broker
+- Conti in **18 valute**, leva da 1:1 a 1:1000
+- Ordini a mercato, limite e stop, con **stop loss** e **take profit** che trascini sul grafico
+- Scattano anche ad app chiusa, e ti arriva la notifica
+- Dici quanto vuoi rischiare in percentuale e i lotti si calcolano da soli
+- Curva del saldo, win rate, profit factor, drawdown e **report PDF**
 
 ### 🧭 Hub del grafico
 | Sezione | Cosa fa |
@@ -196,6 +218,7 @@ I livelli di **Fibonacci** li decidi tu: accendili o spegnili, cambia valori e c
 | **Giornata in 3D** | Gli ultimi 20 giorni come un paesaggio: in quali ore e sessioni il mercato si muove di più (Premium) |
 | **Tecnici** | Indicatore compra/vendi da oscillatori e medie mobili |
 | **Condividi** | Foto o breve video animato (originale o verticale 9:16, 6 o 11 secondi) |
+| **Paper trading** | Il tuo conto simulato, a un tocco |
 
 ### 👤 Profilo e impostazioni
 - **Account**: email, password, Face ID, sessioni attive ed eliminazione dell'account in una sola pagina
@@ -277,7 +300,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 - 📡 Il server dati conserva solo i prezzi di mercato: nessun indirizzo IP e nessun dato personale.
 - 🔔 Se attivi le notifiche, i tuoi alert attivi vengono tenuti sul server solo per avvisarti; elimini l'alert e sparisce.
 - 🔐 In questo repository non ci sono password né chiavi private.
-- 🛡️ **Protezione contro chi prova a indovinare i codici**: dopo troppi codici sbagliati dalla stessa rete, l'accesso si mette in pausa per un po' e l'app mostra un messaggio chiaro. I codici validi e i dispositivi collegati non vengono toccati.
+- 🛡️ **Protezione contro chi prova a indovinare le password**: dopo troppi tentativi sbagliati dalla stessa rete, l’accesso si mette in pausa per un po’ e l’app mostra un messaggio chiaro. I dispositivi già collegati non vengono toccati.
 - 🧹 **Ripristina l'app** cancella tutto quello che è salvato sul dispositivo.
 
 ---
@@ -314,7 +337,7 @@ No. Entri con il tuo account NexusCharts, senza registrarti da nessun broker.
 
 <details>
 <summary><b>Posso fare trading dall'app?</b></summary>
-No. NexusCharts serve solo per grafici e analisi: non apre mai ordini.
+Non con soldi veri: NexusCharts non manda mai ordini a un broker. Puoi allenarti con il **paper trading**, con prezzi reali e un saldo finto.
 </details>
 
 <details>
@@ -343,30 +366,16 @@ Sì, con l'account NexusCharts: watchlist, disegni, indicatori, script, layout e
 
 | Stato | Funzione |
 |---|---|
-| ✅ | Watchlist, grafico live, timeframe, tipi di grafico, colori personalizzati |
-| ✅ | Strumenti di disegno, Bar Replay, Hub del grafico, layout |
-| ✅ | 118 indicatori integrati, preferiti, impostazioni indicatore |
-| ✅ | Motore compatibile con Pine Script™ ed editor script |
-| ✅ | Alert sul prezzo con notifiche push |
-| ✅ | 5 lingue (tedesco dalla 0.44.0), tema scuro e chiaro |
-| ✅ | Design 3.0: schermate di benvenuto, animazione del logo, menu lingue a orbita |
-| ✅ | Accesso Design 3.0: logo a orbite, codice in 8 caselle, bandiere rotonde |
-| ✅ | Design 3.0 dentro l'app, più watchlist, Segnali, spessore/stile dei disegni e Annulla |
-| ✅ | Server dati nostro: prezzi in diretta, 79 strumenti, nomi in 5 lingue |
-| ✅ | Account NexusCharts, nuovo indirizzo nexuscharts.app, Informativa Privacy |
-| ✅ | Azioni: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, con gli orari di Borsa |
-| ✅ | Anni di storico delle candele (dal 2011–2012) per oro, argento, petrolio, indici ed EURUSD |
-| ✅ | Cruscotto personale, sessioni di mercato e notifiche delle sessioni |
-| ✅ | 18 tipi di grafico (anche Renko, Line Break, Kagi, Point & Figure, Range), Aspetto del grafico, timeframe preferiti e personalizzati, schermo intero |
-| ✅ | Condivisione come foto o video, notifiche nella tua lingua |
-| ✅ | Righello, disegni preferiti, ricerca e categorie dei disegni |
-| ✅ | Motore grafico tutto nostro: NexusCharts Engine |
-| ✅ | Multi-grafico sul telefono: 2 grafici con mirino collegato |
-| ✅ | Indicatori e disegni anche nel secondo grafico |
-| ✅ | Anteprima e spiegazione di ogni indicatore |
-| ✅ | Dati dell'account su ogni dispositivo |
-| ✅ | Sessioni attive: vedi e disconnetti i dispositivi del tuo account |
-| ✅ | Piani: Free, Advanced e Premium |
+| ✅ | Watchlist e Segnali, grafico live, 18 tipi di grafico, timeframe personalizzati |
+| ✅ | 29 strumenti di disegno, Bar Replay, Hub del grafico, layout, 2 grafici con mirino collegato |
+| ✅ | 118 indicatori integrati con anteprima e spiegazione, editor script compatibile con Pine Script™ |
+| ✅ | Alert di prezzo, degli indicatori e delle sessioni, anche ad app chiusa |
+| ✅ | Paper trading con prezzi reali |
+| ✅ | NexusDepth: Heatmap e Footprint su Bitcoin, Ethereum, Solana e XRP |
+| ✅ | Giornata in 3D e Terra delle sessioni |
+| ✅ | Account con i tuoi dati su ogni dispositivo, Face ID, sessioni attive |
+| ✅ | Piani Free, Advanced e Premium |
+| ✅ | 5 lingue, tema scuro e chiaro |
 | 🔜 | 3 e 4 grafici su computer e iPad |
 | 🔜 | Anni di storico per le altre coppie Forex |
 | 🔜 | Versione completa per computer |

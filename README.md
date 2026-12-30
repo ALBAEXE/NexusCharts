@@ -19,16 +19,22 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="25%"><img src="screenshots/en/01-welcome.png" width="190" alt="Welcome"><br><sub>1. Welcome</sub></td>
-    <td align="center" width="25%"><img src="screenshots/en/02-sign-in.png" width="190" alt="Sign-in"><br><sub>2. Sign-in</sub></td>
-    <td align="center" width="25%"><img src="screenshots/en/03-watchlist.png" width="190" alt="Watchlist"><br><sub>3. Watchlist</sub></td>
-    <td align="center" width="25%"><img src="screenshots/en/04-signals.png" width="190" alt="Signals"><br><sub>4. Signals</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/01-watchlist.webp" width="190" alt="Watchlist"><br><sub>1. Watchlist</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/02-chart.webp" width="190" alt="Chart &amp; indicators"><br><sub>2. Chart &amp; indicators</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/03-depth.webp" width="190" alt="NexusDepth · Heatmap"><br><sub>3. NexusDepth · Heatmap</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/04-footprint.webp" width="190" alt="NexusDepth · Footprint"><br><sub>4. NexusDepth · Footprint</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="screenshots/en/05-chart-drawings.png" width="190" alt="Chart & drawings"><br><sub>5. Chart & drawings</sub></td>
-    <td align="center" width="25%"><img src="screenshots/en/06-indicators.png" width="190" alt="Indicators"><br><sub>6. Indicators</sub></td>
-    <td align="center" width="25%"><img src="screenshots/en/07-script-editor.png" width="190" alt="Script editor"><br><sub>7. Script editor</sub></td>
-    <td align="center" width="25%"><img src="screenshots/en/08-bar-replay.png" width="190" alt="Bar Replay"><br><sub>8. Bar Replay</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/05-indicators.webp" width="190" alt="Indicators"><br><sub>5. Indicators</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/06-drawings.webp" width="190" alt="Drawing tools"><br><sub>6. Drawing tools</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/07-script-editor.webp" width="190" alt="Script editor"><br><sub>7. Script editor</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/08-bar-replay.webp" width="190" alt="Bar Replay"><br><sub>8. Bar Replay</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="screenshots/en/09-alerts.webp" width="190" alt="Alerts"><br><sub>9. Alerts</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/10-paper-trading.webp" width="190" alt="Paper trading"><br><sub>10. Paper trading</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/11-day-3d.webp" width="190" alt="Day in 3D"><br><sub>11. Day in 3D</sub></td>
+    <td align="center" width="25%"><img src="screenshots/en/12-sessions.webp" width="190" alt="Market sessions"><br><sub>12. Market sessions</sub></td>
   </tr>
 </table>
 </div>
@@ -60,7 +66,9 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 |---|---|
 | ⚡ **Live prices** | Prices stream live from our own data server, often several times per second |
 | 📈 **118 indicators + your scripts** | Built-in library and a Pine Script™-compatible engine |
-| 🔔 **Real alerts** | Push notifications even when the app is closed |
+| 🔔 **Real alerts** | Price, indicators and sessions: they reach you even when the app is closed |
+| 🌡️ **NexusDepth** | The live order book of Bitcoin, Ethereum, Solana and XRP as a heatmap and a footprint |
+| 🎓 **Paper trading** | Practise with real prices and virtual money |
 | 📱 **Native feel** | Full screen, haptic feedback, smooth animations, no browser bars |
 | 🔄 **Always updated** | Every time you open it you get the latest version automatically |
 | 🌍 **5 languages · 2 themes** | Italian, English, Spanish, French, German · Dark and light |
@@ -140,8 +148,9 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 ### 📈 Indicators
 - **Indicators & metrics** screen with search, **Favorites** (tap the star) and **My scripts**
 - **Preview** of every indicator and script before adding it: live mini chart, explanation and "how to read it"; library split into categories
-- **75 Technicals:** moving averages (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bands and channels (Bollinger, Keltner, Donchian, Envelopes, Linear Regression), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillators (RSI, Stoch RSI, Stochastic, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR and SVP) and levels (Pivot Points, ZigZag)
-- **8 Fundamentals** (computed from prices): Previous Day High/Low, Previous Week High/Low, Daily Open, Average Daily Range, Daily Change %, Historical Volatility, 52-Week High/Low, Session High/Low
+- **5 complete systems:** Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse and Scalping Radar
+- **102 Technicals:** moving averages (SMA, EMA, WMA, HMA, DEMA, TEMA, ALMA, McGinley…), bands and channels (Bollinger, Keltner, Donchian, Envelopes, Linear Regression), trend (Supertrend, Ichimoku, Parabolic SAR, Alligator, Fractals, GMMA, Vortex), oscillators (RSI, Stoch RSI, Stochastic, MACD, CCI, ADX, TSI, Fisher, KST, Connors RSI…), volume (OBV, CMF, Klinger, A/D, Volume Profile VPVR and SVP), levels (Pivot Points, Support and Resistance, Auto Fibonacci, Auto Trendlines, ZigZag) and Smart Money (Fair Value Gap, Order Block, Market Structure, Liquidity, Premium / Discount, Killzones, Supply and Demand)
+- **11 Fundamentals** (computed from prices): Previous Day High/Low, Previous Week High/Low, Daily Open, Average Daily Range, Daily Change %, Historical Volatility, 52-Week High/Low, Session High/Low, Opening Range, Hourly Activity, Monthly Seasonality
 - **Compact legend:** tap an indicator to **show/hide** it, open its **settings** or **remove** it
 - **Settings window** with **Inputs**, **Style** (visibility, color, width of each line) and **Visibility** (minutes / hours / days)
 - **••• menu:** reset settings or **save as default** for the next time you add it
@@ -174,6 +183,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 
 ### 🔔 Alerts
 - Create a price alert from the crosshair **"+"** or from the **Alerts** manager
+- **Indicator alerts:** a signal when an indicator or one of your scripts gets where you want, even with the app closed
 - Alert line on the chart: tap it to delete it
 - Active / inactive list, cancel and delete
 - **Push notifications even when the app is closed** (can be turned off in Profile › Notifications)
@@ -186,6 +196,18 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 ### 🌡️ NexusDepth
 - A live heatmap of real orders on Bitcoin, Ethereum, Solana and XRP: walls, delta, CVD and possible spoofing
 - Footprint: the trades inside every candle, live, as Bid/Ask, Volume or Delta
+- Look back at the orders of the last 10 days, recorded once a minute
+- Choose which walls and which bubbles to see: Auto, All or from an amount. Seven colour themes, one with your own colours
+- Full screen or half screen, with your candles above; candles or line on the map
+- A guide inside the app explains how to read the Heatmap and the Footprint
+
+### 🎓 Paper trading
+- Real prices, virtual money: nothing is ever sent to a broker
+- Accounts in **18 currencies**, leverage from 1:1 to 1:1000
+- Market, limit and stop orders, with **stop loss** and **take profit** you drag on the chart
+- They also trigger with the app closed, and a notification tells you
+- Size by percentage of risk: the lots work themselves out
+- Balance curve, win rate, profit factor, drawdown and a **PDF report**
 
 ### 🧭 Chart Hub
 | Section | What it does |
@@ -196,6 +218,7 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 | **Day in 3D** | The last 20 days as a landscape: which hours and sessions move the market most (Premium) |
 | **Technicals** | Buy/sell gauge from oscillators and moving averages |
 | **Share** | Photo or short animated video (original or vertical 9:16, 6 or 11 seconds) |
+| **Paper trading** | Your simulated account, one tap away |
 
 ### 👤 Profile & settings
 - **Account**: email, password, Face ID, active sessions and account deletion on one page
@@ -277,7 +300,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 - 📡 The data server stores only market prices: no IP addresses and no personal data.
 - 🔔 If you turn on notifications, your active price alerts are kept on the server only to notify you; delete an alert and it's gone.
 - 🔐 No passwords or private keys are stored in this repository.
-- 🛡️ **Protection against code guessing**: after too many wrong codes from the same network, sign-in pauses for a while and the app shows a clear message. Valid codes and linked devices are never affected.
+- 🛡️ **Protection against guessed passwords**: after too many wrong attempts from the same network, sign-in pauses for a while and the app shows a clear message. Your connected devices are never affected.
 - 🧹 **Reset app** erases everything saved on the device.
 
 ---
@@ -314,7 +337,7 @@ No. You sign in with your NexusCharts account, without any broker registration.
 
 <details>
 <summary><b>Can I trade from the app?</b></summary>
-No. NexusCharts is for charts and analysis only — it never places orders.
+Not with real money: NexusCharts never sends orders to a broker. You can practise with **paper trading**, with real prices and a virtual balance.
 </details>
 
 <details>
@@ -343,30 +366,16 @@ Yes, with a NexusCharts account: watchlists, drawings, indicators, scripts, layo
 
 | Status | Feature |
 |---|---|
-| ✅ | Watchlist, live chart, timeframes, chart types, custom colors |
-| ✅ | Drawing tools, Bar Replay, Chart Hub, layouts |
-| ✅ | 118 built-in indicators, favorites, indicator settings |
-| ✅ | Pine Script™-compatible engine and script editor |
-| ✅ | Price alerts with push notifications |
-| ✅ | 5 languages (German added in 0.44.0), dark and light theme |
-| ✅ | Design 3.0: welcome screens, logo animation, orbit language menu |
-| ✅ | Design 3.0 sign-in: orbit logo, 8-box access code, round flags |
-| ✅ | Design 3.0 inside the app, multiple watchlists, Signals, drawing width/style and Undo |
-| ✅ | Our own data server: live streaming, 79 instruments, names in 5 languages |
-| ✅ | NexusCharts accounts, new address nexuscharts.app, Privacy Policy |
-| ✅ | Stocks: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Tesla, with exchange hours |
-| ✅ | Years of candle history (from 2011–2012) for gold, silver, oil, indices and EURUSD |
-| ✅ | Personal dashboard, market sessions and session notifications |
-| ✅ | 18 chart types (including Renko, Line Break, Kagi, Point & Figure, Range), Chart appearance, favourite and custom timeframes, full screen |
-| ✅ | Share as photo or video, notifications in your language |
-| ✅ | Ruler, favourite drawings, drawing search and categories |
-| ✅ | Our own chart engine: NexusCharts Engine |
-| ✅ | Multi-chart on the phone: 2 charts with linked crosshair |
-| ✅ | Indicators and drawings on the second chart too |
-| ✅ | Preview and explanation of every indicator |
-| ✅ | Account data on every device |
-| ✅ | Active sessions: see and sign out your account's devices |
-| ✅ | Plans: Free, Advanced and Premium |
+| ✅ | Watchlists and Signals, live chart, 18 chart types, custom timeframes |
+| ✅ | 29 drawing tools, Bar Replay, Chart Hub, layouts, 2 charts with linked crosshair |
+| ✅ | 118 built-in indicators with preview and explanation, script editor compatible with Pine Script™ |
+| ✅ | Price, indicator and session alerts, even with the app closed |
+| ✅ | Paper trading with real prices |
+| ✅ | NexusDepth: Heatmap and Footprint on Bitcoin, Ethereum, Solana and XRP |
+| ✅ | Day in 3D and session globe |
+| ✅ | Account with your data on every device, Face ID, active sessions |
+| ✅ | Free, Advanced and Premium plans |
+| ✅ | 5 languages, dark and light theme |
 | 🔜 | 3 and 4 charts on computer and iPad |
 | 🔜 | Years of history for the other Forex pairs |
 | 🔜 | Full desktop version |
