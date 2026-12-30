@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.94.2'
+const VERSION='1.94.3'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -25753,6 +25753,7 @@ x.textBaseline='middle'
 const sp=[1,2,5,10,20,50,100,200,500,1e3,2e3].find((s=>s*pp>=46))||5e3
 x.textAlign='left'
 for(let p=Math.ceil(P(PH-8)/sp)*sp;p<P(10);p+=sp){const y=Y(p)
+if(Math.abs(y-cl(Y(pr),12,PH-12))<17)continue
 x.fillStyle=rgba(S.mu,1)
 x.fillText(pf(p),PW+9,y)}const ts=[5,10,15,30,60,120,300,600,900,1800,3600,7200,14400,28800].find((s=>s*1e3/V.span*LX>=74))||86400,off=nxWall?+nxWall(D.t0)-D.t0:0
 x.textAlign='center'
@@ -25785,8 +25786,11 @@ if(b<0||a>LX)return
 x.globalAlpha=1-ca
 x.beginPath()
 x.moveTo(a,Y(p0))
+const z=[]
 for(const c of D.c1){const q=c[0]+6e4-D.t0
-if(q>t0&&q<t1)x.lineTo(X(q),Y(c[4]))}x.lineTo(b,Y(p1))
+if(q>t0&&q<t1)z.push([q,c[4]])}for(const v of D.tr)if(v.t>t0&&v.t<t1)z.push([v.t,v.p])
+z.sort(((p,q)=>p[0]-q[0])).forEach((q=>x.lineTo(X(q[0]),Y(q[1]))))
+x.lineTo(b,Y(p1))
 x.setLineDash([4,4])
 x.lineJoin='round'
 x.lineWidth=5
@@ -25800,7 +25804,7 @@ x.globalAlpha=1}
 const ppm=6e4/V.span*LX,ca=cl((34-ppm)/8,0,1)
 x.save()
 x.beginPath()
-x.rect(0,0,PW,PH)
+x.rect(0,0,V.back>=1?LX:PW,PH)
 x.clip()
 const cnd=(al,xa,xb,ce)=>{x.save()
 x.beginPath()

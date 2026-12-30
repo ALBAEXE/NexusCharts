@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.94.2-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.3-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.94.2 — NexusDepth noch robuster
+### 🆕 Neu in 1.94.3 — NexusDepth aufgeräumter beim Zurückscrollen
+
+- ⏪ Scrollst du in NexusDepth zurück, enden Preislinie und Blasen dort, wo die Orderbalken beginnen.
+- 🏷️ Die Zahlen der Preisskala verschwinden nicht mehr unter dem Schild des aktuellen Preises.
+- 〰️ Nach einer kurzen Pause läuft die gestrichelte Linie auch durch die nachgeladenen Trades.
+
+### Vorher in 1.94.2 — NexusDepth noch robuster
 
 - 🧩 Zurück in der App füllt sich der fehlende Abschnitt, mit echten Kerzen und gespeicherten Orders.
 - 🔖 Ein kleines Zeichen neben den Namen zeigt, welche Märkte NexusDepth haben.
@@ -80,11 +86,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔁 Schließ die Depth und der gewohnte Preis ist zurück. Alarme und Paper Trading wechseln nie den Preis.
 - 🏷️ Klarere Credits, in der App und auf der Website.
 
-### Vorher in 1.94.0 — NexusDepth
+<details>
+<summary>Vorher in 1.94.0 — NexusDepth</summary>
 
 - 🌡️ NexusDepth: die Live-Heatmap echter wartender Orders auf Bitcoin, Ethereum, Solana und XRP.
 - 📊 Walls, Delta, CVD, Trades und mögliches Spoofing, mit sechs Stilen und einem Filter für kleinere Walls.
 - 🖐️ Die Präsentationsseite hat einen neuen Abschnitt, in dem du die Karte mit dem Finger ausprobierst.
+
+</details>
 
 <details>
 <summary>Vorher in 1.93.14 — Wiedereröffnungszeiten</summary>
@@ -98,14 +107,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🧭 Fünf komplette Systeme: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse und Scalping Radar.
 - 🎯 Einstieg, Stop und Ziele im Chart, Ergebnisse immer sichtbar, Alarme auch bei geschlossener App. Vergangene Signale ändern sich nie.
-
-</details>
-
-<details>
-<summary>Vorher in 1.93.12 — Feiertagszeiten</summary>
-
-- 🕰️ Deutsche, europäische und französische Indizes zeigen am ersten Tag nach Weihnachten und Neujahr die richtige Öffnungszeit.
-- ⚪ Platin und Palladium haben eigene Handelszeiten und Feiertage.
 
 </details>
 
@@ -288,7 +289,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.2):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.3):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
