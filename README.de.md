@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.93.14-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.93.14 — Wiedereröffnungszeiten
+### 🆕 Neu in 1.94.0 — NexusDepth
+
+- 🌡️ NexusDepth: die Live-Heatmap echter wartender Orders auf Bitcoin, Ethereum, Solana und XRP.
+- 📊 Walls, Delta, CVD, Trades und mögliches Spoofing, mit sechs Stilen und einem Filter für kleinere Walls.
+- 🖐️ Die Präsentationsseite hat einen neuen Abschnitt, in dem du die Karte mit dem Finger ausprobierst.
+
+### Vorher in 1.93.14 — Wiedereröffnungszeiten
 
 - 🕑 Nach Weihnachten und Neujahr zeigt der britische Index jetzt seine echte Wiedereröffnungszeit.
 
@@ -76,10 +82,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🧭 Fünf komplette Systeme: Wyckoff Cycle, Smart Money System, Fair Value Snapback, Intraday Pulse und Scalping Radar.
 - 🎯 Einstieg, Stop und Ziele im Chart, Ergebnisse immer sichtbar, Alarme auch bei geschlossener App. Vergangene Signale ändern sich nie.
 
-### Vorher in 1.93.12 — Feiertagszeiten
+<details>
+<summary>Vorher in 1.93.12 — Feiertagszeiten</summary>
 
 - 🕰️ Deutsche, europäische und französische Indizes zeigen am ersten Tag nach Weihnachten und Neujahr die richtige Öffnungszeit.
 - ⚪ Platin und Palladium haben eigene Handelszeiten und Feiertage.
+
+</details>
 
 <details>
 <summary>Vorher in 1.93.11 — Vorschauen, die den Indikator zeigen</summary>
@@ -96,15 +105,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📈 118 integrierte Indikatoren: Squeeze, Chandelier Exit, KAMA, automatische Trendlinien und Fibonacci, Währungsstärke, Trend über mehrere Zeiteinheiten und mehr.
 - 🧩 Neue Gruppe Smart Money: Fair Value Gap, Order Block, BOS / CHoCH, Liquidität, Killzones, Angebot und Nachfrage.
 - 🛠️ Vortages- und Vorwochenniveaus, Pivots und Tagesveränderung nutzen jetzt den gerade abgeschlossenen Zeitraum; Skripte mit anderen Zeiteinheiten sind genauer.
-
-</details>
-
-<details>
-<summary>Vorher in 1.93.9 — Ein klareres helles Design</summary>
-
-- 🤍 Reinweißer Hintergrund auf der Startseite und den rechtlichen Seiten im hellen Design, mit klareren Rändern.
-- 👉 Die Pfeile zum Blättern der Karten sind in beiden Designs besser zu sehen.
-- 🧭 Kürzere Fußzeile.
 
 </details>
 
@@ -184,8 +184,9 @@ Die **Fibonacci**-Level bestimmst du: ein- oder ausschalten, Werte und Farben ä
 |---|---|
 | **Layouts** | Neu · Speichern · Öffnen deiner gespeicherten Chart-Einstellungen |
 | **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails · Vollbild · Multi-Chart |
-| **Analyse** | Vergleichen · Bar Replay · Tag in 3D · Alarme · Technische Analyse · Skript-Editor |
+| **Analyse** | Vergleichen · Bar Replay · Tag in 3D · NexusDepth · Alarme · Technische Analyse · Skript-Editor |
 | **Tag in 3D** | Die letzten 20 Tage als Landschaft: in welchen Stunden und Sitzungen sich der Markt am meisten bewegt (Premium) |
+| **NexusDepth** | Die Live-Heatmap echter Orders auf Bitcoin, Ethereum, Solana und XRP: Walls, Delta, CVD und mögliches Spoofing |
 | **Technische Analyse** | Kauf-/Verkaufsanzeige aus Oszillatoren und gleitenden Durchschnitten |
 | **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16, 6 oder 11 Sekunden) |
 
@@ -284,7 +285,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.93.14):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.
@@ -370,6 +371,7 @@ Ja, mit einem NexusCharts-Konto: Watchlist, Zeichnungen, Indikatoren, Skripte, L
 
 - Charts gezeichnet von NexusCharts Engine, der für NexusCharts geschriebenen Chart-Engine.
 - Ein Teil der Preishistorie stammt von [Dukascopy Bank SA](https://www.dukascopy.com).
+- Orders, Trades und Preise in NexusDepth stammen von [Hyperliquid](https://hyperliquid.xyz), über deren öffentliche API. NexusCharts ist unabhängig und nicht mit Hyperliquid verbunden.
 - Marktdaten von den NexusCharts-Servern. Die Preise dienen der Analyse und können von denen deines Brokers abweichen.
 - Krypto-Icons von [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0 1.0).
 - Aktien-Logos: Apple, NVIDIA, Google, Meta und Tesla von [Simple Icons](https://simpleicons.org) (CC0 1.0); Microsoft und Amazon von [Wikimedia Commons](https://commons.wikimedia.org) (gemeinfrei). Die Logos sind Marken ihrer jeweiligen Inhaber und dienen nur dazu, die Aktie zu erkennen; NexusCharts ist mit diesen Unternehmen nicht verbunden.
