@@ -1,5 +1,5 @@
-# v1.94.4 — Your Watchlist, one tap away
+# v1.95.0 — Footprint inside NexusDepth
 
-- Tap the symbol under the chart: your Watchlist opens with live prices, your lists and signals, and search across every instrument.
-- Drag it and the symbol wheel is still there, now cleaner.
-- NexusDepth has its own mark, a tidier guide and a cleaner map: the guide moves to Settings once you’ve read it.
+- Footprint: see the trades inside every candle, price by price, live on Bitcoin, Ethereum, Solana and XRP. Three views: Bid/Ask, Volume and Delta.
+- One button at the bottom of NexusDepth switches between Heatmap and Footprint. The guide now explains both.
+- Indicator previews show the drawing first: tables no longer cover it.

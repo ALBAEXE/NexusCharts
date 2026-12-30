@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.94.4-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.95.0-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.94.4 — Deine Watchlist mit einem Tipp
+### 🆕 Neu in 1.95.0 — Der Footprint in NexusDepth
+
+- 👣 Footprint: die Trades in jeder Kerze, Preis für Preis, live für Bitcoin, Ethereum, Solana und XRP. Drei Ansichten: Bid/Ask, Volume und Delta.
+- 🧭 Eine einzige Taste unten in NexusDepth wechselt zwischen Heatmap und Footprint. Die Anleitung erklärt jetzt beides.
+- 👁️ Indikator-Vorschauen zeigen zuerst die Zeichnung: Tabellen verdecken sie nicht mehr.
+
+### Vorher in 1.94.4 — Deine Watchlist mit einem Tipp
 
 - 👆 Tippe auf das Symbol unter dem Chart: Die Watchlist öffnet sich mit Live-Kursen, deinen Listen, Signalen und der Suche über alle Instrumente.
 - 🎡 Beim Ziehen gibt es weiterhin das Symbolrad, jetzt aufgeräumter.
@@ -79,12 +85,15 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🏷️ Die Zahlen der Preisskala verschwinden nicht mehr unter dem Schild des aktuellen Preises.
 - 〰️ Nach einer kurzen Pause läuft die gestrichelte Linie auch durch die nachgeladenen Trades.
 
-### Vorher in 1.94.2 — NexusDepth noch robuster
+<details>
+<summary>Vorher in 1.94.2 — NexusDepth noch robuster</summary>
 
 - 🧩 Zurück in der App füllt sich der fehlende Abschnitt, mit echten Kerzen und gespeicherten Orders.
 - 🔖 Ein kleines Zeichen neben den Namen zeigt, welche Märkte NexusDepth haben.
 - 🌌 Tippe unten auf das Logo, um den Namen einzublenden; die Depth-Taste erscheint jetzt zusammen mit den Kerzen.
 - 🛠️ Flüssigerer Teiler, Delta auch auf halbem Bildschirm, aufgeräumtere Beschriftungen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.94.1 — Depth und Kerzen zum selben Preis</summary>
@@ -101,13 +110,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🌡️ NexusDepth: die Live-Heatmap echter wartender Orders auf Bitcoin, Ethereum, Solana und XRP.
 - 📊 Walls, Delta, CVD, Trades und mögliches Spoofing, mit sechs Stilen und einem Filter für kleinere Walls.
 - 🖐️ Die Präsentationsseite hat einen neuen Abschnitt, in dem du die Karte mit dem Finger ausprobierst.
-
-</details>
-
-<details>
-<summary>Vorher in 1.93.14 — Wiedereröffnungszeiten</summary>
-
-- 🕑 Nach Weihnachten und Neujahr zeigt der britische Index jetzt seine echte Wiedereröffnungszeit.
 
 </details>
 
@@ -184,6 +186,7 @@ Die **Fibonacci**-Level bestimmst du: ein- oder ausschalten, Werte und Farben ä
 
 ### 🌡️ NexusDepth
 - Die Live-Heatmap echter Orders auf Bitcoin, Ethereum, Solana und XRP: Walls, Delta, CVD und mögliches Spoofing
+- Footprint: die Trades in jeder Kerze, live, als Bid/Ask, Volume oder Delta
 
 ### 🧭 Chart-Hub
 | Bereich | Was er macht |
@@ -290,7 +293,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.4):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.95.0):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

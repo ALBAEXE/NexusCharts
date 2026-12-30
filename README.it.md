@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.94.4-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.95.0-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.94.4 — La tua Watchlist a un tocco
+### 🆕 Novità della 1.95.0 — Il Footprint dentro NexusDepth
+
+- 👣 Footprint: gli scambi dentro ogni candela, prezzo per prezzo, dal vivo su Bitcoin, Ethereum, Solana e XRP. Tre viste: Bid/Ask, Volume e Delta.
+- 🧭 Un tasto solo in basso in NexusDepth passa da Heatmap a Footprint. La guida ora spiega entrambi.
+- 👁️ Le anteprime degli indicatori mostrano prima il disegno: le tabelle non lo coprono più.
+
+### In precedenza, nella 1.94.4 — La tua Watchlist a un tocco
 
 - 👆 Tocca il simbolo sotto il grafico: si apre la Watchlist con i prezzi dal vivo, le tue liste, i segnali e la ricerca su tutti gli strumenti.
 - 🎡 Trascinandolo c’è sempre la ruota dei simboli, ora più pulita.
@@ -79,12 +85,15 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🏷️ I numeri della scala non finiscono più sotto l’etichetta del prezzo attuale.
 - 〰️ Dopo una breve pausa, la linea tratteggiata passa anche dagli scambi recuperati.
 
-### In precedenza, nella 1.94.2 — NexusDepth più solida
+<details>
+<summary>In precedenza, nella 1.94.2 — NexusDepth più solida</summary>
 
 - 🧩 Rientri nell’app e il pezzo mancante si riempie, con candele vere e ordini salvati.
 - 🔖 Un piccolo segno accanto ai nomi dice quali mercati hanno NexusDepth.
 - 🌌 Tocca il logo in basso per far apparire il nome; il tasto Depth ora arriva insieme alle candele.
 - 🛠️ Maniglia più fluida, delta anche a metà schermo, scritte più ordinate.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.94.1 — Depth e candele allo stesso prezzo</summary>
@@ -101,13 +110,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 🌡️ NexusDepth: la mappa di calore in diretta degli ordini reali in attesa su Bitcoin, Ethereum, Solana e XRP.
 - 📊 Muri, delta, CVD, scambi e possibile spoofing, con sei stili e un filtro per i muri più piccoli.
 - 🖐️ La pagina di presentazione ha una nuova sezione dove provi la mappa con il dito.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.93.14 — Orari di riapertura</summary>
-
-- 🕑 Dopo Natale e Capodanno l’indice inglese mostra ora la sua vera ora di riapertura.
 
 </details>
 
@@ -183,6 +185,7 @@ I livelli di **Fibonacci** li decidi tu: accendili o spegnili, cambia valori e c
 
 ### 🌡️ NexusDepth
 - La mappa di calore in diretta degli ordini reali su Bitcoin, Ethereum, Solana e XRP: muri, delta, CVD e possibile spoofing
+- Footprint: gli scambi dentro ogni candela, dal vivo, come Bid/Ask, Volume o Delta
 
 ### 🧭 Hub del grafico
 | Sezione | Cosa fa |
@@ -289,7 +292,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.94.4):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.95.0):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.
