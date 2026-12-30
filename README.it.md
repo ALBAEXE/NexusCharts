@@ -9,7 +9,7 @@ Un'app di grafici veloce e bella per iPhone, Android e computer, con un design n
 
 [English](README.md) · **Italiano** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Versione](https://img.shields.io/badge/versione-v1.94.1-d9a441?style=for-the-badge)](../../releases)
+[![Versione](https://img.shields.io/badge/versione-v1.94.2-d9a441?style=for-the-badge)](../../releases)
 ![Piattaforma](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Lingue](https://img.shields.io/badge/lingue-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prezzo](https://img.shields.io/badge/installazione-gratis-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 > 📝 Le novità di ogni versione sono nella pagina [Releases](../../releases).
 
-### 🆕 Novità della 1.94.1 — Depth e candele allo stesso prezzo
+### 🆕 Novità della 1.94.2 — NexusDepth più solida
+
+- 🧩 Rientri nell’app e il pezzo mancante si riempie, con candele vere e ordini salvati.
+- 🔖 Un piccolo segno accanto ai nomi dice quali mercati hanno NexusDepth.
+- 🌌 Tocca il logo in basso per far apparire il nome; il tasto Depth ora arriva insieme alle candele.
+- 🛠️ Maniglia più fluida, delta anche a metà schermo, scritte più ordinate.
+
+### In precedenza, nella 1.94.1 — Depth e candele allo stesso prezzo
 
 - 🕯️ Con NexusDepth a metà schermo anche le candele sopra sono dei futures di Hyperliquid: stesso prezzo sopra e sotto, con storico, indicatori e disegni.
 - 🔁 Chiudi la Depth e torna il prezzo di sempre. Alert e paper trading non cambiano mai prezzo.
@@ -79,9 +86,12 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 - 📊 Muri, delta, CVD, scambi e possibile spoofing, con sei stili e un filtro per i muri più piccoli.
 - 🖐️ La pagina di presentazione ha una nuova sezione dove provi la mappa con il dito.
 
-### In precedenza, nella 1.93.14 — Orari di riapertura
+<details>
+<summary>In precedenza, nella 1.93.14 — Orari di riapertura</summary>
 
 - 🕑 Dopo Natale e Capodanno l’indice inglese mostra ora la sua vera ora di riapertura.
+
+</details>
 
 <details>
 <summary>In precedenza, nella 1.93.13 — Sistemi completi</summary>
@@ -96,15 +106,6 @@ NexusCharts è una **web app** che si installa sulla schermata Home e funziona c
 
 - 🕰️ Indici tedesco, europeo e francese mostrano l’orario giusto di apertura il primo giorno dopo Natale e Capodanno.
 - ⚪ Platino e palladio hanno orari e festività propri.
-
-</details>
-
-<details>
-<summary>In precedenza, nella 1.93.11 — Anteprime che mostrano l’indicatore</summary>
-
-- 👁️ Le anteprime degli indicatori, piccole e grandi, si aprono su un punto del grafico dove l’indicatore è al lavoro.
-- 🧩 Tabelle e indicatori sul prezzo non vengono più tagliati quando c’è un altro indicatore nel riquadro sotto.
-- 🌍 La pagina di presentazione ha schermate nuove, con la Giornata in 3D e la Terra delle sessioni.
 
 </details>
 
@@ -178,14 +179,16 @@ I livelli di **Fibonacci** li decidi tu: accendili o spegnili, cambia valori e c
 - Metti una **linea guida** sulla candela esatta che vuoi e parti da lì, oppure tocca la data e **scegli giorno e ora**: il grafico salta lì su qualsiasi timeframe
 - Riproduci da 1x a 10x o avanza una candela alla volta: perfetto per il backtest
 
+### 🌡️ NexusDepth
+- La mappa di calore in diretta degli ordini reali su Bitcoin, Ethereum, Solana e XRP: muri, delta, CVD e possibile spoofing
+
 ### 🧭 Hub del grafico
 | Sezione | Cosa fa |
 |---|---|
 | **Layout** | Nuovo · Salva · Apri le tue configurazioni del grafico |
 | **Grafico** | Tipologia di grafico · Aspetto del grafico · Dettagli simbolo · Schermo intero · Multi-grafico |
-| **Analisi** | Confronta · Bar Replay · Giornata in 3D · NexusDepth · Alert · Tecnici · Editor script |
+| **Analisi** | Confronta · Bar Replay · Giornata in 3D · Alert · Tecnici · Editor script |
 | **Giornata in 3D** | Gli ultimi 20 giorni come un paesaggio: in quali ore e sessioni il mercato si muove di più (Premium) |
-| **NexusDepth** | La mappa di calore in diretta degli ordini reali su Bitcoin, Ethereum, Solana e XRP: muri, delta, CVD e possibile spoofing |
 | **Tecnici** | Indicatore compra/vendi da oscillatori e medie mobili |
 | **Condividi** | Foto o breve video animato (originale o verticale 9:16, 6 o 11 secondi) |
 
@@ -284,7 +287,7 @@ Da quel momento l'app ti fa entrare da sola. Se cambi telefono basta accedere co
 
 ## 🔢 Numeri di versione
 
-Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.94.1):
+Le versioni hanno tre numeri, **MAGGIORE.MINORE.CORREZIONE** (per esempio 1.94.2):
 
 - **Primo numero**: cambiamenti grandi.
 - **Numero centrale**: nuove funzioni.

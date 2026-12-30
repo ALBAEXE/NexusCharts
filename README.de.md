@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.94.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.2-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.94.1 — Depth und Kerzen zum selben Preis
+### 🆕 Neu in 1.94.2 — NexusDepth noch robuster
+
+- 🧩 Zurück in der App füllt sich der fehlende Abschnitt, mit echten Kerzen und gespeicherten Orders.
+- 🔖 Ein kleines Zeichen neben den Namen zeigt, welche Märkte NexusDepth haben.
+- 🌌 Tippe unten auf das Logo, um den Namen einzublenden; die Depth-Taste erscheint jetzt zusammen mit den Kerzen.
+- 🛠️ Flüssigerer Teiler, Delta auch auf halbem Bildschirm, aufgeräumtere Beschriftungen.
+
+### Vorher in 1.94.1 — Depth und Kerzen zum selben Preis
 
 - 🕯️ Mit NexusDepth auf dem halben Bildschirm kommen auch die Kerzen oben von den Hyperliquid-Futures: gleicher Preis oben und unten, mit Historie, Indikatoren und Zeichnungen.
 - 🔁 Schließ die Depth und der gewohnte Preis ist zurück. Alarme und Paper Trading wechseln nie den Preis.
@@ -79,9 +86,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 📊 Walls, Delta, CVD, Trades und mögliches Spoofing, mit sechs Stilen und einem Filter für kleinere Walls.
 - 🖐️ Die Präsentationsseite hat einen neuen Abschnitt, in dem du die Karte mit dem Finger ausprobierst.
 
-### Vorher in 1.93.14 — Wiedereröffnungszeiten
+<details>
+<summary>Vorher in 1.93.14 — Wiedereröffnungszeiten</summary>
 
 - 🕑 Nach Weihnachten und Neujahr zeigt der britische Index jetzt seine echte Wiedereröffnungszeit.
+
+</details>
 
 <details>
 <summary>Vorher in 1.93.13 — Komplette Systeme</summary>
@@ -96,15 +106,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 - 🕰️ Deutsche, europäische und französische Indizes zeigen am ersten Tag nach Weihnachten und Neujahr die richtige Öffnungszeit.
 - ⚪ Platin und Palladium haben eigene Handelszeiten und Feiertage.
-
-</details>
-
-<details>
-<summary>Vorher in 1.93.11 — Vorschauen, die den Indikator zeigen</summary>
-
-- 👁️ Kleine und große Indikator-Vorschauen öffnen sich jetzt an einer Stelle im Chart, an der der Indikator etwas zeigt.
-- 🧩 Tabellen und Indikatoren auf dem Preis werden nicht mehr abgeschnitten, wenn ein anderer Indikator im Bereich darunter liegt.
-- 🌍 Die Präsentationsseite hat neue Ansichten, mit dem Tag in 3D und der Erde der Sitzungen.
 
 </details>
 
@@ -179,14 +180,16 @@ Die **Fibonacci**-Level bestimmst du: ein- oder ausschalten, Werte und Farben ä
 - Setze eine **Hilfslinie** genau auf die gewünschte Kerze und starte dort, oder tippe auf das Datum und **wähle Tag und Uhrzeit**: der Chart springt dorthin, in jedem Zeitrahmen
 - Abspielen mit 1x–10x oder Kerze für Kerze — ideal für Backtests
 
+### 🌡️ NexusDepth
+- Die Live-Heatmap echter Orders auf Bitcoin, Ethereum, Solana und XRP: Walls, Delta, CVD und mögliches Spoofing
+
 ### 🧭 Chart-Hub
 | Bereich | Was er macht |
 |---|---|
 | **Layouts** | Neu · Speichern · Öffnen deiner gespeicherten Chart-Einstellungen |
 | **Chart** | Chart-Typ · Chart-Darstellung · Symboldetails · Vollbild · Multi-Chart |
-| **Analyse** | Vergleichen · Bar Replay · Tag in 3D · NexusDepth · Alarme · Technische Analyse · Skript-Editor |
+| **Analyse** | Vergleichen · Bar Replay · Tag in 3D · Alarme · Technische Analyse · Skript-Editor |
 | **Tag in 3D** | Die letzten 20 Tage als Landschaft: in welchen Stunden und Sitzungen sich der Markt am meisten bewegt (Premium) |
-| **NexusDepth** | Die Live-Heatmap echter Orders auf Bitcoin, Ethereum, Solana und XRP: Walls, Delta, CVD und mögliches Spoofing |
 | **Technische Analyse** | Kauf-/Verkaufsanzeige aus Oszillatoren und gleitenden Durchschnitten |
 | **Teilen** | Foto oder kurzes animiertes Video (Original oder Hochformat 9:16, 6 oder 11 Sekunden) |
 
@@ -285,7 +288,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.94.2):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

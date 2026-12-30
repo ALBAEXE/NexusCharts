@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.94.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.2-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.94.1 — Depth and candles at the same price
+### 🆕 New in 1.94.2 — A sturdier NexusDepth
+
+- 🧩 Come back to the app and the missing stretch fills in, with real candles and saved orders.
+- 🔖 A small mark next to the names shows which markets have NexusDepth.
+- 🌌 Tap the logo at the bottom to show the name; the Depth button now appears together with the candles.
+- 🛠️ Smoother divider, delta on half the screen too, tidier labels.
+
+### Previously in 1.94.1 — Depth and candles at the same price
 
 - 🕯️ With NexusDepth on half the screen, the candles above come from Hyperliquid futures too: same price above and below, with history, indicators and drawings.
 - 🔁 Close the Depth and the usual price is back. Alerts and paper trading never change price.
@@ -79,9 +86,12 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 📊 Walls, delta, CVD, trades and possible spoofing, with six styles and a filter for the smaller walls.
 - 🖐️ The presentation page has a new section where you can try the map with your finger.
 
-### Previously in 1.93.14 — Reopening hours
+<details>
+<summary>Previously in 1.93.14 — Reopening hours</summary>
 
 - 🕑 After Christmas and New Year, the UK index now shows its real reopening time.
+
+</details>
 
 <details>
 <summary>Previously in 1.93.13 — Complete systems</summary>
@@ -96,15 +106,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 - 🕰️ German, European and French indices show the right opening time on the first day after Christmas and New Year.
 - ⚪ Platinum and palladium have their own hours and holidays.
-
-</details>
-
-<details>
-<summary>Previously in 1.93.11 — Previews that show the indicator</summary>
-
-- 👁️ Indicator previews, small and large, now open on a part of the chart where the indicator is at work.
-- 🧩 Tables and price indicators are no longer cut off when another indicator is in a panel below.
-- 🌍 The presentation page has new screens, with the Day in 3D and the Session globe.
 
 </details>
 
@@ -178,14 +179,16 @@ The **Ruler** measures price change and %, ticks and pips, bars, time and volume
 - Place a **guide line** on the exact candle you want and start from there, or tap the date and **pick a day and time**: the chart jumps there on any timeframe
 - Play at 1x–10x speed or step one candle at a time — perfect for backtesting
 
+### 🌡️ NexusDepth
+- A live heatmap of real orders on Bitcoin, Ethereum, Solana and XRP: walls, delta, CVD and possible spoofing
+
 ### 🧭 Chart Hub
 | Section | What it does |
 |---|---|
 | **Layouts** | New · Save · Open your saved chart setups |
 | **Chart** | Chart type · Chart appearance · Symbol details · Full screen · Multi-chart |
-| **Analysis** | Compare · Bar Replay · Day in 3D · NexusDepth · Alerts · Technicals · Script editor |
+| **Analysis** | Compare · Bar Replay · Day in 3D · Alerts · Technicals · Script editor |
 | **Day in 3D** | The last 20 days as a landscape: which hours and sessions move the market most (Premium) |
-| **NexusDepth** | A live heatmap of real orders on Bitcoin, Ethereum, Solana and XRP: walls, delta, CVD and possible spoofing |
 | **Technicals** | Buy/sell gauge from oscillators and moving averages |
 | **Share** | Photo or short animated video (original or vertical 9:16, 6 or 11 seconds) |
 
@@ -284,7 +287,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.94.1):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.94.2):
 
 - **First number**: big changes.
 - **Middle number**: new features.

@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.94.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.94.2-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.94.1 — Depth et bougies au même prix
+### 🆕 Nouveautés de la 1.94.2 — NexusDepth plus solide
+
+- 🧩 De retour dans l’app, la partie manquante se remplit, avec de vraies bougies et les ordres enregistrés.
+- 🔖 Un petit signe à côté des noms indique les marchés qui ont NexusDepth.
+- 🌌 Touche le logo en bas pour afficher le nom ; le bouton Depth apparaît maintenant avec les bougies.
+- 🛠️ Séparateur plus fluide, delta aussi sur un demi-écran, textes mieux rangés.
+
+### Auparavant, dans la 1.94.1 — Depth et bougies au même prix
 
 - 🕯️ Avec NexusDepth sur la moitié de l’écran, les bougies du haut viennent aussi des futures Hyperliquid : même prix en haut et en bas, avec historique, indicateurs et dessins.
 - 🔁 Ferme la Depth et le prix habituel revient. Les alertes et le paper trading ne changent jamais de prix.
@@ -79,9 +86,12 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 📊 Murs, delta, CVD, échanges et spoofing possible, avec six styles et un filtre pour les murs plus petits.
 - 🖐️ La page de présentation a une nouvelle section où tu essaies la carte avec le doigt.
 
-### Auparavant, dans la 1.93.14 — Heures de réouverture
+<details>
+<summary>Auparavant, dans la 1.93.14 — Heures de réouverture</summary>
 
 - 🕑 Après Noël et le Nouvel An, l’indice britannique affiche désormais sa vraie heure de réouverture.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.93.13 — Systèmes complets</summary>
@@ -96,15 +106,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 - 🕰️ Les indices allemand, européen et français affichent la bonne heure d’ouverture le premier jour après Noël et le Jour de l’an.
 - ⚪ Le platine et le palladium ont leurs propres horaires et jours fériés.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.93.11 — Des aperçus qui montrent l’indicateur</summary>
-
-- 👁️ Les aperçus des indicateurs, petits et grands, s’ouvrent sur une partie du graphique où l’indicateur est à l’œuvre.
-- 🧩 Les tableaux et les indicateurs sur le prix ne sont plus coupés quand un autre indicateur occupe un panneau en dessous.
-- 🌍 La page de présentation a de nouveaux écrans, avec la Journée en 3D et la Terre des séances.
 
 </details>
 
@@ -178,14 +179,16 @@ Les niveaux de **Fibonacci**, c'est toi qui les choisis : active-les ou non, cha
 - Place une **ligne guide** sur la bougie exacte que tu veux et démarre de là, ou touche la date et **choisis le jour et l'heure** : le graphique y saute sur n'importe quelle unité de temps
 - Lecture de 1x à 10x ou bougie par bougie : parfait pour le backtest
 
+### 🌡️ NexusDepth
+- La carte de chaleur en direct des ordres réels sur Bitcoin, Ethereum, Solana et XRP : murs, delta, CVD et spoofing possible
+
 ### 🧭 Hub du graphique
 | Section | Ce qu'elle fait |
 |---|---|
 | **Mises en page** | Nouveau · Enregistrer · Ouvrir tes configurations de graphique |
 | **Graphique** | Type de graphique · Apparence du graphique · Détails du symbole · Plein écran · Multi-graphique |
-| **Analyse** | Comparer · Bar Replay · Journée en 3D · NexusDepth · Alertes · Techniques · Éditeur de scripts |
+| **Analyse** | Comparer · Bar Replay · Journée en 3D · Alertes · Techniques · Éditeur de scripts |
 | **Journée en 3D** | Les 20 derniers jours en paysage : à quelles heures et sessions le marché bouge le plus (Premium) |
-| **NexusDepth** | La carte de chaleur en direct des ordres réels sur Bitcoin, Ethereum, Solana et XRP : murs, delta, CVD et spoofing possible |
 | **Techniques** | Jauge achat/vente à partir des oscillateurs et des moyennes mobiles |
 | **Partager** | Photo ou courte vidéo animée (originale ou verticale 9:16, 6 ou 11 secondes) |
 
@@ -284,7 +287,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.94.1) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.94.2) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
