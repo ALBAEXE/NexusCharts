@@ -9,7 +9,7 @@ A fast, beautiful charting app for iPhone, Android and desktop, with a pure-blac
 
 **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.95.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.95.1-d9a441?style=for-the-badge)](../../releases)
 ![Platform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Desktop-web%20app-2962ff?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Price](https://img.shields.io/badge/install-free-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 
 > 📝 What's new in each version: see the [Releases](../../releases) page.
 
-### 🆕 New in 1.95.0 — Footprint inside NexusDepth
+### 🆕 New in 1.95.1 — See every wall and every bubble
+
+- 🧱 NexusDepth settings: choose which walls to show. Auto, All, or from an amount you pick. All now shows the small orders too.
+- 🫧 The same choice for bubbles: Auto, All, or from an amount, so you can also see the small trades.
+- 💾 Your choice is remembered for each market.
+
+### Previously in 1.95.0 — Footprint inside NexusDepth
 
 - 👣 Footprint: see the trades inside every candle, price by price, live on Bitcoin, Ethereum, Solana and XRP. Three views: Bid/Ask, Volume and Delta.
 - 🧭 One button at the bottom of NexusDepth switches between Heatmap and Footprint. The guide now explains both.
@@ -79,11 +85,14 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🎡 Drag it and the symbol wheel is still there, now cleaner.
 - 🌡️ NexusDepth has its own mark, a tidier guide and a cleaner map: the guide moves to Settings once you’ve read it.
 
-### Previously in 1.94.3 — NexusDepth, tidier when you scroll back
+<details>
+<summary>Previously in 1.94.3 — NexusDepth, tidier when you scroll back</summary>
 
 - ⏪ Scroll back in NexusDepth and the price line and bubbles stop where the order bars begin.
 - 🏷️ The numbers on the price scale no longer end up under the current price label.
 - 〰️ After a short break, the dashed line also passes through the trades recovered.
+
+</details>
 
 <details>
 <summary>Previously in 1.94.2 — A sturdier NexusDepth</summary>
@@ -101,15 +110,6 @@ It's built for traders who want **clean charts, live prices, indicators and draw
 - 🕯️ With NexusDepth on half the screen, the candles above come from Hyperliquid futures too: same price above and below, with history, indicators and drawings.
 - 🔁 Close the Depth and the usual price is back. Alerts and paper trading never change price.
 - 🏷️ Clearer credits, in the app and on the website.
-
-</details>
-
-<details>
-<summary>Previously in 1.94.0 — NexusDepth</summary>
-
-- 🌡️ NexusDepth: a live heatmap of real orders waiting on Bitcoin, Ethereum, Solana and XRP.
-- 📊 Walls, delta, CVD, trades and possible spoofing, with six styles and a filter for the smaller walls.
-- 🖐️ The presentation page has a new section where you can try the map with your finger.
 
 </details>
 
@@ -292,7 +292,7 @@ From then on the app signs you in by itself. On a new phone just sign in with yo
 
 ## 🔢 Versioning
 
-Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.95.0):
+Versions use three numbers, **MAJOR.MINOR.PATCH** (for example 1.95.1):
 
 - **First number**: big changes.
 - **Middle number**: new features.

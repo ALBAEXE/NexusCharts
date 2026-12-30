@@ -9,7 +9,7 @@ Une app de graphiques rapide et élégante pour iPhone, Android et ordinateur, a
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[![Version](https://img.shields.io/badge/version-v1.95.0-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.95.1-d9a441?style=for-the-badge)](../../releases)
 ![Plateforme](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Ordinateur-web%20app-2962ff?style=for-the-badge)
 ![Langues](https://img.shields.io/badge/langues-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Prix](https://img.shields.io/badge/installation-gratuite-111111?style=for-the-badge)
@@ -67,7 +67,13 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 
 > 📝 Les nouveautés de chaque version sont sur la page [Releases](../../releases).
 
-### 🆕 Nouveautés de la 1.95.0 — Le Footprint dans NexusDepth
+### 🆕 Nouveautés de la 1.95.1 — Tous les murs et toutes les bulles
+
+- 🧱 Réglages de NexusDepth : choisis les murs à afficher. Auto, Tous ou à partir d’un montant. Tous montre maintenant aussi les petits ordres.
+- 🫧 Le même choix pour les bulles : Auto, Toutes ou à partir d’un montant, pour voir aussi les petits échanges.
+- 💾 Ton choix est gardé pour chaque marché.
+
+### Auparavant, dans la 1.95.0 — Le Footprint dans NexusDepth
 
 - 👣 Footprint : les échanges dans chaque bougie, prix par prix, en direct sur Bitcoin, Ethereum, Solana et XRP. Trois vues : Bid/Ask, Volume et Delta.
 - 🧭 Un seul bouton en bas de NexusDepth passe de la Heatmap au Footprint. Le guide explique maintenant les deux.
@@ -79,11 +85,14 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🎡 En le faisant glisser, la roue des symboles est toujours là, plus épurée.
 - 🌡️ NexusDepth a son propre signe, un guide mieux rangé et une carte plus nette : une fois lu, le guide se trouve dans les Réglages.
 
-### Auparavant, dans la 1.94.3 — NexusDepth plus nette quand tu reviens en arrière
+<details>
+<summary>Auparavant, dans la 1.94.3 — NexusDepth plus nette quand tu reviens en arrière</summary>
 
 - ⏪ Reviens en arrière dans NexusDepth : la ligne du prix et les bulles s’arrêtent là où commencent les barres d’ordres.
 - 🏷️ Les chiffres de l’échelle ne passent plus sous l’étiquette du prix actuel.
 - 〰️ Après une courte pause, la ligne en pointillés passe aussi par les échanges récupérés.
+
+</details>
 
 <details>
 <summary>Auparavant, dans la 1.94.2 — NexusDepth plus solide</summary>
@@ -101,15 +110,6 @@ Elle est pensée pour les traders qui veulent des **graphiques clairs, des prix 
 - 🕯️ Avec NexusDepth sur la moitié de l’écran, les bougies du haut viennent aussi des futures Hyperliquid : même prix en haut et en bas, avec historique, indicateurs et dessins.
 - 🔁 Ferme la Depth et le prix habituel revient. Les alertes et le paper trading ne changent jamais de prix.
 - 🏷️ Des crédits plus clairs, dans l’app et sur le site.
-
-</details>
-
-<details>
-<summary>Auparavant, dans la 1.94.0 — NexusDepth</summary>
-
-- 🌡️ NexusDepth : la carte de chaleur en direct des ordres réels en attente sur Bitcoin, Ethereum, Solana et XRP.
-- 📊 Murs, delta, CVD, échanges et spoofing possible, avec six styles et un filtre pour les murs plus petits.
-- 🖐️ La page de présentation a une nouvelle section où tu essaies la carte avec le doigt.
 
 </details>
 
@@ -292,7 +292,7 @@ Ensuite l'app te connecte toute seule. Sur un nouveau téléphone, connecte-toi 
 
 ## 🔢 Numéros de version
 
-Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.95.0) :
+Les versions ont trois nombres, **MAJEUR.MINEUR.CORRECTIF** (par exemple 1.95.1) :
 
 - **Premier nombre** : grands changements.
 - **Nombre central** : nouvelles fonctions.
