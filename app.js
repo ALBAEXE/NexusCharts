@@ -1,5 +1,5 @@
 /*! NexusCharts — Copyright (c) 2026 NexusCharts. Tutti i diritti riservati. All rights reserved. */
-const VERSION='1.95.1'
+const VERSION='1.95.2'
 try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}(function(){var LS=null
 try{LS=window.localStorage}catch(e){}if(!LS||!window.Storage)return
 var API='https://nexus-auth.nexuscharts.workers.dev/v1/'
@@ -2636,6 +2636,7 @@ const ne=U(12,31)
 add(ne,'nye','de',0)
 add(ne,'nye','fr',7*60)
 add(ne,'nye','uk',7*60+50)
+add(ne,'nye','oil br',14*60+15)
 add(lb(ne),'nye','au',-90);[xe,ne].forEach((t=>{const v=t-D,w=wd(v)
 if(w>0&&w<5)add(v,'preh','de',16*60)}))
 const ro=t=>{do{t+=D}while(wd(t)===0||wd(t)===6)

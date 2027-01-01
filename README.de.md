@@ -9,7 +9,7 @@ Eine schnelle, elegante Chart-App für iPhone, Android und Computer, mit tiefsch
 
 [English](README.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[![Version](https://img.shields.io/badge/version-v1.95.1-d9a441?style=for-the-badge)](../../releases)
+[![Version](https://img.shields.io/badge/version-v1.95.2-d9a441?style=for-the-badge)](../../releases)
 ![Plattform](https://img.shields.io/badge/iPhone%20%7C%20Android%20%7C%20Computer-web%20app-2962ff?style=for-the-badge)
 ![Sprachen](https://img.shields.io/badge/sprachen-IT%20%7C%20EN%20%7C%20ES%20%7C%20FR%20%7C%20DE-22ab94?style=for-the-badge)
 ![Preis](https://img.shields.io/badge/installation-kostenlos-111111?style=for-the-badge)
@@ -75,7 +75,12 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 
 > 📝 Was in jeder Version neu ist: siehe die Seite [Releases](../../releases).
 
-### 🆕 Neu in 1.95.1 — Alle Walls und alle Blasen
+### 🆕 Neu in 1.95.2 — Stabilere Startseite und genaue Zeiten an Feiertagen
+
+- 🛡️ Die Startseite stellt sich jetzt von selbst wieder her, wenn ihr Inhalt verschwindet, während sie geöffnet ist.
+- 🛢️ Öl, Brent und Erdgas: Der frühere Handelsschluss am 31. Dezember wird jetzt mit der genauen Uhrzeit angezeigt.
+
+### Vorher in 1.95.1 — Alle Walls und alle Blasen
 
 - 🧱 NexusDepth-Einstellungen: Wähle, welche Walls du siehst. Auto, Alle oder ab einem Betrag. Alle zeigt jetzt auch die kleinen Orders.
 - 🫧 Dieselbe Auswahl für die Blasen: Auto, Alle oder ab einem Betrag, so siehst du auch die kleinen Trades.
@@ -87,11 +92,14 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🧭 Eine einzige Taste unten in NexusDepth wechselt zwischen Heatmap und Footprint. Die Anleitung erklärt jetzt beides.
 - 👁️ Indikator-Vorschauen zeigen zuerst die Zeichnung: Tabellen verdecken sie nicht mehr.
 
-### Vorher in 1.94.4 — Deine Watchlist mit einem Tipp
+<details>
+<summary>Vorher in 1.94.4 — Deine Watchlist mit einem Tipp</summary>
 
 - 👆 Tippe auf das Symbol unter dem Chart: Die Watchlist öffnet sich mit Live-Kursen, deinen Listen, Signalen und der Suche über alle Instrumente.
 - 🎡 Beim Ziehen gibt es weiterhin das Symbolrad, jetzt aufgeräumter.
 - 🌡️ NexusDepth hat ein eigenes Zeichen, eine übersichtlichere Anleitung und eine klarere Karte: Nach dem Lesen findest du die Anleitung in den Einstellungen.
+
+</details>
 
 <details>
 <summary>Vorher in 1.94.3 — NexusDepth aufgeräumter beim Zurückscrollen</summary>
@@ -109,15 +117,6 @@ Sie ist für Trader gemacht, die **saubere Charts, Live-Preise, Indikatoren und 
 - 🔖 Ein kleines Zeichen neben den Namen zeigt, welche Märkte NexusDepth haben.
 - 🌌 Tippe unten auf das Logo, um den Namen einzublenden; die Depth-Taste erscheint jetzt zusammen mit den Kerzen.
 - 🛠️ Flüssigerer Teiler, Delta auch auf halbem Bildschirm, aufgeräumtere Beschriftungen.
-
-</details>
-
-<details>
-<summary>Vorher in 1.94.1 — Depth und Kerzen zum selben Preis</summary>
-
-- 🕯️ Mit NexusDepth auf dem halben Bildschirm kommen auch die Kerzen oben von den Hyperliquid-Futures: gleicher Preis oben und unten, mit Historie, Indikatoren und Zeichnungen.
-- 🔁 Schließ die Depth und der gewohnte Preis ist zurück. Alarme und Paper Trading wechseln nie den Preis.
-- 🏷️ Klarere Credits, in der App und auf der Website.
 
 </details>
 
@@ -316,7 +315,7 @@ Danach meldet dich die App von selbst an. Auf einem neuen Handy meldest du dich 
 
 ## 🔢 Versionen
 
-Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.95.1):
+Versionen haben drei Zahlen, **MAJOR.MINOR.PATCH** (zum Beispiel 1.95.2):
 
 - **Erste Zahl**: große Änderungen.
 - **Mittlere Zahl**: neue Funktionen.

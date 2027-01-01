@@ -1,5 +1,4 @@
-# v1.95.1 — See every wall and every bubble
+# v1.95.2 — A steadier welcome page and exact holiday hours
 
-- NexusDepth settings: choose which walls to show. Auto, All, or from an amount you pick. All now shows the small orders too.
-- The same choice for bubbles: Auto, All, or from an amount, so you can also see the small trades.
-- Your choice is remembered for each market.
+- The welcome page now recovers by itself if its content disappears while it is open.
+- Oil, Brent and natural gas: the early close on 31 December is now shown at the exact time.
